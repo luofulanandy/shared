@@ -18,11 +18,12 @@
         <component
           :is="iconMap[item.icon]"
           class="w-8 h-8"
-          :stroke="item.isActive ? 'white' : 'grey'"
+          :stroke="item.isActive ? 'white' : 'black'"
         />
         <!-- 等同於 <Icon stroke="white" class="w-8 h-8" /> -->
         <span
           class="mt-0.5 text-xs leading-tight truncate"
+          :class="item.isActive ? 'text-white' : 'text-black'"
           >{{ item.label }}</span
         >
       </button>
@@ -51,14 +52,13 @@ interface NavItem {
 const navItems: NavItem[] = reactive([
   { label: "Início", icon: "home", isActive: false, route: "/" },
   { label: "Promoções", icon: "tag", isActive: false, route: "/promotions" },
-  { label: "Registrar", icon: "userplus", isActive: false, route: "/register" },
-  {
-    label: "Baixar",
-    icon: "downloadcloud",
-    isActive: false,
-    route: "/download",
-  },
-  { label: "Minha Conta", icon: "user", isActive: false, route: "/account" },
+  { label: "Sobre", icon: "user", isActive: false, route: "/about" },
+  // {
+  //   label: "Baixar",
+  //   icon: "downloadcloud",
+  //   isActive: false,
+  //   route: "/download",
+  // },
 ]);
 
 const onNavItemClick = (item) => {

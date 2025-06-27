@@ -3,9 +3,8 @@ import { createRouter, createWebHistory } from "vue-router";
 // import NotFoundPage from '@/pages/NotFoundPage.vue'
 import HomePage from "@/pages/HomePage.vue";
 import PromotionsPage from "@/pages/PromotionsPage.vue";
-import RegisterPage from "../pages/RegisterPage.vue";
 import DownloadPage from "../pages/DownloadPage.vue";
-import AccountPage from "../pages/AccountPage.vue";
+import AboutUsPage from "../pages/AboutUsPage.vue";
 const routes = [
   {
     path: "/",
@@ -23,19 +22,14 @@ const routes = [
     component: PromotionsPage,
   },
   {
-    path: "/register",
-    name: "Register",
-    component: RegisterPage,
-  },
-  {
     path: "/download",
     name: "Download",
     component: DownloadPage,
   },
   {
-    path: "/account",
-    name: "Account",
-    component: AccountPage,
+    path: "/about",
+    name: "AboutUs",
+    component: AboutUsPage,
   },
   // Catch-all route for undefined paths 必須放最後
   // {

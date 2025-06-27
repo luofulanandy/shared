@@ -3,16 +3,49 @@ import Hero from "../components/Hero.vue";
 import GameCategory from "../components/GameCategory.vue";
 import GameList from "../components/GameList.vue";
 import JackpotShowcase from "../components/JackpotShowcase.vue";
+import PromotionalBanner from "../components/PromotionalBanner.vue";
 import Footer from "../components/Footer.vue";
 </script>
 
 <template>
-  <div class="bg-black p-4">
-    <Hero />
-    <JackpotShowcase :amount="1000000" />
-    <GameCategory />
-    <GameList :title="'Populares'" />
-    <GameList :title="'Caça-Níqueis'" />
-    <Footer />
+  <div class="min-h-screen bg-gradient-to-br from-casino-black via-casino-darkGray to-casino-black">
+    <!-- Background Pattern -->
+    <div class="absolute inset-0 opacity-5">
+      <div class="absolute inset-0" style="background-image: radial-gradient(circle at 25% 25%, #FFD700 1px, transparent 1px), radial-gradient(circle at 75% 75%, #DC143C 1px, transparent 1px); background-size: 50px 50px;"></div>
+    </div>
+    
+    <div class="relative z-10">
+      <Hero />
+      
+      <!-- Jackpot Section with enhanced styling -->
+      <div class="px-4 py-6 sm:px-6 lg:px-8 flex justify-center items-center">
+        <JackpotShowcase :amount="1000000" />
+      </div>
+      
+      <!-- Promotional Banner -->
+      <div class="px-4 py-8 sm:px-6 lg:px-8">
+        <PromotionalBanner 
+          title="Bônus de Boas-vindas"
+          description="Ganhe até 100% de bônus no seu primeiro depósito! Aproveite esta oferta exclusiva do j1Casino."
+          primaryButtonText="Aproveitar Agora"
+          secondaryButtonText="Ver Termos"
+          prize="100%"
+          prizeSubtext="Bônus Máximo"
+        />
+      </div>
+      
+      <!-- Game Categories with better spacing -->
+      <!-- <div class="px-4 py-8 sm:px-6 lg:px-8">
+        <GameCategory />
+      </div> -->
+      
+      <!-- Game Lists with responsive grid -->
+      <div class="px-4 py-8 sm:px-6 lg:px-8 space-y-8">
+        <GameList :title="'Populares'" />
+        <GameList :title="'Caça-Níqueis'" />
+      </div>
+      
+      <Footer />
+    </div>
   </div>
 </template>

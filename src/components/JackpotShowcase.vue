@@ -1,175 +1,60 @@
 <template>
-  <div
-    class="bg-[#F3F4F6] p-2.5 flex items-center space-x-3 shadow-sm rounded-md max-w-full sm:max-w-lg mx-auto my-4"
-  >
-    <div class="flex-shrink-0">
-      <svg
-        xmlns="http://www.w3.org/2000/svg"
-        viewBox="0 0 24 24"
-        class="w-6 h-6 text-[#4B5563]"
-        fill="currentColor"
-      >
-        <path
-          d="M20 17H22V19H2V17H4V10C4 5.58172 7.58172 2 12 2C16.4183 2 20 5.58172 20 10V17ZM9 21H15V23H9V21Z"
-        ></path>
-      </svg>
-    </div>
-    <div class="flex-grow overflow-hidden h-6">
-      <div class="animate-[vertical-scroll-3-items_20s_ease-in-out_infinite]">
-        <div
-          class="h-6 flex items-center text-sm text-gray-700 overflow-hidden whitespace-nowrap"
-        >
-          <div
-            class="inline-block animate-[horizontal-scroll-item1_12s_linear_infinite]"
-          >
-            <span class="pr-8"
-              >Bem-vindo à
-              <a
-                target="_blank"
-                rel="nofollow"
-                class="text-[#4B5563] font-semibold hover:text-[#374151] hover:underline"
-                >j1.com</a
-              >! 💎</span
-            >
-            <span class="pr-8"
-              >Bem-vindo à
-              <a
-                target="_blank"
-                rel="nofollow"
-                class="text-[#4B5563] font-semibold hover:text-[#374151] hover:underline"
-                >j1.com</a
-              >! 💎</span
-            >
-          </div>
-        </div>
-        <div
-          class="h-6 flex items-center text-sm text-gray-700 overflow-hidden whitespace-nowrap"
-        >
-          <div
-            class="inline-block animate-[horizontal-scroll-item2_18s_linear_infinite]"
-          >
-            <span class="pr-8"
-              >Promoção:
-              <strong class="text-[#4B5563]">Bônus de 100%</strong> no depósito!
-              <a
-                href=""
-                target="_blank"
-                rel="nofollow"
-                class="text-[#4B5563] font-semibold hover:text-[#374151] hover:underline"
-                >Aproveite Já</a
-              >
-              🔥</span
-            >
-            <span class="pr-8"
-              >Promoção:
-              <strong class="text-[#4B5563]">Bônus de 100%</strong> no depósito!
-              <a
-                href=""
-                target="_blank"
-                rel="nofollow"
-                class="text-[#4B5563] font-semibold hover:text-[#374151] hover:underline"
-                >Aproveite Já</a
-              >
-              🔥</span
-            >
-          </div>
-        </div>
-        <div
-          class="h-6 flex items-center text-sm text-gray-700 overflow-hidden whitespace-nowrap"
-        >
-          <div
-            class="inline-block animate-[horizontal-scroll-item3_28s_linear_infinite]"
-          >
-            <span class="pr-8"
-              >Novos jogos de Slots adicionados! Explore e descubra seus
-              favoritos para grandes ganhos! 🎰
-              <a
-                href=""
-                target="_blank"
-                rel="nofollow"
-                class="text-[#4B5563] font-semibold hover:text-[#374151] hover:underline"
-                >Ver Todos</a
-              ></span
-            >
-            <span class="pr-8"
-              >Novos jogos de Slots adicionados! Explore e descubra seus
-              favoritos para grandes ganhos! 🎰
-              <a
-                href=""
-                target="_blank"
-                rel="nofollow"
-                class="text-[#4B5563] font-semibold hover:text-[#374151] hover:underline"
-                >Ver Todos</a
-              ></span
-            >
-          </div>
-        </div>
-      </div>
-    </div>
-    <a
-      href=""
-      target="_blank"
-      rel="nofollow"
-      class="flex-shrink-0 relative"
-      aria-label="Mensagens não lidas"
-    >
-      <svg
-        xmlns="http://www.w3.org/2000/svg"
-        viewBox="0 0 24 24"
-        class="w-6 h-6 text-[#4B5563]"
-        fill="currentColor"
-      >
-        <path
-          d="M20 2H4C2.9 2 2 2.9 2 4V22L6 18H20C21.1 18 22 17.1 22 16V4C22 2.9 21.1 2 20 2ZM20 16H5.17L4 17.17V4H20V16Z"
-        ></path>
-      </svg>
-      <span
-        class="absolute -top-1.5 -right-1.5 flex items-center justify-center h-4 min-w-[1rem] px-1 bg-[#EF4444] text-white text-[0.625rem] font-bold rounded-full"
-        >3</span
-      >
-    </a>
-  </div>
-
-  <section
-    aria-labelledby="jackpot-showcase-title"
-    class="w-[98%] mx-auto my-4 flex justify-center"
-  >
+  <div class="space-y-6">
+    <!-- Announcement Bar -->
     <div
-      class="aspect-[13/3] rounded-lg shadow-md bg-cover   h-[150px] bg-center relative overflow-hidden group" 
-      :style="{ backgroundImage: `url(${backgroundImage})` }"
+      class="bg-gradient-to-r from-casino-black via-casino-darkGray to-casino-black p-3 flex flex-col sm:flex items-center space-y-3 sm:space-y-0 sm:space-x-3 shadow-lg rounded-lg border border-casino-gold/20 max-w-full sm:max-w-2xl mx-auto"
     >
-      <!-- Gradient overlay -->
-      <div
-        class="absolute inset-0 bg-gradient-to-t  from-black/60 via-black/30 to-black/10"
-      ></div>
-
-      <!-- Content -->
-      <div
-        class="relative z-10 flex flex-col items-center text-white px-2"
-      >
-        <div class="w-full text-center" style="padding-top: 11%">
-          <h2
-            id="jackpot-showcase-title"
-            class="text-[0.6rem] sm:text-xs font-semibold uppercase tracking-wider text-gray-300 mb-0"
-          >
-            {{ title }}
-          </h2>
+      <!-- Scrolling Announcements -->
+      <div class="flex-grow w-full overflow-hidden h-auto sm:h-8">
+        <div class="animate-[vertical-scroll-3-items_20s_ease-in-out_infinite]">
           <div
-            class="font-mono font-bold animate-pulse leading-tight -mt-0.5 sm:mt-0"
+            class="h-8 flex flex-col sm:flex-row items-start sm:items-center text-xs sm:text-sm text-white space-y-2 sm:space-y-0"
           >
-            <span class="text-base sm:text-xl md:text-2xl align-middle"
-              >$
-            </span>
-            <span
-              class="text-xl sm:text-3xl md:text-4xl lg:text-5xl tracking-tighter align-middle"
+            <!-- Promo Announcement -->
+            <div
+              class="inline-block animate-[horizontal-scroll-item2_18s_linear_infinite]"
             >
-              {{ formattedAmount }}
-            </span>
+              <span class="block sm:inline pr-8">
+                Promoção:
+                <strong class="text-casino-gold">Bônus de 100%</strong> no
+                depósito!
+                <a
+                  href="#"
+                  class="text-casino-red font-semibold hover:text-casino-redLight hover:underline ml-2"
+                  >Aproveite Já</a
+                >
+                🔥
+              </span>
+            </div>
+            <!-- New Games Announcement -->
           </div>
         </div>
       </div>
+
+      <!-- Notification Button -->
+      <a href="#" class="flex-shrink-0 relative group mt-2 sm:mt-0">
+        <div
+          class="w-8 h-8 bg-casino-red rounded-full flex items-center justify-center group-hover:bg-casino-redLight transition-colors duration-300"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            class="w-5 h-5 text-white"
+            fill="currentColor"
+          >
+            <path
+              d="M20 2H4C2.9 2 2 2.9 2 4V22L6 18H20C21.1 18 22 17.1 22 16V4C22 2.9 21.1 2 20 2ZM20 16H5.17L4 17.17V4H20V16Z"
+            />
+          </svg>
+        </div>
+        <span
+          class="absolute -top-1.5 -right-1.5 flex items-center justify-center h-5 min-w-[1.25rem] px-1 bg-casino-gold text-casino-black text-xs font-bold rounded-full animate-pulse"
+        >
+          3
+        </span>
+      </a>
     </div>
-  </section>
+  </div>
 </template>
 
 <script setup lang="ts">
@@ -186,10 +71,53 @@ const props = defineProps({
   },
   backgroundImage: {
     type: String,
-    default:
-      "https://img.9dgame7.com/myimgweb/uploads/images/20250516/6826fd9dea5a3.avif",
+    default: "",
   },
 });
 
 const formattedAmount = computed(() => props.amount);
 </script>
+
+<style scoped>
+@keyframes vertical-scroll-3-items {
+  0%,
+  33.33% {
+    transform: translateY(0);
+  }
+  33.34%,
+  66.66% {
+    transform: translateY(-33.33%);
+  }
+  66.67%,
+  100% {
+    transform: translateY(-66.66%);
+  }
+}
+
+@keyframes horizontal-scroll-item1 {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes horizontal-scroll-item2 {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes horizontal-scroll-item3 {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+</style>

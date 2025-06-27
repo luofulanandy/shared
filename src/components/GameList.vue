@@ -1,82 +1,79 @@
 <template>
-  <section :id="props.title" aria-labelledby="popular-title" class="mb-6 px-2 sm:px-4">
+  <section
+    :id="props.title"
+    aria-labelledby="featured-title"
+    class="mb-6 px-2 sm:px-4"
+  >
     <!-- Title row -->
-    <div class="flex items-center mb-4">
-      <h2 id="popular-title" class="text-xl font-semibold text-white">
+    <div class="container text-center">
+      <h2 id="featured-title" class="mb-4 text-xl font-semibold text-white">
         {{ props.title }}
       </h2>
-    </div>
-
-    <div
-      class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-x-3 gap-y-4 justify-items-center"
-    >
-      <a
-        v-for="{ title, imgUrl } in games"
-        :key="title"
-        href="#"
-        class="block group w-full max-w-[180px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-transparent rounded-lg"
-      >
-        <div class="aspect-square rounded-md overflow-hidden bg-gray-200">
-          <img
-            :src="`https://img.9dgame7.com/myimgweb/uploads/images/20250425/${imgUrl}`"
-            :alt="title"
-            class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
-          />
-        </div>
-        <p
-          class="mt-1.5 text-xs text-center text-white truncate px-1"
-          :title="title"
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+        <div
+          v-for="(game, idx) in games"
+          :key="game.title"
         >
-          {{ title }}
-        </p>
-      </a>
+          <div
+            class="card h-100 shadow-sm game-card overflow-hidden rounded-xl bg-gradient-to-br from-casino-darkGray to-casino-black border border-casino-gold/20"
+          >
+            <div class="img-wrapper aspect-[4/3] overflow-hidden rounded-t-xl">
+              <img
+                :src="game.imgUrl"
+                class="card-img-top game-img w-full h-full object-cover"
+                :alt="game.title"
+              />
+            </div>
+            <div class="card-body p-3">
+              <h5
+                class="card-title text-white text-base font-semibold text-center"
+              >
+                {{ game.title }}
+              </h5>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 </template>
 <script setup lang="ts">
-import { ref, computed } from "vue";
-const props = defineProps<{
-  title: string;
-}>();
-interface Game {
-  imgUrl: string;
-  title: string;
-}
+import { ref, onMounted } from "vue";
+import { fetchUnsplashImages } from "@/utils/global";
+const props = defineProps<{ title: string }>();
 
-// Different game orders for Popular and Slots sections
-const popularGames: Game[] = [
-  { imgUrl: "680b33035a4f9.jpg", title: "Dragão da Fortuna" },
-  { imgUrl: "680b3045e4c96.jpg", title: "Tigre Dourado" },
-  { imgUrl: "680b3253b2743.jpg", title: "Fênix da Sorte" },
-  { imgUrl: "680b308746dd9.jpg", title: "Royal Flush" },
-  { imgUrl: "680b2fb02d30e.jpg", title: "Rainha Diamante" },
-  { imgUrl: "680b327830d1e.jpg", title: "Lobo Selvagem" },
-  { imgUrl: "680b31f5c114e.jpg", title: "Lua Mística" },
-  { imgUrl: "680b302449155.jpg", title: "Caça ao Tesouro" },
-  { imgUrl: "680b2fb030437.jpg", title: "Portões Dourados" },
-  { imgUrl: "680b309dee5b6.jpg", title: "Estrelas da Sorte" },
+const defaultTitles = [
+  "Roleta Relâmpago",
+  "Mega 777",
+  "Caça-Níquel do Dragão",
+  "Bacará VIP",
 ];
 
-const slotsGames: Game[] = [
-  { imgUrl: "680b3253b2743.jpg", title: "Fênix da Sorte" },
-  { imgUrl: "680b308746dd9.jpg", title: "Royal Flush" },
-  { imgUrl: "680b33035a4f9.jpg", title: "Dragão da Fortuna" },
-  { imgUrl: "680b2fb030437.jpg", title: "Portões Dourados" },
-  { imgUrl: "680b3045e4c96.jpg", title: "Tigre Dourado" },
-  { imgUrl: "680b31f5c114e.jpg", title: "Lua Mística" },
-  { imgUrl: "680b302449155.jpg", title: "Caça ao Tesouro" },
-  { imgUrl: "680b2fb02d30e.jpg", title: "Rainha Diamante" },
-  { imgUrl: "680b327830d1e.jpg", title: "Lobo Selvagem" },
-  { imgUrl: "680b309dee5b6.jpg", title: "Estrelas da Sorte" },
-];
+const games = ref<{ title: string; imgUrl: string }[]>([]);
 
-// Use different game arrays based on the title prop
-const games = computed(() => {
-  if (props.title === 'Popular' || props.title === 'Populares') {
-    return popularGames;
-  } else if (props.title === 'Slots') {
-    return slotsGames;
-  }
-  return popularGames; // default fallback
+onMounted(async () => {
+  const urls = await fetchUnsplashImages("online casino game" + props.title, 4);
+  games.value = defaultTitles.map((title, i) => ({
+    title,
+    imgUrl: urls[i] || "",
+  }));
 });
 </script>
+<style scoped>
+.card {
+  background: linear-gradient(135deg, #232526 0%, #414345 100%);
+}
+.img-wrapper {
+  height: 0;
+  padding-bottom: 75%;
+  position: relative;
+}
+.img-wrapper img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+</style>

@@ -1,52 +1,34 @@
 <template>
   <section class="page-wrap">
-    <h2 class="heading-2">Promoções e Ofertas Especiais</h2>
-
-    <div class="grid sm:grid-cols-1 gap-6 ">
-      <Card
-        v-for="({ imgUrl, title, desc, link, tag }, index) in list"
-        :key="index"
-        class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-150"
-      >
-        <a
-          :href="link"
-          target="_blank"
-          rel="nofollow"
-          class="block focus:outline-none"
-          :aria-label="title"
-        >
-          <!-- Image with max width 500px and auto height -->
-          <div class="relative mx-auto w-full">
-            <img
-              :src="imgUrl"
-              :alt="`Imagem da Promoção: ${title}`"
-              class="w-full h-auto object-cover rounded-t-lg"
-            />
-            <span
-              v-if="tag"
-              class="absolute top-3 right-3 bg-primary-500 text-white text-xs font-semibold px-2.5 py-1 rounded-full shadow-sm"
-            >
-              {{ tag === 'NOVO' ? 'NOVO' : tag }}
-            </span>
+    <h2 class="heading-2 text-center text-casino-gold mb-8">🎁 Promoções e Ofertas Especiais</h2>
+    <div class="relative">
+      <!-- Casino-themed background -->
+      <div class="absolute inset-0 bg-gradient-to-br from-casino-black via-casino-darkGray to-casino-black opacity-80 rounded-2xl z-0"></div>
+      <!-- Horizontal scrollable carousel -->
+      <div class="relative z-10 overflow-x-auto flex space-x-6 py-4 px-2 scrollbar-thin scrollbar-thumb-casino-gold/60 scrollbar-track-transparent">
+        <div v-for="({ imgUrl, title, desc, link, tag }, index) in list" :key="index" class="min-w-[320px] max-w-xs flex-shrink-0">
+          <div class="bg-gradient-to-br from-casino-gold/80 to-casino-red/80 rounded-2xl shadow-xl hover:scale-105 transition-transform duration-300 overflow-hidden border-2 border-casino-gold/40 relative">
+            <a :href="link" target="_blank" rel="nofollow" class="block focus:outline-none" :aria-label="title">
+              <div class="relative w-full h-48">
+                <img :src="imgUrl" :alt="`Imagem da Promoção: ${title}`" class="w-full h-full object-cover" />
+                <span v-if="tag" class="absolute top-3 right-3 bg-casino-black text-casino-gold text-xs font-bold px-3 py-1 rounded-full shadow-md">
+                  {{ tag === 'NOVO' ? 'NOVO' : tag }}
+                </span>
+              </div>
+              <div class="p-4">
+                <div class="text-lg font-bold text-casino-black mb-1">{{ title }}</div>
+                <div class="text-sm text-casino-black/80 leading-relaxed">{{ desc }}</div>
+              </div>
+            </a>
           </div>
-
-          <div class="p-2 text-left">
-            {{ title }}
-          </div>
-          <div
-            class="px-2 text-sm text-gray-600 leading-relaxed text-left"
-          >
-            {{ desc }}
-          </div>
-        </a>
-      </Card>
+        </div>
+      </div>
     </div>
   </section>
 </template>
 
 <script setup lang="ts">
-import Card from "@/components/ui/card/Card.vue";
-import { reactive } from "vue";
+import { reactive, onMounted } from "vue";
 
 interface ListItem {
   imgUrl: string;
@@ -58,21 +40,44 @@ interface ListItem {
 
 const list = reactive<ListItem[]>([
   {
-    imgUrl:
-      "https://img.9dgame7.com/myimgweb/uploads/images/20250425/680b5034de0b5.webp",
+    imgUrl: '',
     title: "Bônus de Boas-Vindas VIP",
     desc: "Cadastre-se hoje e receba um bônus exclusivo de 150% no seu primeiro depósito, além de 50 rodadas grátis em nossos slots mais populares.",
     link: "",
     tag: "NOVO",
   },
   {
-    imgUrl:
-      "https://img.9dgame7.com/myimgweb/uploads/images/20250425/680b3dd906583.webp",
-    title: "Bônus de Boas-Vindas VIP",
-    desc: "Cadastre-se hoje e receba um bônus exclusivo de 150% no seu primeiro depósito, além de 50 rodadas grátis em nossos slots mais populares.",
+    imgUrl: '',
+    title: "Cashback Semanal",
+    desc: "Receba até 20% de cashback toda semana nas suas apostas em jogos de mesa e slots.",
     link: "",
-    tag: "NOVO",
+    tag: "HOT",
   },
-  // Add more promotions here if needed
+  {
+    imgUrl: '',
+    title: "Torneio de Slots",
+    desc: "Participe do nosso torneio mensal de slots e concorra a prêmios incríveis em dinheiro!",
+    link: "",
+    tag: "EXCLUSIVO",
+  },
 ]);
+
+// Use Unsplash for casino promo images
+async function fetchPromoImages() {
+  const urls = await (await import('@/utils/global')).fetchUnsplashImages('casino promotion', 3);
+  for (let i = 0; i < list.length; i++) {
+    list[i].imgUrl = urls[i] || '';
+  }
+}
+
+onMounted(fetchPromoImages);
 </script>
+
+<style scoped>
+.scrollbar-thin {
+  scrollbar-width: thin;
+}
+.scrollbar-thumb-casino-gold\/60 {
+  scrollbar-color: #FFD70099 #0000;
+}
+</style>
