@@ -28,7 +28,7 @@
 </template>
 
 <script setup lang="ts">
-import { reactive, onMounted } from "vue";
+import { reactive } from "vue";
 
 interface ListItem {
   imgUrl: string;
@@ -40,37 +40,27 @@ interface ListItem {
 
 const list = reactive<ListItem[]>([
   {
-    imgUrl: '',
+    imgUrl: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80',
     title: "Bônus de Boas-Vindas VIP",
     desc: "Cadastre-se hoje e receba um bônus exclusivo de 150% no seu primeiro depósito, além de 50 rodadas grátis em nossos slots mais populares.",
     link: "",
     tag: "NOVO",
   },
   {
-    imgUrl: '',
+    imgUrl: 'https://images.unsplash.com/photo-1519864600265-abb23847ef2c?auto=format&fit=crop&w=600&q=80',
     title: "Cashback Semanal",
     desc: "Receba até 20% de cashback toda semana nas suas apostas em jogos de mesa e slots.",
     link: "",
     tag: "HOT",
   },
   {
-    imgUrl: '',
+    imgUrl: 'https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=600&q=80',
     title: "Torneio de Slots",
     desc: "Participe do nosso torneio mensal de slots e concorra a prêmios incríveis em dinheiro!",
     link: "",
     tag: "EXCLUSIVO",
   },
 ]);
-
-// Use Unsplash for casino promo images
-async function fetchPromoImages() {
-  const urls = await (await import('@/utils/global')).fetchUnsplashImages('casino promotion', 3);
-  for (let i = 0; i < list.length; i++) {
-    list[i].imgUrl = urls[i] || '';
-  }
-}
-
-onMounted(fetchPromoImages);
 </script>
 
 <style scoped>
