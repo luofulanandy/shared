@@ -19,15 +19,6 @@ function navigate() {
     >
       <img src="../assets/j1-logo.svg" alt="j1Game Portal" class="h-8 w-auto sm:h-10 lg:h-12 mr-2" />
     </a>
-
-    <!-- Center: Navigation (Desktop) -->
-    <nav class="hidden md:flex items-center space-x-6">
-      <a href="#" class="text-black hover:text-casino-gold transition-colors duration-200 font-medium">Início</a>
-      <a href="#" class="text-black hover:text-casino-gold transition-colors duration-200 font-medium">Jogos</a>
-      <a href="#" class="text-black hover:text-casino-gold transition-colors duration-200 font-medium">Promoções</a>
-      <a href="#" class="text-black hover:text-casino-gold transition-colors duration-200 font-medium">Suporte</a>
-    </nav>
-
     <!-- Right: Buttons -->
     <div class="flex gap-2 items-center">
       <Button 
