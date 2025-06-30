@@ -13,9 +13,9 @@
               alt="j1Casino"
               class="h-10 w-auto mr-3"
             />
-            <span class="text-casino-gold font-bold text-xl">j1Casino</span>
+            <span class="text-black font-bold text-xl">j1Casino</span>
           </div>
-          <p class="text-gray-300 text-sm mb-4 max-w-md">
+          <p class="text-gray-800 text-sm mb-4 max-w-md">
             O melhor casino online com jogos de slots, mesa e muito mais. Ganhe
             grandes prêmios com nossos jackpots incríveis!
           </p>
@@ -23,40 +23,40 @@
 
         <!-- Quick Links -->
         <div>
-          <h3 class="text-casino-gold font-bold text-lg mb-4">Jogos</h3>
+          <h3 class="text-black font-bold text-lg mb-4">Jogos</h3>
           <ul class="space-y-2">
             <li>
               <a
                 href="#"
-                class="text-gray-300 hover:text-casino-gold transition-colors duration-300 text-sm"
+                class="text-gray-800 hover:text-black transition-colors duration-300 text-sm"
                 >Slots</a
               >
             </li>
             <li>
               <a
                 href="#"
-                class="text-gray-300 hover:text-casino-gold transition-colors duration-300 text-sm"
+                class="text-gray-800 hover:text-black transition-colors duration-300 text-sm"
                 >Mesa</a
               >
             </li>
             <li>
               <a
                 href="#"
-                class="text-gray-300 hover:text-casino-gold transition-colors duration-300 text-sm"
+                class="text-gray-800 hover:text-black transition-colors duration-300 text-sm"
                 >Live Casino</a
               >
             </li>
             <li>
               <a
                 href="#"
-                class="text-gray-300 hover:text-casino-gold transition-colors duration-300 text-sm"
+                class="text-gray-800 hover:text-black transition-colors duration-300 text-sm"
                 >Jackpots</a
               >
             </li>
             <li>
               <a
                 href="#"
-                class="text-gray-300 hover:text-casino-gold transition-colors duration-300 text-sm"
+                class="text-gray-800 hover:text-black transition-colors duration-300 text-sm"
                 >Promoções</a
               >
             </li>
@@ -65,40 +65,40 @@
 
         <!-- Support -->
         <div>
-          <h3 class="text-casino-gold font-bold text-lg mb-4">Suporte</h3>
+          <h3 class="text-black font-bold text-lg mb-4">Suporte</h3>
           <ul class="space-y-2">
             <li>
               <a
                 href="#"
-                class="text-gray-300 hover:text-casino-gold transition-colors duration-300 text-sm"
+                class="text-gray-800 hover:text-black transition-colors duration-300 text-sm"
                 >Ajuda</a
               >
             </li>
             <li>
               <a
                 href="#"
-                class="text-gray-300 hover:text-casino-gold transition-colors duration-300 text-sm"
+                class="text-gray-800 hover:text-black transition-colors duration-300 text-sm"
                 >Contato</a
               >
             </li>
             <li>
               <a
                 href="#"
-                class="text-gray-300 hover:text-casino-gold transition-colors duration-300 text-sm"
+                class="text-gray-800 hover:text-black transition-colors duration-300 text-sm"
                 >FAQ</a
               >
             </li>
             <li>
               <a
                 href="#"
-                class="text-gray-300 hover:text-casino-gold transition-colors duration-300 text-sm"
+                class="text-gray-800 hover:text-black transition-colors duration-300 text-sm"
                 >Termos</a
               >
             </li>
             <li>
               <a
                 href="#"
-                class="text-gray-300 hover:text-casino-gold transition-colors duration-300 text-sm"
+                class="text-gray-800 hover:text-black transition-colors duration-300 text-sm"
                 >Privacidade</a
               >
             </li>
@@ -113,7 +113,7 @@
         <div
           class="flex flex-col sm:flex-row justify-between items-center space-y-2 sm:space-y-0"
         >
-          <div class="text-gray-400 text-sm">
+          <div class="text-gray-800 text-sm">
             © 2025 j1Casino. Todos os direitos reservados.
           </div>
           <div class="flex items-center space-x-4">
@@ -121,7 +121,7 @@
               <div
                 class="w-2 h-2 bg-casino-green rounded-full animate-pulse"
               ></div>
-              <span class="text-casino-green text-xs font-medium"
+              <span class="text-black text-xs font-medium"
                 >Online 24/7</span
               >
             </div>
@@ -137,7 +137,7 @@
                   clip-rule="evenodd"
                 />
               </svg>
-              <span class="text-gray-400 text-xs">SSL Seguro</span>
+              <span class="text-gray-800 text-xs">SSL Seguro</span>
             </div>
           </div>
         </div>

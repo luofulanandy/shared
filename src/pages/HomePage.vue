@@ -65,41 +65,28 @@ const games = ref([
 
 <template>
   <div
-    class="min-h-screen bg-gradient-to-br from-casino-black via-casino-darkGray to-casino-black"
+    class="min-h-screen bg-white relative"
   >
     <!-- Decorative background pattern -->
-    <div class="absolute inset-0 opacity-5">
-      <div
-        class="absolute inset-0"
-        style="
-          background-image: radial-gradient(
-              circle at 25% 25%,
-              #ffd700 1px,
-              transparent 1px
-            ),
-            radial-gradient(circle at 75% 75%, #dc143c 1px, transparent 1px);
-          background-size: 50px 50px;
-        "
-      ></div>
-    </div>
+    <!-- No decorative background pattern for clean white look -->
 
-    <section class="page-wrap">
+    <section class="page-wrap relative z-10">
       <!-- Hero Banner (可選) -->
       <!-- <Hero /> -->
 
       <!-- Casino advantages section -->
       <section class="text-center mb-12 pt-8">
-        <h2 class="text-3xl font-bold text-accent mb-4">Por que escolher a j1 Cassino?</h2>
-        <p class="text-white/90 max-w-2xl mx-auto">
+        <h2 class="text-3xl font-extrabold mb-4 text-gray-900">Por que escolher a j1 Cassino?</h2>
+        <p class="text-gray-700 max-w-2xl mx-auto">
           Combinamos tecnologia de ponta e jogos emocionantes para oferecer a melhor experiência de cassino online.
         </p>
       </section>
 
       <!-- Featured games section -->
       <section class="mb-12">
-        <h2 class="text-2xl font-bold text-accent mb-6 text-center">Jogos em Destaque</h2>
+        <h2 class="text-2xl font-extrabold mb-6 text-center text-gray-800">Jogos em Destaque</h2>
         <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
-          <GameCard v-for="g in featuredGames" :key="g.title" :game="g" />
+          <GameCard v-for="g in featuredGames" :key="g.title" :game="g" class="bg-white border border-gray-200 rounded-xl shadow-sm" />
         </div>
       </section>
 
@@ -107,36 +94,35 @@ const games = ref([
       <section class="mb-12">
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
           <!-- Bônus Diários -->
-          <div class="bg-gray-900/80 rounded-xl p-6 flex flex-col items-center shadow-md">
-            <svg class="w-10 h-10 text-accent mb-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-7"/><polyline points="9 21 9 12 15 12 15 21"/><path d="M9 7V3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v4"/></svg>
-            <h3 class="text-lg font-bold text-accent mb-2">Bônus Diários</h3>
-            <p class="text-white/80">Ganhe recompensas todos os dias ao jogar!</p>
+          <div class="bg-white border border-gray-200 rounded-xl p-6 flex flex-col items-center shadow-lg">
+            <svg class="w-10 h-10 text-primary mb-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-7"/><polyline points="9 21 9 12 15 12 15 21"/><path d="M9 7V3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v4"/></svg>
+            <h3 class="text-lg font-bold text-gray-900 mb-2">Bônus Diários</h3>
+            <p class="text-gray-700">Ganhe recompensas todos os dias ao jogar!</p>
           </div>
           <!-- Segurança Garantida -->
-          <div class="bg-gray-900/80 rounded-xl p-6 flex flex-col items-center shadow-md">
-            <svg class="w-10 h-10 text-accent mb-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-            <h3 class="text-lg font-bold text-accent mb-2">Segurança Garantida</h3>
-            <p class="text-white/80">Proteção total para seus dados e transações.</p>
+          <div class="bg-white border border-gray-200 rounded-xl p-6 flex flex-col items-center shadow-lg">
+            <svg class="w-10 h-10 text-primary mb-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            <h3 class="text-lg font-bold text-gray-900 mb-2">Segurança Garantida</h3>
+            <p class="text-gray-700">Proteção total para seus dados e transações.</p>
           </div>
           <!-- Pagamentos Rápidos -->
-          <div class="bg-gray-900/80 rounded-xl p-6 flex flex-col items-center shadow-md">
-            <svg class="w-10 h-10 text-accent mb-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-            <h3 class="text-lg font-bold text-accent mb-2">Pagamentos Rápidos</h3>
-            <p class="text-white/80">Saques e depósitos instantâneos.</p>
+          <div class="bg-white border border-gray-200 rounded-xl p-6 flex flex-col items-center shadow-lg">
+            <svg class="w-10 h-10 text-primary mb-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            <h3 class="text-lg font-bold text-gray-900 mb-2">Pagamentos Rápidos</h3>
+            <p class="text-gray-700">Saques e depósitos instantâneos.</p>
           </div>
         </div>
       </section>
 
       <!-- CTA registration section -->
       <section class="text-center py-12">
-        <h2 class="text-3xl font-bold text-accent mb-4">Cadastre-se e Ganhe Bônus de Boas-Vindas!</h2>
-        <p class="text-white/80 mb-6">Junte-se à j1 Cassino agora e aproveite promoções exclusivas para novos jogadores.</p>
-        <button class="bg-accent text-white font-bold py-4 px-12 rounded-full shadow-xl text-xl hover:bg-primary transition">
+        <h2 class="text-3xl font-extrabold mb-4 text-gray-900">Cadastre-se e Ganhe Bônus de Boas-Vindas!</h2>
+        <p class="text-gray-700 mb-6">Junte-se à j1 Cassino agora e aproveite promoções exclusivas para novos jogadores.</p>
+        <button class="bg-primary text-white font-bold py-4 px-12 rounded-full shadow-md text-xl hover:bg-primary/90 transition">
           Registrar Agora
         </button>
       </section>
 
-      <Footer />
     </section>
   </div>
 </template>
