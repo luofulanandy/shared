@@ -17,7 +17,7 @@ function navigate() {
       href="/"
       class="flex items-center text-primary font-bold text-lg sm:text-xl lg:text-2xl transition-all duration-300"
     >
-      <img src="../assets/j1-logo.svg" alt="j1Game Portal" class="h-8 w-auto sm:h-10 lg:h-12 mr-2" />
+      <img src="../assets/logo.svg" alt="j1Game Portal" class="h-8 w-auto sm:h-10 lg:h-12 mr-2" />
     </a>
     <!-- Right: Buttons -->
     <div class="flex gap-2 items-center">
