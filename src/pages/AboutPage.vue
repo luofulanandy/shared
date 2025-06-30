@@ -1,5 +1,5 @@
 <template>
-  <div >
+  <div class="pt-8">
     <!-- Hero Section -->
     <section class="w-full py-12 bg-gradient-to-br from-primary to-secondary text-center">
       <div class="container mx-auto px-4 flex flex-col items-center">

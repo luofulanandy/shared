@@ -10,7 +10,7 @@ function navigate() {
 
 <template>
   <header
-    class="w-full bg-gradient-to-r from-primary to-secondary mx-auto sticky z-40 flex justify-between items-center px-4 py-3 shadow-lg border-b border-primary/20"
+    class="fixed w-full bg-black mx-auto z-40 flex justify-between items-center px-4 py-2 shadow-md"
   >
     <!-- Left: Logo -->
     <a

@@ -19,7 +19,7 @@ html {
   @apply text-xl sm:text-2xl font-semibold mb-6;
 }
 .page-wrap {
-  @apply container py-4 mb-12;
+  @apply container pb-4 pt-8 mb-12;
 }
 
 /* Casino-themed custom classes */

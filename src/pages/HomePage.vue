@@ -83,7 +83,7 @@ const games = ref([
       ></div>
     </div>
 
-    <div class="relative z-10 max-w-7xl mx-auto px-4">
+    <section class="page-wrap">
       <!-- Hero Banner (可選) -->
       <!-- <Hero /> -->
 
@@ -137,6 +137,6 @@ const games = ref([
       </section>
 
       <Footer />
-    </div>
+    </section>
   </div>
 </template>
