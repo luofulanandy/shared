@@ -9,7 +9,7 @@
           class="flex flex-col bg-white rounded-2xl shadow-xl border-2 border-casino-gold/40 overflow-hidden hover:shadow-2xl transition-shadow duration-300"
         >
           <div
-            class="relative w-full h-48 bg-gray-100 flex items-center justify-center img-wrapper aspect-[4/3] overflow-hidden rounded-t-xl"
+            class="relative w-full h-60 bg-gray-100 flex items-center justify-center img-wrapper aspect-[4/3] overflow-hidden rounded-t-xl"
           >
             <img
               :src="imgUrl"
