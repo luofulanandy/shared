@@ -10,10 +10,7 @@
         {{ props.title }}
       </h2>
       <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-        <div
-          v-for="(game, idx) in games"
-          :key="game.title"
-        >
+        <div v-for="(game, idx) in props.games" :key="game.title">
           <div
             class="card h-100 shadow-sm game-card overflow-hidden rounded-xl bg-gradient-to-br from-casino-darkGray to-casino-black border border-casino-gold/20"
           >
@@ -37,27 +34,15 @@
     </div>
   </section>
 </template>
-<script setup lang="ts">
+<script setup>
 import { ref, onMounted } from "vue";
-import { fetchUnsplashImages } from "@/utils/global";
-const props = defineProps<{ title: string }>();
-
-const defaultTitles = [
-  "Roleta Relâmpago",
-  "Mega 777",
-  "Caça-Níquel do Dragão",
-  "Bacará VIP",
-];
-
-const games = ref<{ title: string; imgUrl: string }[]>([]);
-
-onMounted(async () => {
-  const urls = await fetchUnsplashImages("online casino game" + props.title, 4);
-  games.value = defaultTitles.map((title, i) => ({
-    title,
-    imgUrl: urls[i] || "",
-  }));
+const props = defineProps({
+  title: String,
+  games: Array,
 });
+console.log(JSON.stringify(props.games));
+
+onMounted(async () => {});
 </script>
 <style scoped>
 .card {

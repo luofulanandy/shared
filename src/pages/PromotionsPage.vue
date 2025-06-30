@@ -1,8 +1,6 @@
 <template>
   <section class="page-wrap">
-    <h2 class="heading-2 text-center mb-8">
-      🎁 Promoções e Ofertas Especiais
-    </h2>
+    <h2 class="heading-2 text-center mb-8">🎁 Promoções e Ofertas Especiais</h2>
     <div class="w-full max-w-5xl mx-auto px-2 sm:px-4">
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
         <div
@@ -11,7 +9,7 @@
           class="flex flex-col bg-white rounded-2xl shadow-xl border-2 border-casino-gold/40 overflow-hidden hover:shadow-2xl transition-shadow duration-300"
         >
           <div
-            class="relative w-full h-48 bg-gray-100 flex items-center justify-center"
+            class="relative w-full h-48 bg-gray-100 flex items-center justify-center img-wrapper aspect-[4/3] overflow-hidden rounded-t-xl"
           >
             <img
               :src="imgUrl"
@@ -51,8 +49,8 @@
 
 <script setup lang="ts">
 import { reactive } from "vue";
-import { fetchUnsplashImages } from "@/utils/global";
-
+// import { fetchUnsplashImages } from "@/utils/global";
+import imgs from "../assets/cartoon";
 interface ListItem {
   imgUrl: string;
   title: string;
@@ -60,11 +58,6 @@ interface ListItem {
   link: string;
   tag?: string;
 }
-fetchUnsplashImages("online-gambling", 6).then((images) => { 
-  list.forEach((item, index) => {
-    item.imgUrl = images[index];
-  });
-});
 const list = reactive<ListItem[]>([
   {
     imgUrl:
@@ -90,7 +83,7 @@ const list = reactive<ListItem[]>([
     link: "",
     tag: "EXCLUSIVO",
   },
-   {
+  {
     imgUrl:
       "https://images.unsplash.com/photo-1519864600265-abb23847ef2c?auto=format&fit=crop&w=600&q=80",
     title: "Cashback Semanal",
@@ -106,7 +99,7 @@ const list = reactive<ListItem[]>([
     link: "",
     tag: "EXCLUSIVO",
   },
-   {
+  {
     imgUrl:
       "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80",
     title: "Slots",
@@ -115,6 +108,9 @@ const list = reactive<ListItem[]>([
     tag: "EXCLUSIVO",
   },
 ]);
+list.forEach((item, i) => {
+  item.imgUrl = imgs[4 + i];
+});
 </script>
 
 <style scoped>
