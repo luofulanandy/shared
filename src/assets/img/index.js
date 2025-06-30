@@ -1,24 +1,14 @@
-import img1 from "./img (1).png";
-import img2 from "./img (2).png";
-import img3 from "./img (3).png";
-import img4 from "./img (4).png";
-import img5 from "./img (5).png";
-import img6 from "./img (6).png";
-import img7 from "./img (7).png";
-import img8 from "./img (8).png";
-import img9 from "./img (9).png";
-import img10 from "./img (10).png";
+function getArray(n) {
+  return Array.from({ length: n }, (_, i) => i + 1);
+}
+async function loadImages() {
+  const files = getArray(20); // List your file numbers
+  const imgArray = await Promise.all(
+    files.map((num) => import(`./img (${num}).png`))
+  );
+  return imgArray.map((module) => module.default); // Extract the default exports of the modules
+}
 
-
-export default [
-  img1,
-  img2,
-  img3,
-  img4,
-  img5,
-  img6,
-  img7,
-  img8,
-  img9,
-  img10,
-];
+// Automatically load and export images
+const imgs = await loadImages();
+export default imgs;
