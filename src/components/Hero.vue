@@ -11,21 +11,18 @@
       class="w-full h-full"
     >
       <SwiperSlide v-for="(banner, idx) in banners" :key="idx">
-        <a
-          target="_blank"
-          rel="nofollow"
+        <div
           class="block w-full h-full relative group"
         >
           <img
             :src="banner.imgUrl"
             :alt="banner.alt"
-            class="w-full h-full object-cover transition-transform duration-700"
+            class="w-full h-full object-cover object-top transition-transform duration-700"
           />
 
           <!-- Overlay content -->
-          <a
-            href="#"
-            class="absolute inset-0 z-20 flex items-center justify-center cursor-pointer group"
+          <div
+            class="absolute inset-0 z-20 flex items-center justify-center group"
             style="text-decoration: none"
           >
             <div class="text-center text-white px-4">
@@ -36,8 +33,8 @@
                 Os melhores jogos de casino online com jackpots incríveis!
               </p>
             </div>
-          </a>
-        </a>
+          </div>
+        </div>
       </SwiperSlide>
     </Swiper>
   </div>
