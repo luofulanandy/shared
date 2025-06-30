@@ -50,7 +50,7 @@ import "swiper/css/pagination";
 import "swiper/css/effect-fade";
 import { EffectFade, Pagination, Autoplay } from "swiper/modules";
 import { ref } from "vue";
-import Images from "../assets/cartoon";
+import Images from "../assets/img";
 const banners = ref([]);
 
 Images.slice(-4,-3).forEach((url) => {

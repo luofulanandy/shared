@@ -4,7 +4,7 @@ import { createRouter, createWebHistory } from "vue-router";
 import HomePage from "@/pages/HomePage.vue";
 import PromotionsPage from "@/pages/PromotionsPage.vue";
 import DownloadPage from "../pages/DownloadPage.vue";
-import AboutUsPage from "../pages/AboutUsPage.vue";
+import AboutPage from "../pages/AboutPage.vue";
 const routes = [
   {
     path: "/",
@@ -28,8 +28,8 @@ const routes = [
   },
   {
     path: "/about",
-    name: "AboutUs",
-    component: AboutUsPage,
+    name: "About",
+    component: AboutPage,
   },
   // Catch-all route for undefined paths 必須放最後
   // {

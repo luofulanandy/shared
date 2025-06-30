@@ -10,12 +10,12 @@ function navigate() {
 
 <template>
   <header
-    class="w-full bg-gradient-to-r from-casino-black via-casino-darkGray to-casino-black mx-auto sticky z-40 flex justify-between items-center px-4 py-3 shadow-lg border-b border-casino-gold/20"
+    class="w-full bg-gradient-to-r from-primary to-secondary mx-auto sticky z-40 flex justify-between items-center px-4 py-3 shadow-lg border-b border-primary/20"
   >
     <!-- Left: Logo -->
     <a
       href="/"
-      class="flex items-center text-casino-gold font-bold text-lg sm:text-xl lg:text-2xl transition-all duration-300"
+      class="flex items-center text-primary font-bold text-lg sm:text-xl lg:text-2xl transition-all duration-300"
     >
       <img src="../assets/j1-logo.svg" alt="j1Game Portal" class="h-8 w-auto sm:h-10 lg:h-12 mr-2" />
     </a>
@@ -23,14 +23,14 @@ function navigate() {
     <div class="flex gap-2 items-center">
       <Button 
         variant="outline" 
-        class="text-xs sm:text-sm font-medium border-casino-gold text-casino-gold hover:bg-casino-gold hover:text-casino-black transition-all duration-300" 
+        class="text-xs sm:text-sm font-medium border-primary text-primary hover:bg-primary hover:text-white transition-all duration-300" 
         @click="navigate"
       >
         Entrar
       </Button>
       <Button 
         variant="default" 
-        class="text-xs sm:text-sm font-medium bg-gradient-to-r from-casino-gold to-casino-goldDark text-casino-black hover:from-casino-goldLight hover:to-casino-gold transition-all duration-300 shadow-lg hover:shadow-xl" 
+        class="text-xs sm:text-sm font-medium bg-gradient-to-r from-primary to-secondary text-white hover:from-secondary hover:to-primary transition-all duration-300 shadow-lg hover:shadow-xl" 
         @click="navigate"
       >
         Registrar

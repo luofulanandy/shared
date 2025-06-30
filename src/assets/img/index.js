@@ -9,6 +9,7 @@ import img8 from "./img (8).png";
 import img9 from "./img (9).png";
 import img10 from "./img (10).png";
 
+
 export default [
   img1,
   img2,

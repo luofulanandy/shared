@@ -5,7 +5,7 @@ import GameList from "../components/GameList.vue";
 import JackpotShowcase from "../components/JackpotShowcase.vue";
 import PromotionalBanner from "../components/PromotionalBanner.vue";
 import Footer from "../components/Footer.vue";
-import imgs from "../assets/cartoon";
+import imgs from "../assets/img";
 import { ref } from "vue";
 
 const defaultTitles = [
