@@ -53,7 +53,7 @@ import { ref } from "vue";
 import Images from "../assets/cartoon";
 const banners = ref([]);
 
-Images.slice(-4).forEach((url) => {
+Images.slice(-4,-3).forEach((url) => {
   banners.value = [...banners.value, { imgUrl: url }];
 });
 console.log(banners.value);

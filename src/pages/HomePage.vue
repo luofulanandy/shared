@@ -19,17 +19,11 @@ const defaultTitles = [
   "Jackpots",
   "Promoções",
 ];
-
 let games = ref([]);
-games.value.push(
-  defaultTitles.map((i) => ({
-    title: defaultTitles[i],
-    imgUrl: imgs["img" + (i + 1)],
-  }))
-);
-setTimeout(() => {
-  console.log(games.value);
-}, 1000);
+games.value = defaultTitles.map((title, i) => ({
+  title: defaultTitles[i],
+  imgUrl: imgs[i],
+}));
 </script>
 
 <template>
@@ -79,8 +73,8 @@ setTimeout(() => {
 
       <!-- Game Lists with responsive grid -->
       <div class="px-4 py-8 sm:px-6 lg:px-8 space-y-8">
-        <GameList :title="'Populares'" :games="games.slice(0, 4)" />
-        <GameList :title="'Caça-Níqueis'" :games="games.slice(4, 8)" />
+        <GameList :title="'Populares'" :games="games.slice(0,4)" />
+        <GameList :title="'Caça-Níqueis'" :games="games.slice(4,8)" />
       </div>
 
       <Footer />
