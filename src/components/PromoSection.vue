@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Button } from "@/components/ui/button";
 </script>
 
 <template>
@@ -13,24 +12,7 @@ import { Button } from "@/components/ui/button";
             target="_blank"
             rel="nofollow noopener"
           >
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="180" height="180">
-              <defs>
-                <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" style="stop-color:#00FFD0;stop-opacity:1" />
-                  <stop offset="50%" style="stop-color:#FF00A8;stop-opacity:1" />
-                  <stop offset="100%" style="stop-color:#FFD700;stop-opacity:1" />
-                </linearGradient>
-                <filter id="glow">
-                  <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
-                  <feMerge> 
-                    <feMergeNode in="coloredBlur"/>
-                    <feMergeNode in="SourceGraphic"/>
-                  </feMerge>
-                </filter>
-              </defs>
-              <rect width="32" height="32" rx="0" fill="rgb(126, 13, 136)" filter="url(#glow)"/>
-              <text x="16" y="25" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="white" filter="url(#glow)">j1</text>
-            </svg>
+            <img src="../assets/img/img-w-logo.png" alt="" srcset="">
           </a>
         </div>
         <!-- Text Right -->

@@ -18,7 +18,6 @@ import img17 from "./img (17).png";
 import img18 from "./img (18).png";
 import img19 from "./img (19).png";
 import img20 from "./img (20).png";
-
 const imgs = [
   img1,
   img2,
