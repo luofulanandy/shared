@@ -132,7 +132,7 @@ const randomInts = getRandomIntArray({
 });
 console.log("Random Int Array:", randomInts);
 
-const randomImgsFromInts = [6, 14, 3, 5, 2].map((i) => imgs[i]);
+const randomImgsFromInts = [1, 2, 3, 4, 5].map((i) => imgs[i]);
 // console.log("Random Images from Ints:", randomImgsFromInts);
 randomImgsFromInts.forEach((imgUrl) => {
   if (!imgUrl) alert("Image URL is null");
