@@ -8,6 +8,7 @@ import Footer from "@/components/Footer.vue";
 import FeaturedGamesDescription from "@/components/FeaturedGamesDescription.vue";
 import PromotionCards from "@/components/PromotionCards.vue";
 import TermsAndConditions from "@/components/TermsAndConditions.vue";
+import ImgCard from "@/components/ImgCard.vue";
 import imgs from "@/assets/img";
 import { ref } from "vue";
 import { Button } from "@/components/ui/button";
@@ -94,17 +95,22 @@ const promoCards = [
 const games = ref([
   // ...your game data
 ]);
+
+const randomImg1Idx = Math.floor(Math.random() * imgs.length);
+let randomImg2Idx = Math.floor(Math.random() * imgs.length);
+while (imgs.length > 1 && randomImg2Idx === randomImg1Idx) {
+  randomImg2Idx = Math.floor(Math.random() * imgs.length);
+}
+const randomImg1 = ref(imgs[randomImg1Idx]);
+const randomImg2 = ref(imgs[randomImg2Idx]);
 </script>
 
 <template>
-  <div class="min-h-screen bg-primaryrelative">
+  <div class="min-h-screen">
     <PromoSection />
-    <!-- Decorative background pattern -->
-    <!-- No decorative background pattern for clean white look -->
-
     <section class="page-wrap relative z-10">
-      <!-- Hero Banner (可選) -->
-      <!-- <Hero /> -->
+      <!-- Random image above advantages section -->
+      <ImgCard :imgUrl="randomImg1" />
 
       <!-- Casino advantages section -->
       <section class="text-center mb-12 pt-8">
@@ -127,9 +133,10 @@ const games = ref([
         :desc="`Na j1, estamos comprometidos em proporcionar uma experiência de cassino online incomparável, que vai muito além de apenas girar os rolos. Nossa plataforma é pensada tanto para novos jogadores quanto para os mais experientes, oferecendo uma combinação perfeita de entretenimento, segurança e oportunidades de recompensa. Ao se juntar à j1, você tem acesso a uma vasta biblioteca de jogos de slot, cada um criado com temas únicos, recursos inovadores e gráficos imersivos que transportam você para diferentes mundos a cada giro. Seja você fã das clássicas máquinas de frutas ou dos modernos slots de vídeo com rodadas bônus e giros grátis, nossa seleção atende a todos os gostos e estilos de jogo.\n\nMas a emoção na j1 não para nos jogos. Acreditamos em recompensar nossos jogadores de forma generosa, por isso oferecemos uma variedade de promoções, incluindo bônus de boas-vindas, giros grátis e ofertas de cashback. Nossa interface amigável garante que você navegue facilmente pelos jogos, gerencie sua conta e acesse o suporte ao cliente sempre que precisar. Segurança é prioridade máxima, e utilizamos tecnologia de criptografia avançada para proteger suas informações pessoais e financeiras em todos os momentos.\n\nJunte-se à nossa vibrante comunidade de jogadores, participe de torneios e suba nos rankings para concorrer a prêmios exclusivos. Na j1, cada giro é uma oportunidade de emoção, grandes vitórias e momentos inesquecíveis. Descubra por que tantos jogadores escolhem a j1 como seu destino confiável de cassino online e comece hoje mesmo sua jornada rumo à fortuna!`"
       />
       <PromotionCards />
-      <!-- CTA registration section -->
+      <!-- Random image above registration CTA -->
       <section class="text-center py-12 px-4 bg-white rounded-2xl shadow-2xl max-w-2xl mx-auto my-12 border border-gray-200 relative overflow-hidden">
-        <div class="absolute inset-0 opacity-5 pointer-events-none" style="background-image: radial-gradient(circle at 30% 30%, #000 1px, transparent 1px); background-size: 24px 24px;"></div>
+        <ImgCard :imgUrl="randomImg2" />
+        <div class="absolute mt-4 inset-0 opacity-5 pointer-events-none" style="background-image: radial-gradient(circle at 30% 30%, #000 1px, transparent 1px); background-size: 24px 24px;"></div>
         <h2 class="text-3xl font-extrabold mb-4 text-primary drop-shadow">Cadastre-se e Ganhe Bônus de Boas-Vindas!</h2>
         <p class="text-gray-700 mb-8 text-lg max-w-xl mx-auto">Junte-se à j1 Cassino agora e aproveite promoções exclusivas para novos jogadores.</p>
         <button class="bg-primary text-white font-bold py-4 px-12 rounded-full shadow-lg text-xl hover:scale-105 transition-all duration-300 border-2 border-primary">
