@@ -2,8 +2,8 @@
 </script>
 
 <template>
-  <section class="pt-24 pb-4 bg-white">
-    <div class="container mx-auto px-4">
+  <section class="pt-24 pb-4">
+    <div class="container mx-auto px-4 text-center">
       <div class="flex flex-col lg:flex-row items-center">
         <!-- Logo SVG Left -->
         <div class="w-full lg:w-1/2 mb-8 lg:mb-0 flex justify-center hover:scale-110 transition">
@@ -15,8 +15,7 @@
             <img src="../assets/img/img-w-logo.png" alt="" srcset="">
           </a>
         </div>
-        <!-- Text Right -->
-        <div class="w-full lg:w-1/2 flex flex-col items-start">
+        <div class="w-full lg:w-1/2 flex flex-col items-center">
           <h1 class="text-3xl font-bold mb-4 text-gray-900">
             j1: Plataforma Confiável de Apostas do Brasil
           </h1>
