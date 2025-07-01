@@ -1,18 +1,51 @@
 <script setup lang="ts">
+import PromoSection from "@/components/PromoSection.vue";
 import Hero from "@/components/Hero.vue";
 import GameCard from "@/components/GameCard.vue";
 import GameList from "@/components/GameList.vue";
 import PromotionalBanner from "@/components/PromotionalBanner.vue";
 import Footer from "@/components/Footer.vue";
+import FeaturedGamesDescription from "@/components/FeaturedGamesDescription.vue";
+import PromotionCards from "@/components/PromotionCards.vue";
+import TermsAndConditions from "@/components/TermsAndConditions.vue";
 import imgs from "@/assets/img";
 import { ref } from "vue";
+import { Button } from "@/components/ui/button";
 
 // Featured games for the highlight section
 const featuredGames = [
-  { id: "Roleta Relâmpago", title: "Roleta Relâmpago", img: imgs[0], image: imgs[0], provider: "j1", rating: 5 },
-  { id: "Mega 777", title: "Mega 777", img: imgs[1], image: imgs[1], provider: "j1", rating: 4 },
-  { id: "Caça-Níquel do Dragão", title: "Caça-Níquel do Dragão", img: imgs[2], image: imgs[2], provider: "j1", rating: 4 },
-  { id: "Bacará VIP", title: "Bacará VIP", img: imgs[3], image: imgs[3], provider: "j1", rating: 5 },
+  {
+    id: "Roleta Relâmpago",
+    title: "Roleta Relâmpago",
+    img: imgs[0],
+    image: imgs[0],
+    provider: "j1",
+    rating: 5,
+  },
+  {
+    id: "Mega 777",
+    title: "Mega 777",
+    img: imgs[1],
+    image: imgs[1],
+    provider: "j1",
+    rating: 4,
+  },
+  {
+    id: "Caça-Níquel do Dragão",
+    title: "Caça-Níquel do Dragão",
+    img: imgs[2],
+    image: imgs[2],
+    provider: "j1",
+    rating: 4,
+  },
+  {
+    id: "Bacará VIP",
+    title: "Bacará VIP",
+    img: imgs[3],
+    image: imgs[3],
+    provider: "j1",
+    rating: 5,
+  },
 ];
 
 // Service features for the three-column section
@@ -64,9 +97,8 @@ const games = ref([
 </script>
 
 <template>
-  <div
-    class="min-h-screen bg-primaryrelative"
-  >
+  <div class="min-h-screen bg-primaryrelative">
+    <PromoSection />
     <!-- Decorative background pattern -->
     <!-- No decorative background pattern for clean white look -->
 
@@ -76,53 +108,37 @@ const games = ref([
 
       <!-- Casino advantages section -->
       <section class="text-center mb-12 pt-8">
-        <h2 class="text-3xl font-extrabold mb-4 text-gray-900">Por que escolher a j1 Cassino?</h2>
+        <h2 class="text-3xl font-extrabold mb-4 text-gray-900">
+          Por que escolher a j1 Cassino?
+        </h2>
         <p class="text-gray-700 max-w-2xl mx-auto">
-          Combinamos tecnologia de ponta e jogos emocionantes para oferecer a melhor experiência de cassino online.
+          Combinamos tecnologia de ponta e jogos emocionantes para oferecer a
+          melhor experiência de cassino online.
         </p>
       </section>
 
-      <!-- Featured games section -->
-      <section class="mb-12">
-        <h2 class="text-2xl font-extrabold mb-6 text-center text-gray-800">Jogos em Destaque</h2>
-        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
-          <GameCard v-for="g in featuredGames" :key="g.title" :game="g" class="bg-primaryborder border-gray-200 rounded-xl shadow-sm" />
-        </div>
-      </section>
-
-      <!-- Service features section -->
-      <section class="mb-12">
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
-          <!-- Bônus Diários -->
-          <div class="bg-primaryborder border rounded-xl p-6 flex flex-col items-center shadow-lg">
-            <svg class="w-10 h-10 text-primary mb-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-7"/><polyline points="9 21 9 12 15 12 15 21"/><path d="M9 7V3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v4"/></svg>
-            <h3 class="text-lg font-bold text-gray-900 mb-2">Bônus Diários</h3>
-            <p class="text-gray-700">Ganhe recompensas todos os dias ao jogar!</p>
-          </div>
-          <!-- Segurança Garantida -->
-          <div class="bg-primaryborder border rounded-xl p-6 flex flex-col items-center shadow-lg">
-            <svg class="w-10 h-10 text-primary mb-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-            <h3 class="text-lg font-bold text-gray-900 mb-2">Segurança Garantida</h3>
-            <p class="text-gray-700">Proteção total para seus dados e transações.</p>
-          </div>
-          <!-- Pagamentos Rápidos -->
-          <div class="bg-primaryborder border rounded-xl p-6 flex flex-col items-center shadow-lg">
-            <svg class="w-10 h-10 text-primary mb-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-            <h3 class="text-lg font-bold text-gray-900 mb-2">Pagamentos Rápidos</h3>
-            <p class="text-gray-700">Saques e depósitos instantâneos.</p>
-          </div>
-        </div>
-      </section>
-
+      <!-- Featured games description section (replaces old featured games) -->
+      <FeaturedGamesDescription
+        title="Jogos de Slot Populares na j1"
+        :desc="`j1 PG Slots – A Combinação Perfeita de Gráficos e Criatividade\n\nOs jogos PG Slots disponíveis na j1 representam uma fusão extraordinária de inovação gráfica e criatividade temática, oferecendo aos jogadores uma experiência de entretenimento imersiva e cativante. Cada título PG é meticulosamente projetado com gráficos 3D de alta qualidade, animações fluidas e efeitos sonoros envolventes, transformando cada giro em uma verdadeira jornada visual. Temas diversos – desde aventuras orientais e mitologia até banquetes reais e doces encantados – são tratados com atenção cinematográfica, garantindo que nenhum jogo seja igual ao outro. A diversidade criativa se reflete em títulos como The Queen's Banquet, Mahjong Ways 2, Candy Bonanza e Fortune Tiger, todos disponíveis na seção de slots PG da j1, que cativam os jogadores não apenas com seus visuais, mas também com mecânicas envolventes e jogabilidade fluida.`"
+      />
+      <FeaturedGamesDescription
+        title="Por Que Escolher a j1 para Sua Experiência de Cassino Online?"
+        :desc="`Na j1, estamos comprometidos em proporcionar uma experiência de cassino online incomparável, que vai muito além de apenas girar os rolos. Nossa plataforma é pensada tanto para novos jogadores quanto para os mais experientes, oferecendo uma combinação perfeita de entretenimento, segurança e oportunidades de recompensa. Ao se juntar à j1, você tem acesso a uma vasta biblioteca de jogos de slot, cada um criado com temas únicos, recursos inovadores e gráficos imersivos que transportam você para diferentes mundos a cada giro. Seja você fã das clássicas máquinas de frutas ou dos modernos slots de vídeo com rodadas bônus e giros grátis, nossa seleção atende a todos os gostos e estilos de jogo.\n\nMas a emoção na j1 não para nos jogos. Acreditamos em recompensar nossos jogadores de forma generosa, por isso oferecemos uma variedade de promoções, incluindo bônus de boas-vindas, giros grátis e ofertas de cashback. Nossa interface amigável garante que você navegue facilmente pelos jogos, gerencie sua conta e acesse o suporte ao cliente sempre que precisar. Segurança é prioridade máxima, e utilizamos tecnologia de criptografia avançada para proteger suas informações pessoais e financeiras em todos os momentos.\n\nJunte-se à nossa vibrante comunidade de jogadores, participe de torneios e suba nos rankings para concorrer a prêmios exclusivos. Na j1, cada giro é uma oportunidade de emoção, grandes vitórias e momentos inesquecíveis. Descubra por que tantos jogadores escolhem a j1 como seu destino confiável de cassino online e comece hoje mesmo sua jornada rumo à fortuna!`"
+      />
+      <PromotionCards />
       <!-- CTA registration section -->
-      <section class="text-center py-12">
-        <h2 class="text-3xl font-extrabold mb-4 text-gray-900">Cadastre-se e Ganhe Bônus de Boas-Vindas!</h2>
-        <p class="text-gray-700 mb-6">Junte-se à j1 Cassino agora e aproveite promoções exclusivas para novos jogadores.</p>
-        <button class="bg-primary text-white font-bold py-4 px-12 rounded-full shadow-md text-xl hover:brightness-110 transition">
+      <section class="text-center py-12 px-4 bg-white rounded-2xl shadow-2xl max-w-2xl mx-auto my-12 border border-gray-200 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5 pointer-events-none" style="background-image: radial-gradient(circle at 30% 30%, #000 1px, transparent 1px); background-size: 24px 24px;"></div>
+        <h2 class="text-3xl font-extrabold mb-4 text-primary drop-shadow">Cadastre-se e Ganhe Bônus de Boas-Vindas!</h2>
+        <p class="text-gray-700 mb-8 text-lg max-w-xl mx-auto">Junte-se à j1 Cassino agora e aproveite promoções exclusivas para novos jogadores.</p>
+        <button class="bg-primary text-white font-bold py-4 px-12 rounded-full shadow-lg text-xl hover:scale-105 transition-all duration-300 border-2 border-primary">
           Registrar Agora
         </button>
       </section>
 
+      <!-- Terms and Conditions section -->
+      <TermsAndConditions />
     </section>
   </div>
 </template>

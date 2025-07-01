@@ -25,7 +25,7 @@
         </div>
 
         <!-- Quick Links -->
-        <div>
+        <!-- <div>
           <h3 class="text-black font-bold text-lg mb-4">Jogos</h3>
           <ul class="space-y-2">
             <li>
@@ -64,10 +64,10 @@
               >
             </li>
           </ul>
-        </div>
+        </div> -->
 
         <!-- Support -->
-        <div>
+        <!-- <div>
           <h3 class="text-black font-bold text-lg mb-4">Suporte</h3>
           <ul class="space-y-2">
             <li>
@@ -106,7 +106,7 @@
               >
             </li>
           </ul>
-        </div>
+        </div> -->
       </div>
     </div>
   </footer>
