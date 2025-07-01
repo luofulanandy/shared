@@ -132,7 +132,10 @@ const randomInts = getRandomIntArray({
 });
 console.log("Random Int Array:", randomInts);
 
-const randomImgsFromInts = [1, 2, 3, 4, 5].map((i) => imgs[i]);
+const numOfImgCards = 5
+const randomImgsFromInts = Array.from({ length: numOfImgCards }, (_, i) => i).map(
+  (i) => imgs[i]
+);
 // console.log("Random Images from Ints:", randomImgsFromInts);
 randomImgsFromInts.forEach((imgUrl) => {
   if (!imgUrl) alert("Image URL is null");
@@ -143,7 +146,7 @@ randomImgsFromInts.forEach((imgUrl) => {
   <section class="page-wrap">
     <PromoSection />
     <section
-      v-for="(item, idx) in data.slice(0, 5)"
+      v-for="(item, idx) in data.slice(0, numOfImgCards)"
       :key="item.title"
       class="text-center mb-12 pt-8"
     >
