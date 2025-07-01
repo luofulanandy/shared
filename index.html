@@ -42,15 +42,5 @@
   <body>
     <div id="app"></div>
     <script type="module" src="/src/main.ts"></script>
-    <script>
-      const favicon = document.getElementById("favicon");
-      if (favicon) {
-        const testImg = document.createElement("img");
-        testImg.onerror = function () {
-          console.warn("Favicon failed to load:", favicon.href);
-        };
-        testImg.src = favicon.href;
-      }
-    </script>
   </body>
 </html>

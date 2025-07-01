@@ -13,16 +13,6 @@
       </feMerge>
     </filter>
   </defs>
-    <!-- #FF5733 (Orange-Red)
-  #33FF57 (Green)
-  #5733FF (Blue)
-  #FFC533 (Yellow)
-  #33FFC5 (Teal)
-  #FF33C5 (Pink)
-  #C5FF33 (Lime)
-  #33C5FF (Sky Blue)
-  #FF338F (Magenta)
-  #8FFF33 (Chartreuse) -->
   <rect width="32" height="32" rx="0" fill="#FB5733" filter="url(#glow)"/> <!-- change fill for variations -->
   <text x="16" y="25" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="white" filter="url(#glow)">j1</text>
 </svg>
