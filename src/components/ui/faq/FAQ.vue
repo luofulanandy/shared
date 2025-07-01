@@ -38,7 +38,7 @@
         <details
           v-for="(faq, index) in searchFiltered(groupedFaqs[cat])"
           :key="index"
-          class="group bg-white overflow-hidden"
+          class="group bg-primaryoverflow-hidden"
         >
           <summary
             :id="faq.category"

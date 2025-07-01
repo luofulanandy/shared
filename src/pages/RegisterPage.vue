@@ -12,7 +12,7 @@
         <Card
           v-for="({ icon, title, description }, index) in cardList"
           :key="title"
-          class="bg-white rounded-lg shadow-md px-6 py-5 text-left flex flex-col items-start"
+          class="bg-primaryrounded-lg shadow-md px-6 py-5 text-left flex flex-col items-start"
         >
           <CardHeader class="mb-3 w-full text-left">
             <CardTitle class="text-3xl font-semibold text-gray-900 mt-2">
@@ -43,7 +43,7 @@
             { icon, title, description }, index
           ) in customerServiceCardList"
           :key="title"
-          class="bg-white rounded-lg shadow-md px-6 py-5"
+          class="bg-primaryrounded-lg shadow-md px-6 py-5"
         >
           <div class="flex items-start gap-4">
             <!-- Icon: Fixed width (e.g. col-span-3 equivalent) -->

@@ -24,21 +24,21 @@ html {
 
 /* Casino-themed custom classes */
 .casino-gradient {
-  background: linear-gradient(135deg, #FFD700 0%, #FFA500 50%, #DC143C 100%);
+  background: linear-gradient(135deg, #ffd700 0%, #ffa500 50%, #dc143c 100%);
 }
 
 .casino-glow {
   box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
-  }
+}
 
 .casino-text-shadow {
   text-shadow: 0 0 10px rgba(255, 215, 0, 0.8);
-  }
+}
 
 /* *=========== Casino theme =========== */
 @layer base {
   :root {
-    --background: 0 0% 100%;
+    --background: 0 0% 98%;
     --foreground: 20 14.3% 4.1%;
 
     --card: 0 0% 100%;
@@ -47,7 +47,7 @@ html {
     --popover: 0 0% 100%;
     --popover-foreground: 20 14.3% 4.1%;
 
-    --primary: 51 100% 50%;
+    --primary: 266.59, 93.3%, 69.9%;
     --primary-foreground: 0 0% 0%;
 
     --secondary: 0 84% 60%; /* Red */
@@ -119,16 +119,18 @@ html {
 }
 
 @keyframes casino-glow {
-  0%, 100% {
-    box-shadow: 0 0 5px #FFD700, 0 0 10px #FFD700, 0 0 15px #FFD700;
+  0%,
+  100% {
+    box-shadow: 0 0 5px #ffd700, 0 0 10px #ffd700, 0 0 15px #ffd700;
   }
   50% {
-    box-shadow: 0 0 10px #FFD700, 0 0 20px #FFD700, 0 0 30px #FFD700;
+    box-shadow: 0 0 10px #ffd700, 0 0 20px #ffd700, 0 0 30px #ffd700;
   }
 }
 
 @keyframes casino-pulse {
-  0%, 100% {
+  0%,
+  100% {
     opacity: 1;
   }
   50% {

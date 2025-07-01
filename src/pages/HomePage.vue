@@ -65,7 +65,7 @@ const games = ref([
 
 <template>
   <div
-    class="min-h-screen bg-white relative"
+    class="min-h-screen bg-primaryrelative"
   >
     <!-- Decorative background pattern -->
     <!-- No decorative background pattern for clean white look -->
@@ -86,7 +86,7 @@ const games = ref([
       <section class="mb-12">
         <h2 class="text-2xl font-extrabold mb-6 text-center text-gray-800">Jogos em Destaque</h2>
         <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
-          <GameCard v-for="g in featuredGames" :key="g.title" :game="g" class="bg-white border border-gray-200 rounded-xl shadow-sm" />
+          <GameCard v-for="g in featuredGames" :key="g.title" :game="g" class="bg-primaryborder border-gray-200 rounded-xl shadow-sm" />
         </div>
       </section>
 
@@ -94,19 +94,19 @@ const games = ref([
       <section class="mb-12">
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
           <!-- Bônus Diários -->
-          <div class="bg-white border border-gray-200 rounded-xl p-6 flex flex-col items-center shadow-lg">
+          <div class="bg-primaryborder border rounded-xl p-6 flex flex-col items-center shadow-lg">
             <svg class="w-10 h-10 text-primary mb-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-7"/><polyline points="9 21 9 12 15 12 15 21"/><path d="M9 7V3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v4"/></svg>
             <h3 class="text-lg font-bold text-gray-900 mb-2">Bônus Diários</h3>
             <p class="text-gray-700">Ganhe recompensas todos os dias ao jogar!</p>
           </div>
           <!-- Segurança Garantida -->
-          <div class="bg-white border border-gray-200 rounded-xl p-6 flex flex-col items-center shadow-lg">
+          <div class="bg-primaryborder border rounded-xl p-6 flex flex-col items-center shadow-lg">
             <svg class="w-10 h-10 text-primary mb-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
             <h3 class="text-lg font-bold text-gray-900 mb-2">Segurança Garantida</h3>
             <p class="text-gray-700">Proteção total para seus dados e transações.</p>
           </div>
           <!-- Pagamentos Rápidos -->
-          <div class="bg-white border border-gray-200 rounded-xl p-6 flex flex-col items-center shadow-lg">
+          <div class="bg-primaryborder border rounded-xl p-6 flex flex-col items-center shadow-lg">
             <svg class="w-10 h-10 text-primary mb-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
             <h3 class="text-lg font-bold text-gray-900 mb-2">Pagamentos Rápidos</h3>
             <p class="text-gray-700">Saques e depósitos instantâneos.</p>
@@ -118,7 +118,7 @@ const games = ref([
       <section class="text-center py-12">
         <h2 class="text-3xl font-extrabold mb-4 text-gray-900">Cadastre-se e Ganhe Bônus de Boas-Vindas!</h2>
         <p class="text-gray-700 mb-6">Junte-se à j1 Cassino agora e aproveite promoções exclusivas para novos jogadores.</p>
-        <button class="bg-primary text-white font-bold py-4 px-12 rounded-full shadow-md text-xl hover:bg-primary/90 transition">
+        <button class="bg-primary text-white font-bold py-4 px-12 rounded-full shadow-md text-xl hover:brightness-110 transition">
           Registrar Agora
         </button>
       </section>

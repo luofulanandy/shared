@@ -4,7 +4,7 @@
       <Card
         v-for="({ imgUrl, title, desc, numOfStars, rating }, index) in list"
         :key="title"
-        class="bg-white rounded-lg shadow-md px-6 py-5"
+        class="bg-primaryrounded-lg shadow-md px-6 py-5"
       >
         <div class="flex items-start gap-4">
           <div class="w-12 flex-shrink-0">
@@ -72,7 +72,7 @@
       <Card
         v-for="({ title, desc, icon }, index) in list"
         :key="title"
-        class="bg-white rounded-lg shadow-md px-6 py-5"
+        class="bg-primaryrounded-lg shadow-md px-6 py-5"
       >
         <div class="text-left py-2">
           {{ title }}
@@ -114,7 +114,7 @@
             </font>
           </font>
         </h3>
-        <div class="p-4 sm:p-6 bg-white rounded-lg shadow-md">
+        <div class="p-4 sm:p-6 bg-primaryrounded-lg shadow-md">
           <div class="flex items-start space-x-3">
             <div class="flex-shrink-0 pt-1" v-html="section.iconSvg"></div>
             <p
@@ -150,7 +150,7 @@
         </a>
 
         <section
-          class="mb-4 bg-white rounded-lg shadow-md overflow-hidden p-4 sm:p-6"
+          class="mb-4 bg-primaryrounded-lg shadow-md overflow-hidden p-4 sm:p-6"
         >
           <div class="flex items-start mb-4">
             <svg

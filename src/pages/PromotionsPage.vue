@@ -80,7 +80,7 @@
                     {{ truncateText(desc, 120) }}
                   </div>
                   <button
-                    class="inline-block mt-auto bg-gradient-to-r from-primary to-secondary text-white font-semibold py-2 px-4 rounded-lg shadow hover:to-primary transition-colors duration-200 text-center"
+                    class="inline-block mt-auto bg-gradient-to-r from-primary to-secondary text-white font-semibold py-2 px-4 rounded-lg shadow hover:brightness-110 transition-colors duration-200 text-center"
                     @click.stop="handleCardAction(index)"
                   >
                     Saiba Mais
