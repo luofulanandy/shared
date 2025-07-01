@@ -9,7 +9,7 @@
         <div class="col-span-1 md:col-span-2">
           <div class="flex items-center mb-4">
             <img
-              src="../assets/j1-logo.svg"
+              src="../assets/logo.svg"
               alt="j1Casino"
               class="h-10 w-auto mr-3"
             />
