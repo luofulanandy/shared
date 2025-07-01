@@ -1,7 +1,9 @@
 <script setup lang="ts"></script>
 
 <template>
-  <footer class="w-full via-casino-darkGray border-t border-casino-gold/20">
+  <footer
+    class="w-full mb-16 via-casino-darkGray border-t border-casino-gold/20"
+  >
     <!-- Main Footer Content -->
     <div class="max-w-7xl mx-auto px-4 py-8 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
@@ -19,6 +21,7 @@
             O melhor casino online com jogos de slots, mesa e muito mais. Ganhe
             grandes prêmios com nossos jackpots incríveis!
           </p>
+          <div>© 2025 j1Casino. Todos os direitos reservados.</div>
         </div>
 
         <!-- Quick Links -->
@@ -103,19 +106,6 @@
               >
             </li>
           </ul>
-        </div>
-      </div>
-    </div>
-
-    <!-- Bottom Bar -->
-    <div class="border-t border-casino-gold/10">
-      <div class="max-w-7xl mx-auto px-4 py-4 sm:px-6 lg:px-8">
-        <div
-          class="flex flex-col sm:flex-row justify-between items-center space-y-2 sm:space-y-0"
-        >
-          <div class="text-gray-800 text-sm">
-            © 2025 j1Casino. Todos os direitos reservados.
-          </div>
         </div>
       </div>
     </div>
