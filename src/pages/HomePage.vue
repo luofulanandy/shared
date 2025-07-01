@@ -12,7 +12,7 @@ import ImgCard from "@/components/ImgCard.vue";
 import imgs from "@/assets/img";
 import { ref } from "vue";
 import { Button } from "@/components/ui/button";
-
+import data from "../../data";
 // Featured games for the highlight section
 const featuredGames = [
   {
@@ -96,30 +96,61 @@ const games = ref([
   // ...your game data
 ]);
 
-const randomImg1Idx = Math.floor(Math.random() * imgs.length);
-let randomImg2Idx = Math.floor(Math.random() * imgs.length);
-while (imgs.length > 1 && randomImg2Idx === randomImg1Idx) {
-  randomImg2Idx = Math.floor(Math.random() * imgs.length);
+function getRandomImgs(n) {
+  const arr = [...imgs];
+  const result = [];
+  n = Math.min(n, arr.length);
+  for (let i = 0; i < n; i++) {
+    const idx = Math.floor(Math.random() * arr.length);
+    result.push(arr[idx]);
+    arr.splice(idx, 1);
+  }
+  return result;
 }
-const randomImg1 = ref(imgs[randomImg1Idx]);
-const randomImg2 = ref(imgs[randomImg2Idx]);
+
+function getRandomIntArray({ min, max, count }) {
+  const arr = [];
+  min = Math.ceil(min);
+  max = Math.floor(max);
+  const range = max - min + 1;
+  if (count > range) throw new Error("Count exceeds range of unique values");
+  const used = new Set();
+  while (arr.length < count) {
+    const num = Math.floor(Math.random() * range) + min;
+    if (!used.has(num)) {
+      arr.push(num);
+      used.add(num);
+    }
+  }
+  return arr;
+}
+
+const randomInts = getRandomIntArray({
+  min: 0,
+  max: 20,
+  count: 5,
+});
+console.log("Random Int Array:", randomInts);
+
+const randomImgsFromInts = [19, 14, 3, 5, 2].map((i) => imgs[i]);
+console.log("Random Images from Ints:", randomImgsFromInts);
 </script>
 
 <template>
   <div class="min-h-screen">
     <PromoSection />
     <section class="page-wrap relative z-10">
-      <!-- Random image above advantages section -->
-      <ImgCard :imgUrl="randomImg1" />
-
-      <!-- Casino advantages section -->
-      <section class="text-center mb-12 pt-8">
+      <section
+        v-for="(item, idx) in data.slice(0, 5)"
+        :key="item.title"
+        class="text-center mb-12 pt-8"
+      >
+        <ImgCard :imgUrl="randomImgsFromInts[idx]" />
         <h2 class="text-3xl font-extrabold mb-4 text-gray-900">
-          Por que escolher a j1 Cassino?
+          {{ item.title }}
         </h2>
         <p class="text-gray-700 max-w-2xl mx-auto">
-          Combinamos tecnologia de ponta e jogos emocionantes para oferecer a
-          melhor experiência de cassino online.
+          {{ item.desc }}
         </p>
       </section>
 
@@ -134,12 +165,31 @@ const randomImg2 = ref(imgs[randomImg2Idx]);
       />
       <PromotionCards />
       <!-- Random image above registration CTA -->
-      <section class="text-center py-12 px-4 bg-white rounded-2xl shadow-2xl max-w-2xl mx-auto my-12 border border-gray-200 relative overflow-hidden">
-        <ImgCard :imgUrl="randomImg2" />
-        <div class="absolute mt-4 inset-0 opacity-5 pointer-events-none" style="background-image: radial-gradient(circle at 30% 30%, #000 1px, transparent 1px); background-size: 24px 24px;"></div>
-        <h2 class="text-3xl font-extrabold mb-4 text-primary drop-shadow">Cadastre-se e Ganhe Bônus de Boas-Vindas!</h2>
-        <p class="text-gray-700 mb-8 text-lg max-w-xl mx-auto">Junte-se à j1 Cassino agora e aproveite promoções exclusivas para novos jogadores.</p>
-        <button class="bg-primary text-white font-bold py-4 px-12 rounded-full shadow-lg text-xl hover:scale-105 transition-all duration-300 border-2 border-primary">
+      <section
+        class="text-center py-12 px-4 bg-white rounded-2xl shadow-2xl max-w-2xl mx-auto my-12 border border-gray-200 relative overflow-hidden"
+      >
+        <ImgCard :imgUrl="randomImgsFromInts[2]" />
+        <div
+          class="absolute inset-0 opacity-5 pointer-events-none"
+          style="
+            background-image: radial-gradient(
+              circle at 30% 30%,
+              #000 1px,
+              transparent 1px
+            );
+            background-size: 24px 24px;
+          "
+        ></div>
+        <h2 class="text-3xl font-extrabold mb-4 text-primary drop-shadow mt-8">
+          Cadastre-se e Ganhe Bônus de Boas-Vindas!
+        </h2>
+        <p class="text-gray-700 mb-8 text-lg max-w-xl mx-auto">
+          Junte-se à j1 Cassino agora e aproveite promoções exclusivas para
+          novos jogadores.
+        </p>
+        <button
+          class="bg-primary text-white font-bold py-4 px-12 rounded-full shadow-lg text-xl hover:scale-105 transition-all duration-300 border-2 border-primary"
+        >
           Registrar Agora
         </button>
       </section>
