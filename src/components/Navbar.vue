@@ -65,6 +65,7 @@ const onNavItemClick = (item) => {
   if (item.route) {
     router.push(item.route);
   }
+  if(item.isActive) return; // 不可重複按
   // item.isActive = !item.isActive;
   navItems.forEach((navItem) => {
     // navItem.isActive = navItem.route === item.route;
