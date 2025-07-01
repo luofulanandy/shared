@@ -132,7 +132,7 @@ const randomInts = getRandomIntArray({
 });
 console.log("Random Int Array:", randomInts);
 
-const numOfImgCards = 5
+const numOfImgCards = 6
 const randomImgsFromInts = Array.from({ length: numOfImgCards }, (_, i) => i).map(
   (i) => imgs[i]
 );
@@ -145,8 +145,9 @@ randomImgsFromInts.forEach((imgUrl) => {
 <template>
   <section class="page-wrap">
     <PromoSection />
+    <!-- 留一個img給最下面的card -->
     <section
-      v-for="(item, idx) in data.slice(0, numOfImgCards)"
+      v-for="(item, idx) in data.slice(0, numOfImgCards -1 )"
       :key="item.title"
       class="text-center mb-12 pt-8"
     >
@@ -173,7 +174,7 @@ randomImgsFromInts.forEach((imgUrl) => {
     <section
       class="text-center py-12 px-4 bg-white rounded-2xl shadow-2xl max-w-2xl mx-auto my-12 border border-gray-200 relative overflow-hidden"
     >
-      <ImgCard :imgUrl="randomImgsFromInts[2]" />
+      <ImgCard :imgUrl="randomImgsFromInts[randomImgsFromInts.length-1]" />
       <div
         class="absolute inset-0 opacity-5 pointer-events-none"
         style="
