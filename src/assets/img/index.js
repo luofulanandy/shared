@@ -15,9 +15,9 @@ import img14 from "./img (14).png";
 import img15 from "./img (15).png";
 import img16 from "./img (16).png";
 import img17 from "./img (17).png";
-import img18 from "./img (18).png";
-import img19 from "./img (19).png";
-import img20 from "./img (20).png";
+// import img18 from "./img (18).png";
+// import img19 from "./img (19).png";
+// import img20 from "./img (20).png";
 const imgs = [
   img1,
   img2,
@@ -36,8 +36,8 @@ const imgs = [
   img15,
   img16,
   img17,
-  img18,
-  img19,
-  img20,
+  // img18,
+  // img19,
+  // img20,
 ];
 export default imgs;

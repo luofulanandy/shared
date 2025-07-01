@@ -127,12 +127,12 @@ function getRandomIntArray({ min, max, count }) {
 
 const randomInts = getRandomIntArray({
   min: 0,
-  max: 20,
+  max: 16,
   count: 5,
 });
 console.log("Random Int Array:", randomInts);
 
-const randomImgsFromInts = [19, 14, 3, 5, 2].map((i) => imgs[i]);
+const randomImgsFromInts = [6, 14, 3, 5, 2].map((i) => imgs[i]);
 // console.log("Random Images from Ints:", randomImgsFromInts);
 randomImgsFromInts.forEach((imgUrl) => {
   if (!imgUrl) alert("Image URL is null");
