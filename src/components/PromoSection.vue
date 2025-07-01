@@ -12,10 +12,10 @@
             target="_blank"
             rel="nofollow noopener"
           >
-            <img src="../assets/img/img-w-logo.png" alt="" srcset="">
+            <img src="../assets/img/img (7).png" alt="" srcset="" class="rounded-2xl">
           </a>
         </div>
-        <div class="w-full lg:w-1/2 flex flex-col items-center">
+        <div class="w-full lg:w-1/2 flex flex-col items-center ml-0 sm:ml-6">
           <h1 class="text-3xl font-bold mb-4 text-gray-900">
             j1: Plataforma Confiável de Apostas do Brasil
           </h1>
