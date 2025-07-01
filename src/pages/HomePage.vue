@@ -144,10 +144,10 @@ randomImgsFromInts.forEach((imgUrl) => {
 
 <template>
   <section class="page-wrap">
-    <PromoSection />
+    <PromoSection :text="data[0]" />
     <!-- 留一個img給最下面的card -->
     <section
-      v-for="(item, idx) in data.slice(0, numOfImgCards -1 )"
+      v-for="(item, idx) in data.slice(1, numOfImgCards -1 )"
       :key="item.title"
       class="text-center mb-12 pt-8"
     >
