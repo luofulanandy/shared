@@ -29,7 +29,7 @@ module.exports = {
         background: "hsl(var(--background))",
         foreground: "hsl(var(--foreground))",
         primary: {
-          DEFAULT: "rgb(var(--primary))",
+          DEFAULT: "var(--primary)",  // hex code
           foreground: "hsl(var(--primary-foreground))",
         },
         secondary: {
