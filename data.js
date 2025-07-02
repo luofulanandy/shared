@@ -1,3 +1,6 @@
+// function redesign => change all text, same words count just in diff expression and diff number
+
+
 // Donts
 // 1. have casino or slots text in title, but in desc is ok
 // 2. title shouldn't be about: security, more about rewards and prices
