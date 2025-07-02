@@ -53,7 +53,7 @@ onMounted(() => {
       href="/"
       class="flex items-center text-primary font-bold text-lg sm:text-xl lg:text-2xl transition-all duration-300"
     >
-      <img src="../assets/logo/image.svg" alt="j1Game Portal" class="h-8 w-auto sm:h-10 lg:h-12 mr-2" />
+      <img src="../../public/img/image.svg" alt="j1Game Portal" class="h-8 w-auto sm:h-10 lg:h-12 mr-2" />
     </a>
     <!-- Center: Navigation -->
     <nav class="flex gap-4 items-center mx-4">
