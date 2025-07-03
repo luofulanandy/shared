@@ -8,10 +8,10 @@ const props = defineProps<{
 </script>
 
 <template>
-  <section class="pt-12 pb-4 flex mt-12">
+  <section class="pt-12 pb-4 flex mt-12 mx-[15vw]">
     <div class="container mx-auto px-4 text-center">
       <div class="flex flex-col lg:flex-row items-center lg:justify-between">
-        <div class="sm:w-1/3 flex flex-col items-start lg:items-start ml-0 text-left">
+        <div class="lg:w-1/3 flex flex-col items-start lg:items-start ml-0 text-left">
           <h1 class="text-3xl mb-4 text-yellow-300">
             J1 - {{ props.text.title }}
           </h1>
@@ -27,14 +27,14 @@ const props = defineProps<{
           </a>
         </div>
         <div
-          class="w-full lg:w-1/2 mb-8 lg:mb-0 flex justify-center lg:justify-end hover:scale-110 transition"
+          class="w-full lg:w-1/2 mb-8 lg:mb-0 flex justify-start lg:justify-end hover:scale-110 transition mr-12"
         >
-          <a href="" target="_blank" rel="nofollow noopener">
+          <a href="" target="_blank" rel="nofollow noopener" class="sm:w-[450px] sm:h-[450px] align-left">
             <img
-              src="../assets/img/img (7).png"
+              src="../../public/img/logo.jpg"
               alt=""
               srcset=""
-              class="rounded-2xl sm:w-[450px] sm:h-[450px]"
+              class="rounded-2xl"
             />
           </a>
         </div>
