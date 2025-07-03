@@ -38,7 +38,7 @@ html {
 /* *=========== Casino theme =========== */
 @layer base {
   :root {
-    --background: 0 0% 98%;
+    --background: 0 0% 0%;
     --foreground: 20 14.3% 4.1%;
 
     --card: 0 0% 100%;
@@ -47,10 +47,10 @@ html {
     --popover: 0 0% 100%;
     --popover-foreground: 20 14.3% 4.1%;
 
-    --primary: #135506;
+    --primary: #2caa12;
     --primary-foreground: 0 0% 0%;
 
-    --secondary: 0 84% 60%; /* Red */
+    --secondary: 215.75, 98.36%, 52.16%; /* Red */
     --secondary-foreground: 0 0% 100%;
 
     --muted: 60 4.8% 95.9%;

@@ -5,6 +5,8 @@ import Footer from "./components/Footer.vue";
 
 <template>
   <Navbar />
-  <router-view />
-  <Footer />
+  <div class="">
+    <router-view />
+  </div>
+  <!-- <Footer /> -->
 </template>

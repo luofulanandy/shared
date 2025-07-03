@@ -12,6 +12,7 @@ import ImgCard from "@/components/ImgCard.vue";
 import imgs from "@/assets/img";
 import { ref } from "vue";
 import { cardData, text } from "../../data";
+import Button from "../components/ui/button/Button.vue";
 // Featured games for the highlight section
 const featuredGames = [
   {
@@ -101,57 +102,76 @@ randomImgsFromInts.forEach((imgUrl) => {
 </script>
 
 <template>
-  <section class="page-wrap">
+  <section class="py-5 text-white">
     <PromoSection :text="cardData[0]" />
-    <!-- 留一個img給最下面的card -->
-    <section
-      v-for="(item, idx) in cardData.slice(0, numOfImgs - 1)"
-      :key="item.title"
-      class="text-center mb-12 pt-8"
-    >
-      <ImgCard :imgUrl="randomImgsFromInts[idx]" />
-      <h2 class="text-3xl font-extrabold mb-4 text-gray-900">
-        {{ item.title }}
-      </h2>
-      <p class="text-gray-700 max-w-2xl mx-auto">
-        {{ item.desc }}
-      </p>
+    <!-- separator -->
+    <section class="bg-primary absolute w-[100vw] py-2 mt-6">
+      <h2 class="text-center text-white">Junte-se aos vencedores!</h2>
     </section>
 
-    <template v-for="(item, idx) in text.whyChoose" :key="idx">
-      <FeaturedGamesDescription :title="item.title" :desc="item.desc" />
-    </template>
-    <PromotionCards />
-    <!-- Random image above registration CTA -->
-    <section
-      class="text-center py-12 px-4 bg-white rounded-2xl shadow-2xl max-w-2xl mx-auto my-12 border border-gray-200 relative overflow-hidden"
-    >
-      <ImgCard :imgUrl="randomImgsFromInts[randomImgsFromInts.length - 1]" />
-      <div
-        class="absolute inset-0 opacity-5 pointer-events-none"
-        style="
-          background-image: radial-gradient(
-            circle at 30% 30%,
-            #000 1px,
-            transparent 1px
-          );
-          background-size: 24px 24px;
-        "
-      ></div>
-      <h2 class="text-3xl font-extrabold mb-4 text-primary drop-shadow mt-8">
-        {{ text.signUpNow.title }}
-      </h2>
-      <p class="text-gray-700 mb-8 text-lg max-w-xl mx-auto">
-        {{ text.signUpNow.desc }}
-      </p>
-      <button
-        class="bg-primary text-white font-bold py-4 px-12 rounded-full shadow-lg text-xl hover:scale-105 transition-all duration-300 border-2 border-primary"
-      >
-        Registrar Agora
-      </button>
+    <section class="py-[80px] flex text-2xl justify-center mt-12 text-yellow-300">
+      <h3>Os jogos mais divertidos estão na J1!</h3>
     </section>
+    <section class="bg-primary py-2 text-center">
+      <a href="" rel="nofollow noopener noreferrer">
+        <Button
+          class="text-white rounded-sm bg-secondary hover:scale-110 transition duration-300"
+          >CADASTRE-SE</Button
+        >
+      </a>
+    </section>
+    <div class="px-[15vw]">
+      <!-- 留一個img給最下面的card -->
+      <!-- <PromotionCards /> -->
+      <!-- <TermsAndConditions /> -->
+      <div class="row">
+        <div class="col-12">
+          <div class="flex justify-center align-items-center py-5">
+            <img
+              class="w-[100px] h-[100px]"
+              src="../../public/img/logo.jpg"
+              alt="Novo logo da J1"
+            />
+            <div class="ms-3">
+              <h4 class="text-yellow-300 text-xl mb-2">Acessos</h4>
+              <div class="flex">
+                <Button class="bg-secondary text-white hover:scale-110 transition "> Login </Button>
+                <Button class="bg-secondary text-white  hover:scale-110 transition ml-4"> Login </Button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row flex justify-center ">
+        <div class="col-12 my-2">
+          <a href="" class="text-yellow-300 text-decoration-none hover:text-white me-3"
+            >Políticas de Privacidade</a
+          >
+          <a href="" class="text-yellow-300 text-decoration-none hover:text-white"
+            >Termos e Condições</a
+          >
+        </div>
+      </div>
 
-    <!-- Terms and Conditions section -->
-    <TermsAndConditions />
+      <section id="politica-privacidade" class="container py-5">
+        <h2 class="text-2xl text-yellow-300">Políticas de Privacidade</h2>
+        <p>
+          A J1 valoriza a privacidade de seus usuários e está empenhada em
+          proteger todas as informações pessoais fornecidas durante o uso de
+          nossos serviços. Todos os dados coletados são utilizados
+          exclusivamente para fins de melhoria contínua da experiência de nossos
+          jogadores.
+        </p>
+      </section>
+      <section id="termos-condicoes" class="container py-5">
+        <h2 class="text-2xl text-yellow-300">Termos e Condições</h2>
+        <p>
+          Os usuários da J1 concordam em respeitar todas as regras e
+          regulamentos estabelecidos. É importante ler e entender todos os
+          termos antes de utilizar nossos serviços. A violação destes termos
+          pode resultar em penalizações ou na suspensão da conta.
+        </p>
+      </section>
+    </div>
   </section>
 </template>

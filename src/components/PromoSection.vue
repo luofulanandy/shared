@@ -1,39 +1,42 @@
 <script setup lang="ts">
 const props = defineProps<{
-  text: Object;
+  text: {
+    title: string;
+    desc: string;
+  };
 }>();
 </script>
 
 <template>
-  <section class="pt-24 pb-4">
+  <section class="pt-12 pb-4 flex mt-12">
     <div class="container mx-auto px-4 text-center">
-      <div class="flex flex-col lg:flex-row items-center">
+      <div class="flex flex-col lg:flex-row items-center lg:justify-between">
         <!-- Logo SVG Left -->
+        <div class="w-full lg:w-1/2 flex flex-col items-center lg:items-start ml-0 text-left">
+          <h1 class="text-3xl mb-4 text-yellow-300">
+            J1 - {{ props.text.title }}
+          </h1>
+          <p class="mb-6 text-lg text-white">
+            J1  {{ props.text.desc }}
+          </p>
+          <a href="" target="_blank" rel="nofollow noopener">
+            <button
+              class="bg-primary hover:brightness-110 mb-4 text-white font-semibold py-3 px-8 rounded-lg shadow transition duration-200"
+            >
+              CADASTRE-SE
+            </button>
+          </a>
+        </div>
         <div
-          class="w-full lg:w-1/2 mb-8 lg:mb-0 flex justify-center hover:scale-110 transition"
+          class="w-full lg:w-1/2 mb-8 lg:mb-0 flex justify-center lg:justify-end hover:scale-110 transition"
         >
           <a href="" target="_blank" rel="nofollow noopener">
             <img
               src="../assets/img/img (7).png"
               alt=""
               srcset=""
-              class="rounded-2xl sm:w-[512px] sm:h-[512px]"
+              class="rounded-2xl sm:w-[450px] sm:h-[450px]"
             />
-          </a>
-        </div>
-        <div class="w-full lg:w-1/2 flex flex-col items-center ml-0 sm:ml-6">
-          <h1 class="text-3xl font-bold mb-4 text-gray-900">
-            {{ props.text.title }}
-          </h1>
-          <p class="mb-6 text-lg text-gray-700">
-            {{ props.text.desc }}
-          </p>
-          <a href="" target="_blank" rel="nofollow noopener">
-            <button
-              class="bg-primary hover:brightness-110 text-white font-semibold py-3 px-8 rounded-lg shadow transition duration-200"
-            >
-              CADASTRE-SE
-            </button>
           </a>
         </div>
       </div>

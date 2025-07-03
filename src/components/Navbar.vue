@@ -46,14 +46,14 @@ onMounted(() => {
 
 <template>
   <header
-    class="fixed w-full bg-black mx-auto z-40 flex justify-between items-center px-4 py-2 shadow-md"
+    class="fixed w-full bg-black mx-auto z-40 px-[15vw] flex justify-between items-center py-2 shadow-md"
   >
     <!-- Left: Logo -->
     <a
       href="/"
-      class="flex items-center text-primary font-bold text-lg sm:text-xl lg:text-2xl transition-all duration-300"
+      class="flex items-center text-primary font-bold text-lg sm:text-xl lg:text-2xl transition-all duration-300 w-[100px] h-[100px]"
     >
-      <img src="../../public/img/logo.jpg" alt="j1Game Portal" class="h-8 w-auto sm:h-10 lg:h-12 mr-2" />
+      <img src="../../public/img/logo.jpg" alt="j1Game Portal" />
     </a>
     <!-- Center: Navigation -->
     <nav class="flex gap-4 items-center mx-4">
@@ -71,15 +71,15 @@ onMounted(() => {
     <!-- Right: Auth Buttons -->
     <div class="flex gap-2 items-center">
       <Button 
-        variant="outline" 
-        class="text-xs sm:text-sm font-medium border-primary text-primary hover:bg-primary hover:text-white transition-all duration-300" 
+        variant="default" 
+        class="text-xs sm:text-sm font-medium text-white bg-secondary hover:scale-110 transition-all duration-300 shadow-lg"
         @click="navigate"
       >
-        Entrar
+        Login
       </Button>
       <Button 
         variant="default" 
-        class="text-xs sm:text-sm font-medium text-white transition-all duration-300 shadow-lg" 
+        class="text-xs sm:text-sm font-medium text-white transition-all hover:scale-110  duration-300 shadow-lg" 
         @click="navigate"
       >
         Registrar

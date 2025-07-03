@@ -1,13 +1,12 @@
 // prompt: redesign => change all text, same words count just in diff expression and diff number
 
-
 // Donts
 // 1. have casino or slots text in title, but in desc is ok
 // 2. title shouldn't be about: security, more about rewards and prices
 const cardData = [
   {
     title: "Receba Prêmios Surpreendentes",
-    desc: "Na plataforma j1, você pode ganhar recompensas fantásticas em jogos inovadores e cheios de adrenalina. Viva uma jornada repleta de chances, com sorteios, jackpots e bonificações diárias que tornam cada instante especial e repleto de emoção.",
+    desc: "Na plataforma j1, você pode ganhar recompensas fantásticas 🌟 em jogos inovadores. Viva uma jornada repleta de chances 🍀, com sorteios, jackpots e bonificações diárias que tornam cada instante especial e repleto de emoção.",
   },
   {
     title: "Ofertas Especiais para Novos Usuários",

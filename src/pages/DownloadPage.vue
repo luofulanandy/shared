@@ -23,7 +23,7 @@
             <div class="flex">
               <svg
                 v-for="star in numOfStars"
-                class="w-5 h-5 text-yellow-500"
+                class="w-5 h-5 text-yellow-300"
                 xmlns="http://www.w3.org/2000/svg"
                 viewBox="0 0 20 20"
                 fill="currentColor"
