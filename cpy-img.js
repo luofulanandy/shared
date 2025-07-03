@@ -36,19 +36,20 @@ imageFiles.forEach((imageFile) => {
   }
 });
 
-function renameAndConvertToPng(src, dest) {
+// jpg 比 png 小
+function renameAndConvertToJpg(src, dest) {
   const files = fs.readdirSync(src);
   let counter = 1;
 
   files.forEach((file) => {
     const srcPath = path.join(src, file);
     if (fs.lstatSync(srcPath).isFile()) {
-      const newFileName = `img (${counter}).png`;
+      const newFileName = `img (${counter}).jpg`;
       const destPath = path.join(dest, newFileName);
 
-      // Convert to PNG using sharp
+      // Convert to JPG using sharp
       sharp(srcPath)
-        .toFormat("png")
+        .toFormat("jpeg")
         .toFile(destPath)
         .then(() => {
           console.log(`Converted and renamed: ${file} -> ${newFileName}`);
@@ -63,4 +64,4 @@ function renameAndConvertToPng(src, dest) {
 }
 
 // Convert and rename
-renameAndConvertToPng(source, dest);
+renameAndConvertToJpg(source, dest);
