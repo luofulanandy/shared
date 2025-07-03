@@ -13,8 +13,12 @@ $branches = @(
     "j1n.top"
 )
 
+# foreach ($branch in $branches) {
+#     git branch $branch
+# }
+
 foreach ($branch in $branches) {
-    git branch $branch
+    git branch -D $branch
 }
 
 Write-Host "Branches created:"
