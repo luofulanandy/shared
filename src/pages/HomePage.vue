@@ -91,10 +91,9 @@ const randomInts = getRandomIntArray({
 });
 
 const numOfImgs = 6; // 這頁用了幾張圖片
-const randomImgsFromInts = Array.from(
-  { length: numOfImgs },
-  (_, i) => i
-).map((i) => imgs[i]);
+const randomImgsFromInts = Array.from({ length: numOfImgs }, (_, i) => i).map(
+  (i) => imgs[i]
+);
 // console.log("Random Images from Ints:", randomImgsFromInts);
 randomImgsFromInts.forEach((imgUrl) => {
   if (!imgUrl) alert("Image URL is null");
@@ -106,7 +105,7 @@ randomImgsFromInts.forEach((imgUrl) => {
     <PromoSection :text="cardData[0]" />
     <!-- 留一個img給最下面的card -->
     <section
-      v-for="(item, idx) in cardData.slice(0, numOfImgs)"
+      v-for="(item, idx) in cardData.slice(0, numOfImgs - 1)"
       :key="item.title"
       class="text-center mb-12 pt-8"
     >

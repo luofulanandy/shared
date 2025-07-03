@@ -79,7 +79,7 @@ onMounted(() => {
       </Button>
       <Button 
         variant="default" 
-        class="text-xs sm:text-sm font-medium bg-gradient-to-r from-primary to-secondary text-white hover:from-secondary hover:to-primary transition-all duration-300 shadow-lg hover:shadow-xl" 
+        class="text-xs sm:text-sm font-medium text-white transition-all duration-300 shadow-lg" 
         @click="navigate"
       >
         Registrar
