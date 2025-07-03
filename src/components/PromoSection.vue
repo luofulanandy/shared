@@ -17,7 +17,7 @@ const props = defineProps<{
               src="../assets/img/img (7).png"
               alt=""
               srcset=""
-              class="rounded-2xl"
+              class="rounded-2xl w-[512px] h-[512px]"
             />
           </a>
         </div>

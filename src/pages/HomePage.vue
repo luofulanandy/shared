@@ -89,7 +89,6 @@ const randomInts = getRandomIntArray({
   max: 16,
   count: 5,
 });
-console.log("Random Int Array:", randomInts);
 
 const numOfImgs = 6; // 這頁用了幾張圖片
 const randomImgsFromInts = Array.from(
