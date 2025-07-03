@@ -13,7 +13,7 @@ import imgs from "@/assets/img";
 import { ref } from "vue";
 import { cardData, text } from "../../data";
 import Button from "../components/ui/button/Button.vue";
-import logo from "../../public/img/logo.png"
+import logo from "../../public/img/logo.png";
 // Featured games for the highlight section
 const featuredGames = [
   {
@@ -141,17 +141,13 @@ randomImgsFromInts.forEach((imgUrl) => {
             <div class="ms-3">
               <h4 class="text-yellow-300 text-xl mb-2">Acessos</h4>
               <div class="flex">
-                <Button
-                  variant="secondary"
-                  class="text-white hover:scale-110 transition"
-                >
+                <Button class="text-white hover:scale-110 transition ml-4">
                   Login
                 </Button>
                 <Button
-                  variant="secondary"
                   class="text-white hover:scale-110 transition ml-4"
                 >
-                  Login
+                  Registrar
                 </Button>
               </div>
             </div>
