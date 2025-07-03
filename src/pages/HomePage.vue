@@ -156,20 +156,13 @@ randomImgsFromInts.forEach((imgUrl) => {
       <section id="politica-privacidade" class="container py-5">
         <h2 class="text-2xl text-yellow-300">Políticas de Privacidade</h2>
         <p>
-          A J1 valoriza a privacidade de seus usuários e está empenhada em
-          proteger todas as informações pessoais fornecidas durante o uso de
-          nossos serviços. Todos os dados coletados são utilizados
-          exclusivamente para fins de melhoria contínua da experiência de nossos
-          jogadores.
+          Na J1, a proteção da sua privacidade é prioridade. Suas informações pessoais são tratadas com total confidencialidade e utilizadas apenas para aprimorar nossos serviços e proporcionar uma experiência cada vez melhor aos jogadores.
         </p>
       </section>
       <section id="termos-condicoes" class="container py-5">
         <h2 class="text-2xl text-yellow-300">Termos e Condições</h2>
         <p>
-          Os usuários da J1 concordam em respeitar todas as regras e
-          regulamentos estabelecidos. É importante ler e entender todos os
-          termos antes de utilizar nossos serviços. A violação destes termos
-          pode resultar em penalizações ou na suspensão da conta.
+          Ao utilizar a J1, você aceita e segue todas as normas e diretrizes da plataforma. Leia atentamente os termos para garantir o uso correto dos serviços. O descumprimento pode acarretar restrições ou suspensão da conta.
         </p>
       </section>
     </div>
