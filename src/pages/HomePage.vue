@@ -96,7 +96,7 @@ const numOfImgs = 6; // 這頁用了幾張圖片
 const randomImgsFromInts = Array.from({ length: numOfImgs }, (_, i) => i).map(
   (i) => imgs[i]
 );
-// console.log("Random Images from Ints:", randomImgsFromInts);
+console.log("Random Images from Ints:", randomImgsFromInts);
 randomImgsFromInts.forEach((imgUrl) => {
   if (!imgUrl) alert("Image URL is null");
 });

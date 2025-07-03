@@ -1,4 +1,4 @@
-const modules = import.meta.glob("./img\\ \\(*\\).png", { eager: true });
+const modules = import.meta.glob("./img\\ \\(*\\).jpg", { eager: true });
 
 const imgs = Object.keys(modules)
   .sort((a, b) => {
