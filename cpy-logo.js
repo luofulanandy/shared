@@ -1,7 +1,7 @@
 
 
 // ******************************
-// 取LOGO圖
+// 取LOGO圖 (這個做法僅限雙向同步才可)
 const logoDir = "H:\\.shortcut-targets-by-id\\1ptRAy_wVAg69AldAFdeL7jwrCWzHMLpZ\\J1";
 const files = fs.readdirSync(logoDir);
 const imageFile = files.find((f) => /\.(jpg|jpeg|png|svg)$/i.test(f));

@@ -105,7 +105,7 @@ randomImgsFromInts.forEach((imgUrl) => {
   <section class="py-5 text-white">
     <PromoSection :text="cardData[0]" />
     <!-- separator -->
-    <section class="bg-secondary absolute w-[100vw] h-[70px] py-2 mt-6">
+    <section class="bg-secondary absolute w-[100vw] h-[70px] py-2">
       <h2 class="text-center text-white text-xl align-middle pt-1">
         Junte-se aos vencedores!
       </h2>

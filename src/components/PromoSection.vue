@@ -8,7 +8,7 @@ const props = defineProps<{
 </script>
 
 <template>
-  <section class="pt-12 pb-4 flex mt-12 mx-[15vw]">
+  <section class="pt-12 pb-4 flex mt-12 sm:mx-[15vw]">
     <div class="container mx-auto px-4 text-center">
       <div class="flex flex-col lg:flex-row items-center lg:justify-between">
         <div class="lg:w-1/3 flex flex-col items-start lg:items-start ml-0 text-left">
@@ -27,7 +27,7 @@ const props = defineProps<{
           </a>
         </div>
         <div
-          class="w-full lg:w-1/2 mb-8 lg:mb-0 flex justify-start lg:justify-end hover:scale-110 transition mr-12"
+          class="w-[90vw] lg:w-1/2 mb-8 lg:mb-0 flex justify-start lg:justify-end hover:scale-110 transition"
         >
           <a href="" target="_blank" rel="nofollow noopener" class="sm:w-[450px] sm:h-[450px] align-left">
             <img
