@@ -27,8 +27,8 @@ if (imageFile) {
     fs.copyFileSync(usedDest, copiedImgPath);
     console.log(`Copied ${usedDest} to ${copiedImgPath}`);
 
-    // 3. If successful, rename the img in public img folder to logo.jpg
-    const logoPublicPath = path.join(publicImgDir, "logo.jpg");
+    // 3. If successful, rename the img in public img folder to logo.png
+    const logoPublicPath = path.join(publicImgDir, "logo.png");
     fs.renameSync(copiedImgPath, logoPublicPath);
     console.log(`Renamed ${copiedImgPath} to ${logoPublicPath}`);
   } else {

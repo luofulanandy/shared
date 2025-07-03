@@ -13,6 +13,7 @@ import imgs from "@/assets/img";
 import { ref } from "vue";
 import { cardData, text } from "../../data";
 import Button from "../components/ui/button/Button.vue";
+import logo from "../../public/img/logo.png"
 // Featured games for the highlight section
 const featuredGames = [
   {
@@ -134,7 +135,7 @@ randomImgsFromInts.forEach((imgUrl) => {
           <div class="flex justify-center align-items-center py-5">
             <img
               class="w-[100px] h-[100px]"
-              src="../../public/img/logo.jpg"
+              :src="logo"
               alt="Novo logo da J1"
             />
             <div class="ms-3">

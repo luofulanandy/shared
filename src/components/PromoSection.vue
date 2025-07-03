@@ -31,7 +31,7 @@ const props = defineProps<{
         >
           <a href="" target="_blank" rel="nofollow noopener" class="sm:w-[450px] sm:h-[450px] align-left">
             <img
-              src="../../public/img/logo.jpg"
+              src="../../public/img/logo.png"
               alt=""
               srcset=""
               class="rounded-2xl"
