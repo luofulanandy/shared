@@ -46,14 +46,14 @@ onMounted(() => {
 
 <template>
   <header
-    class="fixed w-full bg-black mx-auto z-40 px-[15vw] flex justify-between items-center py-2 shadow-md"
+    class="fixed w-full bg-black mx-auto z-40 px-[10px] sm:px-[15vw] flex justify-between items-center py-2 shadow-md"
   >
     <!-- Left: Logo -->
     <a
       href="/"
       class="flex items-center text-primary font-bold text-lg sm:text-xl lg:text-2xl transition-all duration-300 w-[100px] h-[100px]"
     >
-      <img src="../../public/img/logo.jpg" alt="j1Game Portal" />
+      <img src="../../public/img/logo.jpg" alt="j1Game Portal" class="w-full h-full" />
     </a>
     <!-- Center: Navigation -->
     <nav class="flex gap-4 items-center mx-4">

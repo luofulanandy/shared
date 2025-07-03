@@ -11,8 +11,7 @@ const props = defineProps<{
   <section class="pt-12 pb-4 flex mt-12">
     <div class="container mx-auto px-4 text-center">
       <div class="flex flex-col lg:flex-row items-center lg:justify-between">
-        <!-- Logo SVG Left -->
-        <div class="w-full lg:w-1/2 flex flex-col items-center lg:items-start ml-0 text-left">
+        <div class="sm:w-1/3 flex flex-col items-start lg:items-start ml-0 text-left">
           <h1 class="text-3xl mb-4 text-yellow-300">
             J1 - {{ props.text.title }}
           </h1>

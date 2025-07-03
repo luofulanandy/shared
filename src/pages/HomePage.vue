@@ -105,17 +105,22 @@ randomImgsFromInts.forEach((imgUrl) => {
   <section class="py-5 text-white">
     <PromoSection :text="cardData[0]" />
     <!-- separator -->
-    <section class="bg-primary absolute w-[100vw] py-2 mt-6">
-      <h2 class="text-center text-white">Junte-se aos vencedores!</h2>
+    <section class="bg-secondary absolute w-[100vw] h-[70px] py-2 mt-6">
+      <h2 class="text-center text-white text-xl align-middle pt-1">
+        Junte-se aos vencedores!
+      </h2>
     </section>
 
-    <section class="py-[80px] flex text-2xl justify-center mt-12 text-yellow-300">
-      <h3>Os jogos mais divertidos estão na J1!</h3>
+    <section
+      class="py-[80px] flex text-2xl justify-center px-4 mt-12 text-yellow-300"
+    >
+      <h3 class="text-center">Os jogos mais divertidos estão na J1!</h3>
     </section>
-    <section class="bg-primary py-2 text-center">
+    <section class="bg-secondary py-2 text-center h-[70px]">
       <a href="" rel="nofollow noopener noreferrer">
         <Button
-          class="text-white rounded-sm bg-secondary hover:scale-110 transition duration-300"
+          variant="default"
+          class="text-white rounded-sm hover:scale-110 transition duration-300"
           >CADASTRE-SE</Button
         >
       </a>
@@ -135,34 +140,54 @@ randomImgsFromInts.forEach((imgUrl) => {
             <div class="ms-3">
               <h4 class="text-yellow-300 text-xl mb-2">Acessos</h4>
               <div class="flex">
-                <Button class="bg-secondary text-white hover:scale-110 transition "> Login </Button>
-                <Button class="bg-secondary text-white  hover:scale-110 transition ml-4"> Login </Button>
+                <Button
+                  variant="secondary"
+                  class="text-white hover:scale-110 transition"
+                >
+                  Login
+                </Button>
+                <Button
+                  variant="secondary"
+                  class="text-white hover:scale-110 transition ml-4"
+                >
+                  Login
+                </Button>
               </div>
             </div>
           </div>
         </div>
       </div>
-      <div class="row flex justify-center ">
-        <div class="col-12 my-2">
-          <a href="" class="text-yellow-300 text-decoration-none hover:text-white me-3"
+      <div class="row flex justify-center">
+        <div class="my-2">
+          <a
+            href=""
+            class="text-yellow-300 text-decoration-none hover:text-white me-3"
             >Políticas de Privacidade</a
           >
-          <a href="" class="text-yellow-300 text-decoration-none hover:text-white"
+          <a
+            href=""
+            class="text-yellow-300 text-decoration-none hover:text-white"
             >Termos e Condições</a
           >
         </div>
       </div>
 
-      <section id="politica-privacidade" class="container py-5">
+      <section id="politica-privacidade" class="py-5">
         <h2 class="text-2xl text-yellow-300">Políticas de Privacidade</h2>
         <p>
-          Na J1, a proteção da sua privacidade é prioridade. Suas informações pessoais são tratadas com total confidencialidade e utilizadas apenas para aprimorar nossos serviços e proporcionar uma experiência cada vez melhor aos jogadores.
+          Na J1, a proteção da sua privacidade é prioridade. Suas informações
+          pessoais são tratadas com total confidencialidade e utilizadas apenas
+          para aprimorar nossos serviços e proporcionar uma experiência cada vez
+          melhor aos jogadores.
         </p>
       </section>
-      <section id="termos-condicoes" class="container py-5">
+      <section id="termos-condicoes" class="py-5">
         <h2 class="text-2xl text-yellow-300">Termos e Condições</h2>
         <p>
-          Ao utilizar a J1, você aceita e segue todas as normas e diretrizes da plataforma. Leia atentamente os termos para garantir o uso correto dos serviços. O descumprimento pode acarretar restrições ou suspensão da conta.
+          Ao utilizar a J1, você aceita e segue todas as normas e diretrizes da
+          plataforma. Leia atentamente os termos para garantir o uso correto dos
+          serviços. O descumprimento pode acarretar restrições ou suspensão da
+          conta.
         </p>
       </section>
     </div>
