@@ -13,7 +13,7 @@ import imgs from "@/assets/img";
 import { ref } from "vue";
 import { cardData, text } from "../../data";
 import Button from "../components/ui/button/Button.vue";
-import logo from "../../public/img/logo.png";
+import logo from "../../public/img/J1logo.png";
 // Featured games for the highlight section
 const featuredGames = [
   {

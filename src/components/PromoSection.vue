@@ -27,11 +27,11 @@ const props = defineProps<{
           </a>
         </div>
         <div
-          class="w-[90vw] lg:w-1/2 mb-8 lg:mb-0 flex justify-start lg:justify-end hover:scale-110 transition"
+          class="sm:w-[520px] sm:h-[520px] mb-8 lg:mb-0 flex justify-start lg:justify-end hover:scale-110 transition"
         >
           <a href="" target="_blank" rel="nofollow noopener" class="sm:w-[512px] sm:h-[512px] align-left">
             <img
-              src="../../public/img/logo.png"
+              src="../../public/img/J1logo.png"
               alt=""
               srcset=""
               class="rounded-2xl"
