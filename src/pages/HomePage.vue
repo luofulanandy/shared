@@ -85,7 +85,6 @@ function getRandomIntArray({ min, max, count }) {
   }
   return arr;
 }
-
 const randomInts = getRandomIntArray({
   min: 0,
   max: 16,
@@ -100,6 +99,8 @@ console.log("Random Images from Ints:", randomImgsFromInts);
 randomImgsFromInts.forEach((imgUrl) => {
   if (!imgUrl) console.log("Image URL is null！！！！！！！");
 });
+const randomizer = true ? true : false;
+const alignmentClass = randomizer ? "text-center" : "text-left";
 </script>
 
 <template>
@@ -145,16 +146,21 @@ randomImgsFromInts.forEach((imgUrl) => {
         </div>
       </div>
 
-      <section id="politica-privacidade" class="py-5">
+      <section id="politica-privacidade" class="py-5" :class="alignmentClass">
         <h2 class="text-2xl text-yellow-300">Regras de Privacidade</h2>
         <p>
-          Sua privacidade é fundamental para a J1. Mantemos seus dados pessoais em sigilo absoluto, usando-os somente para melhorar nossos serviços e garantir uma experiência superior para você.
+          Sua privacidade é fundamental para a J1. Mantemos seus dados pessoais
+          em sigilo absoluto, usando-os somente para melhorar nossos serviços e
+          garantir uma experiência superior para você.
         </p>
       </section>
-      <section id="termos-condicoes" class="py-5">
+      <section id="termos-condicoes" class="py-5" :class="alignmentClass">
         <h2 class="text-2xl text-yellow-300">Regras e Condições</h2>
         <p>
-          Ao acessar a J1, você concorda com todas as regras e políticas da plataforma. Recomendamos a leitura cuidadosa das condições para utilizar nossos serviços corretamente. O não cumprimento pode resultar em limitações ou bloqueio da conta.
+          Ao acessar a J1, você concorda com todas as regras e políticas da
+          plataforma. Recomendamos a leitura cuidadosa das condições para
+          utilizar nossos serviços corretamente. O não cumprimento pode resultar
+          em limitações ou bloqueio da conta.
         </p>
       </section>
       <!-- Enter Platform -->
@@ -172,9 +178,7 @@ randomImgsFromInts.forEach((imgUrl) => {
                 <Button class="text-white hover:scale-110 transition ml-4">
                   Acessar Conta
                 </Button>
-                <Button
-                  class="text-white hover:scale-110 transition ml-4"
-                >
+                <Button class="text-white hover:scale-110 transition ml-4">
                   Criar Conta
                 </Button>
               </div>
