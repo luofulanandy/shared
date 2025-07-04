@@ -35,7 +35,8 @@ html {
   text-shadow: 0 0 10px rgba(255, 215, 0, 0.8);
 }
 .btn-text {
-  color: white;
+  color: rgb(0, 0, 0);
+  /* text-shadow: 1px 1px 1px rgba(248, 248, 248, 0.5); */
 }
 
 /* *=========== Casino theme =========== */
@@ -50,10 +51,10 @@ html {
     --popover: 0 0% 100%;
     --popover-foreground: 20 14.3% 4.1%;
 
-    --primary: #004ec9;
+    --primary: #5c0e8e;
     --primary-foreground: 0 0% 0%;
 
-    --secondary: #22674b; /* Red */
+    --secondary: #ceff00; /* Red */
     --secondary-foreground: 0 0% 100%;
 
     --muted: 60 4.8% 95.9%;

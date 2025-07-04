@@ -1,10 +1,10 @@
 <template>
   <div class="container main py-8">
     <p class="title text-center mb-4 text-xl font-bold text-yellow-300">
-      J1 - a melhor plataforma de apostas esportivas para os jogadores
+      J1 — sua plataforma definitiva de apostas esportivas
     </p>
     <p class="text-center mb-8 text-base text-white">
-      Uma das melhores plataformas de apostas esportivas do Brasil, a J1 oferece um livro de apostas esportivas profundo que inclui vários esportes e opções de apostas, como apostas pré-jogo e em jogo. Essa casa de apostas oferece a mais alta oferta no mercado de apostas - desde os esportes tradicionais, passando pelas apostas em esportes virtuais, até as mais recentes no mercado - apostas em e-sports.
+      A J1 é referência em apostas esportivas no Brasil, com uma oferta completa de esportes, apostas pré-jogo e ao vivo. Aposte nos esportes tradicionais, experimente os virtuais e descubra o universo dos e-sports — tudo em um só lugar!
     </p>
     <ul class="flex flex-col md:flex-row gap-6 justify-center">
       <li class="flex-1">
@@ -14,7 +14,7 @@
             <span class="font-semibold text-lg text-yellow-300">Apostas em esportes</span>
           </div>
           <p class="text-white text-sm">
-            Na J1, somos especializados em oferecer uma experiência de apostas de alto nível a todos os fãs de esportes! Nossa plataforma de apostas esportivas permite que você faça apostas em seus times e atletas favoritos em diversos esportes, incluindo futebol, basquete, beisebol, hóquei em campo e muito mais.
+            Aposte nos seus esportes favoritos, como futebol, basquete, beisebol e muito mais. Torça, vibre e ganhe com a J1!
           </p>
         </div>
       </li>
@@ -25,7 +25,7 @@
             <span class="font-semibold text-lg text-yellow-300">Esportes virtuais</span>
           </div>
           <p class="text-white text-sm">
-            No entanto, quando se trata de apostas esportivas virtuais, a J1 tem algo totalmente diferente para oferecer aos jogadores. Os jogadores podem experimentar a emoção de eventos esportivos ao vivo. Você pode assistir e apostar em futebol virtual, corridas de cavalos virtuais, corridas de cães virtuais e muito mais.
+            Sinta a adrenalina dos esportes virtuais! Aposte em futebol virtual, corridas de cavalos, corridas de cães e outros eventos simulados em tempo real.
           </p>
         </div>
       </li>
@@ -36,7 +36,7 @@
             <span class="font-semibold text-lg text-yellow-300">E-sports</span>
           </div>
           <p class="text-white text-sm">
-            Aqui também oferecemos muitas competições de esportes eletrônicos que estão recebendo cada vez mais atenção, incluindo Dota 2, League of Legends e Counter-Strike: Global Offensive. Fornecemos probabilidades para alguns dos maiores eventos e ligas com mais mercados e opções de apostas do que qualquer outra empresa.
+            Mergulhe no universo dos e-sports! Aposte em grandes torneios de Dota 2, League of Legends, CS:GO e muito mais, com as melhores odds do mercado.
           </p>
         </div>
       </li>

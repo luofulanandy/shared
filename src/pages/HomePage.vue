@@ -109,8 +109,8 @@ const alignmentClass = randomizer ? "text-center" : "text-left";
     <PromoSection :text="cardData[0]" />
     <!-- separator -->
     <section class="bg-secondary absolute w-[100vw] h-[70px] py-2">
-      <h2 class="text-center text-white text-xl align-middle pt-1">
-        Junte-se ao time dos campeões!
+      <h2 class="text-center text-black text-xl align-middle pt-1">
+        Entre para o time vencedor da J1!
       </h2>
     </section>
 
@@ -118,7 +118,7 @@ const alignmentClass = randomizer ? "text-center" : "text-left";
       class="py-[80px] flex text-2xl justify-center px-4 mt-12 text-yellow-300"
     >
       <h3 class="text-center">
-        A emoção está garantida nos jogos da J1! Prepare-se para desafios eletrizantes, muita adrenalina e momentos inesquecíveis. Participe de partidas repletas de estratégia e competição, onde cada rodada é uma nova chance de vencer. Seja você iniciante ou experiente, aqui a diversão é para todos!
+        Viva a emoção máxima nos jogos da J1! Desafios eletrizantes, adrenalina pura e momentos inesquecíveis esperam por você. Aqui, cada partida é uma nova oportunidade de vitória — para iniciantes e veteranos!
       </h3>
     </section>
     <section class="bg-secondary py-2 text-center h-[70px] w-[100vw]">
@@ -126,11 +126,14 @@ const alignmentClass = randomizer ? "text-center" : "text-left";
         <Button
           variant="default"
           class="text-white rounded-sm hover:scale-110 transition duration-300"
-          >CADASTRE-SE AGORA</Button
+          >COMECE AGORA</Button
         >
       </a>
     </section>
     <div class="px-[15vw]">
+      <!-- 這裡動態不同元素跟排版 -->
+       
+      
       <!-- 留一個img給最下面的card -->
       <!-- <PromotionCards /> -->
       <J1SportsFeatures />
