@@ -108,21 +108,21 @@ randomImgsFromInts.forEach((imgUrl) => {
     <!-- separator -->
     <section class="bg-secondary absolute w-[100vw] h-[70px] py-2">
       <h2 class="text-center text-white text-xl align-middle pt-1">
-        Junte-se aos vencedores!
+        Venha fazer parte dos campeões!
       </h2>
     </section>
 
     <section
       class="py-[80px] flex text-2xl justify-center px-4 mt-12 text-yellow-300"
     >
-      <h3 class="text-center">Os jogos mais divertidos estão na J1!</h3>
+      <h3 class="text-center">A diversão máxima está nos jogos da J1!</h3>
     </section>
     <section class="bg-secondary py-2 text-center h-[70px]">
       <a href="" rel="nofollow noopener noreferrer">
         <Button
           variant="default"
           class="text-white rounded-sm hover:scale-110 transition duration-300"
-          >CADASTRE-SE</Button
+          >INSCREVA-SE AGORA</Button
         >
       </a>
     </section>
@@ -139,15 +139,15 @@ randomImgsFromInts.forEach((imgUrl) => {
               alt="Novo logo da J1"
             />
             <div class="ms-3">
-              <h4 class="text-yellow-300 text-xl mb-2">Acessos</h4>
+              <h4 class="text-yellow-300 text-xl mb-2">Entrar na Plataforma</h4>
               <div class="flex">
                 <Button class="text-white hover:scale-110 transition ml-4">
-                  Login
+                  Acessar Conta
                 </Button>
                 <Button
                   class="text-white hover:scale-110 transition ml-4"
                 >
-                  Registrar
+                  Criar Conta
                 </Button>
               </div>
             </div>
@@ -159,32 +159,26 @@ randomImgsFromInts.forEach((imgUrl) => {
           <a
             href=""
             class="text-yellow-300 text-decoration-none hover:text-white me-3"
-            >Políticas de Privacidade</a
+            >Regras de Privacidade</a
           >
           <a
             href=""
             class="text-yellow-300 text-decoration-none hover:text-white"
-            >Termos e Condições</a
+            >Regras e Condições</a
           >
         </div>
       </div>
 
       <section id="politica-privacidade" class="py-5">
-        <h2 class="text-2xl text-yellow-300">Políticas de Privacidade</h2>
+        <h2 class="text-2xl text-yellow-300">Regras de Privacidade</h2>
         <p>
-          Na J1, a proteção da sua privacidade é prioridade. Suas informações
-          pessoais são tratadas com total confidencialidade e utilizadas apenas
-          para aprimorar nossos serviços e proporcionar uma experiência cada vez
-          melhor aos jogadores.
+          Sua privacidade é fundamental para a J1. Mantemos seus dados pessoais em sigilo absoluto, usando-os somente para melhorar nossos serviços e garantir uma experiência superior para você.
         </p>
       </section>
       <section id="termos-condicoes" class="py-5">
-        <h2 class="text-2xl text-yellow-300">Termos e Condições</h2>
+        <h2 class="text-2xl text-yellow-300">Regras e Condições</h2>
         <p>
-          Ao utilizar a J1, você aceita e segue todas as normas e diretrizes da
-          plataforma. Leia atentamente os termos para garantir o uso correto dos
-          serviços. O descumprimento pode acarretar restrições ou suspensão da
-          conta.
+          Ao acessar a J1, você concorda com todas as regras e políticas da plataforma. Recomendamos a leitura cuidadosa das condições para utilizar nossos serviços corretamente. O não cumprimento pode resultar em limitações ou bloqueio da conta.
         </p>
       </section>
     </div>
