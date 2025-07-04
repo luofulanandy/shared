@@ -117,7 +117,7 @@ randomImgsFromInts.forEach((imgUrl) => {
     >
       <h3 class="text-center">A diversão máxima está nos jogos da J1!</h3>
     </section>
-    <section class="bg-secondary py-2 text-center h-[70px]">
+    <section class="bg-secondary py-2 text-center h-[70px] w-[100vw]">
       <a href="" rel="nofollow noopener noreferrer">
         <Button
           variant="default"
