@@ -144,7 +144,7 @@ const alignmentClass = randomizer ? "text-center" : "text-left";
       <a href="" rel="nofollow noopener noreferrer">
         <Button
           variant="default"
-          class="text-white rounded-sm hover:scale-110 transition duration-300"
+          class="rounded-sm hover:scale-110 transition duration-300"
           >COMECE AGORA</Button
         >
       </a>

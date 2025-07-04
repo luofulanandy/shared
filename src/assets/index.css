@@ -22,84 +22,67 @@ html {
   @apply container pb-4 pt-[80px] mb-12;
 }
 
-/* Casino-themed custom classes */
-.casino-gradient {
-  background: linear-gradient(135deg, #ffd700 0%, #ffa500 50%, #dc143c 100%);
-}
-
-.casino-glow {
-  box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
-}
-
-.casino-text-shadow {
-  text-shadow: 0 0 10px rgba(255, 215, 0, 0.8);
-}
-.btn-text {
-  color: rgb(0, 0, 0);
-  /* text-shadow: 1px 1px 1px rgba(248, 248, 248, 0.5); */
-}
-
 /* *=========== Casino theme =========== */
 @layer base {
   :root {
-    --background: 0 0% 0%;
-    --foreground: 20 14.3% 4.1%;
+    --background: #000000;
+    --foreground: #231a0a;
 
-    --card: 0 0% 100%;
-    --card-foreground: 20 14.3% 4.1%;
+    --card: #ffffff;
+    --card-foreground: #231a0a;
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 20 14.3% 4.1%;
+    --popover: #ffffff;
+    --popover-foreground: #231a0a;
 
     --primary: #5c0e8e;
-    --primary-foreground: 0 0% 0%;
+    --primary-foreground: #000000;
 
-    --secondary: #ceff00; /* Red */
-    --secondary-foreground: 0 0% 100%;
+    --secondary: #ceff00;
+    --secondary-foreground: #030303;
 
-    --muted: 60 4.8% 95.9%;
-    --muted-foreground: 25 5.3% 44.7%;
+    --muted: #f5f5f0;
+    --muted-foreground: #6e5e36;
 
-    --accent: 51 100% 50%;
-    --accent-foreground: 0 0% 0%;
+    --accent: #ffe500;
+    --accent-foreground: #000000;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 60 9.1% 97.8%;
+    --destructive: #e53935;
+    --destructive-foreground: #fafafa;
 
-    --border: 20 5.9% 90%;
-    --input: 20 5.9% 90%;
-    --ring: 51 100% 50%;
+    --border: #e5e5e5;
+    --input: #e5e5e5;
+    --ring: #ffe500;
     --radius: 0.5rem;
   }
 
   .dark {
-    --background: 0 0% 4%;
-    --foreground: 0 0% 98%;
+    --background: #0a0a0a;
+    --foreground: #fafafa;
 
-    --card: 0 0% 6%;
-    --card-foreground: 0 0% 98%;
+    --card: #101010;
+    --card-foreground: #fafafa;
 
-    --popover: 0 0% 4%;
-    --popover-foreground: 0 0% 98%;
+    --popover: #0a0a0a;
+    --popover-foreground: #fafafa;
 
-    --primary: 51 100% 50%;
-    --primary-foreground: 0 0% 0%;
+    --primary: #ffe500;
+    --primary-foreground: #000000;
 
-    --secondary: 0 84% 60%;
-    --secondary-foreground: 0 0% 100%;
+    --secondary: #e53935;
+    --secondary-foreground: #ffffff;
 
-    --muted: 0 0% 10%;
-    --muted-foreground: 0 0% 70%;
+    --muted: #1a1a1a;
+    --muted-foreground: #b3b3b3;
 
-    --accent: 51 100% 50%;
-    --accent-foreground: 0 0% 0%;
+    --accent: #ffe500;
+    --accent-foreground: #000000;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 0 0% 98%;
+    --destructive: #e53935;
+    --destructive-foreground: #fafafa;
 
-    --border: 0 0% 15%;
-    --input: 0 0% 15%;
-    --ring: 51 100% 50%;
+    --border: #262626;
+    --input: #262626;
+    --ring: #ffe500;
   }
 }
 
