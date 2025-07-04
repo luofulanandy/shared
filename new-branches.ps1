@@ -1,5 +1,4 @@
 $branches = @(
-    # "j1u.top"
     # "j1t.top"
     # "j1s.top"
     # "j1r.top"
@@ -21,4 +20,4 @@ foreach ($branch in $branches) {
 # }
 
 Write-Host "Branches created:"
-git branch 
+# git branch 
