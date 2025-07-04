@@ -89,35 +89,13 @@ const serviceFeatures = [
   },
 ];
 
-function getRandomIntArray({ min, max, count }) {
-  const arr = [];
-  min = Math.ceil(min);
-  max = Math.floor(max);
-  const range = max - min + 1;
-  if (count > range) throw new Error("Count exceeds range of unique values");
-  const used = new Set();
-  while (arr.length < count) {
-    const num = Math.floor(Math.random() * range) + min;
-    if (!used.has(num)) {
-      arr.push(num);
-      used.add(num);
-    }
-  }
-  return arr;
-}
-const randomInts = getRandomIntArray({
-  min: 0,
-  max: 16,
-  count: 5,
-});
-
 const numOfImgs = 6; // 這頁用了幾張圖片
 const randomImgsFromInts = Array.from({ length: numOfImgs }, (_, i) => i).map(
   (i) => imgs[i]
 );
 console.log("Random Images from Ints:", randomImgsFromInts);
 randomImgsFromInts.forEach((imgUrl) => {
-  if (!imgUrl) console.log("Image URL is null！！！！！！！");
+  if (!imgUrl) console.log("Image URL is null");
 });
 const randomizer = true ? true : false;
 const alignmentClass = randomizer ? "text-center" : "text-left";
@@ -150,9 +128,8 @@ const alignmentClass = randomizer ? "text-center" : "text-left";
       </a>
     </section>
     <div class="px-[15vw]">
-      <!-- 這裡動態不同元素跟排版 -->
+      <!-- *** 這裡動態不同元素跟排版 *** -->
       <HowToStart :steps="howToStartSteps" />
-      <!-- 留一個img給最下面的card -->
       <!-- <PromotionCards /> -->
       <!-- <J1SportsFeatures /> -->
       <!-- <TermsAndConditions /> -->
