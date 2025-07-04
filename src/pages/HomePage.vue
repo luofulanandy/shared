@@ -109,7 +109,7 @@ const alignmentClass = randomizer ? "text-center" : "text-left";
     <!-- separator -->
     <section class="bg-secondary absolute w-[100vw] h-[70px] py-2">
       <h2 class="text-center text-white text-xl align-middle pt-1">
-        Venha fazer parte dos campeões!
+        Junte-se ao time dos campeões!
       </h2>
     </section>
 
@@ -117,11 +117,7 @@ const alignmentClass = randomizer ? "text-center" : "text-left";
       class="py-[80px] flex text-2xl justify-center px-4 mt-12 text-yellow-300"
     >
       <h3 class="text-center">
-        A diversão máxima está nos jogos da J1! Prepare-se para emoções à flor
-        da pele, desafios eletrizantes e momentos inesquecíveis. Venha vibrar
-        com partidas eletrônicas cheias de adrenalina, estratégia e competição
-        acirrada. Não importa se você é novato ou veterano: aqui a diversão une
-        todos em uma só missão!
+        A emoção está garantida nos jogos da J1! Prepare-se para desafios eletrizantes, muita adrenalina e momentos inesquecíveis. Participe de partidas repletas de estratégia e competição, onde cada rodada é uma nova chance de vencer. Seja você iniciante ou experiente, aqui a diversão é para todos!
       </h3>
     </section>
     <section class="bg-secondary py-2 text-center h-[70px] w-[100vw]">
@@ -129,7 +125,7 @@ const alignmentClass = randomizer ? "text-center" : "text-left";
         <Button
           variant="default"
           class="text-white rounded-sm hover:scale-110 transition duration-300"
-          >INSCREVA-SE AGORA</Button
+          >CADASTRE-SE AGORA</Button
         >
       </a>
     </section>
@@ -155,18 +151,13 @@ const alignmentClass = randomizer ? "text-center" : "text-left";
       <section id="politica-privacidade" class="py-5" :class="alignmentClass">
         <h2 class="text-2xl text-yellow-300">Regras de Privacidade</h2>
         <p>
-          Sua privacidade é fundamental para a J1. Mantemos seus dados pessoais
-          em sigilo absoluto, usando-os somente para melhorar nossos serviços e
-          garantir uma experiência superior para você.
+          Sua privacidade é prioridade na J1. Seus dados pessoais são mantidos em total sigilo e utilizados apenas para aprimorar nossos serviços, proporcionando uma experiência ainda melhor para você.
         </p>
       </section>
       <section id="termos-condicoes" class="py-5" :class="alignmentClass">
         <h2 class="text-2xl text-yellow-300">Regras e Condições</h2>
         <p>
-          Ao acessar a J1, você concorda com todas as regras e políticas da
-          plataforma. Recomendamos a leitura cuidadosa das condições para
-          utilizar nossos serviços corretamente. O não cumprimento pode resultar
-          em limitações ou bloqueio da conta.
+          Ao acessar a J1, você aceita todas as regras e políticas da plataforma. Leia atentamente as condições para garantir o uso correto dos nossos serviços. O descumprimento pode acarretar restrições ou bloqueio da conta.
         </p>
       </section>
       <!-- Enter Platform -->
