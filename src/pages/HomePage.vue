@@ -98,7 +98,7 @@ const randomImgsFromInts = Array.from({ length: numOfImgs }, (_, i) => i).map(
 );
 console.log("Random Images from Ints:", randomImgsFromInts);
 randomImgsFromInts.forEach((imgUrl) => {
-  if (!imgUrl) alert("Image URL is null");
+  if (!imgUrl) console.log("Image URL is null！！！！！！！");
 });
 </script>
 
