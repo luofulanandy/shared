@@ -1,5 +1,5 @@
 <template>
-  <section class="max-w-3xl mx-auto my-12 px-4 py-6 bg-gray-50 border border-gray-200 rounded-xl shadow text-gray-700 text-sm">
+  <section class="max-w-3xl mx-auto my-12 px-4 py-6 bg-gray-800 border border-gray-200 rounded-xl shadow-xl text-white text-sm">
     <h2 class="text-lg font-bold mb-3 text-yellow-300">Termos e Condições</h2>
     <ul class="list-disc pl-5 space-y-2">
       <li>Promoções válidas apenas para novos usuários cadastrados na j1.</li>
