@@ -9,6 +9,7 @@ import FeaturedGamesDescription from "@/components/FeaturedGamesDescription.vue"
 import PromotionCards from "@/components/PromotionCards.vue";
 import TermsAndConditions from "@/components/TermsAndConditions.vue";
 import ImgCard from "@/components/ImgCard.vue";
+import J1SportsFeatures from "@/components/J1SportsFeatures.vue";
 import imgs from "@/assets/img";
 import { ref } from "vue";
 import { cardData, text } from "../../data";
@@ -132,7 +133,8 @@ const alignmentClass = randomizer ? "text-center" : "text-left";
     <div class="px-[15vw]">
       <!-- 留一個img給最下面的card -->
       <!-- <PromotionCards /> -->
-      <TermsAndConditions />
+      <J1SportsFeatures />
+      <!-- <TermsAndConditions /> -->
       <div class="row flex justify-center">
         <div class="my-2">
           <a
