@@ -16,12 +16,12 @@
           {{ description }}
         </p>
         <div class="flex flex-col sm:flex-row gap-3">
-          <button class="bg-casino-black text-casino-gold px-6 py-3 rounded-lg font-bold hover:bg-casino-darkGray transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105">
+          <Button class="bg-casino-black text-casino-gold px-6 py-3 rounded-lg font-bold hover:bg-casino-darkGray transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105">
             {{ primaryButtonText }}
-          </button>
-          <button class="border-2 border-casino-black text-casino-black px-6 py-3 rounded-lg font-bold hover:bg-casino-black hover:text-casino-gold transition-all duration-300">
+          </Button>
+          <Button class="border-2 border-casino-black text-casino-black px-6 py-3 rounded-lg font-bold hover:bg-casino-black hover:text-casino-gold transition-all duration-300">
             {{ secondaryButtonText }}
-          </button>
+          </Button>
         </div>
       </div>
       
@@ -43,6 +43,8 @@
 </template>
 
 <script setup lang="ts">
+import Button from "@/components/ui/button/Button.vue";
+
 interface Props {
   title?: string;
   description?: string;

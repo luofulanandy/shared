@@ -79,12 +79,12 @@
                   >
                     {{ truncateText(desc, 120) }}
                   </div>
-                  <button
+                  <Button
                     class="inline-block mt-auto bg-gradient-to-r from-primary to-secondary text-white font-semibold py-2 px-4 rounded-lg shadow hover:brightness-110 transition-colors duration-200 text-center"
                     @click.stop="handleCardAction(index)"
                   >
                     Saiba Mais
-                  </button>
+                  </Button>
                 </div>
               </div>
             </div>
@@ -117,6 +117,7 @@
 
 <script setup lang="ts">
 import { ref, onMounted, nextTick } from "vue";
+import Button from "@/components/ui/button/Button.vue";
 import imgs from "../assets/img";
 
 const carouselContainer = ref<HTMLElement>();
@@ -195,6 +196,16 @@ const truncateText = (text: string, maxLength: number): string => {
     return text.slice(0, maxLength) + "...";
   }
   return text;
+};
+
+const handleCardAction = (index: number) => {
+  // Handle card action - you can customize this based on your needs
+  console.log(`Card ${index} clicked`);
+  // Example: router.push(`/promotion/${index}`);
+};
+
+const selectCard = (index: number) => {
+  selectedCard.value = index;
 };
 
 onMounted(() => {

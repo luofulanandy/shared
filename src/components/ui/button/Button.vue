@@ -20,6 +20,7 @@ const props = withDefaults(defineProps<Props>(), {
   <Primitive
     :as="as"
     :as-child="asChild"
+    class="btn-text"
     :class="cn(buttonVariants({ variant, size }), props.class)"
   >
     <slot />

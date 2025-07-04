@@ -11,9 +11,9 @@
       <!-- Overlay -->
       <div class="absolute inset-0 bg-gradient-to-t from-casino-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
         <div class="absolute bottom-0 left-0 right-0 p-4">
-          <button class="w-full bg-gradient-to-r from-casino-gold to-casino-goldDark text-casino-black py-2 px-4 rounded-lg font-bold hover:from-casino-goldLight hover:to-casino-gold transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
+          <Button class="w-full bg-gradient-to-r from-casino-gold to-casino-goldDark text-casino-black py-2 px-4 rounded-lg font-bold hover:from-casino-goldLight hover:to-casino-gold transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
             Jogar Agora
-          </button>
+          </Button>
         </div>
       </div>
       
@@ -65,6 +65,8 @@
 </template>
 
 <script setup lang="ts">
+import Button from "@/components/ui/button/Button.vue";
+
 interface Game {
   id: string;
   title: string;

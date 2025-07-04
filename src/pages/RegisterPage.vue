@@ -26,11 +26,11 @@
             {{ description }}
           </CardContent>
 
-          <button
+          <Button
             class="mt-4 bg-primary font-semibold py-2 px-4 text-white rounded-md text-left"
           >
             Saiba Mais
-          </button>
+          </Button>
         </Card>
       </div>
     </div>
@@ -63,11 +63,11 @@
                 {{ description }}
               </CardContent>
 
-              <button
+              <Button
                 class="mt-4 self-start bg-primary text-white font-semibold py-2 px-4 rounded-md hover:bg-primary-700 transition"
               >
                 Saiba Mais
-              </button>
+              </Button>
             </div>
           </div>
         </Card>
@@ -80,6 +80,7 @@
 import Card from "@/components/ui/card/Card.vue";
 import Accordion from "../components/ui/accordion/Accordion.vue";
 import FAQ from "@/components/ui/faq/FAQ.vue";
+import Button from "@/components/ui/button/Button.vue";
 import { Sparkle } from "lucide-vue-next";
 import { reactive } from "vue";
 

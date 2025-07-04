@@ -116,7 +116,13 @@ const alignmentClass = randomizer ? "text-center" : "text-left";
     <section
       class="py-[80px] flex text-2xl justify-center px-4 mt-12 text-yellow-300"
     >
-      <h3 class="text-center">A diversão máxima está nos jogos da J1!</h3>
+      <h3 class="text-center">
+        A diversão máxima está nos jogos da J1! Prepare-se para emoções à flor
+        da pele, desafios eletrizantes e momentos inesquecíveis. Venha vibrar
+        com partidas eletrônicas cheias de adrenalina, estratégia e competição
+        acirrada. Não importa se você é novato ou veterano: aqui a diversão une
+        todos em uma só missão!
+      </h3>
     </section>
     <section class="bg-secondary py-2 text-center h-[70px] w-[100vw]">
       <a href="" rel="nofollow noopener noreferrer">

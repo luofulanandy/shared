@@ -34,6 +34,9 @@ html {
 .casino-text-shadow {
   text-shadow: 0 0 10px rgba(255, 215, 0, 0.8);
 }
+.btn-text {
+  color: black;
+}
 
 /* *=========== Casino theme =========== */
 @layer base {
@@ -47,10 +50,10 @@ html {
     --popover: 0 0% 100%;
     --popover-foreground: 20 14.3% 4.1%;
 
-    --primary: #d35625;
+    --primary: #ffff00;
     --primary-foreground: 0 0% 0%;
 
-    --secondary: #15bd69; /* Red */
+    --secondary: #22674b; /* Red */
     --secondary-foreground: 0 0% 100%;
 
     --muted: 60 4.8% 95.9%;

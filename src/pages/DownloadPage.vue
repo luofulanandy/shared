@@ -39,11 +39,11 @@
               </div>
             </div>
 
-            <button
+            <Button
               class="mt-4 self-start bg-primary text-white font-semibold py-2 px-4 rounded-md hover:bg-primary-700 transition"
             >
               Saiba Mais
-            </button>
+            </Button>
           </div>
         </div>
       </Card>
@@ -200,6 +200,7 @@
 <script setup>
 import { reactive } from "vue";
 import Card from "@/components/ui/card/Card.vue";
+import Button from "@/components/ui/button/Button.vue";
 const list = reactive([
   {
     icon: "Download",

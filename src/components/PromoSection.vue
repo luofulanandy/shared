@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import Button from "@/components/ui/button/Button.vue";
+
 const props = defineProps<{
   text: {
     title: string;
@@ -19,11 +21,11 @@ const props = defineProps<{
             J1  {{ props.text.desc }}
           </p>
           <a href="" target="_blank" rel="nofollow noopener">
-            <button
-              class="bg-primary hover:brightness-110 mb-4 text-white font-semibold py-3 px-8 rounded-lg shadow transition duration-200"
+            <Button
+              class="bg-primary hover:scale-110 mb-4 btn-text font-semibold py-3 px-8 rounded-lg shadow transition duration-200"
             >
               CADASTRE-SE
-            </button>
+            </Button>
           </a>
         </div>
         <div
