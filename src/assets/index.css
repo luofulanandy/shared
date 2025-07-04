@@ -50,7 +50,7 @@ html {
     --primary: #2caa12;
     --primary-foreground: 0 0% 0%;
 
-    --secondary: 215.75, 98.36%, 52.16%; /* Red */
+    --secondary: #121caa; /* Red */
     --secondary-foreground: 0 0% 100%;
 
     --muted: 60 4.8% 95.9%;
