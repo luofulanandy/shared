@@ -29,7 +29,7 @@ const props = defineProps<{
         <div
           class="w-[90vw] lg:w-1/2 mb-8 lg:mb-0 flex justify-start lg:justify-end hover:scale-110 transition"
         >
-          <a href="" target="_blank" rel="nofollow noopener" class="sm:w-[450px] sm:h-[450px] align-left">
+          <a href="" target="_blank" rel="nofollow noopener" class="sm:w-[512px] sm:h-[512px] align-left">
             <img
               src="../../public/img/logo.png"
               alt=""
