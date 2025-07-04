@@ -129,31 +129,7 @@ randomImgsFromInts.forEach((imgUrl) => {
     <div class="px-[15vw]">
       <!-- 留一個img給最下面的card -->
       <!-- <PromotionCards /> -->
-      <!-- <TermsAndConditions /> -->
-      <div class="row">
-        <div class="col-12">
-          <div class="flex justify-center align-items-center py-5">
-            <img
-              class="w-[100px] h-[100px]"
-              :src="logo"
-              alt="Novo logo da J1"
-            />
-            <div class="ms-3">
-              <h4 class="text-yellow-300 text-xl mb-2">Entrar na Plataforma</h4>
-              <div class="flex">
-                <Button class="text-white hover:scale-110 transition ml-4">
-                  Acessar Conta
-                </Button>
-                <Button
-                  class="text-white hover:scale-110 transition ml-4"
-                >
-                  Criar Conta
-                </Button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+      <TermsAndConditions />
       <div class="row flex justify-center">
         <div class="my-2">
           <a
@@ -181,6 +157,31 @@ randomImgsFromInts.forEach((imgUrl) => {
           Ao acessar a J1, você concorda com todas as regras e políticas da plataforma. Recomendamos a leitura cuidadosa das condições para utilizar nossos serviços corretamente. O não cumprimento pode resultar em limitações ou bloqueio da conta.
         </p>
       </section>
+      <!-- Enter Platform -->
+      <div class="row">
+        <div class="col-12">
+          <div class="flex justify-center align-items-center py-5">
+            <img
+              class="w-[100px] h-[100px]"
+              :src="logo"
+              alt="Novo logo da J1"
+            />
+            <div class="ms-3">
+              <h4 class="text-yellow-300 text-xl mb-2">Entrar na Plataforma</h4>
+              <div class="flex">
+                <Button class="text-white hover:scale-110 transition ml-4">
+                  Acessar Conta
+                </Button>
+                <Button
+                  class="text-white hover:scale-110 transition ml-4"
+                >
+                  Criar Conta
+                </Button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 </template>
