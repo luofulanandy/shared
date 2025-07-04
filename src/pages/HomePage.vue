@@ -10,6 +10,8 @@ import PromotionCards from "@/components/PromotionCards.vue";
 import TermsAndConditions from "@/components/TermsAndConditions.vue";
 import ImgCard from "@/components/ImgCard.vue";
 import J1SportsFeatures from "@/components/J1SportsFeatures.vue";
+import HowToStart from "@/components/HowToStart.vue";
+import { UserPlus, ClipboardEdit, Gift } from 'lucide-vue-next';
 import imgs from "@/assets/img";
 import { ref } from "vue";
 import { cardData, text } from "../../data";
@@ -51,6 +53,23 @@ const featuredGames = [
   },
 ];
 
+const howToStartSteps = [
+  {
+    icon: UserPlus,
+    title: 'Passo 1. Registre-se',
+    desc: 'Para começar a jogar no cassino on-line J1, clique no botão Registrar no site.'
+  },
+  {
+    icon: ClipboardEdit,
+    title: 'Passo 2. Preencha seus dados',
+    desc: 'Preencha todas as informações necessárias e passe para a próxima etapa!'
+  },
+  {
+    icon: Gift,
+    title: 'Passo 3. Solicite seu prêmio',
+    desc: 'Depois de completar o seu registro, você pode solicitar o seu bônus de boas-vindas para novos membros e começar a jogar!'
+  }
+];
 // Service features for the three-column section
 const serviceFeatures = [
   {
@@ -132,11 +151,10 @@ const alignmentClass = randomizer ? "text-center" : "text-left";
     </section>
     <div class="px-[15vw]">
       <!-- 這裡動態不同元素跟排版 -->
-       
-      
+      <HowToStart :steps="howToStartSteps" />
       <!-- 留一個img給最下面的card -->
       <!-- <PromotionCards /> -->
-      <J1SportsFeatures />
+      <!-- <J1SportsFeatures /> -->
       <!-- <TermsAndConditions /> -->
       <div class="row flex justify-center">
         <div class="my-2">
