@@ -37,7 +37,7 @@ const title = props.text.title;
             href=""
             target="_blank"
             rel="nofollow noopener"
-            class="w-[320px] h-[320px] sm:w-[480px] sm:h-[480px] align-left"
+            class="w-[320px] h-[320px] sm:w-[480px] sm:h-[480px] relative lg:right-[150px] align-left"
             title="Ver detalhes do J1"
           >
             <img

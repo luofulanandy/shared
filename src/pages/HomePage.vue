@@ -108,7 +108,7 @@ const promoText= cardData[0]
     <PromoSection :text="promoText" />
     <!-- separator -->
     <section class="bg-secondary absolute w-[100vw] h-[70px] py-2">
-      <h2 class="text-center text-black text-xl align-middle pt-1">
+      <h2 class="text-center text-black align-middle pt-1">
         Entre para o time vencedor da J1!
       </h2>
     </section>
@@ -138,7 +138,7 @@ const promoText= cardData[0]
       <!-- <J1SportsFeatures /> -->
       <!-- <TermsAndConditions /> -->
       <div class="row flex justify-center">
-        <div class="my-2">
+        <div class="my-2 flex flex-col sm:flex-row items-center">
           <a
             href=""
             class="text-yellow-300 text-decoration-none hover:text-white me-3"
@@ -170,7 +170,7 @@ const promoText= cardData[0]
         </p>
       </section>
       <!-- Enter Platform -->
-      <div class="row">
+      <div class="flex-col">
         <div class="col-12">
           <div class="flex justify-center align-items-center py-5">
             <img
@@ -180,11 +180,11 @@ const promoText= cardData[0]
             />
             <div class="ms-3">
               <h4 class="text-yellow-300 text-xl mb-2">Entrar na Plataforma</h4>
-              <div class="flex">
-                <Button class="text-white hover:scale-110 transition ml-4">
+              <div class="flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-4">
+                <Button class="text-white hover:scale-110 transition">
                   Acessar Conta
                 </Button>
-                <Button class="text-white hover:scale-110 transition ml-4">
+                <Button class="text-white hover:scale-110 transition">
                   Criar Conta
                 </Button>
               </div>
