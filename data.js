@@ -3,9 +3,16 @@
 // Donts
 // 1. have casino or slots text in title, but in desc is ok
 // 2. title shouldn't be about: security, more about rewards and prices
-const cardData = [
+export const metaText = {
+  title: "J1Casino - 💰Os Melhores Jogos de Casino Online",
+  desc: "J1 – A febre dos e‑sports no Brasil: o ranking dos jogos favoritos dos jovens 💰. Escolha J1, oferecemos uma vasta gama de recursos e informações para enriquecer sua experiência nos jogos. J1 – Como os jovens ganham dinheiro de forma diversificada? J1 é uma ótima escolha. Apostas online com altas odds e grandes prêmios — uma experiência online inacreditável! 🔒",
+};
+
+export const cardData = [
   {
-    title: " Receba Prêmios Surpreendentes e Descubra Novas Emoções em Cada Jogo na J1",
+    title:
+      metaText.title +
+      " Receba Prêmios Surpreendentes e Descubra Novas Emoções em Cada Jogo na J1",
     desc: "Na plataforma j1, você pode ganhar recompensas fantásticas 🌟 em jogos inovadores. Viva uma jornada repleta de chances 🍀, com sorteios, jackpots e bonificações diárias que tornam cada instante especial e repleto de emoção.",
   },
   {
@@ -43,7 +50,7 @@ const cardData = [
 ];
 
 // title: 20 words, desc, 200 words
-const text = {
+export const text = {
   featuredGames: [
     {
       title:
@@ -77,5 +84,3 @@ const text = {
     desc: "Junte-se à j1 agora e aproveite campanhas exclusivas para novos usuários.",
   },
 };
-
-export { cardData, text };

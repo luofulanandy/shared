@@ -11,13 +11,13 @@ const props = defineProps<{
 
 <template>
   <section class="pt-12 pb-4 flex mt-12 sm:mx-[15vw]">
-    <div class="container mx-auto px-4 text-center">
+    <div class="mx-auto text-center">
       <div class="flex flex-col lg:flex-row items-center lg:justify-between">
         <div
           class="lg:w-1/3 flex flex-col items-start lg:items-start ml-0 text-left"
         >
           <h1 class="text-3xl mb-4 text-yellow-300">
-            J1 - {{ props.text.title }}
+            {{ props.text.title }}
           </h1>
           <p class="mb-6 text-lg text-white">J1 {{ props.text.desc }}</p>
           <a href="" target="_blank" rel="nofollow noopener">

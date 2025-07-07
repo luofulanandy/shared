@@ -11,7 +11,7 @@ import TermsAndConditions from "@/components/TermsAndConditions.vue";
 import ImgCard from "@/components/ImgCard.vue";
 import J1SportsFeatures from "@/components/J1SportsFeatures.vue";
 import HowToStart from "@/components/HowToStart.vue";
-import { UserPlus, ClipboardEdit, Gift } from 'lucide-vue-next';
+import { UserPlus, ClipboardEdit, Gift } from "lucide-vue-next";
 import imgs from "@/assets/img";
 import { ref } from "vue";
 import { cardData, text } from "../../data";
@@ -56,19 +56,19 @@ const featuredGames = [
 const howToStartSteps = [
   {
     icon: UserPlus,
-    title: 'Passo 1. Registre-se',
-    desc: 'Para começar a jogar no cassino on-line J1, clique no botão Registrar no site.'
+    title: "Passo 1. Registre-se",
+    desc: "Para começar a jogar no cassino on-line J1, clique no botão Registrar no site.",
   },
   {
     icon: ClipboardEdit,
-    title: 'Passo 2. Preencha seus dados',
-    desc: 'Preencha todas as informações necessárias e passe para a próxima etapa!'
+    title: "Passo 2. Preencha seus dados",
+    desc: "Preencha todas as informações necessárias e passe para a próxima etapa!",
   },
   {
     icon: Gift,
-    title: 'Passo 3. Solicite seu prêmio',
-    desc: 'Depois de completar o seu registro, você pode solicitar o seu bônus de boas-vindas para novos membros e começar a jogar!'
-  }
+    title: "Passo 3. Solicite seu prêmio",
+    desc: "Depois de completar o seu registro, você pode solicitar o seu bônus de boas-vindas para novos membros e começar a jogar!",
+  },
 ];
 // Service features for the three-column section
 const serviceFeatures = [
@@ -99,11 +99,13 @@ randomImgsFromInts.forEach((imgUrl) => {
 });
 const randomizer = true ? true : false;
 const alignmentClass = randomizer ? "text-center" : "text-left";
+
+const promoText= cardData[0]
 </script>
 
 <template>
   <section class="py-5 text-white">
-    <PromoSection :text="cardData[0]" />
+    <PromoSection :text="promoText" />
     <!-- separator -->
     <section class="bg-secondary absolute w-[100vw] h-[70px] py-2">
       <h2 class="text-center text-black text-xl align-middle pt-1">
@@ -115,7 +117,9 @@ const alignmentClass = randomizer ? "text-center" : "text-left";
       class="py-[80px] flex text-2xl justify-center px-4 mt-12 text-yellow-300"
     >
       <h3 class="text-center">
-        Viva a emoção máxima nos jogos da J1! Desafios eletrizantes, adrenalina pura e momentos inesquecíveis esperam por você. Aqui, cada partida é uma nova oportunidade de vitória — para iniciantes e veteranos!
+        Viva a emoção máxima nos jogos da J1! Desafios eletrizantes, adrenalina
+        pura e momentos inesquecíveis esperam por você. Aqui, cada partida é uma
+        nova oportunidade de vitória — para iniciantes e veteranos!
       </h3>
     </section>
     <section class="bg-secondary py-2 text-center h-[70px] w-[100vw]">
@@ -151,13 +155,18 @@ const alignmentClass = randomizer ? "text-center" : "text-left";
       <section id="politica-privacidade" class="py-5" :class="alignmentClass">
         <h2 class="text-2xl text-yellow-300">Regras de Privacidade</h2>
         <p>
-          Sua privacidade é prioridade na J1. Seus dados pessoais são mantidos em total sigilo e utilizados apenas para aprimorar nossos serviços, proporcionando uma experiência ainda melhor para você.
+          Sua privacidade é prioridade na J1. Seus dados pessoais são mantidos
+          em total sigilo e utilizados apenas para aprimorar nossos serviços,
+          proporcionando uma experiência ainda melhor para você.
         </p>
       </section>
       <section id="termos-condicoes" class="py-5" :class="alignmentClass">
         <h2 class="text-2xl text-yellow-300">Regras e Condições</h2>
         <p>
-          Ao acessar a J1, você aceita todas as regras e políticas da plataforma. Leia atentamente as condições para garantir o uso correto dos nossos serviços. O descumprimento pode acarretar restrições ou bloqueio da conta.
+          Ao acessar a J1, você aceita todas as regras e políticas da
+          plataforma. Leia atentamente as condições para garantir o uso correto
+          dos nossos serviços. O descumprimento pode acarretar restrições ou
+          bloqueio da conta.
         </p>
       </section>
       <!-- Enter Platform -->
