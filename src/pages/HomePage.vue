@@ -94,9 +94,9 @@ const randomImgsFromInts = Array.from({ length: numOfImgs }, (_, i) => i).map(
   (i) => imgs[i]
 );
 console.log("Random Images from Ints:", randomImgsFromInts);
-randomImgsFromInts.forEach((imgUrl) => {
-  if (!imgUrl) console.log("Image URL is null");
-});
+// randomImgsFromInts.forEach((imgUrl) => {
+//   if (!imgUrl) console.log("Image URL is null");
+// });
 const randomizer = true ? true : false;
 const alignmentClass = randomizer ? "text-center" : "text-left";
 
