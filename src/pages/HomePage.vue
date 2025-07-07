@@ -123,7 +123,7 @@ const promoText= cardData[0]
       </h3>
     </section>
     <section class="bg-secondary py-2 text-center h-[70px] w-[100vw]">
-      <a href="" rel="nofollow noopener noreferrer">
+      <a href="" rel="nofollow noopener noreferrer" title="Comece agora no J1">
         <Button
           variant="default"
           class="rounded-sm hover:scale-110 transition duration-300"

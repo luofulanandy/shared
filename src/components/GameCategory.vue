@@ -15,7 +15,7 @@
     <div ref="scrollContainer" class="overflow-x-auto scroll-smooth whitespace-nowrap py-3">
       <ul class="flex items-center justify-start space-x-1 px-10 sm:px-12">
         <li v-for="tab in tabs" :key="tab.id" class="flex-shrink-0">
-          <a :href="tab.href" :aria-current="tab.active ? 'page' : undefined"
+          <a :href="tab.href" :aria-current="tab.active ? 'page' : undefined" :title="`Ver categoria ${tab.label}`"
             class="flex flex-col items-center justify-center text-center px-2 min-w-[72px] sm:min-w-[80px] h-[70px] rounded-t-md group transition-all duration-150 ease-in-out border-b-2"
             :class="tab.active
               ? 'border-primary text-primary focus:outline-none focus:ring-1 focus:ring-primary focus:z-10'

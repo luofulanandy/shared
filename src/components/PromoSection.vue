@@ -7,6 +7,7 @@ const props = defineProps<{
     desc: string;
   };
 }>();
+// const title = document.title;
 </script>
 
 <template>
@@ -20,7 +21,7 @@ const props = defineProps<{
             {{ props.text.title }}
           </h1>
           <p class="mb-6 text-lg text-white">J1 {{ props.text.desc }}</p>
-          <a href="" target="_blank" rel="nofollow noopener">
+          <a href="" target="_blank" rel="nofollow noopener" title="Cadastre-se no J1">
             <Button
               variant="default"
               class="bg-primary hover:scale-110 mb-4 font-semibold py-3 px-8 rounded-lg shadow transition duration-200"
@@ -36,7 +37,8 @@ const props = defineProps<{
             href=""
             target="_blank"
             rel="nofollow noopener"
-            class="sm:w-[512px] sm:h-[512px] align-left"
+            class="sm:w-[480px] sm:h-[480px] align-left"
+            title="Ver detalhes do J1"
           >
             <img
               src="../../public/img/J1logo.png"

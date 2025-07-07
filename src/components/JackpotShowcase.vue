@@ -32,7 +32,7 @@
       </div>
 
       <!-- Notification Button -->
-      <a href="#" class="flex-shrink-0 relative group mt-2 sm:mt-0">
+      <a href="#" class="flex-shrink-0 relative group mt-2 sm:mt-0" title="Ver notificações">
         <div
           class="w-8 h-8 bg-casino-red rounded-full flex items-center justify-center group-hover:bg-casino-redLight transition-colors duration-300"
         >

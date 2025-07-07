@@ -67,7 +67,7 @@
         >
           <Button class="btn-primary">Depositar</Button>
         </a>
-        <a :href="player.withdrawLink" target="_blank" rel="nofollow">
+        <a :href="player.withdrawLink" target="_blank" rel="nofollow" title="Sacar saldo da conta">
           <Button class="bg-gradient-to-br border">Sacar</Button>
         </a>
       </div>
