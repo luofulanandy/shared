@@ -6,7 +6,7 @@
 export const cardData = [
   {
     title:
-      " Receba Prêmios Surpreendentes e Descubra Novas Emoções em Cada Jogo na J1",
+      " A febre dos e‑sports no Brasil: o ranking dos jogos favoritos dos  jovens 💰. Escolha J1, oferecemos uma vasta gama de recursos e informações para enriquecer sua experiência nos jogos.",
     desc: "Na plataforma J1, você pode ganhar recompensas fantásticas 🌟 em jogos inovadores. Viva uma jornada repleta de chances 🍀, com sorteios, jackpots e bonificações diárias que tornam cada instante especial e repleto de emoção.",
   },
   {
