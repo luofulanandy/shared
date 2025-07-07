@@ -6,7 +6,7 @@
 export const cardData = [
   {
     title:
-      " A febre dos e‑sports no Brasil: o ranking dos jogos favoritos dos  jovens 💰. Escolha J1, oferecemos uma vasta gama de recursos e informações para enriquecer sua experiência nos jogos.",
+      " A febre dos e‑sports no Brasil: o ranking dos jogos favoritos dos  jovens 💰 ",
     desc: "Na plataforma J1, você pode ganhar recompensas fantásticas 🌟 em jogos inovadores. Viva uma jornada repleta de chances 🍀, com sorteios, jackpots e bonificações diárias que tornam cada instante especial e repleto de emoção.",
   },
   {

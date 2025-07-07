@@ -7,7 +7,7 @@ const props = defineProps<{
     desc: string;
   };
 }>();
-// const title = document.title;
+const title = props.text.title;
 </script>
 
 <template>
@@ -18,7 +18,7 @@ const props = defineProps<{
           class="lg:w-1/3 flex flex-col items-start lg:items-start ml-0 text-left"
         >
           <h1 class="text-3xl mb-4 text-yellow-300">
-            {{ props.text.title }}
+            {{ title }}
           </h1>
           <p class="mb-6 text-lg text-white">{{ props.text.desc }}</p>
           <a href="" target="_blank" rel="nofollow noopener" title="Cadastre-se no J1">
