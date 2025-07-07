@@ -20,7 +20,7 @@ const props = defineProps<{
           <h1 class="text-3xl mb-4 text-yellow-300">
             {{ props.text.title }}
           </h1>
-          <p class="mb-6 text-lg text-white">J1 {{ props.text.desc }}</p>
+          <p class="mb-6 text-lg text-white">{{ props.text.desc }}</p>
           <a href="" target="_blank" rel="nofollow noopener" title="Cadastre-se no J1">
             <Button
               variant="default"
