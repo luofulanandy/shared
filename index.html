@@ -54,6 +54,13 @@
         "description": "Na plataforma J1, você pode ganhar recompensas fantásticas 🌟 em jogos inovadores. Viva uma jornada repleta de chances 🍀, com sorteios, jackpots e bonificações diárias que tornam cada instante especial e repleto de emoção."
       }
     </script>
+    <script>
+      // Set document.title to match the ld+json name attribute
+      const ldJson = JSON.parse(
+        document.getElementById("j1-ldjson").textContent
+      );
+      document.title = ldJson.name;
+    </script>
   </head>
   <body>
     <div id="app"></div>
