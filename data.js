@@ -3,11 +3,12 @@
 // Donts
 // 1. have casino or slots text in title, but in desc is ok
 // 2. title shouldn't be about: security, more about rewards and prices
+const ldJson = JSON.parse(document.getElementById('j1-ldjson').textContent);
+
 export const cardData = [
   {
-    title:
-      " A febre dos e‑sports no Brasil: o ranking dos jogos favoritos dos  jovens 💰",
-    desc: "Na plataforma J1, você pode ganhar recompensas fantásticas 🌟 em jogos inovadores. Viva uma jornada repleta de chances 🍀, com sorteios, jackpots e bonificações diárias que tornam cada instante especial e repleto de emoção.",
+    title: ldJson.name,
+    desc: ldJson.description,
   },
   {
     title: "Ofertas Especiais para Novos Usuários",
