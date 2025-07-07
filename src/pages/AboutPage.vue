@@ -3,8 +3,8 @@
     <!-- Hero Section -->
     <section class="w-full py-12 bg-gradient-to-br from-primary to-secondary text-center">
       <div class="container mx-auto px-4 flex flex-col items-center">
-        <img src="@/assets/img/img (1).png" alt="Sobre o j1 Casino" class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-xl mb-6" />
-        <h1 class="text-4xl md:text-5xl font-extrabold mb-2 drop-shadow-lg text-primary">Sobre o <span class="text-accent">j1</span> Casino</h1>
+        <img src="@/assets/img/img (1).png" alt="Sobre o J1 Casino" class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-xl mb-6" />
+        <h1 class="text-4xl md:text-5xl font-extrabold mb-2 drop-shadow-lg text-primary">Sobre o <span class="text-accent">J1</span> Casino</h1>
         <p class="text-lg md:text-2xl font-medium max-w-2xl mx-auto mb-6 opacity-90 text-primary-foreground">Mais que um cassino, uma experiência confiável e emocionante.</p>
       </div>
     </section>
@@ -52,7 +52,7 @@
     <section class="py-12 bg-gradient-to-br from-primary to-secondary text-white mb-8">
       <div class="container mx-auto px-4 text-center">
         <h2 class="text-3xl font-bold mb-4">Nossa Missão</h2>
-        <p class="max-w-2xl mx-auto text-lg">No j1 Casino, nossa missão é proporcionar uma experiência de entretenimento online segura, envolvente e de alta qualidade. Trabalhamos com paixão para oferecer aos nossos jogadores momentos inesquecíveis, tecnologia de ponta e suporte dedicado. O jogo responsável é a base da diversão duradoura, por isso seguimos padrões rigorosos de conformidade e proteção ao usuário.</p>
+        <p class="max-w-2xl mx-auto text-lg">No J1 Casino, nossa missão é proporcionar uma experiência de entretenimento online segura, envolvente e de alta qualidade. Trabalhamos com paixão para oferecer aos nossos jogadores momentos inesquecíveis, tecnologia de ponta e suporte dedicado. O jogo responsável é a base da diversão duradoura, por isso seguimos padrões rigorosos de conformidade e proteção ao usuário.</p>
       </div>
     </section>
   </div>

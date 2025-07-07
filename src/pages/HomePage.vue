@@ -24,7 +24,7 @@ const featuredGames = [
     title: "Roleta Relâmpago",
     img: imgs[0],
     image: imgs[0],
-    provider: "j1",
+    provider: "J1",
     rating: 5,
   },
   {
@@ -32,7 +32,7 @@ const featuredGames = [
     title: "Mega 777",
     img: imgs[1],
     image: imgs[1],
-    provider: "j1",
+    provider: "J1",
     rating: 4,
   },
   {
@@ -40,7 +40,7 @@ const featuredGames = [
     title: "Caça-Níquel do Dragão",
     img: imgs[2],
     image: imgs[2],
-    provider: "j1",
+    provider: "J1",
     rating: 4,
   },
   {
@@ -48,7 +48,7 @@ const featuredGames = [
     title: "Bacará VIP",
     img: imgs[3],
     image: imgs[3],
-    provider: "j1",
+    provider: "J1",
     rating: 5,
   },
 ];

@@ -12,16 +12,16 @@
           <div class="flex items-center mb-4">
             <img
               src="../../public/img/J1logo.png"
-              alt="j1Casino"
+              alt="J1Casino"
               class="h-10 w-auto mr-3"
             />
-            <span class="text-black font-bold text-xl">j1Casino</span>
+            <span class="text-black font-bold text-xl">J1Casino</span>
           </div>
           <p class="text-gray-800 text-sm mb-4 max-w-md">
             O melhor casino online com jogos de slots, mesa e muito mais. Ganhe
             grandes prêmios com nossos jackpots incríveis!
           </p>
-          <div>© 2025 j1Casino. Todos os direitos reservados.</div>
+          <div>© 2025 J1Casino. Todos os direitos reservados.</div>
         </div>
 
         <!-- Quick Links -->
