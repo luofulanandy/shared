@@ -11,11 +11,11 @@ const title = props.text.title;
 </script>
 
 <template>
-  <section class="container pt-12 pb-4 flex mt-12 sm:mx-[15vw]">
-    <div class="mx-auto text-center">
-      <div class="flex flex-col lg:flex-row items-center lg:justify-between">
+  <section class="px-4 pt-12 pb-4 flex mt-12 sm:mx-[15vw]">
+    <div class="mx-auto text-center relative justify-center">
+      <div class="flex flex-col lg:flex-row items-center lg:justify-center">
         <div
-          class="lg:w-1/3 flex flex-col items-start lg:items-start ml-0 text-left"
+          class="sm:w-[300px] flex flex-col items-start lg:items-start ml-0 text-left mr-12"
         >
           <h1 class="text-3xl mb-4 text-yellow-300">
             {{ title }}
@@ -37,7 +37,7 @@ const title = props.text.title;
             href=""
             target="_blank"
             rel="nofollow noopener"
-            class="w-[320px] h-[320px] sm:w-[480px] sm:h-[480px] relative lg:right-[150px] align-left"
+            class="w-[320px] h-[320px] sm:w-[480px] sm:h-[480px] align-left"
             title="Ver detalhes do J1"
           >
             <img
