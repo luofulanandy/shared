@@ -106,11 +106,11 @@ const promoText = cardData[0];
 // }));
 const externalLinks = [
   {
-    href: "https://brblogonline.com",
+    href: "https://www.facebook.com/people/Brasil-News/61578692631044/",
     label: "Junte-se Agora",
   },
   {
-    href: "https://muitobomblogbr.com",
+    href: "https://www.instagram.com/qilinb88/",
     label: "Jogue Junto",
   },
   {
