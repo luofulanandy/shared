@@ -2,7 +2,12 @@
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="./public/img/J1logo.png" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="./public/img/J1logo.png"
+      sizes="512x512"
+    />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>
       J1 – 💰 A febre dos e‑sports no Brasil: o ranking dos jogos favoritos dos
@@ -49,9 +54,14 @@
     <script type="application/ld+json" id="j1-ldjson">
       {
         "@context": "http://schema.org",
-        "@type": "Event",
-        "name": "A febre dos e‑sports no Brasil: o ranking dos jogos favoritos dos  jovens 💰",
-        "description": "Na plataforma J1, você pode ganhar recompensas fantásticas 🌟 em jogos inovadores. Viva uma jornada repleta de chances 🍀, com sorteios, jackpots e bonificações diárias que tornam cada instante especial e repleto de emoção."
+        "@type": "WebSite",
+        "name": "J1 - Viva o universo dos e-sports: descubra os jogos mais inovadores do momento",
+        "description": "Desfrute de experiências únicas e conquiste benefícios especiais na J1. Participe de torneios, ganhe recompensas e aproveite ofertas frequentes para tornar cada momento inesquecível.",
+        "logo": "https://j1w.top/img/J1logo.png",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://j1w.top/img/J1logo.png"
+        }
       }
     </script>
     <script>
@@ -59,6 +69,7 @@
       const ldJson = JSON.parse(
         document.getElementById("j1-ldjson").textContent
       );
+      console.log(ldJson);
       document.title = ldJson.name;
     </script>
   </head>

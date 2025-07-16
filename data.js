@@ -3,8 +3,9 @@
 // Donts
 // 1. have casino or slots text in title, but in desc is ok
 // 2. title shouldn't be about: security, more about rewards and prices
-const ldJson = JSON.parse(document.getElementById('j1-ldjson').textContent);
 
+console.log(document.getElementById("j1-ldjson").textContent);
+const ldJson = JSON.parse(document.getElementById("j1-ldjson").textContent);
 export const cardData = [
   {
     title: ldJson.name,

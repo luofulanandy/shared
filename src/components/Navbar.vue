@@ -71,8 +71,8 @@ onMounted(() => {
     <!-- Right: Auth Buttons -->
     <div class="flex gap-2 items-center">
       <Button 
-        variant="secondary" 
-        class="text-xs sm:text-sm font-medium hover:scale-110 transition-all duration-300 shadow-lg"
+        variant="default" 
+        class="text-xs sm:text-sm font-medium bg-secondary hover:scale-110 transition-all duration-300 shadow-lg"
         @click="navigate"
       >
         Login

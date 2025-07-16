@@ -21,10 +21,14 @@ const title = props.text.title;
             {{ title }}
           </h1>
           <p class="mb-6 text-lg text-white">{{ props.text.desc }}</p>
-          <a href="" target="_blank" rel="nofollow noopener" title="Cadastre-se no J1">
+          <a
+            href="#Registrar"
+            rel="nofollow noopener"
+            title="Cadastre-se no J1"
+          >
             <Button
               variant="default"
-              class="bg-primary hover:scale-110 mb-4 font-semibold py-3 px-8 rounded-lg shadow transition duration-200"
+              class="text-xs sm:text-sm transition-all hover:scale-110  duration-300 font-bold"
             >
               CADASTRE-SE
             </Button>

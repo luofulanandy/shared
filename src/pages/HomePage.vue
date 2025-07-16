@@ -99,8 +99,29 @@ console.log("Random Images from Ints:", randomImgsFromInts);
 // });
 const randomizer = true ? true : false;
 const alignmentClass = randomizer ? "text-center" : "text-left";
-
-const promoText= cardData[0]
+const promoText = cardData[0];
+// const faqs = faq.map((item) => ({
+//   question: item.title,
+//   answer: item.description,
+// }));
+const externalLinks = [
+  {
+    href: "https://brblogonline.com",
+    label: "Junte-se Agora",
+  },
+  {
+    href: "https://muitobomblogbr.com",
+    label: "Jogue Junto",
+  },
+  {
+    href: "https://8u21.top/",
+    label: "Melhores marcas de caça-níqueis 8U",
+  },
+  {
+    href: "https://9d39.top/",
+    label: "9D O site de caça-níqueis mais confiável",
+  },
+];
 </script>
 
 <template>
@@ -114,7 +135,8 @@ const promoText= cardData[0]
     </section>
 
     <section
-      class="py-[80px] flex text-2xl justify-center px-4 mt-12 text-yellow-300"
+      id="Registrar"
+      class="py-[80px] flex justify-center px-4 mt-12 text-yellow-300"
     >
       <h3 class="text-center">
         Viva a emoção máxima nos jogos da J1! Desafios eletrizantes, adrenalina
@@ -123,12 +145,12 @@ const promoText= cardData[0]
       </h3>
     </section>
     <section class="bg-secondary py-2 text-center h-[70px] w-[100vw]">
-      <a href="" rel="nofollow noopener noreferrer" title="Comece agora no J1">
-        <Button
-          variant="default"
-          class="rounded-sm hover:scale-110 transition duration-300"
-          >COMECE AGORA</Button
-        >
+      <a
+        href="#Sobre"
+        rel="nofollow noopener noreferrer"
+        title="Comece agora no J1"
+      >
+        <Button variant="default">COMECE AGORA </Button>
       </a>
     </section>
     <div class="px-[15vw]">
@@ -137,6 +159,9 @@ const promoText= cardData[0]
       <!-- <PromotionCards /> -->
       <!-- <J1SportsFeatures /> -->
       <!-- <TermsAndConditions /> -->
+      <!-- <FAQ :faqs="faqs" theme="dark" class="my-12" /> -->
+      <AboutList :about="about" variant="V1-3" class="my-12" />
+
       <div class="row flex justify-center">
         <div class="my-2 flex flex-col sm:flex-row items-center">
           <a
@@ -180,16 +205,39 @@ const promoText= cardData[0]
             />
             <div class="ms-3">
               <h4 class="text-yellow-300 text-xl mb-2">Entrar na Plataforma</h4>
-              <div class="flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-4">
-                <Button class="text-white hover:scale-110 transition">
+              <div
+                class="flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-4"
+              >
+                <Button
+                  variant="default"
+                  class="hover:scale-110 transition"
+                >
                   Acessar Conta
                 </Button>
-                <Button class="text-white hover:scale-110 transition">
+                <Button
+                  variant="default"
+                  class="hover:scale-110 transition"
+                >
                   Criar Conta
                 </Button>
               </div>
             </div>
           </div>
+        </div>
+      </div>
+      <!-- external links -->
+      <div class="flex justify-center mt-6">
+        <div class="flex-col">
+          <a
+            v-for="link in externalLinks"
+            :key="link.href"
+            :href="link.href"
+            class="flex items-center py-2 hover:text-white transition-colors text-lg font-medium"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {{ link.label }}
+          </a>
         </div>
       </div>
     </div>
