@@ -1,4 +1,4 @@
-<script setup lang="ts">
+﻿<script setup lang="ts">
 import PromoSection from "../components/PromoSection.vue";
 import Hero from "@/components/Hero.vue";
 import GameCard from "@/components/GameCard.vue";
@@ -110,7 +110,7 @@ const externalLinks = [
     label: "Junte-se Agora",
   },
   {
-    href: "https://www.instagram.com/qilinb88/",
+    href: "https://www.instagram.com/luofulan1111/",
     label: "Jogue Junto",
   },
   {
