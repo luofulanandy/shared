@@ -106,7 +106,7 @@ const promoText = cardData[0];
 // }));
 const externalLinks = [
   {
-    href: "https://www.facebook.com/people/Brasil-News/61578692631044/",
+    href: "https://www.youtube.com/channel/UClLcksIQsuhggEv2TU8_dnA",
     label: "Junte-se Agora",
   },
   {
