@@ -175,7 +175,7 @@ setTimeout(() => {
       <!-- *** 這裡動態不同元素跟排版 *** -->
       <HowToStart :steps="howToStartSteps" />
       <!-- <PromotionCards /> -->
-      <!-- <J1SportsFeatures /> -->
+      <J1SportsFeatures />
       <!-- <TermsAndConditions /> -->
       <!-- <FAQ :faqs="faqs" theme="dark" class="my-12" /> -->
       <AboutList :about="about" variant="V1-3" class="my-12" />
