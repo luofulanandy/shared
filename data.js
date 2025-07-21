@@ -3,45 +3,44 @@
 // Donts
 // 1. have casino or slots text in title, but in desc is ok
 // 2. title shouldn't be about: security, more about rewards and prices
+const ldJson = JSON.parse(document.getElementById('j1-ldjson').textContent);
 
-console.log(document.getElementById("j1-ldjson").textContent);
-const ldJson = JSON.parse(document.getElementById("j1-ldjson").textContent);
 export const cardData = [
   {
     title: ldJson.name,
     desc: ldJson.description,
   },
   {
-    title: "Ofertas Especiais para Novos Usuários",
-    desc: "Ganhe benefícios exclusivos ao criar sua conta e realizar o primeiro depósito. O site J1 traz promoções únicas para iniciantes, aumentando suas oportunidades de vitória logo nos primeiros desafios e aproveitando cada rodada ao máximo.",
+    title: "Vantagens Especiais para Novos Participantes",
+    desc: "Desfrute de benefícios únicos ao se registrar e realizar seu primeiro depósito. O J1 oferece promoções diferenciadas para iniciantes, ampliando suas chances de sucesso logo nas primeiras partidas e aproveitando cada jogada ao máximo.",
   },
   {
-    title: "Giros Grátis em Diversos Jogos",
-    desc: "Aproveite campanhas semanais e receba giros gratuitos em máquinas selecionadas. Explore novos títulos, experimente diferentes estilos e aumente suas chances de sucesso sem gastar mais, aproveitando as melhores vantagens do J1.",
+    title: "Rodadas Gratuitas em Diversos Jogos",
+    desc: "Participe de campanhas semanais e conquiste rodadas grátis em títulos selecionados. Experimente novos lançamentos, explore estilos variados e aumente suas oportunidades de vitória sem custos adicionais, aproveitando os melhores benefícios do J1.",
   },
   {
-    title: "Cashback em Todas as Apostas",
-    desc: "Recupere parte do seu saldo com o sistema de cashback do J1. Mesmo quando a sorte não ajudar, você continua jogando com benefícios exclusivos e mais oportunidades de recuperar e multiplicar seus ganhos.",
+    title: "Cashback em Todas as Rodadas",
+    desc: "Recupere parte do valor apostado com o sistema de cashback do J1. Mesmo quando a sorte não estiver ao seu lado, você segue jogando com vantagens exclusivas e mais chances de recuperar e multiplicar seus ganhos.",
   },
   {
-    title: "Competições com Prêmios Exclusivos",
-    desc: "Participe de torneios emocionantes e dispute recompensas únicas contra outros participantes. Suba no ranking, demonstre suas habilidades e conquiste prêmios especiais em eventos promovidos regularmente na plataforma.",
+    title: "Torneios com Recompensas Exclusivas",
+    desc: "Entre em competições emocionantes e dispute prêmios únicos com outros jogadores. Suba no ranking, demonstre suas habilidades e conquiste recompensas diferenciadas em eventos promovidos regularmente na plataforma.",
   },
   {
-    title: "Promoções Inesperadas Mensalmente",
-    desc: "Fique atento às campanhas mensais do J1, com ofertas relâmpago, sorteios e bônus surpresa. Cada mês traz novas oportunidades para aumentar seus ganhos e viver experiências ainda mais emocionantes.",
+    title: "Promoções Surpresa Mensais",
+    desc: "Fique atento às campanhas mensais do J1, com ofertas relâmpago, sorteios e bônus inesperados. Cada mês traz novas oportunidades para aumentar seus ganhos e viver experiências ainda mais empolgantes.",
   },
   {
-    title: "Clube VIP com Benefícios Exclusivos",
-    desc: "Ao se tornar um membro VIP, você recebe vantagens diferenciadas, como atendimento personalizado, bônus maiores e acesso antecipado a promoções. O J1 valoriza seus jogadores mais fiéis com recompensas especiais.",
+    title: "Clube VIP com Privilégios Exclusivos",
+    desc: "Ao se tornar VIP, você recebe benefícios diferenciados, como atendimento personalizado, bônus maiores e acesso antecipado a promoções. O J1 reconhece seus jogadores mais fiéis com recompensas especiais.",
   },
   {
-    title: "Comunidade de Ganhadores",
-    desc: "Junte-se a uma comunidade ativa de jogadores, compartilhe conquistas e participe de desafios coletivos. O J1 incentiva a interação e celebra cada vitória, tornando a experiência ainda mais divertida e social.",
+    title: "Comunidade de Campeões",
+    desc: "Participe de uma comunidade ativa de jogadores, compartilhe conquistas e entre em desafios coletivos. O J1 incentiva a interação e celebra cada vitória, tornando a experiência ainda mais divertida e social.",
   },
   {
-    title: "Entretenimento Responsável e Seguro",
-    desc: "Aproveite todos os benefícios do J1 com responsabilidade. Ferramentas de controle, limites personalizados e suporte especializado garantem diversão saudável, promovendo práticas seguras e assistência sempre que necessário.",
+    title: "Diversão Responsável e Segura",
+    desc: "Aproveite todos os benefícios do J1 com responsabilidade. Ferramentas de controle, limites personalizados e suporte especializado garantem entretenimento saudável, promovendo práticas seguras e assistência sempre que necessário.",
   },
 ];
 
@@ -50,13 +49,13 @@ export const text = {
   featuredGames: [
     {
       title:
-        "Explore os jogos mais criativos e envolventes para transformar cada rodada em uma experiência marcante na J1.",
-      desc: `Na J1, a inovação é prioridade: nossa seleção de jogos é escolhida para proporcionar aos usuários uma experiência visual e sonora de altíssimo padrão. Cada título é desenvolvido por empresas reconhecidas, trazendo gráficos modernos, trilhas sonoras imersivas e mecânicas de jogo que vão além do comum. Você encontrará desde aventuras históricas e jornadas fantásticas até temas atuais e divertidos, todos com recursos especiais como rodadas extras, multiplicadores e prêmios progressivos. Nossa plataforma é atualizada frequentemente com os lançamentos mais aguardados do setor, garantindo que você sempre tenha novidades para experimentar. Além disso, os jogos da J1 são otimizados para todos os dispositivos, permitindo que você jogue com fluidez no computador, tablet ou celular. Aproveite promoções exclusivas, torneios e rankings semanais para desafiar outros jogadores e conquistar prêmios incríveis. Na J1, cada rodada é uma nova chance de se surpreender, ganhar recompensas e viver momentos de pura diversão e emoção, seja você um iniciante ou um entusiasta experiente de jogos.
+        "Conheça jogos criativos e inovadores para transformar cada rodada em uma experiência inesquecível na J1.",
+      desc: `Na J1, a criatividade é prioridade: nossa seleção de jogos é feita para proporcionar aos usuários uma experiência visual e sonora de altíssimo padrão. Cada título é desenvolvido por empresas reconhecidas, trazendo gráficos modernos, trilhas sonoras imersivas e mecânicas de jogo que vão além do comum. Você encontrará desde aventuras históricas e jornadas fantásticas até temas atuais e divertidos, todos com recursos especiais como rodadas extras, multiplicadores e prêmios progressivos. Nossa plataforma é atualizada frequentemente com os lançamentos mais aguardados do setor, garantindo que você sempre tenha novidades para experimentar. Além disso, os jogos da J1 são otimizados para todos os dispositivos, permitindo que você jogue com fluidez no computador, tablet ou celular. Aproveite promoções exclusivas, torneios e rankings semanais para desafiar outros jogadores e conquistar prêmios incríveis. Na J1, cada rodada é uma nova chance de se surpreender, ganhar recompensas e viver momentos de pura diversão e emoção, seja você um iniciante ou um entusiasta experiente de jogos.
 `,
     },
     {
       title:
-        "A cada semana, novas chances de vitória com jogos temáticos, bônus exclusivos e prêmios progressivos esperam por você.",
+        "A cada semana, novas oportunidades de vitória com jogos temáticos, bônus exclusivos e prêmios progressivos esperam por você.",
       desc: `A emoção nunca para na J1: toda semana, adicionamos novos jogos temáticos para manter sua experiência sempre renovada e empolgante. Nossos títulos são desenvolvidos com tecnologia de ponta, oferecendo animações realistas, efeitos visuais impressionantes e funcionalidades inovadoras, como rodadas bônus interativas e símbolos especiais. Os prêmios progressivos aumentam a cada aposta, criando a expectativa de grandes conquistas a qualquer momento. Para os fãs de desafios, promovemos torneios exclusivos onde você pode competir com outros jogadores e subir no ranking para ganhar prêmios em dinheiro, giros grátis e bônus de recarga. Nossa equipe de curadoria garante que cada jogo ofereça não só diversão, mas também chances reais de ganhos, com RTPs competitivos e transparência total. Descubra jogos inspirados em filmes, culturas, mitologia e muito mais, todos disponíveis em uma interface intuitiva e segura. Na J1, cada semana é uma nova aventura, repleta de oportunidades para transformar sua sorte em grandes conquistas.
 `,
     },
@@ -64,19 +63,71 @@ export const text = {
   whyChoose: [
     {
       title:
-        "Receba bônus exclusivos, participe de campanhas diárias e aproveite uma plataforma feita para premiar você de verdade.",
+        "Aproveite bônus exclusivos, participe de campanhas diárias e desfrute de uma plataforma feita para premiar você de verdade.",
       desc: `A J1 foi criada para quem busca mais do que apenas jogos: aqui, cada usuário é valorizado com uma série de benefícios exclusivos. Desde o momento do cadastro, você já recebe bônus de boas-vindas generosos para começar sua jornada com o pé direito. Nossa plataforma oferece campanhas diárias, cashback, sorteios e desafios semanais, garantindo que sempre haja uma nova oportunidade de ganhar. O programa de fidelidade recompensa sua dedicação com prêmios crescentes, acesso antecipado a lançamentos e atendimento VIP. Além disso, a J1 investe em tecnologia de ponta para garantir transações rápidas, seguras e total transparência em todas as operações. Nossa equipe de suporte está disponível 24 horas por dia para ajudar com qualquer dúvida, tornando sua experiência ainda mais tranquila. Junte-se à comunidade J1, participe de torneios exclusivos e descubra por que somos referência em entretenimento, inovação e premiação no universo dos jogos online.
 `,
     },
     {
       title:
-        "Junte-se à comunidade J1 e viva a emoção de grandes conquistas, recompensas constantes e suporte dedicado em todos os momentos.",
+        "Faça parte da comunidade J1 e viva a emoção de grandes conquistas, recompensas constantes e suporte dedicado em todos os momentos.",
       desc: `Na J1, você não está sozinho: nossa comunidade é formada por usuários apaixonados, sempre prontos para compartilhar dicas, celebrar conquistas e participar de eventos especiais. Organizamos torneios regulares, desafios coletivos e rankings que estimulam a competição saudável e premiam os melhores desempenhos. O ambiente é seguro, transparente e pensado para proporcionar diversão sem preocupações, com ferramentas de controle de jogo responsável e limites personalizados. Nossa equipe de suporte é treinada para oferecer atendimento ágil e eficiente, disponível 24/7 para resolver qualquer questão. Além disso, a J1 investe em campanhas promocionais frequentes, giros grátis, bônus surpresa e cashback, tornando cada visita ao site uma nova oportunidade de ganhar. Venha fazer parte de uma plataforma que valoriza seus usuários, incentiva a interação e transforma cada aposta em uma experiência memorável de entretenimento e recompensa.
 `,
     },
   ],
   signUpNow: {
-    title: "Cadastre-se e Receba Bônus de Boas-Vindas!",
-    desc: "Junte-se à J1 agora e aproveite campanhas exclusivas para novos usuários.",
+    title: "Cadastre-se e Garanta Bônus de Boas-Vindas!",
+    desc: "Junte-se à J1 agora e aproveite campanhas exclusivas para novos participantes.",
   },
 };
+
+export const faq = [
+  {
+    title: "Como funcionam os jogos de slot online?",
+    description: "Antes de começar, o jogador define o valor da aposta usando os botões “+” e “–” presentes na maioria das slots. Cada máquina tem suas próprias características, e algumas oferecem mais possibilidades de prêmio. Normalmente, em slots com múltiplas linhas de pagamento, apostar em todas as linhas significa multiplicar o valor por linha pelo número total de linhas. Quanto mais linhas forem ativadas, maior será o valor apostado, mas também aumentam as chances de ganhar."
+  },
+  {
+    title: "É possível jogar slots no celular?",
+    description: "Nossos jogos funcionam perfeitamente em diferentes dispositivos, mantendo a qualidade e as funcionalidades. Basta acessar pelo smartphone ou tablet para curtir seus slots favoritos, com gráficos de alta definição e desempenho igual ao do computador."
+  },
+  {
+    title: "Os slots online são confiáveis?",
+    description: "Na J1, a proteção dos nossos usuários é prioridade máxima. Utilizamos sistemas de segurança e criptografia sempre atualizados para garantir sua tranquilidade. Sua privacidade é essencial, e só trabalhamos com parceiros confiáveis. Assim, você pode jogar com confiança, sabendo que sua segurança está garantida."
+  },
+  {
+    title: "Quais slots fazem mais sucesso?",
+    description: "Algumas máquinas de slot são constantemente as favoritas dos jogadores. No NetBet, os títulos mais jogados incluem: Starburst da NetEnt; Book of Dead, Fire Joker e Legacy of Dead da Play’n GO; Shining Crown da Amusnet; Wolf Gold da Pragmatic Play; Book of Immortals da iSoftBet."
+  },
+  {
+    title: "Quais slots oferecem os melhores prêmios?",
+    description: "No NetBet, selecionamos slots com ótimas oportunidades de ganho. Todas apresentam RTP (Retorno ao Jogador) entre 94% e 96%, acima da média das slots online. Apesar de pequenas variações entre os jogos, todos os títulos do NetBet seguem padrões confiáveis de pagamento."
+  }
+]
+
+// word limit: 80
+export const about = [
+  {
+    icon: 'Award',
+    title: "Quais benefícios os bônus de cassino proporcionam?",
+    description: "Os bônus em cassinos online aumentam as chances de vitória dos jogadores. No J1, há várias promoções disponíveis. Para aproveitá-las ao máximo, é importante entender as regras, como o rollover. Por exemplo, um bônus de 100 reais com exigência de 30x requer apostas totais de 3.000 reais antes de liberar o saque."
+  },
+  {
+    icon: 'ClipboardList',
+    title: "Como funcionam as condições dos bônus?",
+    description: "As condições dos bônus determinam quantas vezes o valor recebido deve ser apostado antes de ser possível sacar. Slots geralmente contribuem 100% para esse requisito, enquanto outros jogos podem ter peso reduzido. O prazo para cumprir as exigências varia de 7 a 30 dias, podendo haver limites para apostas e saques. Conhecer essas condições evita imprevistos e permite aproveitar melhor as promoções."
+  },
+  {
+    icon: 'Joystick',
+    title: "Por que experimentar jogos grátis em cassinos online?",
+    description: "A opção de jogar gratuitamente no J1 é ideal para aprender e se divertir sem riscos financeiros. Você pode testar diferentes jogos, entender as regras e experimentar estratégias antes de apostar dinheiro real. Aproveite para ganhar confiança e explorar vários estilos e modos sem limitações."
+  },
+  {
+    icon: 'Wallet',
+    title: "Quais métodos de pagamento estão disponíveis?",
+    description: "A praticidade e a segurança nas transações são essenciais. No J1, você pode escolher entre cartões, transferências bancárias ou carteiras digitais. O site utiliza tecnologia avançada para proteger suas operações. Fique atento ao tempo de processamento e possíveis taxas para selecionar a melhor opção para depósitos e saques."
+  },
+  {
+    icon: 'Headphones',
+    title: "Como funciona o suporte ao cliente?",
+    description: "O suporte ao cliente do J1 está sempre pronto para ajudar em qualquer situação. Você pode entrar em contato por chat, e-mail ou telefone e receberá um atendimento ágil e eficiente. Conte com a equipe para esclarecer dúvidas sobre pagamentos, promoções ou funcionamento dos jogos sempre que precisar."
+  }
+];
