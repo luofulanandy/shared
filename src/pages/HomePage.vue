@@ -126,6 +126,10 @@ const externalLinks = [
 setTimeout(() => {
   document.querySelectorAll("img").forEach((img) => (img.alt = "J1.com.png"));
 }, 100);
+// 經常性變更，直接批次改img alt
+setTimeout(() => {
+  document.querySelectorAll("img").forEach((img) => (img.alt = "J1.com.png"));
+}, 100);
 </script>
 
 <template>
