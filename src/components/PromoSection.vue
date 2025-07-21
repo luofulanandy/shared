@@ -20,7 +20,7 @@ const title = props.text.title;
           <h1 class="text-3xl mb-4 text-yellow-300">
             {{ title }}
           </h1>
-          <p class="mb-6 text-lg text-white">{{ props.text.desc }}</p>
+          <p class="mb-6 text-lg text-white hero-desc">{{ props.text.desc }}</p>
           <a
             href="#Registrar"
             rel="nofollow noopener"

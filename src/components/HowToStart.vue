@@ -4,7 +4,7 @@
       <li v-for="(step, idx) in steps" :key="idx" class="flex-1">
         <div class="flex flex-col items-center p-4">
           <component :is="step.icon" class="w-12 h-12 text-white mb-2" />
-          <p class="font-bold text-lg text-yellow-300 mb-1 text-center">{{ step.title }}</p>
+          <h2 class="font-bold text-lg text-yellow-300 mb-1 text-center">{{ step.title }}</h2>
           <p class="text-white text-center text-sm">{{ step.desc }}</p>
         </div>
       </li>

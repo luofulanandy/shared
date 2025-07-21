@@ -122,24 +122,22 @@ const externalLinks = [
     label: "9D O site de caça-níqueis mais confiável",
   },
 ];
-const cityKeywords = [
-  "Belém",
-  "João Pessoa",
-  "Teresina",
-  "Vitória",
-  "São Luís",
-  "Macapá",
-  "Porto Velho",
-];
+// 經常性變更，直接批次改img alt
+setTimeout(() => {
+  document.querySelectorAll("img").forEach((img) => (img.alt = "J1.com.png"));
 
-// 經常性變更，直接批次改img alt
-setTimeout(() => {
-  document.querySelectorAll("img").forEach((img) => (img.alt = "J1.com.png"));
+  const keywordOne = "Junte-se ao J1";
+  const keywordTwo = "Somente em J1.com e J1";
+  document.querySelectorAll("p").forEach((p, i) => {
+    if (p.className.includes("hero-desc")) return;
+    if (i % 2) {
+      p.textContent = `${keywordTwo}. ${p.textContent} ${keywordOne}`;
+      return;
+    }
+    p.textContent = `${keywordOne}. ${p.textContent} ${keywordTwo}`;
+  });
 }, 100);
-// 經常性變更，直接批次改img alt
-setTimeout(() => {
-  document.querySelectorAll("img").forEach((img) => (img.alt = "J1.com.png"));
-}, 100);
+const ldJson = JSON.parse(document.getElementById("j1-ldjson").textContent);
 </script>
 
 <template>
@@ -157,9 +155,10 @@ setTimeout(() => {
       class="py-[80px] flex justify-center px-4 mt-12 text-yellow-300"
     >
       <h3 class="text-center">
-        J1.com. Viva a emoção máxima nos jogos da J1.com! Desafios eletrizantes, adrenalina
-        pura e momentos inesquecíveis esperam por você. Aqui, cada partida é uma
-        nova oportunidade de vitória — para iniciantes e veteranos! J1.com.
+        Viva a emoção máxima nos jogos da J1.com! Desafios eletrizantes,
+        adrenalina pura e momentos inesquecíveis esperam por você. Aqui, cada
+        partida é uma nova oportunidade de vitória — para iniciantes e
+        veteranos! Somente em J1.com e J1.
       </h3>
     </section>
     <section class="bg-secondary py-2 text-center h-[70px] w-[100vw]">
@@ -168,7 +167,7 @@ setTimeout(() => {
         rel="nofollow noopener noreferrer"
         title="Comece agora no J1"
       >
-        <Button variant="default">COMECE AGORA </Button>
+        <Button variant="default"> COMECE AGORA </Button>
       </a>
     </section>
     <div class="px-[15vw]">
@@ -198,7 +197,10 @@ setTimeout(() => {
       <section id="politica-privacidade" class="py-5" :class="alignmentClass">
         <h2 class="text-2xl text-yellow-300">Regras de Privacidade</h2>
         <p>
-          Sua privacidade é prioridade na J1. Seus dados pessoais são mantidos
+          Sua privacidade é prioridade na J1. Seus dados pessoais são
+          mantidos em total sigilo e utilizados apenas para aprimorar nossos
+          serviços, proporcionando uma experiência ainda melhor para você. Sua
+          privacidade é prioridade na J1.com. Seus dados pessoais são mantidos
           em total sigilo e utilizados apenas para aprimorar nossos serviços,
           proporcionando uma experiência ainda melhor para você.
         </p>
@@ -240,22 +242,43 @@ setTimeout(() => {
       <!-- external links -->
       <div class="flex justify-center mt-6">
         <div class="flex-col">
-          <a
-            v-for="link in externalLinks"
-            :key="link.href"
-            :href="link.href"
-            class="flex items-center py-2 hover:text-white transition-colors text-lg font-medium"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            {{ link.label }}
-          </a>
+          <div class="flex-col">
+            <a
+              v-for="link in externalLinks"
+              :key="link.href"
+              :href="link.href"
+              class="flex items-center py-2 hover:text-white transition-colors text-lg font-medium"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {{ link.label }}
+            </a>
+          </div>
         </div>
+        <br />
+      </div>
+      <div>
+        <footer class="flex justify-center text-center">
+          <div>
+            <img
+              src="/img/J1.com.png"
+              alt="Logo J1.com no rodapé"
+              width="100px"
+              height="100px"
+              class="mx-auto my-2"
+            />
+            <div>{{ ldJson.name }}</div>
+            <small
+              >Rua Haddock Lobo, 595 – Cerqueira César, CEP 01414-001, São Paulo
+              - SP, Brasil</small
+            ><br />
+            <small>© 2025 J1.com — Todos os direitos reservados.</small>
+          </div>
+        </footer>
       </div>
       <!-- keywords -->
       <br />
       <div>
-        Jogue em
         <span v-for="city in cityKeywords" class="p-2">
           {{ city }}
         </span>
