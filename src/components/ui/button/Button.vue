@@ -22,7 +22,7 @@ const props = withDefaults(defineProps<Props>(), {
     :as-child="asChild"
     :class="[
       cn(buttonVariants({ variant, size }), props.class),
-      props.variant === 'default' ? 'text-white' : 'text-black',
+      props.variant === 'default' ? 'text-black' : 'text-black',
     ]"
   >
     <slot />
