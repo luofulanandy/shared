@@ -8,7 +8,7 @@
       >
         <div class="flex items-start gap-4">
           <div class="w-12 flex-shrink-0">
-            <img src="../public/img/J1logo.png" alt="J1 Game Portal" />
+            <img src="../public/img/J1.com.png" alt="J1 Game Portal" />
           </div>
 
           <!-- Content: Takes remaining space -->

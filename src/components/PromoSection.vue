@@ -45,7 +45,7 @@ const title = props.text.title;
             title="Ver detalhes do J1"
           >
             <img
-              src="../../public/img/J1logo.png"
+              src="../../public/img/J1.com.png"
               alt=""
               srcset=""
               class="rounded-2xl"

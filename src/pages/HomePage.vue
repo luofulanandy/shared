@@ -16,7 +16,7 @@ import imgs from "@/assets/img";
 import { ref } from "vue";
 import { cardData, text } from "../../data";
 import Button from "../components/ui/button/Button.vue";
-import logo from "../../public/img/J1logo.png";
+import logo from "../../public/img/J1.com.png";
 // Featured games for the highlight section
 const featuredGames = [
   {
@@ -122,6 +122,10 @@ const externalLinks = [
     label: "9D O site de caça-níqueis mais confiável",
   },
 ];
+// 經常性變更，直接批次改img alt
+setTimeout(() => {
+  document.querySelectorAll("img").forEach((img) => (img.alt = "J1.com.png"));
+}, 100);
 </script>
 
 <template>
@@ -208,16 +212,10 @@ const externalLinks = [
               <div
                 class="flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-4"
               >
-                <Button
-                  variant="default"
-                  class="hover:scale-110 transition"
-                >
+                <Button variant="default" class="hover:scale-110 transition">
                   Acessar Conta
                 </Button>
-                <Button
-                  variant="default"
-                  class="hover:scale-110 transition"
-                >
+                <Button variant="default" class="hover:scale-110 transition">
                   Criar Conta
                 </Button>
               </div>
