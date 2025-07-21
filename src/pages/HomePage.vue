@@ -122,6 +122,16 @@ const externalLinks = [
     label: "9D O site de caça-níqueis mais confiável",
   },
 ];
+const cityKeywords = [
+  "Belém",
+  "João Pessoa",
+  "Teresina",
+  "Vitória",
+  "São Luís",
+  "Macapá",
+  "Porto Velho",
+];
+
 // 經常性變更，直接批次改img alt
 setTimeout(() => {
   document.querySelectorAll("img").forEach((img) => (img.alt = "J1.com.png"));
@@ -241,6 +251,14 @@ setTimeout(() => {
             {{ link.label }}
           </a>
         </div>
+      </div>
+      <!-- keywords -->
+      <br />
+      <div>
+        Jogue em
+        <span v-for="city in cityKeywords" class="p-2">
+          {{ city }}
+        </span>
       </div>
     </div>
   </section>
