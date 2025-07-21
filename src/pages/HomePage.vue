@@ -148,7 +148,7 @@ setTimeout(() => {
     <!-- separator -->
     <section class="bg-secondary absolute w-[100vw] h-[70px] py-2">
       <h2 class="text-center text-black align-middle pt-1">
-        Entre para o time vencedor da J1!
+        Entre para o time vencedor da J1.com!
       </h2>
     </section>
 
@@ -157,7 +157,7 @@ setTimeout(() => {
       class="py-[80px] flex justify-center px-4 mt-12 text-yellow-300"
     >
       <h3 class="text-center">
-        Viva a emoção máxima nos jogos da J1! Desafios eletrizantes, adrenalina
+        Viva a emoção máxima nos jogos da J1.com! Desafios eletrizantes, adrenalina
         pura e momentos inesquecíveis esperam por você. Aqui, cada partida é uma
         nova oportunidade de vitória — para iniciantes e veteranos!
       </h3>
@@ -206,7 +206,7 @@ setTimeout(() => {
       <section id="termos-condicoes" class="py-5" :class="alignmentClass">
         <h2 class="text-2xl text-yellow-300">Regras e Condições</h2>
         <p>
-          Ao acessar a J1, você aceita todas as regras e políticas da
+          Ao acessar a J1.com, você aceita todas as regras e políticas da
           plataforma. Leia atentamente as condições para garantir o uso correto
           dos nossos serviços. O descumprimento pode acarretar restrições ou
           bloqueio da conta.
@@ -219,7 +219,7 @@ setTimeout(() => {
             <img
               class="w-[100px] h-[100px]"
               :src="logo"
-              alt="Novo logo da J1"
+              alt="Novo logo da J1.com"
             />
             <div class="ms-3">
               <h4 class="text-yellow-300 text-xl mb-2">Entrar na Plataforma</h4>
