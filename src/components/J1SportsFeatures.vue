@@ -1,10 +1,10 @@
 <template>
   <div class="container main py-8">
     <p class="title text-center mb-4 text-xl font-bold text-yellow-300">
-      J1 — sua plataforma definitiva de apostas esportivas
+      J1.com— sua plataforma definitiva de apostas esportivas
     </p>
     <p class="text-center mb-8 text-base text-white">
-      A J1 é referência em apostas esportivas no Brasil, com uma oferta completa de esportes, apostas pré-jogo e ao vivo. Aposte nos esportes tradicionais, experimente os virtuais e descubra o universo dos e-sports — tudo em um só lugar!
+      A J1.comé referência em apostas esportivas no Brasil, com uma oferta completa de esportes, apostas pré-jogo e ao vivo. Aposte nos esportes tradicionais, experimente os virtuais e descubra o universo dos e-sports — tudo em um só lugar!
     </p>
     <ul class="flex flex-col md:flex-row gap-6 justify-center">
       <li class="flex-1">

@@ -12,7 +12,7 @@ export const cardData = [
   },
   {
     title: "Vantagens Especiais para Novos Participantes",
-    desc: "Desfrute de benefícios únicos ao se registrar e realizar seu primeiro depósito. O J1 oferece promoções diferenciadas para iniciantes, ampliando suas chances de sucesso logo nas primeiras partidas e aproveitando cada jogada ao máximo.",
+    desc: "Desfrute de benefícios únicos ao se registrar e realizar seu primeiro depósito. O J1.comoferece promoções diferenciadas para iniciantes, ampliando suas chances de sucesso logo nas primeiras partidas e aproveitando cada jogada ao máximo.",
   },
   {
     title: "Rodadas Gratuitas em Diversos Jogos",
@@ -32,15 +32,15 @@ export const cardData = [
   },
   {
     title: "Clube VIP com Privilégios Exclusivos",
-    desc: "Ao se tornar VIP, você recebe benefícios diferenciados, como atendimento personalizado, bônus maiores e acesso antecipado a promoções. O J1 reconhece seus jogadores mais fiéis com recompensas especiais.",
+    desc: "Ao se tornar VIP, você recebe benefícios diferenciados, como atendimento personalizado, bônus maiores e acesso antecipado a promoções. O J1.comreconhece seus jogadores mais fiéis com recompensas especiais.",
   },
   {
     title: "Comunidade de Campeões",
-    desc: "Participe de uma comunidade ativa de jogadores, compartilhe conquistas e entre em desafios coletivos. O J1 incentiva a interação e celebra cada vitória, tornando a experiência ainda mais divertida e social.",
+    desc: "Participe de uma comunidade ativa de jogadores, compartilhe conquistas e entre em desafios coletivos. O J1.comincentiva a interação e celebra cada vitória, tornando a experiência ainda mais divertida e social.",
   },
   {
     title: "Diversão Responsável e Segura",
-    desc: "Aproveite todos os benefícios do J1 com responsabilidade. Ferramentas de controle, limites personalizados e suporte especializado garantem entretenimento saudável, promovendo práticas seguras e assistência sempre que necessário.",
+    desc: "Aproveite todos os benefícios do J1.comcom responsabilidade. Ferramentas de controle, limites personalizados e suporte especializado garantem entretenimento saudável, promovendo práticas seguras e assistência sempre que necessário.",
   },
 ];
 
@@ -50,7 +50,7 @@ export const text = {
     {
       title:
         "Conheça jogos criativos e inovadores para transformar cada rodada em uma experiência inesquecível na J1.",
-      desc: `Na J1, a criatividade é prioridade: nossa seleção de jogos é feita para proporcionar aos usuários uma experiência visual e sonora de altíssimo padrão. Cada título é desenvolvido por empresas reconhecidas, trazendo gráficos modernos, trilhas sonoras imersivas e mecânicas de jogo que vão além do comum. Você encontrará desde aventuras históricas e jornadas fantásticas até temas atuais e divertidos, todos com recursos especiais como rodadas extras, multiplicadores e prêmios progressivos. Nossa plataforma é atualizada frequentemente com os lançamentos mais aguardados do setor, garantindo que você sempre tenha novidades para experimentar. Além disso, os jogos da J1 são otimizados para todos os dispositivos, permitindo que você jogue com fluidez no computador, tablet ou celular. Aproveite promoções exclusivas, torneios e rankings semanais para desafiar outros jogadores e conquistar prêmios incríveis. Na J1, cada rodada é uma nova chance de se surpreender, ganhar recompensas e viver momentos de pura diversão e emoção, seja você um iniciante ou um entusiasta experiente de jogos.
+      desc: `Na J1, a criatividade é prioridade: nossa seleção de jogos é feita para proporcionar aos usuários uma experiência visual e sonora de altíssimo padrão. Cada título é desenvolvido por empresas reconhecidas, trazendo gráficos modernos, trilhas sonoras imersivas e mecânicas de jogo que vão além do comum. Você encontrará desde aventuras históricas e jornadas fantásticas até temas atuais e divertidos, todos com recursos especiais como rodadas extras, multiplicadores e prêmios progressivos. Nossa plataforma é atualizada frequentemente com os lançamentos mais aguardados do setor, garantindo que você sempre tenha novidades para experimentar. Além disso, os jogos da J1.comsão otimizados para todos os dispositivos, permitindo que você jogue com fluidez no computador, tablet ou celular. Aproveite promoções exclusivas, torneios e rankings semanais para desafiar outros jogadores e conquistar prêmios incríveis. Na J1, cada rodada é uma nova chance de se surpreender, ganhar recompensas e viver momentos de pura diversão e emoção, seja você um iniciante ou um entusiasta experiente de jogos.
 `,
     },
     {
@@ -64,19 +64,19 @@ export const text = {
     {
       title:
         "Aproveite bônus exclusivos, participe de campanhas diárias e desfrute de uma plataforma feita para premiar você de verdade.",
-      desc: `A J1 foi criada para quem busca mais do que apenas jogos: aqui, cada usuário é valorizado com uma série de benefícios exclusivos. Desde o momento do cadastro, você já recebe bônus de boas-vindas generosos para começar sua jornada com o pé direito. Nossa plataforma oferece campanhas diárias, cashback, sorteios e desafios semanais, garantindo que sempre haja uma nova oportunidade de ganhar. O programa de fidelidade recompensa sua dedicação com prêmios crescentes, acesso antecipado a lançamentos e atendimento VIP. Além disso, a J1 investe em tecnologia de ponta para garantir transações rápidas, seguras e total transparência em todas as operações. Nossa equipe de suporte está disponível 24 horas por dia para ajudar com qualquer dúvida, tornando sua experiência ainda mais tranquila. Junte-se à comunidade J1, participe de torneios exclusivos e descubra por que somos referência em entretenimento, inovação e premiação no universo dos jogos online.
+      desc: `A J1.comfoi criada para quem busca mais do que apenas jogos: aqui, cada usuário é valorizado com uma série de benefícios exclusivos. Desde o momento do cadastro, você já recebe bônus de boas-vindas generosos para começar sua jornada com o pé direito. Nossa plataforma oferece campanhas diárias, cashback, sorteios e desafios semanais, garantindo que sempre haja uma nova oportunidade de ganhar. O programa de fidelidade recompensa sua dedicação com prêmios crescentes, acesso antecipado a lançamentos e atendimento VIP. Além disso, a J1.cominveste em tecnologia de ponta para garantir transações rápidas, seguras e total transparência em todas as operações. Nossa equipe de suporte está disponível 24 horas por dia para ajudar com qualquer dúvida, tornando sua experiência ainda mais tranquila. Junte-se à comunidade J1, participe de torneios exclusivos e descubra por que somos referência em entretenimento, inovação e premiação no universo dos jogos online.
 `,
     },
     {
       title:
-        "Faça parte da comunidade J1 e viva a emoção de grandes conquistas, recompensas constantes e suporte dedicado em todos os momentos.",
-      desc: `Na J1, você não está sozinho: nossa comunidade é formada por usuários apaixonados, sempre prontos para compartilhar dicas, celebrar conquistas e participar de eventos especiais. Organizamos torneios regulares, desafios coletivos e rankings que estimulam a competição saudável e premiam os melhores desempenhos. O ambiente é seguro, transparente e pensado para proporcionar diversão sem preocupações, com ferramentas de controle de jogo responsável e limites personalizados. Nossa equipe de suporte é treinada para oferecer atendimento ágil e eficiente, disponível 24/7 para resolver qualquer questão. Além disso, a J1 investe em campanhas promocionais frequentes, giros grátis, bônus surpresa e cashback, tornando cada visita ao site uma nova oportunidade de ganhar. Venha fazer parte de uma plataforma que valoriza seus usuários, incentiva a interação e transforma cada aposta em uma experiência memorável de entretenimento e recompensa.
+        "Faça parte da comunidade J1.come viva a emoção de grandes conquistas, recompensas constantes e suporte dedicado em todos os momentos.",
+      desc: `Na J1, você não está sozinho: nossa comunidade é formada por usuários apaixonados, sempre prontos para compartilhar dicas, celebrar conquistas e participar de eventos especiais. Organizamos torneios regulares, desafios coletivos e rankings que estimulam a competição saudável e premiam os melhores desempenhos. O ambiente é seguro, transparente e pensado para proporcionar diversão sem preocupações, com ferramentas de controle de jogo responsável e limites personalizados. Nossa equipe de suporte é treinada para oferecer atendimento ágil e eficiente, disponível 24/7 para resolver qualquer questão. Além disso, a J1.cominveste em campanhas promocionais frequentes, giros grátis, bônus surpresa e cashback, tornando cada visita ao site uma nova oportunidade de ganhar. Venha fazer parte de uma plataforma que valoriza seus usuários, incentiva a interação e transforma cada aposta em uma experiência memorável de entretenimento e recompensa.
 `,
     },
   ],
   signUpNow: {
     title: "Cadastre-se e Garanta Bônus de Boas-Vindas!",
-    desc: "Junte-se à J1 agora e aproveite campanhas exclusivas para novos participantes.",
+    desc: "Junte-se à J1.comagora e aproveite campanhas exclusivas para novos participantes.",
   },
 };
 
@@ -118,7 +118,7 @@ export const about = [
   {
     icon: 'Joystick',
     title: "Por que experimentar jogos grátis em cassinos online?",
-    description: "A opção de jogar gratuitamente no J1 é ideal para aprender e se divertir sem riscos financeiros. Você pode testar diferentes jogos, entender as regras e experimentar estratégias antes de apostar dinheiro real. Aproveite para ganhar confiança e explorar vários estilos e modos sem limitações."
+    description: "A opção de jogar gratuitamente no J1.comé ideal para aprender e se divertir sem riscos financeiros. Você pode testar diferentes jogos, entender as regras e experimentar estratégias antes de apostar dinheiro real. Aproveite para ganhar confiança e explorar vários estilos e modos sem limitações."
   },
   {
     icon: 'Wallet',
@@ -128,6 +128,6 @@ export const about = [
   {
     icon: 'Headphones',
     title: "Como funciona o suporte ao cliente?",
-    description: "O suporte ao cliente do J1 está sempre pronto para ajudar em qualquer situação. Você pode entrar em contato por chat, e-mail ou telefone e receberá um atendimento ágil e eficiente. Conte com a equipe para esclarecer dúvidas sobre pagamentos, promoções ou funcionamento dos jogos sempre que precisar."
+    description: "O suporte ao cliente do J1.comestá sempre pronto para ajudar em qualquer situação. Você pode entrar em contato por chat, e-mail ou telefone e receberá um atendimento ágil e eficiente. Conte com a equipe para esclarecer dúvidas sobre pagamentos, promoções ou funcionamento dos jogos sempre que precisar."
   }
 ];
