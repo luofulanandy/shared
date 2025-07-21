@@ -157,9 +157,9 @@ setTimeout(() => {
       class="py-[80px] flex justify-center px-4 mt-12 text-yellow-300"
     >
       <h3 class="text-center">
-        Viva a emoção máxima nos jogos da J1.com! Desafios eletrizantes, adrenalina
+        J1.com. Viva a emoção máxima nos jogos da J1.com! Desafios eletrizantes, adrenalina
         pura e momentos inesquecíveis esperam por você. Aqui, cada partida é uma
-        nova oportunidade de vitória — para iniciantes e veteranos!
+        nova oportunidade de vitória — para iniciantes e veteranos! J1.com.
       </h3>
     </section>
     <section class="bg-secondary py-2 text-center h-[70px] w-[100vw]">
