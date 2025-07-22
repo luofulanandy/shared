@@ -90,14 +90,6 @@ const serviceFeatures = [
   },
 ];
 
-const numOfImgs = 6; // 這頁用了幾張圖片
-const randomImgsFromInts = Array.from({ length: numOfImgs }, (_, i) => i).map(
-  (i) => imgs[i]
-);
-console.log("Random Images from Ints:", randomImgsFromInts);
-// randomImgsFromInts.forEach((imgUrl) => {
-//   if (!imgUrl) console.log("Image URL is null");
-// });
 const randomizer = true ? true : false;
 const alignmentClass = randomizer ? "text-center" : "text-left";
 const promoText = cardData[0];
@@ -139,6 +131,7 @@ setTimeout(() => {
   });
 }, 1);
 const ldJson = JSON.parse(document.getElementById("j1-ldjson").textContent);
+// END
 </script>
 
 <template>
