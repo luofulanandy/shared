@@ -11,7 +11,7 @@ import TermsAndConditions from "@/components/TermsAndConditions.vue";
 import ImgCard from "@/components/ImgCard.vue";
 import J1SportsFeatures from "@/components/J1SportsFeatures.vue";
 import HowToStart from "@/components/HowToStart.vue";
-import VipSection from '@/components/variants/VipSection.vue';
+import VipSection from "@/components/variants/VipSection.vue";
 import { UserPlus, ClipboardEdit, Gift } from "lucide-vue-next";
 import imgs from "@/assets/img";
 import { ref } from "vue";
@@ -170,9 +170,16 @@ const ldJson = JSON.parse(document.getElementById("j1-ldjson").textContent);
       <!-- <PromotionCards /> -->
       <VipSection />
       <J1SportsFeatures />
+      <div class="my-12">
+        <h2 class="text-center text-2xl text-yellow-300">Junte-se agora!</h2>
+        <video class="w-2/3 h-full mx-auto my-4" controls>
+          <source src="../../public/J1.com.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
       <!-- <TermsAndConditions /> -->
       <!-- <FAQ :faqs="faqs" theme="dark" class="my-12" /> -->
-      <AboutList :about="about" variant="V1-3" class="my-12" />
+      <!-- <AboutList :about="about" variant="V1-3" class="my-12" /> -->
 
       <div class="row flex justify-center">
         <div class="my-2 flex flex-col sm:flex-row items-center">
@@ -192,11 +199,11 @@ const ldJson = JSON.parse(document.getElementById("j1-ldjson").textContent);
       <section id="politica-privacidade" class="py-5" :class="alignmentClass">
         <h2 class="text-2xl text-yellow-300">Regras de Privacidade</h2>
         <p>
-          Sua privacidade é prioridade na J1. Seus dados pessoais são
-          mantidos em total sigilo e utilizados apenas para aprimorar nossos
-          serviços, proporcionando uma experiência ainda melhor para você. Sua
-          privacidade é prioridade na J1.com. Seus dados pessoais são mantidos
+          Sua privacidade é prioridade na J1. Seus dados pessoais são mantidos
           em total sigilo e utilizados apenas para aprimorar nossos serviços,
+          proporcionando uma experiência ainda melhor para você. Sua privacidade
+          é prioridade na J1.com. Seus dados pessoais são mantidos em total
+          sigilo e utilizados apenas para aprimorar nossos serviços,
           proporcionando uma experiência ainda melhor para você.
         </p>
       </section>
