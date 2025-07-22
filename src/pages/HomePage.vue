@@ -11,6 +11,7 @@ import TermsAndConditions from "@/components/TermsAndConditions.vue";
 import ImgCard from "@/components/ImgCard.vue";
 import J1SportsFeatures from "@/components/J1SportsFeatures.vue";
 import HowToStart from "@/components/HowToStart.vue";
+import VipSection from '@/components/variants/VipSection.vue';
 import { UserPlus, ClipboardEdit, Gift } from "lucide-vue-next";
 import imgs from "@/assets/img";
 import { ref } from "vue";
@@ -174,7 +175,8 @@ const ldJson = JSON.parse(document.getElementById("j1-ldjson").textContent);
       <!-- *** 這裡動態不同元素跟排版 *** -->
       <!-- <HowToStart :steps="howToStartSteps" /> -->
       <!-- <PromotionCards /> -->
-      <!-- <J1SportsFeatures /> -->
+      <VipSection />
+      <J1SportsFeatures />
       <!-- <TermsAndConditions /> -->
       <!-- <FAQ :faqs="faqs" theme="dark" class="my-12" /> -->
       <AboutList :about="about" variant="V1-3" class="my-12" />

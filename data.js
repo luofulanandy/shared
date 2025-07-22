@@ -127,3 +127,25 @@ export const about = [
     description: "O suporte ao cliente do J1.comestá sempre pronto para ajudar em qualquer situação. Você pode entrar em contato por chat, e-mail ou telefone e receberá um atendimento ágil e eficiente. Conte com a equipe para esclarecer dúvidas sobre pagamentos, promoções ou funcionamento dos jogos sempre que precisar."
   }
 ];
+
+export const vipSection = {
+  title: 'Clube VIP',
+  subtitle: 'Desfrute de benefícios exclusivos e atendimento personalizado no nosso clube VIP.',
+  cards: [
+    {
+      icon: 'Crown',
+      title: 'Acesso Prioritário',
+      desc: 'Receba suporte dedicado e acesso antecipado a promoções especiais reservadas para membros VIP.',
+    },
+    {
+      icon: 'Star',
+      title: 'Bônus Exclusivos',
+      desc: 'Aproveite bônus diferenciados, cashback ampliado e recompensas únicas em cada etapa do seu progresso.',
+    },
+    {
+      icon: 'Gem',
+      title: 'Eventos Privados',
+      desc: 'Participe de torneios e eventos exclusivos, com prêmios e experiências reservadas apenas para VIPs.',
+    },
+  ],
+};
