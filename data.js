@@ -12,19 +12,19 @@ export const cardData = [
   },
   {
     title: "Vantagens Exclusivas para Novos Usuários",
-    desc: "Receba benefícios especiais ao se cadastrar e realizar seu primeiro depósito. O J1.com oferece promoções diferenciadas para iniciantes, ampliando suas oportunidades de sucesso desde as primeiras partidas e aproveitando cada jogada ao máximo.",
+    desc: "Receba benefícios diferenciados ao se cadastrar e fazer seu primeiro depósito. O J1.com oferece promoções especiais para iniciantes, ampliando suas oportunidades de sucesso desde as primeiras partidas e aproveitando cada jogada ao máximo.",
   },
   {
     title: "Giros Grátis em Diversos Títulos",
-    desc: "Participe de campanhas semanais e conquiste rodadas gratuitas em jogos selecionados. Experimente novos lançamentos, explore estilos variados e aumente suas chances de vitória sem custos extras, aproveitando os melhores benefícios do J1.",
+    desc: "Participe de campanhas semanais e conquiste rodadas grátis em jogos selecionados. Experimente novos lançamentos, explore estilos variados e aumente suas chances de vitória sem custos extras, aproveitando os melhores benefícios do J1.",
   },
   {
     title: "Cashback em Todas as Apostas",
-    desc: "Recupere parte do valor apostado com o sistema de cashback do J1. Mesmo quando a sorte não estiver ao seu lado, você continua jogando com vantagens exclusivas e mais chances de recuperar e multiplicar seus ganhos.",
+    desc: "Recupere parte do valor apostado com o sistema de cashback do J1. Mesmo quando a sorte não estiver ao seu lado, você continua jogando com vantagens exclusivas e mais oportunidades de recuperar e multiplicar seus ganhos.",
   },
   {
     title: "Torneios com Prêmios Especiais",
-    desc: "Entre em competições emocionantes e dispute recompensas únicas com outros jogadores. Suba no ranking, demonstre suas habilidades e conquiste prêmios diferenciados em eventos promovidos regularmente na plataforma.",
+    desc: "Participe de competições emocionantes e dispute recompensas únicas com outros jogadores. Suba no ranking, demonstre suas habilidades e conquiste prêmios diferenciados em eventos promovidos regularmente na plataforma.",
   },
   {
     title: "Promoções Surpresa Mensais",
@@ -49,12 +49,12 @@ export const text = {
   featuredGames: [
     {
       title:
-        "Explore jogos inovadores e criativos para transformar cada rodada em uma experiência inesquecível na J1.",
-      desc: `Na J1, a inovação é prioridade: nossa seleção de jogos foi criada para proporcionar aos usuários uma experiência visual e sonora de altíssimo padrão. Cada título é desenvolvido por empresas renomadas, trazendo gráficos modernos, trilhas sonoras envolventes e mecânicas de jogo que fogem do comum. Você encontrará desde aventuras históricas e jornadas fantásticas até temas atuais e divertidos, todos com recursos especiais como rodadas extras, multiplicadores e prêmios progressivos. Nossa plataforma é atualizada frequentemente com os lançamentos mais aguardados do setor, garantindo que você sempre tenha novidades para experimentar. Além disso, os jogos da J1.com são otimizados para todos os dispositivos, permitindo que você jogue com fluidez no computador, tablet ou celular. Aproveite promoções exclusivas, torneios e rankings semanais para desafiar outros jogadores e conquistar prêmios incríveis. Na J1, cada rodada é uma nova chance de se surpreender, ganhar recompensas e viver momentos de pura diversão e emoção, seja você um iniciante ou um entusiasta experiente de jogos.`,
+        "Descubra jogos inovadores e criativos para transformar cada rodada em uma experiência inesquecível na J1.",
+      desc: `Na J1, a inovação é essencial: nossa seleção de jogos foi criada para proporcionar aos usuários uma experiência visual e sonora de altíssimo padrão. Cada título é desenvolvido por empresas reconhecidas, trazendo gráficos modernos, trilhas sonoras envolventes e mecânicas de jogo que fogem do comum. Você encontrará desde aventuras históricas e jornadas fantásticas até temas atuais e divertidos, todos com recursos especiais como rodadas extras, multiplicadores e prêmios progressivos. Nossa plataforma é atualizada frequentemente com os lançamentos mais aguardados do setor, garantindo que você sempre tenha novidades para experimentar. Além disso, os jogos da J1.com são otimizados para todos os dispositivos, permitindo que você jogue com fluidez no computador, tablet ou celular. Aproveite promoções exclusivas, torneios e rankings semanais para desafiar outros jogadores e conquistar prêmios incríveis. Na J1, cada rodada é uma nova chance de se surpreender, ganhar recompensas e viver momentos de pura diversão e emoção, seja você um iniciante ou um entusiasta experiente de jogos.`,
     },
     {
       title:
-        "A cada semana, novas oportunidades de vitória com jogos temáticos, bônus exclusivos e prêmios progressivos esperam por você.",
+        "A cada semana, novas oportunidades de vitória com jogos temáticos, bônus exclusivos e prêmios progressivos aguardam por você.",
       desc: `A emoção nunca para na J1: semanalmente, adicionamos novos jogos temáticos para manter sua experiência sempre renovada e empolgante. Nossos títulos são desenvolvidos com tecnologia de ponta, oferecendo animações realistas, efeitos visuais impressionantes e funcionalidades inovadoras, como rodadas bônus interativas e símbolos especiais. Os prêmios progressivos aumentam a cada aposta, criando a expectativa de grandes conquistas a qualquer momento. Para os fãs de desafios, promovemos torneios exclusivos onde você pode competir com outros jogadores e subir no ranking para ganhar prêmios em dinheiro, giros grátis e bônus de recarga. Nossa equipe de curadoria garante que cada jogo ofereça não só diversão, mas também chances reais de ganhos, com RTPs competitivos e transparência total. Descubra jogos inspirados em filmes, culturas, mitologia e muito mais, todos disponíveis em uma interface intuitiva e segura. Na J1, cada semana é uma nova aventura, cheia de oportunidades para transformar sua sorte em grandes conquistas.`,
     },
   ],
