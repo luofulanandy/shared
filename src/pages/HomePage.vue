@@ -148,12 +148,18 @@ const ldJson = JSON.parse(document.getElementById("j1-ldjson").textContent);
       id="Registrar"
       class="py-[80px] flex justify-center px-4 mt-12 text-yellow-300"
     >
-      <h3 class="text-center">
-        Viva a emoção máxima nos jogos da J1.com! Desafios eletrizantes,
-        adrenalina pura e momentos inesquecíveis esperam por você. Aqui, cada
-        partida é uma nova oportunidade de vitória — para iniciantes e
-        veteranos! Somente em J1.com e J1.
-      </h3>
+      <div class="w-2/3 mx-auto">
+        <div class="bg-card rounded-lg shadow p-6 text-center">
+          <h3 class="text-xl font-bold text-primary mb-2">
+            Viva a emoção máxima nos jogos da J1.com!
+          </h3>
+          <p class="text-card-foreground text-base">
+            Desafios eletrizantes, adrenalina pura e momentos inesquecíveis
+            esperam por você. Aqui, cada partida é uma nova oportunidade de
+            vitória — para iniciantes e veteranos! Somente em J1.com e J1.
+          </p>
+        </div>
+      </div>
     </section>
     <section class="bg-secondary py-2 text-center h-[70px] w-[100vw]">
       <a
@@ -169,17 +175,16 @@ const ldJson = JSON.parse(document.getElementById("j1-ldjson").textContent);
       <!-- <HowToStart :steps="howToStartSteps" /> -->
       <!-- <PromotionCards /> -->
       <VipSection />
-      <J1SportsFeatures />
-      <div class="my-12">
+      <!-- <TermsAndConditions /> -->
+      <!-- <FAQ :faqs="faqs" theme="dark" class="my-12" /> -->
+      <!-- <AboutList :about="about" variant="V1-3" class="my-12" /> -->
+      <!-- <div class="my-12 video-container">
         <h2 class="text-center text-2xl text-yellow-300">Junte-se agora!</h2>
         <video class="w-2/3 h-full mx-auto my-4" controls>
           <source src="../../public/J1.com.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
-      </div>
-      <!-- <TermsAndConditions /> -->
-      <!-- <FAQ :faqs="faqs" theme="dark" class="my-12" /> -->
-      <!-- <AboutList :about="about" variant="V1-3" class="my-12" /> -->
+      </div> -->
 
       <div class="row flex justify-center">
         <div class="my-2 flex flex-col sm:flex-row items-center">
@@ -279,12 +284,6 @@ const ldJson = JSON.parse(document.getElementById("j1-ldjson").textContent);
         </footer>
       </div>
       <!-- keywords -->
-      <br />
-      <div>
-        <span v-for="city in cityKeywords" class="p-2">
-          {{ city }}
-        </span>
-      </div>
     </div>
   </section>
 </template>

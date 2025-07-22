@@ -35,7 +35,7 @@ const title = props.text.title;
           </a>
         </div>
         <div
-          class="my-8 flex justify-start lg:justify-end hover:scale-110 transition"
+          class="mb-8 mt-4 flex justify-start lg:justify-end hover:scale-110 transition"
         >
           <a
             href="#"
