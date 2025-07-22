@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://j1com8.top/sitemap.xml
+Sitemap: https://j1com9.top/sitemap.xml

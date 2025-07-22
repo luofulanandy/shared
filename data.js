@@ -219,3 +219,21 @@ export const gamesSection = {
     }
   ]
 };
+
+export const promotionCards = [
+  {
+    emoji: "🤑",
+    title: "150% até R$1.500",
+    desc: "Ganhe um super bônus no seu primeiro depósito na J1."
+  },
+  {
+    emoji: "🍀",
+    title: "300 Rodadas Extras",
+    desc: "Rodadas grátis em slots selecionados da J1."
+  },
+  {
+    emoji: "🔥",
+    title: "10% Cashback",
+    desc: "Receba de volta parte das suas apostas na primeira semana."
+  }
+];
