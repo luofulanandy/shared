@@ -20,6 +20,7 @@ import { ref } from "vue";
 import { cardData, text, carnavalExperience, promotionCards } from "../../data";
 import Button from "../components/ui/button/Button.vue";
 import logo from "../../public/img/J1.com.png";
+import LegalSections from "@/components/LegalSections.vue";
 // Featured games for the highlight section
 const featuredGames = [
   {
@@ -187,41 +188,7 @@ const ldJson = JSON.parse(document.getElementById("j1-ldjson").textContent);
         </video>
       </div> -->
 
-      <div class="row flex justify-center">
-        <div class="my-2 flex flex-col sm:flex-row items-center">
-          <a
-            href=""
-            class="text-yellow-300 text-decoration-none hover:text-white me-3"
-            >Regras de Privacidade</a
-          >
-          <a
-            href=""
-            class="text-yellow-300 text-decoration-none hover:text-white"
-            >Regras e Condições</a
-          >
-        </div>
-      </div>
-
-      <section id="politica-privacidade" class="py-5" :class="alignmentClass">
-        <h2 class="text-2xl text-yellow-300">Regras de Privacidade</h2>
-        <p>
-          Sua privacidade é prioridade na J1. Seus dados pessoais são mantidos
-          em total sigilo e utilizados apenas para aprimorar nossos serviços,
-          proporcionando uma experiência ainda melhor para você. Sua privacidade
-          é prioridade na J1.com. Seus dados pessoais são mantidos em total
-          sigilo e utilizados apenas para aprimorar nossos serviços,
-          proporcionando uma experiência ainda melhor para você.
-        </p>
-      </section>
-      <section id="termos-condicoes" class="py-5" :class="alignmentClass">
-        <h2 class="text-2xl text-yellow-300">Regras e Condições</h2>
-        <p>
-          Ao acessar a J1.com, você aceita todas as regras e políticas da
-          plataforma. Leia atentamente as condições para garantir o uso correto
-          dos nossos serviços. O descumprimento pode acarretar restrições ou
-          bloqueio da conta.
-        </p>
-      </section>
+      <LegalSections />
       <!-- Enter Platform -->
       <div class="flex-col">
         <div class="col-12">
