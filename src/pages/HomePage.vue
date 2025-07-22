@@ -172,9 +172,9 @@ const ldJson = JSON.parse(document.getElementById("j1-ldjson").textContent);
     </section>
     <div class="px-[15vw]">
       <!-- *** 這裡動態不同元素跟排版 *** -->
-      <HowToStart :steps="howToStartSteps" />
+      <!-- <HowToStart :steps="howToStartSteps" /> -->
       <!-- <PromotionCards /> -->
-      <J1SportsFeatures />
+      <!-- <J1SportsFeatures /> -->
       <!-- <TermsAndConditions /> -->
       <!-- <FAQ :faqs="faqs" theme="dark" class="my-12" /> -->
       <AboutList :about="about" variant="V1-3" class="my-12" />
