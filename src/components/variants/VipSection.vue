@@ -6,7 +6,7 @@ const iconMap = { Crown, Star, Gem };
 </script>
 
 <template>
-  <section class="py-12 px-4">
+  <section class="py-12">
     <div class="max-w-5xl mx-auto text-center">
       <h2 class="text-3xl font-bold text-primary mb-2">{{ vipSection.title }}</h2>
       <p class="text-lg mb-8">{{ vipSection.subtitle }}</p>
