@@ -222,18 +222,33 @@ export const gamesSection = {
 
 export const promotionCards = [
   {
-    emoji: "🤑",
-    title: "150% até R$1.500",
-    desc: "Ganhe um super bônus no seu primeiro depósito na J1."
+    emoji: "💸",
+    title: "Bônus de 150% até R$1.500",
+    desc: "Aproveite um bônus incrível no seu primeiro depósito na J1.com."
   },
   {
-    emoji: "🍀",
-    title: "300 Rodadas Extras",
-    desc: "Rodadas grátis em slots selecionados da J1."
+    emoji: "🎰",
+    title: "Mais de 300 Giros Grátis",
+    desc: "Desfrute de giros gratuitos em slots especiais selecionados para você."
   },
   {
-    emoji: "🔥",
-    title: "10% Cashback",
-    desc: "Receba de volta parte das suas apostas na primeira semana."
+    emoji: "🔄",
+    title: "Cashback de 10%",
+    desc: "Receba parte das suas apostas de volta durante a primeira semana de jogo."
+  },
+  {
+    emoji: "🏆",
+    title: "Bilhete Dourado",
+    desc: "Participe de sorteios exclusivos e concorra a prêmios especiais toda semana."
+  },
+  {
+    emoji: "⭐",
+    title: "VIP Experience",
+    desc: "Tenha acesso a promoções VIP, atendimento personalizado e recompensas exclusivas para membros fiéis."
+  },
+  {
+    emoji: "🎁",
+    title: "Bônus Surpresa",
+    desc: "Receba bônus inesperados em datas comemorativas e eventos especiais na J1.com."
   }
 ];

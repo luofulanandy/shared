@@ -17,7 +17,7 @@ import { gamesSection } from "../../data.js";
 import { UserPlus, ClipboardEdit, Gift } from "lucide-vue-next";
 import imgs from "@/assets/img";
 import { ref } from "vue";
-import { cardData, text, carnavalExperience } from "../../data";
+import { cardData, text, carnavalExperience, promotionCards } from "../../data";
 import Button from "../components/ui/button/Button.vue";
 import logo from "../../public/img/J1.com.png";
 // Featured games for the highlight section
@@ -175,8 +175,8 @@ const ldJson = JSON.parse(document.getElementById("j1-ldjson").textContent);
     <div class="px-[15vw]">
       <!-- *** 這裡動態不同元素跟排版 *** -->
       <!-- <HowToStart :steps="howToStartSteps" /> -->
-      <PromotionCards />
-      <!-- <TermsAndConditions /> -->
+      <PromotionCards :cards="promotionCards" />
+      <CollapsibleCard />
       <!-- <FAQ :faqs="faqs" theme="dark" class="my-12" /> -->
       <!-- <AboutList :about="about" variant="V1-3" class="my-12" /> -->
       <!-- <div class="my-12 video-container">
