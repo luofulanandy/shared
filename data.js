@@ -3,7 +3,7 @@
 // Donts
 // 1. have casino or slots text in title, but in desc is ok
 // 2. title shouldn't be about: security, more about rewards and prices
-const ldJson = JSON.parse(document.getElementById('j1-ldjson').textContent);
+const ldJson = JSON.parse(document.getElementById("j1-ldjson").textContent);
 
 export const cardData = [
   {
@@ -79,73 +79,84 @@ export const text = {
 export const faq = [
   {
     title: "Como funcionam os jogos de slot online?",
-    description: "Antes de começar, o jogador define o valor da aposta usando os botões “+” e “–” presentes na maioria das slots. Cada máquina tem suas próprias características, e algumas oferecem mais possibilidades de prêmio. Normalmente, em slots com múltiplas linhas de pagamento, apostar em todas as linhas significa multiplicar o valor por linha pelo número total de linhas. Quanto mais linhas forem ativadas, maior será o valor apostado, mas também aumentam as chances de ganhar."
+    description:
+      "Antes de começar, o jogador define o valor da aposta usando os botões “+” e “–” presentes na maioria das slots. Cada máquina tem suas próprias características, e algumas oferecem mais possibilidades de prêmio. Normalmente, em slots com múltiplas linhas de pagamento, apostar em todas as linhas significa multiplicar o valor por linha pelo número total de linhas. Quanto mais linhas forem ativadas, maior será o valor apostado, mas também aumentam as chances de ganhar.",
   },
   {
     title: "É possível jogar slots no celular?",
-    description: "Nossos jogos funcionam perfeitamente em diferentes dispositivos, mantendo a qualidade e as funcionalidades. Basta acessar pelo smartphone ou tablet para curtir seus slots favoritos, com gráficos de alta definição e desempenho igual ao do computador."
+    description:
+      "Nossos jogos funcionam perfeitamente em diferentes dispositivos, mantendo a qualidade e as funcionalidades. Basta acessar pelo smartphone ou tablet para curtir seus slots favoritos, com gráficos de alta definição e desempenho igual ao do computador.",
   },
   {
     title: "Os slots online são confiáveis?",
-    description: "Na J1, a proteção dos nossos usuários é prioridade máxima. Utilizamos sistemas de segurança e criptografia sempre atualizados para garantir sua tranquilidade. Sua privacidade é essencial, e só trabalhamos com parceiros confiáveis. Assim, você pode jogar com confiança, sabendo que sua segurança está garantida."
+    description:
+      "Na J1, a proteção dos nossos usuários é prioridade máxima. Utilizamos sistemas de segurança e criptografia sempre atualizados para garantir sua tranquilidade. Sua privacidade é essencial, e só trabalhamos com parceiros confiáveis. Assim, você pode jogar com confiança, sabendo que sua segurança está garantida.",
   },
   {
     title: "Quais slots fazem mais sucesso?",
-    description: "Algumas máquinas de slot são constantemente as favoritas dos jogadores. No NetBet, os títulos mais jogados incluem: Starburst da NetEnt; Book of Dead, Fire Joker e Legacy of Dead da Play’n GO; Shining Crown da Amusnet; Wolf Gold da Pragmatic Play; Book of Immortals da iSoftBet."
+    description:
+      "Algumas máquinas de slot são constantemente as favoritas dos jogadores. No NetBet, os títulos mais jogados incluem: Starburst da NetEnt; Book of Dead, Fire Joker e Legacy of Dead da Play’n GO; Shining Crown da Amusnet; Wolf Gold da Pragmatic Play; Book of Immortals da iSoftBet.",
   },
   {
     title: "Quais slots oferecem os melhores prêmios?",
-    description: "No NetBet, selecionamos slots com ótimas oportunidades de ganho. Todas apresentam RTP (Retorno ao Jogador) entre 94% e 96%, acima da média das slots online. Apesar de pequenas variações entre os jogos, todos os títulos do NetBet seguem padrões confiáveis de pagamento."
-  }
-]
+    description:
+      "No NetBet, selecionamos slots com ótimas oportunidades de ganho. Todas apresentam RTP (Retorno ao Jogador) entre 94% e 96%, acima da média das slots online. Apesar de pequenas variações entre os jogos, todos os títulos do NetBet seguem padrões confiáveis de pagamento.",
+  },
+];
 
 // word limit: 80
 export const about = [
   {
-    icon: 'Award',
+    icon: "Award",
     title: "Quais benefícios os bônus de cassino proporcionam?",
-    description: "Os bônus em cassinos online aumentam as chances de vitória dos jogadores. No J1, há várias promoções disponíveis. Para aproveitá-las ao máximo, é importante entender as regras, como o rollover. Por exemplo, um bônus de 100 reais com exigência de 30x requer apostas totais de 3.000 reais antes de liberar o saque."
+    description:
+      "Os bônus em cassinos online aumentam as chances de vitória dos jogadores. No J1, há várias promoções disponíveis. Para aproveitá-las ao máximo, é importante entender as regras, como o rollover. Por exemplo, um bônus de 100 reais com exigência de 30x requer apostas totais de 3.000 reais antes de liberar o saque.",
   },
   {
-    icon: 'ClipboardList',
+    icon: "ClipboardList",
     title: "Como funcionam as condições dos bônus?",
-    description: "As condições dos bônus determinam quantas vezes o valor recebido deve ser apostado antes de ser possível sacar. Slots geralmente contribuem 100% para esse requisito, enquanto outros jogos podem ter peso reduzido. O prazo para cumprir as exigências varia de 7 a 30 dias, podendo haver limites para apostas e saques. Conhecer essas condições evita imprevistos e permite aproveitar melhor as promoções."
+    description:
+      "As condições dos bônus determinam quantas vezes o valor recebido deve ser apostado antes de ser possível sacar. Slots geralmente contribuem 100% para esse requisito, enquanto outros jogos podem ter peso reduzido. O prazo para cumprir as exigências varia de 7 a 30 dias, podendo haver limites para apostas e saques. Conhecer essas condições evita imprevistos e permite aproveitar melhor as promoções.",
   },
   {
-    icon: 'Joystick',
+    icon: "Joystick",
     title: "Por que experimentar jogos grátis em cassinos online?",
-    description: "A opção de jogar gratuitamente no J1.comé ideal para aprender e se divertir sem riscos financeiros. Você pode testar diferentes jogos, entender as regras e experimentar estratégias antes de apostar dinheiro real. Aproveite para ganhar confiança e explorar vários estilos e modos sem limitações."
+    description:
+      "A opção de jogar gratuitamente no J1.comé ideal para aprender e se divertir sem riscos financeiros. Você pode testar diferentes jogos, entender as regras e experimentar estratégias antes de apostar dinheiro real. Aproveite para ganhar confiança e explorar vários estilos e modos sem limitações.",
   },
   {
-    icon: 'Wallet',
+    icon: "Wallet",
     title: "Quais métodos de pagamento estão disponíveis?",
-    description: "A praticidade e a segurança nas transações são essenciais. No J1, você pode escolher entre cartões, transferências bancárias ou carteiras digitais. O site utiliza tecnologia avançada para proteger suas operações. Fique atento ao tempo de processamento e possíveis taxas para selecionar a melhor opção para depósitos e saques."
+    description:
+      "A praticidade e a segurança nas transações são essenciais. No J1, você pode escolher entre cartões, transferências bancárias ou carteiras digitais. O site utiliza tecnologia avançada para proteger suas operações. Fique atento ao tempo de processamento e possíveis taxas para selecionar a melhor opção para depósitos e saques.",
   },
   {
-    icon: 'Headphones',
+    icon: "Headphones",
     title: "Como funciona o suporte ao cliente?",
-    description: "O suporte ao cliente do J1.comestá sempre pronto para ajudar em qualquer situação. Você pode entrar em contato por chat, e-mail ou telefone e receberá um atendimento ágil e eficiente. Conte com a equipe para esclarecer dúvidas sobre pagamentos, promoções ou funcionamento dos jogos sempre que precisar."
-  }
+    description:
+      "O suporte ao cliente do J1.comestá sempre pronto para ajudar em qualquer situação. Você pode entrar em contato por chat, e-mail ou telefone e receberá um atendimento ágil e eficiente. Conte com a equipe para esclarecer dúvidas sobre pagamentos, promoções ou funcionamento dos jogos sempre que precisar.",
+  },
 ];
 
 export const vipSection = {
-  title: 'Clube VIP',
-  subtitle: 'Desfrute de benefícios exclusivos e atendimento personalizado no nosso clube VIP.',
+  title: "Clube VIP",
+  subtitle:
+    "Desfrute de benefícios exclusivos e atendimento personalizado no nosso clube VIP.",
   cards: [
     {
-      icon: 'Crown',
-      title: 'Acesso Prioritário',
-      desc: 'Receba suporte dedicado e acesso antecipado a promoções especiais reservadas para membros VIP.',
+      icon: "Crown",
+      title: "Acesso Prioritário",
+      desc: "Receba suporte dedicado e acesso antecipado a promoções especiais reservadas para membros VIP.",
     },
     {
-      icon: 'Star',
-      title: 'Bônus Exclusivos',
-      desc: 'Aproveite bônus diferenciados, cashback ampliado e recompensas únicas em cada etapa do seu progresso.',
+      icon: "Star",
+      title: "Bônus Exclusivos",
+      desc: "Aproveite bônus diferenciados, cashback ampliado e recompensas únicas em cada etapa do seu progresso.",
     },
     {
-      icon: 'Gem',
-      title: 'Eventos Privados',
-      desc: 'Participe de torneios e eventos exclusivos, com prêmios e experiências reservadas apenas para VIPs.',
+      icon: "Gem",
+      title: "Eventos Privados",
+      desc: "Participe de torneios e eventos exclusivos, com prêmios e experiências reservadas apenas para VIPs.",
     },
   ],
 };
@@ -155,29 +166,56 @@ export const carnavalExperience = {
   desc: "Mergulhe na energia contagiante do Carnaval! Viva momentos únicos, repletos de alegria, cores e experiências inesquecíveis, tudo na J1.com.",
   highlights: [
     {
-      icon: 'PartyPopper',
-      title: 'Alegria sem limites',
-      desc: 'Sinta a vibração do Carnaval com festas, prêmios e diversão garantida para todos os jogadores.'
+      icon: "PartyPopper",
+      title: "Alegria sem limites",
+      desc: "Sinta a vibração do Carnaval com festas, prêmios e diversão garantida para todos os jogadores.",
     },
     {
-      icon: 'Music',
-      title: 'Música e Ritmo',
-      desc: 'Entre no clima com trilhas sonoras animadas e efeitos especiais que trazem a energia do samba e do axé.'
+      icon: "Music",
+      title: "Música e Ritmo",
+      desc: "Entre no clima com trilhas sonoras animadas e efeitos especiais que trazem a energia do samba e do axé.",
     },
     {
-      icon: 'Users',
-      title: 'Comunidade Unida',
-      desc: 'Participe de eventos coletivos, desafios e promoções exclusivas para celebrar junto com outros jogadores.'
+      icon: "Users",
+      title: "Comunidade Unida",
+      desc: "Participe de eventos coletivos, desafios e promoções exclusivas para celebrar junto com outros jogadores.",
     },
     {
-      icon: 'Confetti',
-      title: 'Premiações Especiais',
-      desc: 'Aproveite sorteios e bônus exclusivos durante o Carnaval, com chances extras de ganhar.'
+      icon: "Confetti",
+      title: "Premiações Especiais",
+      desc: "Aproveite sorteios e bônus exclusivos durante o Carnaval, com chances extras de ganhar.",
     },
     {
-      icon: 'Ticket',
-      title: 'Acesso VIP',
-      desc: 'Garanta seu lugar em eventos e promoções limitadas, reservadas para participantes do Carnaval Experience.'
+      icon: "Ticket",
+      title: "Acesso VIP",
+      desc: "Garanta seu lugar em eventos e promoções limitadas, reservadas para participantes do Carnaval Experience.",
+    },
+  ],
+};
+
+export const gamesSection = {
+  title: "Categorias de Jogos",
+  desc: "Descubra as diversas categorias de jogos disponíveis na J1.com e encontre a experiência perfeita para o seu perfil. Em Jogos de Mesa, você pode desafiar suas habilidades em clássicos como roleta, blackjack e bacará, aproveitando estratégias e emoção a cada rodada. No universo dos E-sports, mergulhe em competições eletrizantes e torne-se parte da comunidade gamer. Os Jogos para Celular oferecem praticidade e diversão em qualquer lugar, com títulos otimizados para dispositivos móveis. E, em Favoritos, reúna os jogos que mais gosta para acesso rápido e personalizado. Explore, jogue e vença!",
+  categories: [
+    {
+      icon: "Dice3",
+      title: "Jogos de Mesa",
+      desc: "Desafie suas habilidades em clássicos como roleta, blackjack e bacará, com gráficos modernos e mesas interativas. Aproveite bônus exclusivos, torneios especiais e uma comunidade ativa pronta para compartilhar dicas. Venha viver a tradição dos cassinos com inovação e segurança na J1.com!"
+    },
+    {
+      icon: "Gamepad2",
+      title: "E-sports",
+      desc: "Aposte em grandes torneios de jogos como League of Legends, Dota 2 e CS:GO. Acompanhe partidas ao vivo, participe de promoções exclusivas e aproveite uma plataforma segura para suas apostas. Na J1.com, a emoção dos E-sports está ao seu alcance!"
+    },
+    {
+      icon: "Smartphone",
+      title: "Jogos para Celular",
+      desc: "Jogue onde e quando quiser com títulos otimizados para dispositivos móveis. Descubra lançamentos frequentes, bônus especiais e uma experiência personalizada. Acesse seus jogos favoritos com facilidade e segurança, e compartilhe a diversão com amigos!"
+    },
+    {
+      icon: "Star",
+      title: "Favoritos",
+      desc: "Tenha acesso rápido aos jogos que mais gosta. Adicione títulos à sua lista personalizada, acompanhe novidades e aproveite promoções especiais. Com a J1.com, tudo o que você curte está pronto para ser explorado a qualquer momento!"
     }
   ]
 };

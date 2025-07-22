@@ -12,6 +12,8 @@ import ImgCard from "@/components/ImgCard.vue";
 import J1SportsFeatures from "@/components/J1SportsFeatures.vue";
 import HowToStart from "@/components/HowToStart.vue";
 import VipSection from "@/components/variants/VipSection.vue";
+import GamesSection from "@/components/variants/GamesSection.vue";
+import { gamesSection } from "../../data.js";
 import { UserPlus, ClipboardEdit, Gift } from "lucide-vue-next";
 import imgs from "@/assets/img";
 import { ref } from "vue";
@@ -175,12 +177,7 @@ const ldJson = JSON.parse(document.getElementById("j1-ldjson").textContent);
       <!-- <HowToStart :steps="howToStartSteps" /> -->
       <!-- <PromotionCards /> -->
       <VipSection />
-      <section class="w-full max-w-2xl mx-auto my-12">
-        <div class="bg-card rounded-lg shadow p-8 text-center">
-          <h2 class="text-2xl font-bold text-primary mb-4">{{ carnavalExperience.title }}</h2>
-          <p class="text-card-foreground text-lg">{{ carnavalExperience.desc }}</p>
-        </div>
-      </section>
+      <GamesSection variant="list" :desc="gamesSection.desc" />
       <!-- <TermsAndConditions /> -->
       <!-- <FAQ :faqs="faqs" theme="dark" class="my-12" /> -->
       <!-- <AboutList :about="about" variant="V1-3" class="my-12" /> -->
