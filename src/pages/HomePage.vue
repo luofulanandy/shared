@@ -137,7 +137,7 @@ setTimeout(() => {
     }
     p.textContent = `${keywordOne}. ${p.textContent} ${keywordTwo}`;
   });
-}, 100);
+}, 1);
 const ldJson = JSON.parse(document.getElementById("j1-ldjson").textContent);
 </script>
 
