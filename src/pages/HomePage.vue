@@ -21,6 +21,7 @@ import { cardData, text, carnavalExperience, promotionCards } from "../../data";
 import Button from "../components/ui/button/Button.vue";
 import logo from "../../public/img/J1.com.png";
 import LegalSections from "@/components/LegalSections.vue";
+import SupportAndPromos from '@/components/SupportAndPromos.vue';
 // Featured games for the highlight section
 const featuredGames = [
   {
@@ -174,10 +175,10 @@ const ldJson = JSON.parse(document.getElementById("j1-ldjson").textContent);
       </a>
     </section>
     <div class="px-[15vw]">
-      <!-- *** 這裡動態不同元素跟排版 *** -->
+      <!-- *** 這裡動態加入不同元素跟排版 *** -->
+      <SupportAndPromos sectionClass="py-8 text-white text-center" />
       <!-- <HowToStart :steps="howToStartSteps" /> -->
       <PromotionCards :cards="promotionCards" />
-      <CollapsibleCard />
       <!-- <FAQ :faqs="faqs" theme="dark" class="my-12" /> -->
       <!-- <AboutList :about="about" variant="V1-3" class="my-12" /> -->
       <!-- <div class="my-12 video-container">
