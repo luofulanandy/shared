@@ -152,7 +152,7 @@ const ldJson = JSON.parse(document.getElementById("j1-ldjson").textContent);
     >
       <div class="w-2/3 mx-auto">
         <div class="bg-card rounded-lg shadow p-6 text-center">
-          <h3 class="text-xl font-bold text-primary mb-2">
+          <h3 class="text-xl font-bold text-black mb-2">
             Viva a emoção máxima nos jogos da J1.com!
           </h3>
           <p class="text-card-foreground text-base">
