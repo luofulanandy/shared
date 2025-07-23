@@ -2,6 +2,8 @@
 import { Button } from "@/components/ui/button";
 import { useRouter, useRoute } from "vue-router";
 import { onMounted, reactive } from "vue";
+import { toAscii } from "@/utils/global";
+
 const router = useRouter();
 const route = useRoute();
 function navigate() {
@@ -15,16 +17,13 @@ interface NavItem {
 }
 const routes = router.getRoutes();
 const navItems: NavItem[] = reactive(
-  routes.map((route) => ({
-    label: route.path,
-    isActive: false,
-    route: route.path,
-  }))
-  //   [
-  //   // { label: "promoções", isActive: false, route: "/promoções" },
-  //   { label: "sobre", isActive: false, route: "/sobre" },
-  //   { label: "baixar", isActive: false, route: "/baixar" },
-  // ]
+  routes
+    .filter((route) => route.path !== "/")
+    .map((route) => ({
+      label: route.path.replace(".html", "").replace("/", ""),
+      isActive: false,
+      route: toAscii(route.path),
+    }))
 );
 
 const onNavItemClick = (item) => {

@@ -18,4 +18,15 @@ async function fetchUnsplashImages(keyword, perPage = 10) {
   }
 }
 
-export { fetchUnsplashImages };
+function toAscii(str) {
+  return str
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/ç/g, "c")
+    .replace(/Ç/g, "C");
+}
+
+console.log(toAscii("ÀÁÂÃÄÅÇÈÉÊËÌÍÎÏÑÒÓÔÕÖÙÚÛÜÝàáâãäåçèéêëìíîïñòóôõöùúûüýÿ"));
+// Output: "AAAAAACEEEEIIIINOOOOOUUUUYaaaaaaceeeeiiiinooooouuuuyy"
+
+export { fetchUnsplashImages, toAscii };

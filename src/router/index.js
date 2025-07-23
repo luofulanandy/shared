@@ -4,6 +4,7 @@ import HomePage from "@/pages/HomePage.vue";
 import PromotionsPage from "@/pages/PromotionsPage.vue";
 import DownloadPage from "@/pages/DownloadPage.vue";
 import AboutPage from "@/pages/AboutPage.vue";
+
 const routes = [
   {
     path: "/",
@@ -40,7 +41,7 @@ const routes = [
 ];
 routes.forEach((route) => {
   if (route.path === "/") return;
-  route.path += ".html";
+  route.path = route.path + ".html";
 });
 const router = createRouter({
   history: createWebHistory(),
