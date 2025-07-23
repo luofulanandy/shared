@@ -4,7 +4,6 @@ import HomePage from "@/pages/HomePage.vue";
 import PromotionsPage from "@/pages/PromotionsPage.vue";
 import DownloadPage from "@/pages/DownloadPage.vue";
 import AboutPage from "@/pages/AboutPage.vue";
-import { toAscii } from "@/utils/global";
 
 // path用 ASCII 編碼  name用原文 顯示在Navbar用
 const routes = [
