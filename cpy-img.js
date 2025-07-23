@@ -16,34 +16,30 @@ const dest = path.join(__dirname, "src", "assets", "img");
 if (!fs.existsSync(dest)) fs.mkdirSync(dest, { recursive: true });
 if (!fs.existsSync(usedFolder)) fs.mkdirSync(usedFolder, { recursive: true });
 
+// Get number of images to process from command line args
+const numImages = parseInt(process.argv[2], 10) || Infinity;
+
 // 1. Move the target files to 使用過, don't change name
-const files = fs.readdirSync(path.dirname(source));
-const imageFiles = files.filter((f) => /\.(jpg|jpeg|png|svg)$/i.test(f));
+const files = fs.readdirSync(source);
+const imageFiles = files.filter((f) => /\.(jpg|jpeg|png|svg)$/i.test(f)).slice(0, numImages);
+
+// Track files moved in this run
+const movedFiles = [];
 
 imageFiles.forEach((imageFile) => {
-  const srcPath = path.join(path.dirname(source), imageFile);
+  const srcPath = path.join(source, imageFile);
   const usedDest = path.join(usedFolder, imageFile);
   if (fs.existsSync(srcPath)) {
     fs.renameSync(srcPath, usedDest); // Move original file
     console.log(`Moved ${imageFile} to ${usedFolder}`);
-
-    // 2. In 使用過, find exact file name and copy to src/assets/img folder
-    if (fs.existsSync(usedDest)) {
-      const destPath = path.join(dest, imageFile);
-      fs.copyFileSync(usedDest, destPath);
-      console.log(`Copied ${usedDest} to ${destPath}`);
-    } else {
-      console.error(`File not found in 使用過: ${usedDest}`);
-    }
+    movedFiles.push(imageFile);
   }
 });
 
 // jpg 比 png 小
-function renameAndConvertToJpg(src, dest) {
-  const files = fs.readdirSync(src);
+function renameAndConvertToJpg(src, dest, files) {
   let counter = 1;
-
-  files.forEach((file) => {
+  for (const file of files) {
     const srcPath = path.join(src, file);
     if (fs.lstatSync(srcPath).isFile()) {
       const newFileName = `img (${counter}).jpg`;
@@ -62,8 +58,8 @@ function renameAndConvertToJpg(src, dest) {
 
       counter++;
     }
-  });
+  }
 }
 
-// Convert and rename
-renameAndConvertToJpg(source, dest);
+// Convert and rename only the files moved in this run
+renameAndConvertToJpg(usedFolder, dest, movedFiles);
