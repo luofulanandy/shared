@@ -194,60 +194,60 @@ export const carnavalExperience = {
 };
 
 export const gamesSection = {
-  title: "Categorias de Jogos",
-  desc: "Descubra as diversas categorias de jogos disponíveis na J1.com e encontre a experiência perfeita para o seu perfil. Em Jogos de Mesa, você pode desafiar suas habilidades em clássicos como roleta, blackjack e bacará, aproveitando estratégias e emoção a cada rodada. No universo dos E-sports, mergulhe em competições eletrizantes e torne-se parte da comunidade gamer. Os Jogos para Celular oferecem praticidade e diversão em qualquer lugar, com títulos otimizados para dispositivos móveis. E, em Favoritos, reúna os jogos que mais gosta para acesso rápido e personalizado. Explore, jogue e vença!",
+  title: "Tipos de Jogos",
+  desc: "Explore as diferentes opções de jogos na J1.com e encontre a diversão ideal para você. Em Jogos de Mesa, teste suas estratégias em clássicos como roleta, blackjack e bacará, com muita emoção a cada rodada. No mundo dos E-sports, viva disputas intensas e faça parte da comunidade gamer. Os Jogos para Celular trazem praticidade e entretenimento em qualquer lugar, com títulos feitos para dispositivos móveis. Em Favoritos, reúna os jogos que mais curte para acessar rapidamente. Experimente, jogue e conquiste!",
   categories: [
     {
       icon: "Dice3",
       title: "Jogos de Mesa",
-      desc: "Desafie suas habilidades em clássicos como roleta, blackjack e bacará, com gráficos modernos e mesas interativas. Aproveite bônus exclusivos, torneios especiais e uma comunidade ativa pronta para compartilhar dicas. Venha viver a tradição dos cassinos com inovação e segurança na J1.com!"
+      desc: "Coloque suas habilidades à prova em jogos clássicos como roleta, blackjack e bacará, com mesas modernas e interativas. Ganhe bônus, participe de torneios e troque dicas com outros jogadores. Viva a tradição dos cassinos com inovação e segurança na J1.com!"
     },
     {
       icon: "Gamepad2",
       title: "E-sports",
-      desc: "Aposte em grandes torneios de jogos como League of Legends, Dota 2 e CS:GO. Acompanhe partidas ao vivo, participe de promoções exclusivas e aproveite uma plataforma segura para suas apostas. Na J1.com, a emoção dos E-sports está ao seu alcance!"
+      desc: "Aposte em grandes campeonatos de League of Legends, Dota 2 e CS:GO. Assista partidas ao vivo, aproveite promoções e aposte com segurança. Na J1.com, a emoção dos E-sports está garantida!"
     },
     {
       icon: "Smartphone",
       title: "Jogos para Celular",
-      desc: "Jogue onde e quando quiser com títulos otimizados para dispositivos móveis. Descubra lançamentos frequentes, bônus especiais e uma experiência personalizada. Acesse seus jogos favoritos com facilidade e segurança, e compartilhe a diversão com amigos!"
+      desc: "Jogue quando e onde quiser com títulos feitos para o seu celular. Descubra novidades, bônus e uma experiência personalizada. Compartilhe a diversão com amigos e jogue com segurança!"
     },
     {
       icon: "Star",
       title: "Favoritos",
-      desc: "Tenha acesso rápido aos jogos que mais gosta. Adicione títulos à sua lista personalizada, acompanhe novidades e aproveite promoções especiais. Com a J1.com, tudo o que você curte está pronto para ser explorado a qualquer momento!"
+      desc: "Acesse rapidamente os jogos que mais gosta. Monte sua lista personalizada, fique por dentro das novidades e aproveite promoções especiais. Na J1.com, tudo o que você adora está sempre à mão!"
     }
   ]
 };
 
 export const promotionCards = [
   {
-    emoji: "💸",
+    emoji: "🪙",
     title: "Bônus de 150% até R$1.500",
-    desc: "Aproveite um bônus incrível no seu primeiro depósito na J1.com."
+    desc: "Ganhe um super bônus no seu primeiro depósito na J1.com."
   },
   {
-    emoji: "🎰",
+    emoji: "🕹️",
     title: "Mais de 300 Giros Grátis",
-    desc: "Desfrute de giros gratuitos em slots especiais selecionados para você."
+    desc: "Aproveite giros gratuitos em slots especiais escolhidos para você."
   },
   {
-    emoji: "🔄",
+    emoji: "🔁",
     title: "Cashback de 10%",
-    desc: "Receba parte das suas apostas de volta durante a primeira semana de jogo."
+    desc: "Receba parte das suas apostas de volta na primeira semana de jogo."
   },
   {
-    emoji: "🏆",
+    emoji: "🥇",
     title: "Bilhete Dourado",
-    desc: "Participe de sorteios exclusivos e concorra a prêmios especiais toda semana."
+    desc: "Entre em sorteios exclusivos e concorra a prêmios toda semana."
   },
   {
-    emoji: "⭐",
+    emoji: "🌟",
     title: "VIP Experience",
-    desc: "Tenha acesso a promoções VIP, atendimento personalizado e recompensas exclusivas para membros fiéis."
+    desc: "Tenha acesso a promoções VIP, atendimento especial e recompensas exclusivas para membros fiéis."
   },
   {
-    emoji: "🎁",
+    emoji: "🎉",
     title: "Bônus Surpresa",
     desc: "Receba bônus inesperados em datas comemorativas e eventos especiais na J1.com."
   }
