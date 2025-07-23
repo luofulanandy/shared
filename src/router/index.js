@@ -4,7 +4,9 @@ import HomePage from "@/pages/HomePage.vue";
 import PromotionsPage from "@/pages/PromotionsPage.vue";
 import DownloadPage from "@/pages/DownloadPage.vue";
 import AboutPage from "@/pages/AboutPage.vue";
+import { toAscii } from "@/utils/global";
 
+// path用 ASCII 編碼  name用原文 顯示在Navbar用
 const routes = [
   {
     path: "/",
@@ -19,17 +21,17 @@ const routes = [
   // },
   {
     path: "/promocoes",
-    name: "Promotions",
+    name: "Promoções",
     component: PromotionsPage,
   },
   {
     path: "/baixar",
-    name: "Download",
+    name: "Baixar",
     component: DownloadPage,
   },
   {
     path: "/sobre",
-    name: "About",
+    name: "Sobre",
     component: AboutPage,
   },
   // Catch-all route for undefined paths 必須放最後
@@ -49,11 +51,11 @@ const router = createRouter({
 });
 router.beforeEach((to, from, next) => {
   // If the path does not end with .html and is not the root, redirect to .html version
+  console.log(decodeURIComponent(to.path));
+  console.log(routes);
   if (to.path !== "/" && !to.path.endsWith(".html")) {
-    console.log(decodeURIComponent(to.path) + ".html");
-    console.log(routes);
     next({
-      path: decodeURIComponent(to.path) + ".html",
+      path: decodeURIComponent(to.path),
       query: to.query,
       hash: to.hash,
     });

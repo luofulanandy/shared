@@ -20,7 +20,7 @@ const navItems: NavItem[] = reactive(
   routes
     .filter((route) => route.path !== "/")
     .map((route) => ({
-      label: route.path.replace(".html", "").replace("/", ""),
+      label: route.name.replace(".html", "").replace("/", ""),
       isActive: false,
       route: toAscii(route.path),
     }))
@@ -42,10 +42,7 @@ const onNavItemClick = (item) => {
 
 onMounted(() => {
   navItems.forEach((navItem) => {
-    if (
-      navItem.route ===
-      decodeURIComponent(window.location.pathname).replace(".html", "")
-    ) {
+    if (navItem.route === decodeURIComponent(window.location.pathname)) {
       navItem.isActive = true;
     }
   });

@@ -26,7 +26,4 @@ function toAscii(str) {
     .replace(/Ç/g, "C");
 }
 
-console.log(toAscii("ÀÁÂÃÄÅÇÈÉÊËÌÍÎÏÑÒÓÔÕÖÙÚÛÜÝàáâãäåçèéêëìíîïñòóôõöùúûüýÿ"));
-// Output: "AAAAAACEEEEIIIINOOOOOUUUUYaaaaaaceeeeiiiinooooouuuuyy"
-
 export { fetchUnsplashImages, toAscii };
