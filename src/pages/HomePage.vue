@@ -123,15 +123,16 @@ const externalLinks = [
 setTimeout(() => {
   document.querySelectorAll("img").forEach((img) => (img.alt = "J1.com.png"));
 
-  const keywordOne = "Junte-se ao J1";
-  const keywordTwo = "Somente em J1.com e J1";
+  // const keywordOne = "Junte-se ao J1";
+  const keywordOne = "";
+  const keywordTwo = "Somente em J1.com e J1.";
   document.querySelectorAll("p").forEach((p, i) => {
     if (p.className.includes("hero-desc")) return;
     if (i % 2) {
-      p.textContent = `${keywordTwo}. ${p.textContent} ${keywordOne}`;
+      p.textContent = `${keywordTwo} ${p.textContent} ${keywordOne}`;
       return;
     }
-    p.textContent = `${keywordOne}. ${p.textContent} ${keywordTwo}`;
+    p.textContent = `${keywordOne} ${p.textContent} ${keywordTwo}`;
   });
 }, 1);
 // END
@@ -141,11 +142,11 @@ setTimeout(() => {
   <section class="py-5 text-white">
     <PromoSection :text="promoText" />
     <!-- separator -->
-    <section class="bg-secondary absolute w-[100vw] h-[70px] py-2">
+    <!-- <section class="bg-secondary absolute w-[100vw] h-[70px] py-2">
       <h2 class="text-center text-black align-middle pt-1">
         Entre para o time vencedor da J1.com!
       </h2>
-    </section>
+    </section> -->
 
     <section
       id="Registrar"
@@ -156,24 +157,22 @@ setTimeout(() => {
           <h3 class="text-xl font-bold text-black mb-2">
             Viva a emoção máxima nos jogos da J1.com!
           </h3>
-          <p class="text-card-foreground text-base">
+          <p class="text-card-foreground text-base my-4">
             Desafios eletrizantes, adrenalina pura e momentos inesquecíveis
             esperam por você. Aqui, cada partida é uma nova oportunidade de
             vitória — para iniciantes e veteranos! Somente em J1.com e J1.
           </p>
+          <a
+            href="#Sobre"
+            rel="nofollow noopener noreferrer"
+            title="Comece agora no J1"
+          >
+            <Button variant="default"> COMECE AGORA </Button>
+          </a>
         </div>
       </div>
     </section>
-    <section class="bg-secondary py-2 text-center h-[70px] w-[100vw]">
-      <a
-        href="#Sobre"
-        rel="nofollow noopener noreferrer"
-        title="Comece agora no J1"
-      >
-        <Button variant="default"> COMECE AGORA </Button>
-      </a>
-    </section>
-    <div class="px-[15vw]">
+    <div id="Sobre" class="px-[15vw]">
       <!-- *** 這裡動態加入不同元素跟排版 *** -->
       <SupportAndPromos sectionClass="py-8 text-white text-center" />
       <!-- <HowToStart :steps="howToStartSteps" /> -->

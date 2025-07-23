@@ -3,8 +3,8 @@
 </template>
 
 <script setup>
-import data from "@/data"
 import { reactive } from "vue";
+// data is file-scoped for differentiation
 const list = reactive([
   {
     name: "",

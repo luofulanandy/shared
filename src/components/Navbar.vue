@@ -2,8 +2,6 @@
 import { Button } from "@/components/ui/button";
 import { useRouter, useRoute } from "vue-router";
 import { onMounted, reactive } from "vue";
-import * as data from "@/data";
-console.log(data);
 const router = useRouter();
 const route = useRoute();
 function navigate() {
