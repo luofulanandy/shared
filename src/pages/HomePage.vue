@@ -19,7 +19,7 @@ import imgs from "@/assets/img";
 import { ref } from "vue";
 import { cardData, text, carnavalExperience, promotionCards } from "../../data";
 import Button from "../components/ui/button/Button.vue";
-import logo from "../../public/img/J1.com.png";
+import logo from "/img/J1.com.png";
 import LegalSections from "@/components/LegalSections.vue";
 import SupportAndPromos from "@/components/SupportAndPromos.vue";
 // Featured games for the highlight section
