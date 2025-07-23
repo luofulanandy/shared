@@ -8,5 +8,5 @@ import Footer from "./components/Footer.vue";
   <main class="">
     <router-view />
   </main>
-  <!-- <Footer /> -->
+  <Footer />
 </template>

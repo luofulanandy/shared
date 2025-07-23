@@ -21,7 +21,7 @@ import { cardData, text, carnavalExperience, promotionCards } from "../../data";
 import Button from "../components/ui/button/Button.vue";
 import logo from "../../public/img/J1.com.png";
 import LegalSections from "@/components/LegalSections.vue";
-import SupportAndPromos from '@/components/SupportAndPromos.vue';
+import SupportAndPromos from "@/components/SupportAndPromos.vue";
 // Featured games for the highlight section
 const featuredGames = [
   {
@@ -134,7 +134,6 @@ setTimeout(() => {
     p.textContent = `${keywordOne}. ${p.textContent} ${keywordTwo}`;
   });
 }, 1);
-const ldJson = JSON.parse(document.getElementById("j1-ldjson").textContent);
 // END
 </script>
 
@@ -233,26 +232,6 @@ const ldJson = JSON.parse(document.getElementById("j1-ldjson").textContent);
         </div>
         <br />
       </div>
-      <div>
-        <footer class="flex justify-center text-center">
-          <div>
-            <img
-              src="/img/J1.com.png"
-              alt="Logo J1.com no rodapé"
-              width="100px"
-              height="100px"
-              class="mx-auto my-2"
-            />
-            <div>{{ ldJson.name }}</div>
-            <small
-              >Rua Haddock Lobo, 595 – Cerqueira César, CEP 01414-001, São Paulo
-              - SP, Brasil</small
-            ><br />
-            <small>© 2025 J1.com — Todos os direitos reservados.</small>
-          </div>
-        </footer>
-      </div>
-      <!-- keywords -->
     </div>
   </section>
 </template>

@@ -1,16 +1,16 @@
 <template>
   <div class="pt-8">
     <!-- Hero Section -->
-    <section class="w-full py-12 bg-gradient-to-br from-primary to-secondary text-center">
+    <!-- <section class="w-full py-12 bg-gradient-to-br from-primary to-secondary text-center">
       <div class="container mx-auto px-4 flex flex-col items-center">
         <img src="@/assets/img/img (1).png" alt="Sobre o J1.comCasino" class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-xl mb-6" />
         <h1 class="text-4xl md:text-5xl font-extrabold mb-2 drop-shadow-lg text-primary">Sobre o <span class="text-accent">J1</span> Casino</h1>
         <p class="text-lg md:text-2xl font-medium max-w-2xl mx-auto mb-6 opacity-90 text-primary-foreground">Mais que um cassino, uma experiência confiável e emocionante.</p>
       </div>
-    </section>
+    </section> -->
 
     <!-- Features Grid (6 cards, 6 images) -->
-    <section class="py-12 bg-white">
+    <!-- <section class="py-12 bg-white">
       <div class="container mx-auto px-4">
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">Nossos Diferenciais</h2>
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -46,7 +46,7 @@
           </div>
         </div>
       </div>
-    </section>
+    </section> -->
 
     <!-- Mission Section -->
     <section class="py-12 bg-gradient-to-br from-primary to-secondary text-white mb-8">

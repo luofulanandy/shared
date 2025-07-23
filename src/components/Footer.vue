@@ -1,113 +1,23 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+const ldJson = JSON.parse(document.getElementById("j1-ldjson").textContent);
+</script>
 
 <template>
-  <footer
-    class="w-full mb-16 via-casino-darkGray border-t border-casino-gold/20"
-  >
-    <!-- Main Footer Content -->
-    <div class="max-w-7xl mx-auto px-4 py-8 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
-        <!-- Company Info -->
-        <div class="col-span-1 md:col-span-2">
-          <div class="flex items-center mb-4">
-            <img
-              src="../../public/img/J1.com.png"
-              alt="J1Casino"
-              class="h-10 w-auto mr-3"
-            />
-            <span class="text-black font-bold text-xl">J1Casino</span>
-          </div>
-          <p class="text-gray-800 text-sm mb-4 max-w-md">
-            O melhor casino online com jogos de slots, mesa e muito mais. Ganhe
-            grandes prêmios com nossos jackpots incríveis!
-          </p>
-          <div>© 2025 J1Casino. Todos os direitos reservados.</div>
-        </div>
-
-        <!-- Quick Links -->
-        <!-- <div>
-          <h3 class="text-black font-bold text-lg mb-4">Jogos</h3>
-          <ul class="space-y-2">
-            <li>
-              <a
-                href="#"
-                class="text-gray-800 hover:text-black transition-colors duration-300 text-sm"
-                >Slots</a
-              >
-            </li>
-            <li>
-              <a
-                href="#"
-                class="text-gray-800 hover:text-black transition-colors duration-300 text-sm"
-                >Mesa</a
-              >
-            </li>
-            <li>
-              <a
-                href="#"
-                class="text-gray-800 hover:text-black transition-colors duration-300 text-sm"
-                >Live Casino</a
-              >
-            </li>
-            <li>
-              <a
-                href="#"
-                class="text-gray-800 hover:text-black transition-colors duration-300 text-sm"
-                >Jackpots</a
-              >
-            </li>
-            <li>
-              <a
-                href="#"
-                class="text-gray-800 hover:text-black transition-colors duration-300 text-sm"
-                >Promoções</a
-              >
-            </li>
-          </ul>
-        </div> -->
-
-        <!-- Support -->
-        <!-- <div>
-          <h3 class="text-black font-bold text-lg mb-4">Suporte</h3>
-          <ul class="space-y-2">
-            <li>
-              <a
-                href="#"
-                class="text-gray-800 hover:text-black transition-colors duration-300 text-sm"
-                >Ajuda</a
-              >
-            </li>
-            <li>
-              <a
-                href="#"
-                class="text-gray-800 hover:text-black transition-colors duration-300 text-sm"
-                >Contato</a
-              >
-            </li>
-            <li>
-              <a
-                href="#"
-                class="text-gray-800 hover:text-black transition-colors duration-300 text-sm"
-                >FAQ</a
-              >
-            </li>
-            <li>
-              <a
-                href="#"
-                class="text-gray-800 hover:text-black transition-colors duration-300 text-sm"
-                >Termos</a
-              >
-            </li>
-            <li>
-              <a
-                href="#"
-                class="text-gray-800 hover:text-black transition-colors duration-300 text-sm"
-                >Privacidade</a
-              >
-            </li>
-          </ul>
-        </div> -->
-      </div>
+  <footer class="flex justify-center text-center text-white py-5">
+    <div>
+      <img
+        src="/img/J1.com.png"
+        alt="Logo J1.com no rodapé"
+        width="100px"
+        height="100px"
+        class="mx-auto my-2"
+      />
+      <div>{{ ldJson.name }}</div>
+      <small
+        >Rua Haddock Lobo, 595 – Cerqueira César, CEP 01414-001, São Paulo - SP,
+        Brasil</small
+      ><br />
+      <small>© 2025 J1.com — Todos os direitos reservados.</small>
     </div>
   </footer>
 </template>
