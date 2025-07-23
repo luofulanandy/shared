@@ -11,15 +11,16 @@ const title = props.text.title;
 </script>
 
 <template>
-  <section class="px-4 pt-12 pb-4 flex mt-12 sm:mx-[15vw]">
+  <section class="px-4 pt-12 pb-4 flex mt-12 sm:mx-[15vw] ml-16">
     <div class="mx-auto text-center relative justify-center">
       <div class="flex flex-col lg:flex-row">
+        <!-- col -->
         <div
-          class="w-[80vw] sm:w-[350px] mr-8 flex flex-col items-start lg:items-start ml-0 text-left"
+          class="w-[80vw] sm:w-[350px] mr-8 flex flex-col items-start ml-0 text-start"
         >
-          <h1 class="text-3xl mb-4 text-yellow-300">
+          <h2 class="text-2xl mb-4 text-yellow-300">
             {{ title }}
-          </h1>
+          </h2>
           <p class="mb-6 text-lg text-white hero-desc">{{ props.text.desc }}</p>
           <a
             href="#Registrar"

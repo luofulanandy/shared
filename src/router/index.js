@@ -8,6 +8,7 @@ const routes = [
   {
     path: "/",
     name: "Home",
+    showNav: false,
     component: HomePage,
   },
   // {

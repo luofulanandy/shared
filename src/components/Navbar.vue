@@ -13,11 +13,19 @@ interface NavItem {
   isActive: boolean;
   route?: string;
 }
-const navItems: NavItem[] = reactive([
-  { label: "promoções", isActive: false, route: "/promoções" },
-  { label: "sobre", isActive: false, route: "/sobre" },
-  { label: "baixar", isActive: false, route: "/baixar" },
-]);
+const routes = router.getRoutes();
+const navItems: NavItem[] = reactive(
+  routes.map((route) => ({
+    label: route.path,
+    isActive: false,
+    route: route.path,
+  }))
+  //   [
+  //   // { label: "promoções", isActive: false, route: "/promoções" },
+  //   { label: "sobre", isActive: false, route: "/sobre" },
+  //   { label: "baixar", isActive: false, route: "/baixar" },
+  // ]
+);
 
 const onNavItemClick = (item) => {
   if (item.route) {

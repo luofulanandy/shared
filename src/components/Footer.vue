@@ -3,7 +3,7 @@ const ldJson = JSON.parse(document.getElementById("j1-ldjson").textContent);
 </script>
 
 <template>
-  <footer class="flex justify-center text-center text-white py-5">
+  <footer class="flex justify-center text-center text-white py-5 mx-[20vw]">
     <div>
       <img
         src="/img/J1.com.png"
