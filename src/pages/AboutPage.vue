@@ -1,5 +1,5 @@
 <template>
-  <div class="pt-8">
+  <main class="">
     <!-- Hero Section -->
     <!-- <section class="w-full py-12 bg-gradient-to-br from-primary to-secondary text-center">
       <div class="container mx-auto px-4 flex flex-col items-center">
@@ -55,7 +55,7 @@
         <p class="max-w-2xl mx-auto text-lg">No J1.comCasino, nossa missão é proporcionar uma experiência de entretenimento online segura, envolvente e de alta qualidade. Trabalhamos com paixão para oferecer aos nossos jogadores momentos inesquecíveis, tecnologia de ponta e suporte dedicado. O jogo responsável é a base da diversão duradoura, por isso seguimos padrões rigorosos de conformidade e proteção ao usuário.</p>
       </div>
     </section>
-  </div>
+  </main>
 </template>
 
 <script setup>

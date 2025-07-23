@@ -16,17 +16,17 @@ const routes = [
   //   component: ProductPage,
   // },
   {
-    path: "/promotions",
+    path: "/promocoes",
     name: "Promotions",
     component: PromotionsPage,
   },
   {
-    path: "/download",
+    path: "/baixar",
     name: "Download",
     component: DownloadPage,
   },
   {
-    path: "/about",
+    path: "/sobre",
     name: "About",
     component: AboutPage,
   },
@@ -44,6 +44,20 @@ routes.forEach((route) => {
 const router = createRouter({
   history: createWebHistory(),
   routes,
+});
+router.beforeEach((to, from, next) => {
+  // If the path does not end with .html and is not the root, redirect to .html version
+  if (to.path !== "/" && !to.path.endsWith(".html")) {
+    console.log(decodeURIComponent(to.path) + ".html");
+    console.log(routes);
+    next({
+      path: decodeURIComponent(to.path) + ".html",
+      query: to.query,
+      hash: to.hash,
+    });
+  } else {
+    next();
+  }
 });
 
 export default router;

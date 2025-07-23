@@ -14,10 +14,9 @@ interface NavItem {
   route?: string;
 }
 const navItems: NavItem[] = reactive([
-  // { label: "Início", isActive: false, route: "/" },
-  // { label: "Promoções", isActive: false, route: "/promotions" },
-  // { label: "Sobre", isActive: false, route: "/about" },
-  // { label: "Baixar", isActive: false, route: "/download" },
+  { label: "promoções", isActive: false, route: "/promoções" },
+  { label: "sobre", isActive: false, route: "/sobre" },
+  { label: "baixar", isActive: false, route: "/baixar" },
 ]);
 
 const onNavItemClick = (item) => {
@@ -36,7 +35,10 @@ const onNavItemClick = (item) => {
 
 onMounted(() => {
   navItems.forEach((navItem) => {
-    if (navItem.route === window.location.pathname) {
+    if (
+      navItem.route ===
+      decodeURIComponent(window.location.pathname).replace(".html", "")
+    ) {
       navItem.isActive = true;
     }
   });
@@ -64,7 +66,7 @@ onMounted(() => {
         :class="item.isActive ? 'text-primary' : 'text-white'"
         @click="onNavItemClick(item)"
       >
-        <span>{{ item.label }}</span>
+        <span class="capitalize">{{ item.label }}</span>
       </button>
     </nav>
     <!-- Right: Auth Buttons -->
