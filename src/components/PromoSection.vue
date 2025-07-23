@@ -11,7 +11,7 @@ const title = props.text.title;
 </script>
 
 <template>
-  <section class="px-4 pt-12 pb-4 flex mt-12 sm:mx-[15vw] ml-16">
+  <section class="px-4 pt-12 pb-4 flex ml-16">
     <div class="mx-auto text-center relative justify-center">
       <div class="flex flex-col lg:flex-row">
         <!-- col -->

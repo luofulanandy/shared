@@ -172,7 +172,7 @@ setTimeout(() => {
         </div>
       </div>
     </section>
-    <div id="Sobre" class="px-[15vw]">
+    <div id="Sobre" class="">
       <!-- *** 這裡動態加入不同元素跟排版 *** -->
       <SupportAndPromos sectionClass="py-8 text-white text-center" />
       <!-- <HowToStart :steps="howToStartSteps" /> -->

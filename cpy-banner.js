@@ -1,0 +1,65 @@
+import fs from "fs";
+import path from "path";
+import sharp from "sharp"; // Use sharp for image conversion to PNG
+import { fileURLToPath } from "url";
+// ******************************
+// 取素材圖 (todo)
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+
+// const source = "H:\\.shortcut-targets-by-id\\1YmagolqU1bvOo9NG8bBy8lcThbUc042E\\詳情頁主圖800×800，400x400";
+const source =
+  "H:\\.shortcut-targets-by-id\\1xwsaaMsIPn9_2I3KMW-8yr2yuLEOusWO\\3D卡通\\banner1920×500-800";
+const usedFolder = path.join(source, "使用過_Andy");
+const dest = path.join(__dirname, "src", "assets", "banner");
+
+// Ensure the destination and used folders exist
+if (!fs.existsSync(dest)) fs.mkdirSync(dest, { recursive: true });
+if (!fs.existsSync(usedFolder)) fs.mkdirSync(usedFolder, { recursive: true });
+
+// Get number of images to process from command line args
+const numImages = parseInt(process.argv[2], 10) || Infinity;
+
+// 1. Move the target files to 使用過, don't change name
+const files = fs.readdirSync(source);
+const imageFiles = files.filter((f) => /\.(jpg|jpeg|png|svg)$/i.test(f)).slice(0, numImages);
+
+// Track files moved in this run
+const movedFiles = [];
+
+imageFiles.forEach((imageFile) => {
+  const srcPath = path.join(source, imageFile);
+  const usedDest = path.join(usedFolder, imageFile);
+  if (fs.existsSync(srcPath)) {
+    fs.renameSync(srcPath, usedDest); // Move original file
+    console.log(`Moved ${imageFile} to ${usedFolder}`);
+    movedFiles.push(imageFile);
+  }
+});
+
+// jpg 比 png 小
+function renameAndConvertToJpg(src, dest, files) {
+  let counter = 1;
+  for (const file of files) {
+    const srcPath = path.join(src, file);
+    if (fs.lstatSync(srcPath).isFile()) {
+      const newFileName = `img (${counter}).jpg`;
+      const destPath = path.join(dest, newFileName);
+
+      // Convert to JPG using sharp
+      sharp(srcPath)
+        .toFormat("jpeg")
+        .toFile(destPath)
+        .then(() => {
+          console.log(`Converted and renamed: ${file} -> ${newFileName}`);
+        })
+        .catch((err) => {
+          console.error(`Error converting ${file}:`, err);
+        });
+
+      counter++;
+    }
+  }
+}
+
+// Convert and rename only the files moved in this run
+renameAndConvertToJpg(usedFolder, dest, movedFiles);
