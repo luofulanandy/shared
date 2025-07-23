@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { Crown, Star, Gem } from 'lucide-vue-next';
-import { vipSection } from '../../../data.js';
+import { vipSection } from '../../data.js';
 
 const iconMap = { Crown, Star, Gem };
 </script>

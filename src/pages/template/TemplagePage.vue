@@ -2,10 +2,10 @@
   <div></div>
 </template>
 
-<script setup lang="ts">
+<script setup>
+import data from "@/data"
 import { reactive } from "vue";
-interface ListItem {}
-const list = reactive<ListItem[]>([
+const list = reactive([
   {
     name: "",
   },

@@ -1,5 +1,5 @@
 <script setup>
-import { gamesSection } from "../../../data.js";
+import { gamesSection } from "../../data.js";
 import { Dice3, Gamepad2, Smartphone, Star } from "lucide-vue-next";
 const iconMap = { Dice3, Gamepad2, Smartphone, Star };
 

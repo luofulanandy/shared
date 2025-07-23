@@ -1,5 +1,5 @@
 <script setup>
-import { carnavalExperience } from '../../../data.js';
+import { carnavalExperience } from '../../data.js';
 import { PartyPopper, Music, Users, Confetti, Ticket } from 'lucide-vue-next';
 
 const iconMap = { PartyPopper, Music, Users, Confetti, Ticket };

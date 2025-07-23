@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import { Button } from "@/components/ui/button";
-import { useRouter, useRoute } from 'vue-router';
+import { useRouter, useRoute } from "vue-router";
 import { onMounted, reactive } from "vue";
-
+import * as data from "@/data";
+console.log(data);
 const router = useRouter();
 const route = useRoute();
 function navigate() {
@@ -25,7 +26,7 @@ const onNavItemClick = (item) => {
   if (item.route) {
     router.push(item.route);
   }
-  if(item.isActive) return;
+  if (item.isActive) return;
   navItems.forEach((navItem) => {
     if (navItem.label === item.label) {
       navItem.isActive = !navItem.isActive;
@@ -70,16 +71,16 @@ onMounted(() => {
     </nav>
     <!-- Right: Auth Buttons -->
     <div class="flex gap-2 items-center">
-      <Button 
-        variant="default" 
+      <Button
+        variant="default"
         class="text-xs sm:text-sm font-medium bg-secondary hover:scale-110 transition-all duration-300 shadow-lg"
         @click="navigate"
       >
         Login
       </Button>
-      <Button 
-        variant="default" 
-        class="text-xs sm:text-sm font-medium transition-all hover:scale-110  duration-300 shadow-lg" 
+      <Button
+        variant="default"
+        class="text-xs sm:text-sm font-medium transition-all hover:scale-110 duration-300 shadow-lg"
         @click="navigate"
       >
         Registrar
@@ -95,4 +96,4 @@ onMounted(() => {
 .shadow-dark {
   box-shadow: inset 0 0 5px rgba(255, 255, 255, 0.141);
 }
-</style> 
+</style>
