@@ -54,15 +54,17 @@ function addKeywords(keyword = "Somente em J1.com e J1.") {
     if (!keywordsDiv?.length) {
       return;
     }
-    keywordsDiv.forEach((keyword) => {
-      keyword.querySelectorAll("img").forEach((img) => (img.alt = keyword));
-      keyword.querySelectorAll("p").forEach((p, i) => {
+    keywordsDiv.forEach((div) => {
+      // document.querySelectorAll("img").forEach((img) => (img.alt = keyword));
+      div.querySelectorAll("p").forEach((p, i) => {
+        console.log(p);
         if (p.className.includes("hero-desc")) return;
         // if (i % 2) {
         //   p.textContent = `${keywordTwo} ${p.textContent} ${keywordOne}`;
         //   return;
         // }
         p.textContent = `${p.textContent} ${keyword}`;
+        console.log(p.textContent);
       });
     });
   }, 1);
