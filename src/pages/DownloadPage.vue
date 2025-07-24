@@ -2,14 +2,14 @@
   <div class="page-wrap mx-auto px-4 py-4 max-w-screen-md text-center">
     <div class="space-y-6">
       <Card
-        v-for="({ imgUrl, title, desc, numOfStars, rating }, index) in list"
+        v-for="({ emoji, title, desc, numOfStars, rating }, index) in data.list"
         :key="title"
         class="bg-primaryrounded-lg shadow-md px-6 py-5 mb-6"
       >
         <CardHeader>
           <div class="flex items-start gap-4">
-            <div class="w-12 flex-shrink-0">
-              <img :src="imgUrl" alt="J1.comGame Portal" />
+            <div class="w-12 flex-shrink-0 flex items-center justify-center text-3xl">
+              <span>{{ emoji }}</span>
             </div>
             <div class="flex-1 flex flex-col text-left">
               <CardTitle>{{ title }}</CardTitle>
@@ -64,7 +64,7 @@
 
     <div class="space-y-6">
       <Card
-        v-for="({ title, desc, icon }, index) in list"
+        v-for="({ title, desc, icon }, index) in data.list"
         :key="title"
         class="bg-card rounded-lg shadow-md px-6 py-5"
       >
@@ -78,8 +78,8 @@
           </div>
 
           <!-- Content: Takes remaining space -->
-          <div class="flex-1 flex flex-col text-left">
-            <div class="text-base leading-relaxed">
+          <div class="flex flex-col text-left">
+            <div class="">
               {{ desc }}
             </div>
           </div>
@@ -172,12 +172,6 @@
                 {{ section.updatedOn }}
               </p>
             </div>
-            <div class="flex justify-between items-center">
-              <p class="text-sm">Tamanho do Arquivo:</p>
-              <p class="text-sm font-medium">
-                {{ section.fileSize }}
-              </p>
-            </div>
           </div>
         </section>
       </div>
@@ -193,20 +187,31 @@ import CardHeader from "@/components/ui/card/CardHeader.vue";
 import CardTitle from "@/components/ui/card/CardTitle.vue";
 import CardDescription from "@/components/ui/card/CardDescription.vue";
 import CardContent from "@/components/ui/card/CardContent.vue";
-const list = reactive([
-  {
-    icon: "Download",
-    imgUrl: "/img/J1.com.png",
-    title: "Passo 1: Portal de Jogos",
-    desc: "Os melhores slots e jogos para suas necessidades de entretenimento.",
-  },
-  {
-    icon: "Sparkle",
-    imgUrl: "/img/J1.com.png",
-    title: "Passo 2: Portal de Jogos",
-    desc: "Os melhores slots e jogos para suas necessidades de entretenimento.",
-  },
-]);
+const data = reactive({
+  list: [
+    {
+      emoji: "📱",
+      title: "Baixe o App J1.com",
+      desc: "Tenha acesso rápido e seguro aos melhores jogos, promoções e novidades diretamente no seu celular.",
+    },
+    {
+      emoji: "⚡",
+      title: "Instalação Fácil e Rápida",
+      desc: "Siga o passo a passo para instalar o aplicativo J1.com no seu dispositivo Android ou iOS e comece a jogar em minutos.",
+    },
+    {
+      emoji: "🔒",
+      title: "Segurança Garantida",
+      desc: "Nosso aplicativo é verificado e seguro, garantindo proteção total dos seus dados e transações.",
+    },
+    {
+      emoji: "🕑",
+      title: "Suporte 24h",
+      desc: "Conte com uma equipe de suporte dedicada para tirar dúvidas e resolver qualquer problema a qualquer hora.",
+    },
+  ],
+  cards: [],
+});
 const iosSections = [
   {
     title: "Instalação no iOS (iOS)",
@@ -214,16 +219,16 @@ const iosSections = [
       <path d="M12 2.052L22.536 6.276C22.846 6.413 23.041 6.715 23.031 7.037C22.856 12.075 20.328 16.628 16.124 19.315L12 21.999L7.876 19.315C3.672 16.628 1.144 12.075 0.969 7.037C0.959 6.715 1.154 6.413 1.464 6.276L12 2.052ZM12 4.235L3.004 7.723C3.068 11.71 4.917 15.48 8.441 17.764L12 19.878L15.559 17.764C19.083 15.48 20.932 11.71 20.996 7.723L12 4.235ZM12 7C13.6569 7 15 8.34315 15 10C15 11.6569 13.6569 13 12 13C10.3431 13 9 11.6569 9 10C9 8.34315 10.3431 7 12 7ZM12 9C11.4477 9 11 9.44772 11 10C11 10.5523 11.4477 11 12 11C12.5523 11 13 10.5523 13 10C13 9.44772 12.5523 9 12 9ZM17.0005 17C16.8687 16.1951 16.2465 15.5106 15.2835 15.1542C14.3467 14.8071 13.1995 14.5 12.0005 14.5C10.8015 14.5 9.65431 14.8071 8.71753 15.1542C7.75454 15.5106 7.13232 16.1951 7.00049 17H17.0005Z" />
     </svg>`,
     description: `
-      If our iOS app is distributed outside of the App Store (as an enterprise app): Go to
-      <strong class="font-medium text-gray-700">Settings &gt; General &gt; VPN &amp; Device Management</strong> (or
-      <strong class="font-medium text-gray-700">Profiles &amp; Device Management</strong>). Tap the developer name under "Enterprise App" and then tap
-      <strong class="font-medium text-gray-700">"Trust"</strong>.
+      Se o nosso aplicativo iOS for distribuído fora da App Store (como um app empresarial): Vá em
+      <strong class="font-medium">Ajustes &gt; Geral &gt; VPN e Gerenciamento de Dispositivo</strong> (ou
+      <strong class="font-medium">Perfis e Gerenciamento de Dispositivo</strong>). Toque no nome do desenvolvedor em "App Empresarial" e depois toque em
+      <strong class="font-medium">"Confiar"</strong>.
       <br /><br />
-      <span class="text-sm text-gray-500">
-      If the J1.comapp is available on the App Store, simply search for "J1" and install directly from there.
+      <span class="text-sm ">
+      Se o app J1.com estiver disponível na App Store, basta procurar por "J1" e instalar diretamente por lá.
       </span>`,
     downloadLink: "",
-    downloadText: "Baixe o App J1.comAgora",
+    downloadText: "Baixe o App J1.com Agora",
     safetyText: `Aplicativo oficial e genuíno, verificado para sua segurança. Baixe com confiança.`,
     version: "V2.3.5",
     updatedOn: "2024-03-15",
