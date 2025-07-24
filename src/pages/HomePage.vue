@@ -154,7 +154,7 @@ setTimeout(() => {
     >
       <div class="w-2/3 mx-auto">
         <div class="bg-card rounded-lg shadow p-6 text-center">
-          <h3 class="text-xl font-bold text-black mb-2">
+          <h3 class="text-xl font-bold text-yellow-300 mb-2">
             Viva a emoção máxima nos jogos da J1.com!
           </h3>
           <p class="text-card-foreground text-base my-4">

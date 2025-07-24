@@ -4,75 +4,69 @@
       <Card
         v-for="({ imgUrl, title, desc, numOfStars, rating }, index) in list"
         :key="title"
-        class="bg-primaryrounded-lg shadow-md px-6 py-5"
+        class="bg-primaryrounded-lg shadow-md px-6 py-5 mb-6"
       >
-        <div class="flex items-start gap-4">
-          <div class="w-12 flex-shrink-0">
-            <img src="/img/J1.com.png" alt="J1.comGame Portal" />
-          </div>
-
-          <!-- Content: Takes remaining space -->
-          <div class="flex-1 flex flex-col text-left">
-            <div>
-              {{ title }}
+        <CardHeader>
+          <div class="flex items-start gap-4">
+            <div class="w-12 flex-shrink-0">
+              <img :src="imgUrl" alt="J1.comGame Portal" />
             </div>
-
-            <div class="text-gray-600 text-base leading-relaxed">
-              {{ desc }}
-            </div>
-            <div class="flex">
-              <svg
-                v-for="star in numOfStars"
-                class="w-5 h-5 text-yellow-300"
-                xmlns="http://www.w3.org/2000/svg"
-                viewBox="0 0 20 20"
-                fill="currentColor"
-              >
-                <path
-                  fill-rule="evenodd"
-                  d="M10.868 2.884c-.321-.772-1.415-.772-1.736 0l-1.83 4.401-4.753.381c-.833.067-1.171 1.107-.536 1.651l3.62 3.102-1.106 4.637c-.194.813.691 1.456 1.405 1.02L10 15.591l4.069 2.485c.713.436 1.598-.207 1.404-1.02l-1.106-4.637 3.62-3.102c.635-.544.297-1.584-.536-1.65l-4.752-.382-1.831-4.401z"
-                  clip-rule="evenodd"
-                ></path>
-              </svg>
-              <div class="px-2">
-                {{ rating }}
+            <div class="flex-1 flex flex-col text-left">
+              <CardTitle>{{ title }}</CardTitle>
+              <p>{{ desc }}</p>
+              <div class="flex">
+                <svg
+                  v-for="star in numOfStars"
+                  :key="star"
+                  class="w-5 h-5 text-yellow-300"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M10.868 2.884c-.321-.772-1.415-.772-1.736 0l-1.83 4.401-4.753.381c-.833.067-1.171 1.107-.536 1.651l3.62 3.102-1.106 4.637c-.194.813.691 1.456 1.405 1.02L10 15.591l4.069 2.485c.713.436 1.598-.207 1.404-1.02l-1.106-4.637 3.62-3.102c.635-.544.297-1.584-.536-1.65l-4.752-.382-1.831-4.401z"
+                    clip-rule="evenodd"
+                  ></path>
+                </svg>
+                <div class="px-2">
+                  {{ rating }}
+                </div>
               </div>
             </div>
-
-            <Button
-              class="mt-4 self-start bg-primary text-white font-semibold py-2 px-4 rounded-md hover:bg-primary-700 transition"
-            >
-              Saiba Mais
-            </Button>
           </div>
-        </div>
+        </CardHeader>
+        <CardContent>
+          <Button
+            class="mt-4 self-start bg-primary text-white font-semibold py-2 px-4 rounded-md hover:bg-primary-700 transition"
+          >
+            Saiba Mais
+          </Button>
+        </CardContent>
       </Card>
     </div>
 
     <h2 class="heading-2 text-center p-4">Guia de Instalação dos Jogos</h2>
     <!-- APK -->
-    <h3 class="text-xl font-semibold text-[#4B5563] mb-5 flex items-center">
+    <h3 class="text-xl font-semibold text-white mb-5 flex items-center">
       <svg
         xmlns="http://www.w3.org/2000/svg"
         viewBox="0 0 24 24"
         fill="currentColor"
-        class="w-7 h-7 text-[#4B5563] mr-2"
+        class="w-7 h-7 text-white mr-2"
       >
         <path
           d="M18.596 2.501S16.83 1 12.003 1C7.175 1 5.408 2.501 5.408 2.501L3 4.909V16.5h18V4.909L18.596 2.501zM7.5 10.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm9 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zM5 18.5c0 .828.672 1.5 1.5 1.5h11c.828 0 1.5-.672 1.5-1.5V17H5v1.5z"
-        ></path></svg
-      ><font style="vertical-align: inherit"
-        ><font style="vertical-align: inherit">
-          Instalação no Android (APK)
-        </font></font
-      >
+        ></path>
+      </svg>
+      Instalação no Android
     </h3>
 
     <div class="space-y-6">
       <Card
         v-for="({ title, desc, icon }, index) in list"
         :key="title"
-        class="bg-primaryrounded-lg shadow-md px-6 py-5"
+        class="bg-card rounded-lg shadow-md px-6 py-5"
       >
         <div class="text-left py-2">
           {{ title }}
@@ -85,7 +79,7 @@
 
           <!-- Content: Takes remaining space -->
           <div class="flex-1 flex flex-col text-left">
-            <div class="text-gray-600 text-base leading-relaxed">
+            <div class="text-base leading-relaxed">
               {{ desc }}
             </div>
           </div>
@@ -96,13 +90,13 @@
     <div>
       <div v-for="(section, index) in iosSections" :key="index">
         <h3
-          class="mt-4 text-xl font-semibold text-[#4B5563] mb-5 flex items-center"
+          class="mt-4 text-xl font-semibold text-white mb-5 flex items-center"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 24 24"
             fill="currentColor"
-            class="w-7 h-7 text-[#4B5563] mr-2"
+            class="w-7 h-7 text-white mr-2"
           >
             <path
               d="M18.596 2.501S16.83 1 12.003 1C7.175 1 5.408 2.501 5.408 2.501L3 4.909V16.5h18V4.909L18.596 2.501zM7.5 10.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm9 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zM5 18.5c0 .828.672 1.5 1.5 1.5h11c.828 0 1.5-.672 1.5-1.5V17H5v1.5z"
@@ -117,10 +111,7 @@
         <div class="p-4 sm:p-6 bg-primaryrounded-lg shadow-md">
           <div class="flex items-start space-x-3">
             <div class="flex-shrink-0 pt-1" v-html="section.iconSvg"></div>
-            <p
-              class="text-base text-gray-600 leading-relaxed"
-              v-html="section.description"
-            ></p>
+            <p class="leading-relaxed" v-html="section.description"></p>
           </div>
         </div>
 
@@ -165,28 +156,25 @@
                 clip-rule="evenodd"
               ></path>
             </svg>
-            <p
-              class="text-sm text-gray-700 leading-relaxed"
-              v-html="section.safetyText"
-            ></p>
+            <p class="text-sm leading-relaxed" v-html="section.safetyText"></p>
           </div>
 
           <div class="space-y-2">
             <div class="flex justify-between items-center">
-              <p class="text-sm text-gray-600">Versão Atual:</p>
-              <p class="text-sm font-medium text-gray-900">
+              <p class="text-sm">Versão Atual:</p>
+              <p class="text-sm font-medium">
                 {{ section.version }}
               </p>
             </div>
             <div class="flex justify-between items-center">
-              <p class="text-sm text-gray-600">Atualizado em:</p>
-              <p class="text-sm font-medium text-gray-900">
+              <p class="text-sm">Atualizado em:</p>
+              <p class="text-sm font-medium">
                 {{ section.updatedOn }}
               </p>
             </div>
             <div class="flex justify-between items-center">
-              <p class="text-sm text-gray-600">Tamanho do Arquivo:</p>
-              <p class="text-sm font-medium text-gray-900">
+              <p class="text-sm">Tamanho do Arquivo:</p>
+              <p class="text-sm font-medium">
                 {{ section.fileSize }}
               </p>
             </div>
@@ -201,28 +189,28 @@
 import { reactive } from "vue";
 import Card from "@/components/ui/card/Card.vue";
 import Button from "@/components/ui/button/Button.vue";
+import CardHeader from "@/components/ui/card/CardHeader.vue";
+import CardTitle from "@/components/ui/card/CardTitle.vue";
+import CardDescription from "@/components/ui/card/CardDescription.vue";
+import CardContent from "@/components/ui/card/CardContent.vue";
 const list = reactive([
   {
     icon: "Download",
-    imgUrl: "",
+    imgUrl: "/img/J1.com.png",
     title: "Passo 1: Portal de Jogos",
     desc: "Os melhores slots e jogos para suas necessidades de entretenimento.",
-    numOfStars: 5,
-    rating: 4.8,
   },
   {
     icon: "Sparkle",
-    imgUrl: "",
+    imgUrl: "/img/J1.com.png",
     title: "Passo 2: Portal de Jogos",
     desc: "Os melhores slots e jogos para suas necessidades de entretenimento.",
-    numOfStars: 5,
-    rating: 4.8,
   },
 ]);
 const iosSections = [
   {
     title: "Instalação no iOS (iOS)",
-    iconSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-[#4B5563]">
+    iconSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-white">
       <path d="M12 2.052L22.536 6.276C22.846 6.413 23.041 6.715 23.031 7.037C22.856 12.075 20.328 16.628 16.124 19.315L12 21.999L7.876 19.315C3.672 16.628 1.144 12.075 0.969 7.037C0.959 6.715 1.154 6.413 1.464 6.276L12 2.052ZM12 4.235L3.004 7.723C3.068 11.71 4.917 15.48 8.441 17.764L12 19.878L15.559 17.764C19.083 15.48 20.932 11.71 20.996 7.723L12 4.235ZM12 7C13.6569 7 15 8.34315 15 10C15 11.6569 13.6569 13 12 13C10.3431 13 9 11.6569 9 10C9 8.34315 10.3431 7 12 7ZM12 9C11.4477 9 11 9.44772 11 10C11 10.5523 11.4477 11 12 11C12.5523 11 13 10.5523 13 10C13 9.44772 12.5523 9 12 9ZM17.0005 17C16.8687 16.1951 16.2465 15.5106 15.2835 15.1542C14.3467 14.8071 13.1995 14.5 12.0005 14.5C10.8015 14.5 9.65431 14.8071 8.71753 15.1542C7.75454 15.5106 7.13232 16.1951 7.00049 17H17.0005Z" />
     </svg>`,
     description: `

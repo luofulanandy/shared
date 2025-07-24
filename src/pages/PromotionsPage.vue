@@ -8,7 +8,6 @@ import HowToStart from "@/components/HowToStart.vue";
 import Card from "@/components/ui/card/Card.vue";
 import CardHeader from "@/components/ui/card/CardHeader.vue";
 import CardTitle from "@/components/ui/card/CardTitle.vue";
-import CardDescription from "@/components/ui/card/CardDescription.vue";
 import CardContent from "@/components/ui/card/CardContent.vue";
 
 // Generate 10 items with imgUrl from imgs[1] to imgs[10]
