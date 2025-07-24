@@ -5,6 +5,7 @@ import PromotionsPage from "@/pages/PromotionsPage.vue";
 import DownloadPage from "@/pages/DownloadPage.vue";
 import AboutPage from "@/pages/AboutPage.vue";
 import RegisterPage from "@/pages/RegisterPage.vue";
+import { addAlt } from "@/utils/global";
 
 // path用 ASCII 編碼  name用原文 顯示在Navbar用
 const routes = [
@@ -69,6 +70,10 @@ router.beforeEach((to, from, next) => {
   } else {
     next();
   }
+});
+router.afterEach((to, from) => {
+  addAlt("J1.com");
+  console.log("upd alt");
 });
 
 export default router;

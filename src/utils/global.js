@@ -64,7 +64,7 @@ function addKeywords(
         //   p.textContent = `${keyword} ${p.textContent}`;
         //   return;
         // }
-        console.log(p, i);
+        // console.log(p, i);
         // TODO
         if (i % 2) {
           p.textContent = `${p.textContent} ${keywordB}`;
@@ -78,6 +78,6 @@ function addKeywords(
 function addAlt(keyword = "J1.com") {
   setTimeout(() => {
     document.querySelectorAll("img").forEach((img) => (img.alt = keyword));
-  }, 0);
+  }, 1);
 }
 export { fetchUnsplashImages, toAscii, addKeywords, addAlt };
