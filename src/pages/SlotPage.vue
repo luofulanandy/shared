@@ -28,49 +28,55 @@ const handleCardAction = (index: number) => {
 
 // 定義顯示內容
 const data = {
+  promoSection: {
+    title: "Ofertas Especiais",
+    heroImg: banners[0], // or the actual URL if you want to hardcode it
+  },
+  gridSection: {
+    title: "Divirta-se na J1.com",
+  },
   howToStartSteps: [
     {
-      title: "Selecione o Seu Jogo",
-      desc: "Comece explorando a seleção de jogos de pesca disponíveis na J1.com. Escolha um jogo que chame sua atenção, como ‘Fishing Frenzy’ ou ‘Fish Hunter.’",
+      title: "Escolha Seu Jogo Favorito",
+      desc: "Explore a variedade de jogos de pesca disponíveis na J1.com e selecione aquele que mais desperta seu interesse, como ‘Fishing Frenzy’ ou ‘Fish Hunter’.",
     },
     {
-      title: "Defina Sua Aposta",
-      desc: "Depois de selecionar um jogo, ajuste o valor da sua aposta usando os controles na tela. Cada jogo permite que você defina o valor desejado, então escolha de acordo com o seu orçamento.",
+      title: "Ajuste o Valor da Aposta",
+      desc: "Após escolher o jogo, defina o valor da sua aposta utilizando os controles na tela. Cada jogo permite personalizar o valor conforme seu orçamento e preferência.",
     },
     {
-      title: "Mire e Dispare",
-      desc: "Nos jogos de pesca, seu objetivo principal é capturar peixes mirando e disparando com sua vara de pesca virtual. Use o joystick ou os botões direcionais para mirar nos peixes na tela e pressione o botão de disparo para lançar sua linha.",
+      title: "Aponte e Lance a Linha",
+      desc: "O objetivo é capturar peixes usando sua vara de pesca virtual. Utilize o joystick ou os botões para mirar nos peixes e pressione o botão de lançar para jogar a linha.",
     },
     {
-      title: "Utilize Power-Ups",
-      desc: "Muitos jogos de pesca oferecem power-ups e bônus especiais. Fique atento a esses recursos, pois eles podem ajudar você a capturar peixes maiores ou aumentar seus ganhos. Ative-os no momento certo para obter o máximo de vantagem!",
+      title: "Aproveite os Bônus Especiais",
+      desc: "Diversos jogos de pesca oferecem power-ups e bônus exclusivos. Fique atento a esses recursos, pois eles podem ajudar a capturar peixes maiores ou aumentar seus ganhos. Use-os no momento certo para potencializar seus resultados!",
     },
     {
-      title: "Aproveite o Jogo",
-      desc: "Enquanto joga, aproveite os gráficos vibrantes e os efeitos sonoros que tornam a experiência ainda mais envolvente. Mantenha-se atento, pois cada jogo oferece desafios e recompensas únicas.",
+      title: "Desfrute da Experiência de Jogo",
+      desc: "Enquanto joga, aproveite os gráficos vibrantes e os efeitos sonoros imersivos que tornam a experiência ainda mais divertida. Cada título traz desafios e recompensas únicas.",
     },
     {
-      title: "Saque Seus Ganhos",
-      desc: "Após terminar de jogar, você pode optar por sacar seus ganhos. Siga as instruções de saque na plataforma para garantir suas recompensas.",
+      title: "Retire Seus Prêmios",
+      desc: "Quando terminar de jogar, siga as instruções da plataforma para sacar seus ganhos e garantir suas recompensas de forma rápida e segura.",
     },
     {
-      title: "Boa sorte e boa pescaria!",
-      desc: "Seguindo esses passos, você estará pronto para aproveitar o emocionante mundo dos jogos de pesca na J1.com.",
+      title: "Boa sorte e ótimas pescarias!",
+      desc: "Com esses passos, você estará pronto para se divertir e conquistar grandes prêmios nos jogos de pesca da J1.com.",
     },
   ],
   cards: [
     {
-      title:
-        "Junte-se à Diversão: Descubra a Satisfação dos Jogadores com os Jogos de Pesca na J1.com",
-      desc: `Viva a emoção que inúmeros jogadores já experimentaram com os jogos de pesca na J1.com! Muitos usuários elogiam os gráficos envolventes e os efeitos sonoros imersivos que transformam cada sessão em uma verdadeira aventura debaixo d’água. A empolgação de mirar nos peixes maiores e conquistar recompensas impressionantes faz com que os jogadores voltem sempre para mais. Com uma grande variedade de jogos e uma jogabilidade envolvente, há opções para todos os gostos. Além disso, os bônus e promoções atraentes aumentam ainda mais a diversão e as suas chances de ganhar. Não fique de fora dessa emoção—junte-se à comunidade J1.com hoje mesmo e descubra por que tantos jogadores estão fisgados pelos nossos jogos de pesca! Mergulhe e lance sua linha para uma experiência de jogo inesquecível!`,
+      title: "Participe da Diversão: Veja Por Que Jogadores Amam os Jogos de Pesca na J1.com",
+      desc: `Sinta a emoção que milhares de jogadores já vivenciaram nos jogos de pesca da J1.com! Usuários destacam os gráficos impressionantes e os efeitos sonoros realistas, que transformam cada partida em uma aventura subaquática inesquecível. A adrenalina de capturar peixes raros e conquistar grandes recompensas faz com que todos queiram jogar mais uma vez. Com uma ampla seleção de jogos e mecânicas envolventes, há opções para todos os estilos. Os bônus e promoções frequentes tornam a experiência ainda mais empolgante e aumentam suas chances de ganhar. Não fique de fora dessa diversão — junte-se à comunidade J1.com agora mesmo e descubra por que tantos jogadores estão apaixonados pelos nossos jogos de pesca! Mergulhe e aproveite uma experiência de jogo única!`,
     },
   ],
   promoCards: [
     {
-      emoji: "🎣",
-      title: "Pesque Diversão e Prêmios com os Jogos de Pesca da J1.com!",
-      desc: `Os jogos de pesca no Cassino J1.com oferecem uma experiência única e emocionante que combina estratégia com diversão. Os jogadores são imersos em ambientes subaquáticos vibrantes, onde podem capturar diferentes tipos de peixes, cada um com suas próprias recompensas e bônus. A emoção está na jogabilidade dinâmica, onde precisão e tempo são essenciais para fisgar grandes prêmios. Com gráficos impressionantes e efeitos sonoros envolventes, esses jogos criam uma atmosfera imersiva que faz com que os jogadores queiram voltar sempre. Além disso, a J1.com frequentemente oferece promoções e bônus exclusivos para jogos de pesca, aumentando ainda mais suas chances de ganhar. Junte-se à diversão e descubra como você pode pescar grandes recompensas no Cassino J1.com!`,
-      button: "Jogar Jogos de Pesca Agora!",
+      emoji: "🐠",
+      title: "Entre na Onda: Prêmios Incríveis nos Jogos de Pesca da J1.com!",
+      desc: `Viva a aventura dos jogos de pesca na J1.com, onde cada jogada é uma nova chance de capturar peixes valiosos e ganhar recompensas sensacionais. Sinta-se no fundo do mar, aproveitando gráficos coloridos e sons envolventes enquanto utiliza estratégias para fisgar os melhores prêmios. Aproveite também as promoções e bônus exclusivos que só a J1.com oferece para os apaixonados por jogos de pesca. Não perca tempo: venha se divertir, desafiar seus limites e conquistar grandes vitórias!`,
+      button: "Jogar Agora e Ganhar Prêmios!",
     },
   ],
 };
@@ -81,14 +87,14 @@ const data = {
     <section>
       <div class="page-wrap mx-auto flex flex-col px-4">
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">
-          Nossas Promoções
+          {{ data.promoSection.title }}
         </h2>
         <!-- Hero -->
-        <Hero :img="banners[0]" />
+        <Hero :img="data.promoSection.heroImg" />
 
         <!-- Grid Container (cols num variable) -->
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">
-          Jogue na J1.com
+          {{ data.gridSection.title }}
         </h2>
         <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
           <div
