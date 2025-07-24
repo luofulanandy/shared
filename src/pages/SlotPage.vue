@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from "vue";
 import Button from "@/components/ui/button/Button.vue";
-import imgs from "../assets/img";
+import imgs from "../../public/img";
 import Hero from "@/components/ui/hero/Hero.vue";
 import HowToStart from "@/components/HowToStart.vue";
 import Card from "@/components/ui/card/Card.vue";

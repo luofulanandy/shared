@@ -15,7 +15,7 @@ import VipSection from "@/components/variants/VipSection.vue";
 import GamesSection from "@/components/variants/GamesSection.vue";
 import { gamesSection } from "../data.js";
 import { UserPlus, ClipboardEdit, Gift } from "lucide-vue-next";
-import imgs from "@/assets/img";
+import imgs from "../../public/img";
 import { ref } from "vue";
 import { cardData, text, carnavalExperience, promotionCards } from "../data.js";
 import Button from "../components/ui/button/Button.vue";
