@@ -2,7 +2,14 @@
 import { ref } from "vue";
 import Button from "@/components/ui/button/Button.vue";
 import imgs from "../assets/img";
+import Hero from "@/components/ui/hero/Hero.vue";
 import banners from "../assets/banner";
+import HowToStart from "@/components/HowToStart.vue";
+import Card from "@/components/ui/card/Card.vue";
+import CardHeader from "@/components/ui/card/CardHeader.vue";
+import CardTitle from "@/components/ui/card/CardTitle.vue";
+import CardDescription from "@/components/ui/card/CardDescription.vue";
+import CardContent from "@/components/ui/card/CardContent.vue";
 
 // Generate 10 items with imgUrl from imgs[1] to imgs[10]
 const list = ref(
@@ -14,17 +21,51 @@ const list = ref(
   }))
 );
 
-const truncateText = (text: string, maxLength: number): string => {
-  if (text.length > maxLength) {
-    return text.slice(0, maxLength) + "...";
-  }
-  return text;
-};
-
 const handleCardAction = (index: number) => {
   // Handle card action - you can customize this based on your needs
   console.log(`Card ${index} clicked`);
   // Example: router.push(`/promotion/${index}`);
+};
+
+// 定義顯示內容
+const data = {
+  howToStartSteps: [
+    {
+      title: "Selecione o Seu Jogo",
+      desc: "Comece explorando a seleção de jogos de pesca disponíveis na J1.com. Escolha um jogo que chame sua atenção, como ‘Fishing Frenzy’ ou ‘Fish Hunter.’",
+    },
+    {
+      title: "Defina Sua Aposta",
+      desc: "Depois de selecionar um jogo, ajuste o valor da sua aposta usando os controles na tela. Cada jogo permite que você defina o valor desejado, então escolha de acordo com o seu orçamento.",
+    },
+    {
+      title: "Mire e Dispare",
+      desc: "Nos jogos de pesca, seu objetivo principal é capturar peixes mirando e disparando com sua vara de pesca virtual. Use o joystick ou os botões direcionais para mirar nos peixes na tela e pressione o botão de disparo para lançar sua linha.",
+    },
+    {
+      title: "Utilize Power-Ups",
+      desc: "Muitos jogos de pesca oferecem power-ups e bônus especiais. Fique atento a esses recursos, pois eles podem ajudar você a capturar peixes maiores ou aumentar seus ganhos. Ative-os no momento certo para obter o máximo de vantagem!",
+    },
+    {
+      title: "Aproveite o Jogo",
+      desc: "Enquanto joga, aproveite os gráficos vibrantes e os efeitos sonoros que tornam a experiência ainda mais envolvente. Mantenha-se atento, pois cada jogo oferece desafios e recompensas únicas.",
+    },
+    {
+      title: "Saque Seus Ganhos",
+      desc: "Após terminar de jogar, você pode optar por sacar seus ganhos. Siga as instruções de saque na plataforma para garantir suas recompensas.",
+    },
+    {
+      title: "Boa sorte e boa pescaria!",
+      desc: "Seguindo esses passos, você estará pronto para aproveitar o emocionante mundo dos jogos de pesca na J1.com.",
+    },
+  ],
+  cards: [
+    {
+      title:
+        "Junte-se à Diversão: Descubra a Satisfação dos Jogadores com os Jogos de Pesca na J1.com",
+      desc: `Viva a emoção que inúmeros jogadores já experimentaram com os jogos de pesca na J1.com! Muitos usuários elogiam os gráficos envolventes e os efeitos sonoros imersivos que transformam cada sessão em uma verdadeira aventura debaixo d’água. A empolgação de mirar nos peixes maiores e conquistar recompensas impressionantes faz com que os jogadores voltem sempre para mais. Com uma grande variedade de jogos e uma jogabilidade envolvente, há opções para todos os gostos. Além disso, os bônus e promoções atraentes aumentam ainda mais a diversão e as suas chances de ganhar. Não fique de fora dessa emoção—junte-se à comunidade J1.com hoje mesmo e descubra por que tantos jogadores estão fisgados pelos nossos jogos de pesca! Mergulhe e lance sua linha para uma experiência de jogo inesquecível!`,
+    },
+  ],
 };
 </script>
 
@@ -36,12 +77,10 @@ const handleCardAction = (index: number) => {
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">
           Nossas Promoções
         </h2>
-        <!-- Hero Banner -->
-        <div class="mx-auto mb-8">
-          <img :src="banners[0]" alt="Hero Banner" class="w-auto h-[230px]" />
-        </div>
+        <!-- Hero -->
+        <Hero :img="banners[0]" />
 
-        <!-- Grid Container -->
+        <!-- Grid Container (cols num variable) -->
         <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
           <div
             v-for="({ imgUrl, title, tag }, index) in list"
@@ -78,6 +117,16 @@ const handleCardAction = (index: number) => {
             </div>
           </div>
         </div>
+        <!-- Card -->
+        <HowToStart :steps="data.howToStartSteps" variant="bulletList" />
+        <Card v-for="{ title, desc } in data.cards" :key="title">
+          <CardHeader>
+            <CardTitle>{{ title }}</CardTitle>
+          </CardHeader>
+          <CardContent>
+            {{ desc }}
+          </CardContent>
+        </Card>
       </div>
     </section>
   </div>

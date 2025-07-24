@@ -21,8 +21,8 @@ html {
     --background: #000000;
     --foreground: #231a0a;
 
-    --card: #ffffff;
-    --card-foreground: #231a0a;
+    --card: var(--background);
+    --card-foreground: #fffefc;
 
     --popover: #ffffff;
     --popover-foreground: #231a0a;

@@ -4,6 +4,7 @@ import HomePage from "@/pages/HomePage.vue";
 import PromotionsPage from "@/pages/PromotionsPage.vue";
 import DownloadPage from "@/pages/DownloadPage.vue";
 import AboutPage from "@/pages/AboutPage.vue";
+import RegisterPage from "@/pages/RegisterPage.vue";
 
 // path用 ASCII 編碼  name用原文 顯示在Navbar用
 const routes = [
@@ -32,6 +33,11 @@ const routes = [
     path: "/sobre",
     name: "Sobre",
     component: AboutPage,
+  },
+  {
+    path: "/registrar",
+    name: "Registrar",
+    component: RegisterPage,
   },
   // Catch-all route for undefined paths 必須放最後
   // {
