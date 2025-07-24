@@ -28,7 +28,7 @@
           <Button
             class="mt-4 bg-primary font-semibold py-2 px-4 text-white rounded-md text-left"
           >
-            Saiba Mais
+            Saiba mais
           </Button>
         </Card>
       </div>
@@ -65,7 +65,7 @@
               <Button
                 class="mt-4 self-start bg-primary text-white font-semibold py-2 px-4 rounded-md hover:bg-primary-700 transition"
               >
-                Saiba Mais
+                Saiba mais
               </Button>
             </div>
           </div>
@@ -86,17 +86,17 @@ import { reactive } from "vue";
 const faqList = reactive([
   {
     question: "Como faço para me cadastrar?",
-    answer: "Clique em registrar...",
+    answer: "Clique em 'Registrar' no topo da página, preencha seus dados pessoais, crie uma senha segura e siga as instruções para concluir o cadastro. Em poucos minutos, sua conta estará pronta para uso!",
     category: "Conta",
   },
   {
-    question: "Como depositar?",
-    answer: "Use Pix ou transferência bancária...",
+    question: "Como posso fazer um depósito?",
+    answer: "Acesse a área de depósitos, escolha o método desejado (Pix, transferência bancária, boleto, etc.), informe o valor e siga as instruções na tela. O saldo será creditado rapidamente após a confirmação do pagamento.",
     category: "Depósitos",
   },
   {
-    question: "Regras do jogo?",
-    answer: "Cada jogo possui suas próprias regras...",
+    question: "Quais são as regras dos jogos?",
+    answer: "Cada jogo possui regras específicas. Consulte o menu de ajuda dentro do próprio jogo para ver detalhes sobre funcionamento, apostas, bônus e formas de ganhar. Se tiver dúvidas, entre em contato com nosso suporte!",
     category: "Jogos",
   },
 ]);
@@ -104,17 +104,17 @@ const faqList = reactive([
 const cardList = [
   {
     icon: "blocks",
-    title: "Build Brand Trust",
+    title: "Crie Confiança na Sua Marca",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. A odio velit cum aliquam. Natus consectetur dolores.",
+      "A confiança é fundamental para o sucesso de qualquer plataforma online. Ao oferecer um ambiente seguro, transparente e com atendimento eficiente, você conquista a fidelidade dos seus usuários. Invista em comunicação clara, políticas justas e suporte ágil para garantir que seus clientes se sintam protegidos e valorizados em todas as etapas da experiência.",
   },
 ];
 const customerServiceCardList = [
   {
     icon: "sparkle",
-    title: "Build Brand Trust",
+    title: "Atendimento Personalizado",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. A odio velit cum aliquam. Natus consectetur dolores.",
+      "Nossa equipe de atendimento está disponível para ajudar você em todas as etapas: dúvidas sobre cadastro, depósitos, saques, promoções e muito mais. Entre em contato pelos nossos canais oficiais e receba suporte rápido, cordial e eficiente, sempre que precisar.",
   },
 ];
 const iconMap = {
