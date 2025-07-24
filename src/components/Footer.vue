@@ -6,7 +6,7 @@ const ldJson = JSON.parse(document.getElementById("j1-ldjson").textContent);
   <footer class="flex justify-center text-center text-white py-5 mx-[20vw]">
     <div>
       <img
-        src="/img/J1.com.png"
+        src="/logo/J1.com.png"
         alt="Logo J1.com no rodapé"
         width="100px"
         height="100px"
