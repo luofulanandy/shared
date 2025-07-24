@@ -1,7 +1,6 @@
 <template>
   <section class="page-wrap">
-    <h2 class="heading-2">Guias e Tutoriais</h2>
-    <Accordion :isExpandable="false" />
+    <!-- <Accordion :isExpandable="false" /> -->
     <!-- <h2 class="heading-2 mt-8">Perguntas Frequentes (FAQ)</h2> -->
     <!-- Card -->
     <div

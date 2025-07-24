@@ -1,5 +1,6 @@
 <template>
   <section class="">
+    <h2 class="heading-2">Guias e Tutoriais</h2>
     <ul class="space-y-4">
       <li
         v-for="(item, index) in items"
