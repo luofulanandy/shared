@@ -33,7 +33,6 @@
       </div>
     </div>
     <!-- Card List -->
-    <h2 class="heading-2 text-center">Canais de Atendimento ao Cliente</h2>
     <PromoCards :cards="data.promoCards" />
   </section>
 </template>
@@ -78,13 +77,6 @@ const cardList = [
 ];
 const data = {
   promoCards: [
-    {
-      emoji: "🐟",
-      title:
-        "Surfe na Diversão: Prêmios Surpreendentes nos Jogos de Pesca da J1.com!",
-      desc: `Prepare-se para viver uma aventura inesquecível nos jogos de pesca da J1.com, onde cada jogada é uma nova oportunidade de capturar peixes valiosos e conquistar recompensas extraordinárias. Sinta-se como um verdadeiro pescador, explorando cenários coloridos e ouvindo sons que tornam a experiência ainda mais realista. Use suas habilidades e estratégias para fisgar os melhores prêmios, aproveitando ao máximo as promoções e bônus exclusivos que só a J1.com oferece para os apaixonados por jogos de pesca. Não deixe a diversão para depois: venha desafiar seus limites, competir com outros jogadores e celebrar grandes vitórias! Aqui, cada momento é uma chance de superar desafios e conquistar seu lugar entre os melhores pescadores virtuais!`,
-      button: "Jogue Agora e Conquiste Grandes Prêmios!",
-    },
     {
       emoji: "💬",
       title: "Atendimento Personalizado",
