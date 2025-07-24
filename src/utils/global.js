@@ -50,14 +50,20 @@ function toAscii(str) {
 // }
 function addKeywords(keyword = "Somente em J1.com e J1.") {
   setTimeout(() => {
-    document.querySelectorAll("img").forEach((img) => (img.alt = keyword));
-    document.querySelectorAll("p").forEach((p, i) => {
-      if (p.className.includes("hero-desc")) return;
-      // if (i % 2) {
-      //   p.textContent = `${keywordTwo} ${p.textContent} ${keywordOne}`;
-      //   return;
-      // }
-      p.textContent = `${p.textContent} ${keyword}`;
+    const keywordsDiv = document.querySelectorAll(".keywords");
+    if (!keywordsDiv?.length) {
+      return;
+    }
+    keywordsDiv.forEach((keyword) => {
+      keyword.querySelectorAll("img").forEach((img) => (img.alt = keyword));
+      keyword.querySelectorAll("p").forEach((p, i) => {
+        if (p.className.includes("hero-desc")) return;
+        // if (i % 2) {
+        //   p.textContent = `${keywordTwo} ${p.textContent} ${keywordOne}`;
+        //   return;
+        // }
+        p.textContent = `${p.textContent} ${keyword}`;
+      });
     });
   }, 1);
 }
