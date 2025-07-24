@@ -8,7 +8,9 @@
       >
         <CardHeader>
           <div class="flex items-start gap-4">
-            <div class="w-12 flex-shrink-0 flex items-center justify-center text-3xl">
+            <div
+              class="w-12 flex-shrink-0 flex items-center justify-center text-3xl"
+            >
               <span>{{ emoji }}</span>
             </div>
             <div class="flex-1 flex flex-col text-left">
@@ -64,7 +66,7 @@
 
     <div class="space-y-6">
       <Card
-        v-for="({ title, desc, icon }, index) in data.list"
+        v-for="({ title, desc, emoji }, index) in data.cards"
         :key="title"
         class="bg-card rounded-lg shadow-md px-6 py-5"
       >
@@ -73,13 +75,10 @@
         </div>
 
         <div class="flex items-start gap-4">
-          <div class="w-12 flex-shrink-0">
-            <component class="size-8 text-primary" :is="icon" />
-          </div>
-
           <!-- Content: Takes remaining space -->
           <div class="flex flex-col text-left">
             <div class="">
+              <span>{{ emoji }}</span>
               {{ desc }}
             </div>
           </div>
@@ -210,7 +209,29 @@ const data = reactive({
       desc: "Conte com uma equipe de suporte dedicada para tirar dúvidas e resolver qualquer problema a qualquer hora.",
     },
   ],
-  cards: [],
+  // explain how to install the app, with emoji used different from above
+  cards: [
+    {
+      emoji: "🛠️",
+      title: "Permitir Instalação de Apps",
+      desc: "Acesse as configurações do seu dispositivo e permita a instalação de aplicativos de fontes desconhecidas.",
+    },
+    {
+      emoji: "📥",
+      title: "Baixar o APK",
+      desc: "Clique no botão de download para baixar o arquivo APK do app J1.com.",
+    },
+    {
+      emoji: "⚙️",
+      title: "Instalar o Aplicativo",
+      desc: "Abra o arquivo APK baixado e siga as instruções na tela para instalar.",
+    },
+    {
+      emoji: "✅",
+      title: "Pronto para Jogar!",
+      desc: "Abra o app J1.com, faça login e aproveite todos os jogos e promoções!",
+    },
+  ],
 });
 const iosSections = [
   {
