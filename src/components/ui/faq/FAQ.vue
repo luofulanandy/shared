@@ -1,32 +1,18 @@
 <template>
-  <div class="space-y-4">
+  <div class="space-y-4 bg-white">
     <!-- Search -->
-    <div v-if="showInput" class="mb-4">
+    <!-- <div v-if="showInput" class="mb-4">
       <input
         v-model="search"
         type="text"
         class="w-full border px-4 py-2 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-primary-500"
         placeholder="Search FAQs..."
       />
-    </div>
+    </div> -->
 
     <!-- Categories nav -->
-    <div
-      v-if="showCategories"
-      class="flex gap-2 mb-4 w-full overflow-x-auto overflow-y-hidden whitespace-nowrap"
-    >
-      <a
-        v-for="cat in derivedCategories"
-        :key="cat"
-        :href="'#' + cat"
-        class="px-3 py-1 rounded text-sm font-medium bg-gray-100 hover:bg-primary-100 text-primary-700"
-      >
-        {{ cat }}
-      </a>
-    </div>
-
     <!-- Full FAQ List (Grouped by Category) -->
-    <div class="space-y-6">
+    <!-- <div class="space-y-6">
       <section
         v-for="cat in derivedCategories"
         :key="cat"
@@ -59,7 +45,7 @@
           </div>
         </details>
       </section>
-    </div>
+    </div> -->
   </div>
 </template>
 <script setup lang="ts">

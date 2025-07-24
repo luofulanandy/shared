@@ -44,11 +44,11 @@ const routes = [
     name: "Baixar",
     component: DownloadPage,
   },
-  {
-    path: "/sobre",
-    name: "Sobre",
-    component: AboutPage,
-  },
+  // {
+  //   path: "/sobre",
+  //   name: "Sobre",
+  //   component: AboutPage,
+  // },
   {
     path: "/registrar",
     name: "Registrar",

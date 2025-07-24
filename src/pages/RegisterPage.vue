@@ -2,8 +2,7 @@
   <section class="page-wrap">
     <h2 class="heading-2">Guias e Tutoriais</h2>
     <Accordion :isExpandable="false" />
-    <h2 class="heading-2 mt-8">Perguntas Frequentes (FAQ)</h2>
-    <FAQ :faqs="faqList" :showInput="true" :showCategories="true" />
+    <!-- <h2 class="heading-2 mt-8">Perguntas Frequentes (FAQ)</h2> -->
     <!-- Card -->
     <div
       class="container mx-auto px-4 py-8 sm:py-12 max-w-screen-md text-center"
@@ -15,13 +14,13 @@
           class="bg-primaryrounded-lg shadow-md px-6 py-5 text-left flex flex-col items-start"
         >
           <CardHeader class="mb-3 w-full text-left">
-            <CardTitle class="text-3xl font-semibold text-gray-900 mt-2">
+            <CardTitle class="text-3xl font-semibold text-white mt-2">
               {{ title }}
             </CardTitle>
           </CardHeader>
 
           <CardContent
-            class="text-gray-600 text-base leading-relaxed w-full text-left"
+            class="text-white text-base leading-relaxed w-full text-left"
           >
             {{ description }}
           </CardContent>
@@ -54,12 +53,12 @@
             <!-- Content: Takes remaining space -->
             <div class="flex-1 flex flex-col text-left">
               <CardHeader class="mb-3">
-                <CardTitle class="text-xl font-semibold text-gray-900 mt-1">
+                <CardTitle class="text-xl font-semibold text-white mt-1">
                   {{ title }}
                 </CardTitle>
               </CardHeader>
 
-              <CardContent class="text-gray-600 text-base leading-relaxed">
+              <CardContent class="text-white text-base leading-relaxed">
                 {{ description }}
               </CardContent>
 

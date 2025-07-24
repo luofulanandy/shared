@@ -4,7 +4,7 @@
       <li
         v-for="(item, index) in items"
         :key="index"
-        class="bg-primaryrounded-lg shadow-md"
+        class="bg-white rounded-lg shadow-md"
       >
         <button
           @click="toggle(index)"
