@@ -73,8 +73,7 @@
           <!-- Content: Takes remaining space -->
           <div class="flex flex-col text-left">
             <div class="">
-              <span>{{ emoji }}</span>
-              {{ desc }}
+              <p>{{ emoji + " " + desc }}</p>
             </div>
           </div>
         </div>
