@@ -10,7 +10,7 @@ import RegisterPage from "@/pages/RegisterPage.vue";
 const routes = [
   {
     path: "/",
-    name: "Home",
+    name: "Página Inicial",
     showNav: false,
     component: HomePage,
   },
@@ -19,11 +19,13 @@ const routes = [
   //   name: "Products",
   //   component: ProductPage,
   // },
+  // 含圖片卡片頁面
   {
     path: "/promocoes",
     name: "Promoções",
     component: PromotionsPage,
   },
+  // 不圖片卡片頁面
   {
     path: "/baixar",
     name: "Baixar",

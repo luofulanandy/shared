@@ -33,8 +33,8 @@ const featuredGames = [
     rating: 5,
   },
   {
-    id: "Mega 777",
-    title: "Mega 777",
+    id: "Mega J1",
+    title: "Mega J1",
     img: imgs[1],
     image: imgs[1],
     provider: "J1",

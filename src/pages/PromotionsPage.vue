@@ -9,6 +9,7 @@ import Card from "@/components/ui/card/Card.vue";
 import CardHeader from "@/components/ui/card/CardHeader.vue";
 import CardTitle from "@/components/ui/card/CardTitle.vue";
 import CardContent from "@/components/ui/card/CardContent.vue";
+import PromoSection from "@/components/PromoSection.vue";
 
 // Generate 10 items with imgUrl from imgs[1] to imgs[10]
 const list = ref(
@@ -65,12 +66,19 @@ const data = {
       desc: `Viva a emoção que inúmeros jogadores já experimentaram com os jogos de pesca na J1.com! Muitos usuários elogiam os gráficos envolventes e os efeitos sonoros imersivos que transformam cada sessão em uma verdadeira aventura debaixo d’água. A empolgação de mirar nos peixes maiores e conquistar recompensas impressionantes faz com que os jogadores voltem sempre para mais. Com uma grande variedade de jogos e uma jogabilidade envolvente, há opções para todos os gostos. Além disso, os bônus e promoções atraentes aumentam ainda mais a diversão e as suas chances de ganhar. Não fique de fora dessa emoção—junte-se à comunidade J1.com hoje mesmo e descubra por que tantos jogadores estão fisgados pelos nossos jogos de pesca! Mergulhe e lance sua linha para uma experiência de jogo inesquecível!`,
     },
   ],
+  promoCards: [
+    {
+      emoji: "🎣",
+      title: "Pesque Diversão e Prêmios com os Jogos de Pesca da J1.com!",
+      desc: `Os jogos de pesca no Cassino J1.com oferecem uma experiência única e emocionante que combina estratégia com diversão. Os jogadores são imersos em ambientes subaquáticos vibrantes, onde podem capturar diferentes tipos de peixes, cada um com suas próprias recompensas e bônus. A emoção está na jogabilidade dinâmica, onde precisão e tempo são essenciais para fisgar grandes prêmios. Com gráficos impressionantes e efeitos sonoros envolventes, esses jogos criam uma atmosfera imersiva que faz com que os jogadores queiram voltar sempre. Além disso, a J1.com frequentemente oferece promoções e bônus exclusivos para jogos de pesca, aumentando ainda mais suas chances de ganhar. Junte-se à diversão e descubra como você pode pescar grandes recompensas no Cassino J1.com!`,
+      button: "Jogar Jogos de Pesca Agora!",
+    },
+  ],
 };
 </script>
 
 <template>
   <div>
-    <!-- Promotions Grid -->
     <section>
       <div class="page-wrap mx-auto flex flex-col px-4">
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">
@@ -80,6 +88,9 @@ const data = {
         <Hero :img="banners[0]" />
 
         <!-- Grid Container (cols num variable) -->
+        <h2 class="text-3xl font-bold mb-8 text-center text-primary">
+          Jogue na J1.com
+        </h2>
         <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
           <div
             v-for="({ imgUrl, title, tag }, index) in list"
@@ -116,6 +127,34 @@ const data = {
             </div>
           </div>
         </div>
+        <!-- Card - Promo -->
+        <Card
+          v-for="(promo, idx) in data.promoCards"
+          :key="idx"
+          class="flex flex-col md:flex-row items-center  text-white p-6 my-8"
+        >
+          <!-- Emoji Section -->
+          <CardHeader
+            class="flex-shrink-0 p-0 md:mr-8 text-7xl flex items-center justify-center"
+          >
+            <span>{{ promo.emoji }}</span>
+          </CardHeader>
+          <!-- Text Section -->
+          <CardContent class="flex-1">
+            <CardTitle class="text-primary text-2xl md:text-3xl mb-2">
+              {{ promo.title }}
+            </CardTitle>
+            <p class="mb-6">
+              {{ promo.desc }}
+            </p>
+            <button
+              class="bg-primary text-white font-bold py-2 px-6 rounded transition"
+            >
+              {{ promo.button }}
+            </button>
+          </CardContent>
+        </Card>
+
         <!-- Card - How to start -->
         <HowToStart :steps="data.howToStartSteps" variant="bulletList" />
         <Card v-for="{ title, desc } in data.cards" :key="title">

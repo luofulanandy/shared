@@ -18,7 +18,6 @@ interface NavItem {
 const routes = router.getRoutes();
 const navItems: NavItem[] = reactive(
   routes
-    .filter((route) => route.path !== "/")
     .map((route) => ({
       label: route.name.replace(".html", "").replace("/", ""),
       isActive: false,
