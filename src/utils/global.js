@@ -48,7 +48,10 @@ function toAscii(str) {
 //     });
 //   }, 1);
 // }
-function addKeywords(keyword = "Somente em J1.com e J1.") {
+function addKeywords(
+  keywordA = "Somente em J1.com e J1.",
+  keywordB = "J1.com"
+) {
   setTimeout(() => {
     const keywordsDiv = document.querySelectorAll(".keywords");
     if (!keywordsDiv?.length) {
@@ -57,16 +60,20 @@ function addKeywords(keyword = "Somente em J1.com e J1.") {
     keywordsDiv.forEach((div) => {
       // document.querySelectorAll("img").forEach((img) => (img.alt = keyword));
       div.querySelectorAll("p").forEach((p, i) => {
-        console.log(p);
         if (p.className.includes("hero-desc")) return;
-        // if (i % 2) {
-        //   p.textContent = `${keywordTwo} ${p.textContent} ${keywordOne}`;
+        // if (i % 3 === 0) {
+        //   p.textContent = `${keyword} ${p.textContent}`;
         //   return;
         // }
-        p.textContent = `${p.textContent} ${keyword}`;
-        console.log(p.textContent);
+        console.log(p,i);
+        // TODO
+        if (i % 2) {
+          p.textContent = `${p.textContent} ${keywordB}`;
+          return;
+        }
+        p.textContent = `${p.textContent} ${keywordA}`;
       });
     });
-  }, 1);
+  }, 0);
 }
 export { fetchUnsplashImages, toAscii, addKeywords };

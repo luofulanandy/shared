@@ -186,22 +186,22 @@ const data = reactive({
     {
       emoji: "📱",
       title: "Baixe o App J1.com",
-      desc: "Tenha acesso rápido e seguro aos melhores jogos, promoções e novidades diretamente no seu celular.",
+      desc: "Tenha acesso rápido e seguro aos melhores jogos, promoções e novidades diretamente no seu celular. Com o aplicativo J1.com instalado, você pode acessar a plataforma a qualquer momento, sem precisar abrir o navegador ou digitar o endereço do site. O app foi desenvolvido para oferecer uma experiência otimizada, com navegação fluida, carregamento rápido e interface intuitiva, facilitando o acesso a todos os recursos. Além disso, você recebe notificações em tempo real sobre promoções exclusivas, novos jogos e atualizações importantes, garantindo que nunca perca nenhuma oportunidade. O aplicativo é leve, ocupa pouco espaço no seu dispositivo e é compatível com a maioria dos smartphones modernos. Ao baixar o app, você também conta com um ambiente seguro, onde seus dados e transações são protegidos por tecnologia de ponta. Aproveite a praticidade de ter o J1.com sempre à mão e jogue onde e quando quiser, com total comodidade e segurança.",
     },
     {
       emoji: "⚡",
       title: "Instalação Fácil e Rápida",
-      desc: "Siga o passo a passo para instalar o aplicativo J1.com no seu dispositivo Android ou iOS e comece a jogar em minutos.",
+      desc: "Siga o passo a passo para instalar o aplicativo J1.com no seu dispositivo Android ou iOS e comece a jogar em minutos. O processo de instalação foi pensado para ser simples e acessível, mesmo para quem não tem muita experiência com tecnologia. Basta permitir a instalação de apps de fontes desconhecidas, baixar o arquivo APK diretamente do nosso site e seguir as instruções exibidas na tela. Em poucos minutos, o app estará pronto para uso, sem complicações ou etapas desnecessárias. Para usuários de iOS, o procedimento é igualmente prático, com orientações claras para garantir que tudo funcione perfeitamente. Caso surja qualquer dúvida durante a instalação, nossa equipe de suporte está disponível para ajudar em tempo real. Assim, você pode aproveitar todos os benefícios do J1.com sem perder tempo, com a garantia de um processo seguro e eficiente do início ao fim.",
     },
     {
       emoji: "🔒",
       title: "Segurança Garantida",
-      desc: "Nosso aplicativo é verificado e seguro, garantindo proteção total dos seus dados e transações.",
+      desc: "Nosso aplicativo é verificado e seguro, garantindo proteção total dos seus dados e transações. Utilizamos as melhores práticas de segurança digital, incluindo criptografia avançada e autenticação em múltiplos níveis, para que você possa jogar e realizar operações financeiras com tranquilidade. O app J1.com passa por auditorias regulares e atualizações constantes para corrigir possíveis vulnerabilidades e manter a integridade do sistema. Além disso, todas as informações pessoais e bancárias fornecidas pelos usuários são tratadas com confidencialidade e nunca são compartilhadas com terceiros sem autorização. Ao escolher o J1.com, você tem a certeza de estar em um ambiente confiável, onde a sua privacidade e segurança são prioridades absolutas. Em caso de qualquer atividade suspeita, nossa equipe de suporte está pronta para agir rapidamente e garantir a proteção da sua conta.",
     },
     {
       emoji: "🕑",
       title: "Suporte 24h",
-      desc: "Conte com uma equipe de suporte dedicada para tirar dúvidas e resolver qualquer problema a qualquer hora.",
+      desc: "Conte com uma equipe de suporte dedicada para tirar dúvidas e resolver qualquer problema a qualquer hora. Nosso atendimento funciona 24 horas por dia, 7 dias por semana, para garantir que você nunca fique sem assistência. Seja para esclarecer questões sobre instalação, solucionar dificuldades técnicas ou obter informações sobre promoções e jogos, nossos especialistas estão sempre prontos para ajudar. O suporte pode ser acessado diretamente pelo aplicativo, por chat ao vivo, e-mail ou telefone, oferecendo múltiplos canais para sua comodidade. Valorizamos a satisfação dos nossos usuários e buscamos sempre oferecer um atendimento rápido, eficiente e cordial. Não importa o horário ou o tipo de dúvida, você pode contar com o J1.com para receber o suporte necessário e aproveitar ao máximo sua experiência na plataforma.",
     },
   ],
   // explain how to install the app, with emoji used different from above
