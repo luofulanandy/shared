@@ -58,14 +58,13 @@ function addKeywords(
       return;
     }
     keywordsDiv.forEach((div) => {
-      // document.querySelectorAll("img").forEach((img) => (img.alt = keyword));
       div.querySelectorAll("p").forEach((p, i) => {
         if (p.className.includes("hero-desc")) return;
         // if (i % 3 === 0) {
         //   p.textContent = `${keyword} ${p.textContent}`;
         //   return;
         // }
-        console.log(p,i);
+        console.log(p, i);
         // TODO
         if (i % 2) {
           p.textContent = `${p.textContent} ${keywordB}`;
@@ -76,4 +75,9 @@ function addKeywords(
     });
   }, 0);
 }
-export { fetchUnsplashImages, toAscii, addKeywords };
+function addAlt(keyword = "J1.com") {
+  setTimeout(() => {
+    document.querySelectorAll("img").forEach((img) => (img.alt = keyword));
+  }, 0);
+}
+export { fetchUnsplashImages, toAscii, addKeywords, addAlt };
