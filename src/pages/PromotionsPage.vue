@@ -116,7 +116,7 @@ const data = {
             </div>
           </div>
         </div>
-        <!-- Card -->
+        <!-- Card - How to start -->
         <HowToStart :steps="data.howToStartSteps" variant="bulletList" />
         <Card v-for="{ title, desc } in data.cards" :key="title">
           <CardHeader>

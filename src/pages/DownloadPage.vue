@@ -4,17 +4,12 @@
       <Card
         v-for="({ emoji, title, desc, numOfStars, rating }, index) in data.list"
         :key="title"
-        class="bg-primaryrounded-lg shadow-md px-6 py-5 mb-6"
+        class="shadow-md px-6 py-5 mb-6"
       >
         <CardHeader>
           <div class="flex items-start gap-4">
-            <div
-              class="w-12 flex-shrink-0 flex items-center justify-center text-3xl"
-            >
-              <span>{{ emoji }}</span>
-            </div>
-            <div class="flex-1 flex flex-col text-left">
-              <CardTitle>{{ title }}</CardTitle>
+            <div class="flex flex-col text-left">
+              <CardTitle class="py-4"> {{ emoji }} {{ title }}</CardTitle>
               <p>{{ desc }}</p>
               <div class="flex">
                 <svg
@@ -70,9 +65,9 @@
         :key="title"
         class="bg-card rounded-lg shadow-md px-6 py-5"
       >
-        <div class="text-left py-2">
+        <CardTitle class="text-left py-2">
           {{ title }}
-        </div>
+        </CardTitle>
 
         <div class="flex items-start gap-4">
           <!-- Content: Takes remaining space -->
@@ -186,6 +181,7 @@ import CardHeader from "@/components/ui/card/CardHeader.vue";
 import CardTitle from "@/components/ui/card/CardTitle.vue";
 import CardDescription from "@/components/ui/card/CardDescription.vue";
 import CardContent from "@/components/ui/card/CardContent.vue";
+import { addKeywords } from "@/utils/global";
 const data = reactive({
   list: [
     {
@@ -214,22 +210,22 @@ const data = reactive({
     {
       emoji: "🛠️",
       title: "Permitir Instalação de Apps",
-      desc: "Acesse as configurações do seu dispositivo e permita a instalação de aplicativos de fontes desconhecidas.",
+      desc: "Acesse as configurações do seu dispositivo e permita a instalação de aplicativos de fontes desconhecidas. Isso é necessário para que você possa instalar o aplicativo J1.com, pois ele não está disponível na loja oficial. Procure por 'Fontes desconhecidas' ou 'Instalar apps desconhecidos' nas configurações de segurança do seu aparelho e ative essa opção para o navegador ou gerenciador de arquivos que você usará para abrir o APK. Não se preocupe, você pode desativar essa opção novamente após a instalação se desejar garantir ainda mais segurança.",
     },
     {
       emoji: "📥",
       title: "Baixar o APK",
-      desc: "Clique no botão de download para baixar o arquivo APK do app J1.com.",
+      desc: "Clique no botão de download para baixar o arquivo APK do app J1.com diretamente para o seu dispositivo. Aguarde até que o download seja concluído completamente antes de prosseguir para o próximo passo. Certifique-se de ter uma conexão de internet estável para evitar interrupções e, se solicitado, permita que o navegador salve o arquivo em seu aparelho. O arquivo geralmente ficará disponível na pasta de downloads do seu dispositivo.",
     },
     {
       emoji: "⚙️",
       title: "Instalar o Aplicativo",
-      desc: "Abra o arquivo APK baixado e siga as instruções na tela para instalar.",
+      desc: "Abra o arquivo APK baixado utilizando um gerenciador de arquivos ou diretamente pela notificação de download. Siga as instruções exibidas na tela para instalar o aplicativo J1.com em seu dispositivo. Caso apareça algum aviso de segurança, confirme que deseja continuar a instalação, pois o app é seguro e verificado. O processo de instalação pode levar alguns instantes, dependendo do desempenho do seu aparelho.",
     },
     {
       emoji: "✅",
       title: "Pronto para Jogar!",
-      desc: "Abra o app J1.com, faça login e aproveite todos os jogos e promoções!",
+      desc: "Abra o app J1.com recém-instalado, faça login com sua conta ou crie um novo cadastro se ainda não tiver um. Agora você pode aproveitar todos os jogos, promoções exclusivas e recursos disponíveis na plataforma. Caso tenha dúvidas ou precise de suporte, nossa equipe está disponível 24 horas para ajudar você a ter a melhor experiência possível. Divirta-se e boa sorte!",
     },
   ],
 });
@@ -257,6 +253,7 @@ const iosSections = [
     supportLink: "",
   },
 ];
+addKeywords();
 </script>
 
 <style scoped></style>
