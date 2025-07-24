@@ -1,5 +1,5 @@
 <template>
-  <div class="mx-auto mb-8 h-[300px] overflow-hidden">
+  <div class="mx-auto mb-8 sm:h-[400px] overflow-hidden">
     <img :src="imgUrl" alt="Hero Banner" />
   </div>
 </template>
