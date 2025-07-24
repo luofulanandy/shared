@@ -73,7 +73,7 @@ const data = {
   ],
   promoCards: [
     {
-      emoji: "🐠",
+      emoji: "🎰",
       title: "Entre na Onda: Prêmios Incríveis nos Jogos de Pesca da J1.com!",
       desc: `Viva a aventura dos jogos de pesca na J1.com, onde cada jogada é uma nova chance de capturar peixes valiosos e ganhar recompensas sensacionais. Sinta-se no fundo do mar, aproveitando gráficos coloridos e sons envolventes enquanto utiliza estratégias para fisgar os melhores prêmios. Aproveite também as promoções e bônus exclusivos que só a J1.com oferece para os apaixonados por jogos de pesca. Não perca tempo: venha se divertir, desafiar seus limites e conquistar grandes vitórias!`,
       button: "Jogar Agora e Ganhar Prêmios!",
