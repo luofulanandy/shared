@@ -3,7 +3,6 @@ import { ref } from "vue";
 import Button from "@/components/ui/button/Button.vue";
 import imgs from "../assets/img";
 import Hero from "@/components/ui/hero/Hero.vue";
-import banners from "../assets/banner";
 import HowToStart from "@/components/HowToStart.vue";
 import Card from "@/components/ui/card/Card.vue";
 import CardHeader from "@/components/ui/card/CardHeader.vue";
@@ -30,7 +29,7 @@ const handleCardAction = (index: number) => {
 const data = {
   promoSection: {
     title: "Ofertas Especiais",
-    heroImg: banners[0], // or the actual URL if you want to hardcode it
+    heroImg: "/banner/img (1).jpg", // or the actual URL if you want to hardcode it
   },
   gridSection: {
     title: "Divirta-se na J1.com",
@@ -67,7 +66,8 @@ const data = {
   ],
   cards: [
     {
-      title: "Participe da Diversão: Veja Por Que Jogadores Amam os Jogos de Pesca na J1.com",
+      title:
+        "Participe da Diversão: Veja Por Que Jogadores Amam os Jogos de Pesca na J1.com",
       desc: `Sinta a emoção que milhares de jogadores já vivenciaram nos jogos de pesca da J1.com! Usuários destacam os gráficos impressionantes e os efeitos sonoros realistas, que transformam cada partida em uma aventura subaquática inesquecível. A adrenalina de capturar peixes raros e conquistar grandes recompensas faz com que todos queiram jogar mais uma vez. Com uma ampla seleção de jogos e mecânicas envolventes, há opções para todos os estilos. Os bônus e promoções frequentes tornam a experiência ainda mais empolgante e aumentam suas chances de ganhar. Não fique de fora dessa diversão — junte-se à comunidade J1.com agora mesmo e descubra por que tantos jogadores estão apaixonados pelos nossos jogos de pesca! Mergulhe e aproveite uma experiência de jogo única!`,
     },
   ],
@@ -90,7 +90,7 @@ const data = {
           {{ data.promoSection.title }}
         </h2>
         <!-- Hero -->
-        <Hero :img="data.promoSection.heroImg" />
+        <Hero imgUrl="/banner/img (2).jpg" />
 
         <!-- Grid Container (cols num variable) -->
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">

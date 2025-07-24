@@ -8,7 +8,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 // const source = "H:\\.shortcut-targets-by-id\\1YmagolqU1bvOo9NG8bBy8lcThbUc042E\\詳情頁主圖800×800，400x400";
 const source =
-  "H:\\.shortcut-targets-by-id\\1xwsaaMsIPn9_2I3KMW-8yr2yuLEOusWO\\3D卡通\\banner1920×500-800";
+  "H:\\.shortcut-targets-by-id\\1xwsaaMsIPn9_2I3KMW-8yr2yuLEOusWO\\3D卡通\\banner1920×500-800\\1920x800";
 const usedFolder = path.join(source, "使用過_Andy");
 const dest = path.join(__dirname, "src", "assets", "banner");
 

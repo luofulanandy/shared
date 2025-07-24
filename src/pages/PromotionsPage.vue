@@ -3,7 +3,6 @@ import { ref } from "vue";
 import Button from "@/components/ui/button/Button.vue";
 import imgs from "../assets/img";
 import Hero from "@/components/ui/hero/Hero.vue";
-import banners from "../assets/banner";
 import HowToStart from "@/components/HowToStart.vue";
 import Card from "@/components/ui/card/Card.vue";
 import CardHeader from "@/components/ui/card/CardHeader.vue";
@@ -85,7 +84,8 @@ const data = {
           Nossas Promoções
         </h2>
         <!-- Hero -->
-        <Hero :img="banners[0]" />
+
+        <Hero imgUrl="/banner/img (1).jpg" />
 
         <!-- Grid Container (cols num variable) -->
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">
@@ -131,7 +131,7 @@ const data = {
         <Card
           v-for="(promo, idx) in data.promoCards"
           :key="idx"
-          class="flex flex-col md:flex-row items-center  text-white p-6 my-8"
+          class="flex flex-col md:flex-row items-center text-white p-6 my-8"
         >
           <!-- Emoji Section -->
           <CardHeader
