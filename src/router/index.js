@@ -5,6 +5,7 @@ import PromotionsPage from "@/pages/PromotionsPage.vue";
 import DownloadPage from "@/pages/DownloadPage.vue";
 import AboutPage from "@/pages/AboutPage.vue";
 import RegisterPage from "@/pages/RegisterPage.vue";
+import SlotPage from "@/pages/SlotPage.vue";
 import { addAlt } from "@/utils/global";
 
 // path用 ASCII 編碼  name用原文 顯示在Navbar用
@@ -25,6 +26,11 @@ const routes = [
     path: "/promocoes",
     name: "Promoções",
     component: PromotionsPage,
+  },
+  {
+    path: "/slot",
+    name: "Slot",
+    component: SlotPage,
   },
   // 不圖片卡片頁面
   {

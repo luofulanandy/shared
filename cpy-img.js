@@ -36,9 +36,22 @@ imageFiles.forEach((imageFile) => {
   }
 });
 
-// jpg 比 png 小
+function getNextImageIndex(dest) {
+  const files = fs.readdirSync(dest);
+  let maxIndex = 0;
+  const regex = /^img \((\d+)\)\.jpg$/i;
+  for (const file of files) {
+    const match = file.match(regex);
+    if (match) {
+      const num = parseInt(match[1], 10);
+      if (num > maxIndex) maxIndex = num;
+    }
+  }
+  return maxIndex + 1;
+}
+
 function renameAndConvertToJpg(src, dest, files) {
-  let counter = 1;
+  let counter = getNextImageIndex(dest);
   for (const file of files) {
     const srcPath = path.join(src, file);
     if (fs.lstatSync(srcPath).isFile()) {
