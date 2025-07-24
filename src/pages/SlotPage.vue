@@ -96,7 +96,7 @@ const data = {
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">
           {{ data.gridSection.title }}
         </h2>
-        <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
           <div
             v-for="({ imgUrl, title, tag }, index) in list"
             :key="index"
