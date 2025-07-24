@@ -9,6 +9,7 @@ import CardHeader from "@/components/ui/card/CardHeader.vue";
 import CardTitle from "@/components/ui/card/CardTitle.vue";
 import CardContent from "@/components/ui/card/CardContent.vue";
 import PromoSection from "@/components/PromoSection.vue";
+import PromoCards from '@/components/PromoCards.vue';
 
 // Generate 10 items with imgUrl from imgs[1] to imgs[10]
 const list = ref(
@@ -133,32 +134,7 @@ const data = {
           </div>
         </div>
         <!-- Card - Promo -->
-        <Card
-          v-for="(promo, idx) in data.promoCards"
-          :key="idx"
-          class="flex flex-col md:flex-row items-center text-white p-6 my-8"
-        >
-          <!-- Emoji Section -->
-          <CardHeader
-            class="flex-shrink-0 p-0 md:mr-8 text-7xl flex items-center justify-center"
-          >
-            <span>{{ promo.emoji }}</span>
-          </CardHeader>
-          <!-- Text Section -->
-          <CardContent class="flex-1">
-            <CardTitle class="text-primary text-2xl md:text-3xl mb-2">
-              {{ promo.title }}
-            </CardTitle>
-            <p class="mb-6">
-              {{ promo.desc }}
-            </p>
-            <button
-              class="bg-primary text-white font-bold py-2 px-6 rounded transition"
-            >
-              {{ promo.button }}
-            </button>
-          </CardContent>
-        </Card>
+        <PromoCards :cards="data.promoCards" />
 
         <!-- Card - How to start -->
         <HowToStart :steps="data.howToStartSteps" variant="bulletList" />
