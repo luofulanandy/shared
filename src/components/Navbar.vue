@@ -14,7 +14,7 @@ function navigate() {
 }
 
 interface NavItem {
-  label: string;
+  name: string;
   isActive: boolean;
   route?: string;
 }
@@ -22,7 +22,7 @@ interface NavItem {
 const routes = router.getRoutes();
 const navItems: NavItem[] = reactive(
   routes.map((route) => ({
-    label: route.name.replace(".html", "").replace("/", ""),
+    name: route.name.replace(".html", "").replace("/", ""),
     isActive: false,
     route: toAscii(route.path),
   }))
@@ -34,7 +34,7 @@ const onNavItemClick = (item) => {
   }
   if (item.isActive) return;
   navItems.forEach((navItem) => {
-    if (navItem.label === item.label) {
+    if (navItem.name === item.name) {
       navItem.isActive = !navItem.isActive;
     } else {
       navItem.isActive = false;
@@ -82,7 +82,9 @@ const navigation = [
           />
         </a>
 
-        <div class="absolute inset-y-0 left-[100px] flex items-center sm:hidden">
+        <div
+          class="absolute inset-y-0 left-[100px] flex items-center sm:hidden"
+        >
           <!-- Mobile menu button -->
           <DisclosureButton
             class="relative inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-gray-700 hover:text-white focus:ring-2 focus:ring-white focus:outline-hidden focus:ring-inset"
@@ -119,7 +121,7 @@ const navigation = [
                   'text-gray-300 hover:bg-gray-700 hover:text-white',
                   'rounded-md px-3 py-2 text-sm font-medium',
                 ]"
-                >{{ item.label }}</a
+                >{{ item.name }}</a
               >
             </div>
           </div>
@@ -131,17 +133,16 @@ const navigation = [
     <DisclosurePanel class="sm:hidden">
       <div class="space-y-1 px-2 pt-2 pb-3">
         <DisclosureButton
-          v-for="item in navigation"
-          :key="item.name"
+          v-for="item in navItems"
+          :key="item.route"
           as="a"
-          :href="item.href"
+          :href="item.route"
           :class="[
-            item.current
-              ? 'bg-gray-900 text-white'
-              : 'text-gray-300 hover:bg-gray-700 hover:text-white',
+            item.isActive ? 'text-primary' : 'text-white',
+            'text-gray-300 hover:bg-gray-700 hover:text-white',
             'block rounded-md px-3 py-2 text-base font-medium',
           ]"
-          :aria-current="item.current ? 'page' : undefined"
+          :aria-current="item.isActive ? 'page' : undefined"
           >{{ item.name }}</DisclosureButton
         >
       </div>
@@ -163,13 +164,13 @@ const navigation = [
     <nav class="hidden sm:flex gap-4 items-center mx-4">
       <button
         v-for="item in navItems"
-        :key="item.label"
+        :key="item.name"
         type="button"
         class="flex flex-row items-center gap-1 px-3 py-1 rounded-md text-sm font-medium focus:outline-none transition-colors duration-200"
         :class="item.isActive ? 'text-primary' : 'text-white'"
         @click="onNavItemClick(item)"
       >
-        <span class="capitalize">{{ item.label }}</span>
+        <span class="capitalize">{{ item.name }}</span>
       </button>
     </nav>
     <!-- Hamburger for mobile -->
@@ -246,7 +247,7 @@ const navigation = [
           <nav class="flex flex-col gap-6 items-center w-full">
             <button
               v-for="item in navItems"
-              :key="item.label"
+              :key="item.name"
               type="button"
               class="flex flex-row items-center gap-1 px-6 py-3 rounded-md text-lg font-medium focus:outline-none text-white w-full text-center"
               :class="item.isActive ? 'text-primary' : 'text-white'"
@@ -255,7 +256,7 @@ const navigation = [
                 mobileMenuOpen = false;
               "
             >
-              <span class="capitalize">{{ item.label }}</span>
+              <span class="capitalize">{{ item.name }}</span>
             </button>
           </nav>
           <div class="flex flex-col gap-4 w-full items-center">
