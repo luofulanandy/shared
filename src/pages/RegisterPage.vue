@@ -1,5 +1,16 @@
 <template>
   <section class="">
+    <div class="flex flex-col justify-center items-center">
+      <h2 class="text-2xl font-bold">
+        Jogue com segurança no cassino online J1.com
+      </h2>
+      <img
+        src="/img/img (33).jpg"
+        alt=""
+        class="w-[300px] h-[300px] object-cover"
+      />
+    </div>
+
     <PromoCards v-if="data.promoCards" :cards="data.promoCards" />
     <CardList :cardList="cardList" />
   </section>
