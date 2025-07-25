@@ -75,14 +75,15 @@ const routes = [
     meta: { showNav: true },
     component: ServicesPage,
   },
+  // PROD TEST: 
   // TODO component
   // Catch-all route for undefined paths 必須放最後
-  {
-    path: "/:pathMatch(.*)*",
-    name: "NotFound",
-    meta: { showNav: false },
-    component: HomePage,
-  },
+  // {
+  //   path: "/:pathMatch(.*)*",
+  //   name: "NotFound",
+  //   meta: { showNav: false },
+  //   component: HomePage,
+  // },
 ];
 // routes.forEach((route) => {
 //   if (route.path === "/") return;
@@ -92,6 +93,7 @@ const router = createRouter({
   history: createWebHistory(),
   routes,
 });
+/*  PROD TEST: 
 router.beforeEach((to, from, next) => {
   // If the path does not end with .html and is not the root, redirect to .html version
   // console.log(decodeURIComponent(to.path));
@@ -114,5 +116,6 @@ router.afterEach((to, from) => {
   addAlt("J1.com");
   // console.log("upd alt");
 });
+ */
 
 export default router;
