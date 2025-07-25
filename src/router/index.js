@@ -14,7 +14,6 @@ const routes = [
   {
     path: "/",
     name: "Página Inicial",
-    showNav: false,
     component: HomePage,
   },
   // {
@@ -55,11 +54,11 @@ const routes = [
     component: RegisterPage,
   },
   // Catch-all route for undefined paths 必須放最後
-  // {
-  //   path: '/:pathMatch(.*)*',
-  //   name: 'NotFound',
-  //   component: NotFoundPage,
-  // },
+  {
+    path: '/:pathMatch(.*)*',
+    name: 'NotFound',
+    component: HomePage,
+  },
 ];
 routes.forEach((route) => {
   if (route.path === "/") return;
