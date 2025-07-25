@@ -26,17 +26,6 @@ const routes = [
   // },
   // 含圖片卡片頁面
   {
-    path: "/test",
-    name: "Promoções",
-    meta: { showNav: true },
-    component: PromotionsPage,
-  },
-  {
-    path: "/promotions",
-    name: "Promotions",
-    component: PromotionsPage,
-  },
-  {
     path: "/promocoes",
     name: "Promoções",
     meta: { showNav: true },
@@ -104,7 +93,7 @@ const router = createRouter({
   history: createWebHistory(),
   routes,
 });
-/*  PROD TEST: 
+//  PROD TEST: 
 router.beforeEach((to, from, next) => {
   // If the path does not end with .html and is not the root, redirect to .html version
   // console.log(decodeURIComponent(to.path));
@@ -127,6 +116,5 @@ router.afterEach((to, from) => {
   addAlt("J1.com");
   // console.log("upd alt");
 });
- */
 
 export default router;
