@@ -48,6 +48,9 @@ const onNavItemClick = (item) => {
     }
   });
 };
+function goTo(route) {
+  router.push(route);
+}
 
 onMounted(() => {
   navItems.forEach((navItem) => {
@@ -55,8 +58,6 @@ onMounted(() => {
       navItem.isActive = true;
     }
   });
-  window.test = (param) => router.push(param);
-  
 });
 
 const mobileMenuOpen = ref(false);
@@ -96,20 +97,20 @@ const mobileMenuOpen = ref(false);
         >
           <div class="hidden sm:ml-6 sm:block">
             <div class="flex space-x-4">
-              <!-- <a
+              <button
                 v-for="item in navItems"
                 :key="item.route"
                 :href="item.route"
                 :class="[
-                  item.current
-                    ? 'bg-gray-900 text-white'
-                    : 'text-gray-300 hover:bg-gray-700 hover:text-white',
-                  'rounded-md px-3 py-2 text-sm font-medium',
+                  'rounded-md px-3 py-2 text-sm font-medium hover:bg-gray-700 hover:text-white',
+                  item.isActive ? 'text-primary' : 'text-gray-300',
                 ]"
-                :aria-current="item.current ? 'page' : undefined"
-                >{{ item.label }}</a
-              > -->
-              <a
+                @click="goTo(item.route)"
+              >
+                {{ item.name }}
+              </button>
+              <!-- 在prod不知為何 用href跳轉出問題 -->
+              <!-- <a
                 v-for="item in navItems"
                 :key="item.route"
                 :href="item.route"
@@ -118,7 +119,7 @@ const mobileMenuOpen = ref(false);
                   item.isActive ? 'text-primary' : 'text-gray-300',
                 ]"
                 >{{ item.name }}</a
-              >
+              > -->
             </div>
           </div>
         </div>
@@ -144,6 +145,7 @@ const mobileMenuOpen = ref(false);
     </DisclosurePanel>
   </Disclosure>
 
+  <!-- TODO remove -->
   <header
     v-if="false"
     class="fixed w-full bg-black mx-auto z-40 px-[10px] sm:px-[15vw] flex justify-between items-center py-2 shadow-md"
