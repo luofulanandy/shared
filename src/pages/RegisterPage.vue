@@ -1,8 +1,5 @@
 <template>
-  <section class="page-wrap">
-    <!-- <Accordion :isExpandable="false" /> -->
-    <!-- <h2 class="heading-2 mt-8">Perguntas Frequentes (FAQ)</h2> -->
-    <!-- Card -->
+  <section class="">
     <div
       class="container mx-auto px-4 py-8 sm:py-12 max-w-screen-md text-center"
     >
@@ -56,9 +53,9 @@
           <Button
             :class="[
               card.buttonClass,
-              (index % 2 === 0)
+              index % 2 === 0
                 ? 'bg-white text-primary'
-                : 'bg-primary text-white'
+                : 'bg-primary text-white',
             ]"
           >
             {{ card.button }}
