@@ -58,7 +58,7 @@
       </div>
     </div>
     <!-- Card List -->
-    <PromoCards :cards="data.promoCards" />
+    <PromoCards v-if="data.promoCards" :cards="data.promoCards" />
   </section>
 </template>
 
