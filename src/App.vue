@@ -5,7 +5,7 @@ import Footer from "./components/Footer.vue";
 
 <template>
   <Navbar />
-  <main class="py-12  sm:mx-[230px]">
+  <main class="py-6  sm:mx-[230px]">
     <router-view />
   </main>
   <Footer />
