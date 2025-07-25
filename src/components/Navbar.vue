@@ -48,9 +48,6 @@ const onNavItemClick = (item) => {
     }
   });
 };
-function goTo(route) {
-  router.push(route);
-}
 
 onMounted(() => {
   navItems.forEach((navItem) => {
@@ -105,7 +102,7 @@ const mobileMenuOpen = ref(false);
                   'rounded-md px-3 py-2 text-sm font-medium hover:bg-gray-700 hover:text-white',
                   item.isActive ? 'text-primary' : 'text-gray-300',
                 ]"
-                @click="goTo(item.route)"
+                @click="onNavItemClick(item)"
               >
                 {{ item.name }}
               </button>

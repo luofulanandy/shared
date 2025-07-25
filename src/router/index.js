@@ -75,42 +75,38 @@ const routes = [
     meta: { showNav: true },
     component: ServicesPage,
   },
-  // PROD TEST:
   // TODO component
   // Catch-all route for undefined paths 必須放最後
-  // {
-  //   path: "/:pathMatch(.*)*",
-  //   name: "NotFound",
-  //   meta: { showNav: false },
-  //   component: HomePage,
-  // },
+  {
+    path: "/:pathMatch(.*)*",
+    name: "NotFound",
+    meta: { showNav: false },
+    component: HomePage,
+  },
 ];
-// routes.forEach((route) => {
-//   if (route.path === "/") return;
-//   route.path = route.path + ".html";
-// });
+routes.forEach((route) => {
+  if (route.path === "/") return;
+  route.path = route.path + ".html";
+});
 const router = createRouter({
   history: createWebHistory(),
   routes,
 });
-//  PROD TEST: 
 router.beforeEach((to, from, next) => {
   // If the path does not end with .html and is not the root, redirect to .html version
   // console.log(decodeURIComponent(to.path));
   // console.log(routes);
-  
+
   // # Original
-  // if (to.path !== "/" && !to.path.endsWith(".html")) {
-  //   next({
-  //     path: decodeURIComponent(to.path),
-  //     query: to.query,
-  //     hash: to.hash,
-  //   });
-  // } else {
-  //   next();
-  // }
-  // # 對照組
-  next();
+  if (to.path !== "/" && !to.path.endsWith(".html")) {
+    next({
+      path: decodeURIComponent(to.path),
+      query: to.query,
+      hash: to.hash,
+    });
+  } else {
+    next();
+  }
 });
 router.afterEach((to, from) => {
   addAlt("J1.com");
