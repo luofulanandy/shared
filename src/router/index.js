@@ -32,6 +32,11 @@ const routes = [
     component: PromotionsPage,
   },
   {
+    path: "/promotions",
+    name: "Promotions",
+    component: PromotionsPage,
+  },
+  {
     path: "/promocoes",
     name: "Promoções",
     meta: { showNav: true },
@@ -81,7 +86,7 @@ const routes = [
     meta: { showNav: true },
     component: ServicesPage,
   },
-  // PROD TEST: 
+  // PROD TEST:
   // TODO component
   // Catch-all route for undefined paths 必須放最後
   // {

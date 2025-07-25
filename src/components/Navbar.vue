@@ -55,22 +55,11 @@ onMounted(() => {
       navItem.isActive = true;
     }
   });
+  window.test = (param) => router.push(param);
+  
 });
 
 const mobileMenuOpen = ref(false);
-
-// Navigation data for the Headless UI disclosure component
-const navigation = [
-  { name: "Home", href: "/", current: route.path === "/" },
-  { name: "Games", href: "/games", current: route.path === "/games" },
-  {
-    name: "Promotions",
-    href: "/promotions",
-    current: route.path === "/promotions",
-  },
-  { name: "About", href: "/about", current: route.path === "/about" },
-  { name: "Contact", href: "/contact", current: route.path === "/contact" },
-];
 </script>
 
 <template>
