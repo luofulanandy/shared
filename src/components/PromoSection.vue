@@ -16,7 +16,7 @@ const title = props.text.title;
       <div class="flex flex-col lg:flex-row">
         <!-- col -->
         <div
-          class="w-[80vw] sm:w-[350px] mr-8 flex flex-col items-start ml-0 text-start"
+          class="w-full mr-8 flex flex-col items-start ml-0 text-start"
         >
           <h2 class="text-2xl mb-4 text-yellow-300">
             {{ title }}

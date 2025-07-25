@@ -1,7 +1,7 @@
 <template>
   <section class="">
-    <div
-      class="container mx-auto px-4 py-8 sm:py-12 max-w-screen-md text-center"
+    <!-- <div
+      class="container mx-auto px-4 py-8 sm:py-12 max-w-screen-md text-left"
     >
       <div class="space-y-6">
         <Card
@@ -18,7 +18,7 @@
             ]"
             aria-hidden="true"
           />
-          <CardHeader class="mb-3 w-full text-center">
+          <CardHeader class="mb-3 w-full text-left">
             <CardTitle :class="card.titleClass">{{ card.title }}</CardTitle>
           </CardHeader>
           <CardContent :class="card.contentClass">
@@ -62,8 +62,9 @@
           </Button>
         </Card>
       </div>
-    </div>
+    </div> -->
     <!-- Card List -->
+    <CardList :cardList="cardList" :iconMap="iconMap" />
     <PromoCards v-if="data.promoCards" :cards="data.promoCards" />
   </section>
 </template>
@@ -73,6 +74,7 @@ import Card from "@/components/ui/card/Card.vue";
 import Accordion from "../components/ui/accordion/Accordion.vue";
 import FAQ from "@/components/ui/faq/FAQ.vue";
 import Button from "@/components/ui/button/Button.vue";
+import CardList from "@/components/list/CardList.vue";
 import { Sparkle, ShieldCheck, UserPlus, Gift } from "lucide-vue-next";
 import { reactive } from "vue";
 import PromoCards from "@/components/PromoCards.vue";
@@ -121,7 +123,7 @@ const cardList = [
     button: "Cadastre-se Agora",
     buttonClass: "font-semibold py-2 px-4 rounded-md text-left mt-4",
     cardClass:
-      "bg-primary rounded-lg shadow-md px-6 py-5 text-left flex flex-col items-center text-center",
+      "bg-primary rounded-lg shadow-md px-6 py-5 text-left flex flex-col items-center text-left",
     titleClass: "text-3xl font-semibold text-white mt-2",
     contentClass: "text-white text-base leading-relaxed w-full text-left",
     listClass: "list-disc ml-6 mt-4 text-left text-white",
@@ -142,7 +144,7 @@ const cardList = [
     button: "Saiba Mais Sobre Segurança",
     buttonClass: "font-semibold py-2 px-4 rounded-md mt-4",
     cardClass:
-      "bg-white rounded-lg shadow-lg px-8 py-6 flex flex-col items-center text-center",
+      "bg-white rounded-lg shadow-lg px-8 py-6 flex flex-col items-center text-left",
     titleClass: "text-2xl font-bold text-primary",
     contentClass: "text-gray-900 text-base leading-relaxed w-full",
     listClass: "list-decimal ml-6 mt-2 text-left text-gray-900",
@@ -163,7 +165,7 @@ const cardList = [
     button: "Comece Agora",
     buttonClass: "font-semibold py-2 px-6 rounded-md mt-6",
     cardClass:
-      "bg-primary rounded-xl shadow-md px-8 py-8 flex flex-col items-center text-center",
+      "bg-primary rounded-xl shadow-md px-8 py-8 flex flex-col items-center text-left",
     titleClass: "text-2xl font-bold text-white",
     contentClass: "text-white text-base leading-relaxed w-full",
     listClass: "list-disc ml-6 mt-4 text-left text-white",
@@ -194,7 +196,7 @@ const cardList = [
     button: "Ver Todas as Promoções",
     buttonClass: "font-bold py-3 px-8 rounded-lg mt-8",
     cardClass:
-      "bg-white rounded-2xl shadow-xl px-10 py-10 flex flex-col items-center text-center",
+      "bg-white rounded-2xl shadow-xl px-10 py-10 flex flex-col items-center text-left",
     titleClass: "text-3xl font-extrabold text-primary",
     contentClass: "text-gray-900 text-lg leading-relaxed w-full",
     featuresClass: "grid grid-cols-1 md:grid-cols-2 gap-6 mt-6",
