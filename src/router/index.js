@@ -7,6 +7,7 @@ import AboutPage from "@/pages/AboutPage.vue";
 import RegisterPage from "@/pages/RegisterPage.vue";
 import SlotPage from "@/pages/SlotPage.vue";
 import GamesPage from "@/pages/GamesPage.vue";
+import SupportPage from "@/pages/SupportPage.vue";
 import { addAlt } from "@/utils/global";
 
 // path用 ASCII 編碼  name用原文 顯示在Navbar用
@@ -59,6 +60,12 @@ const routes = [
     name: "Registrar",
     meta: { showNav: true },
     component: RegisterPage,
+  },
+  {
+    path: "/suporte",
+    name: "Suporte",
+    meta: { showNav: true },
+    component: SupportPage,
   },
   // TODO component
   // Catch-all route for undefined paths 必須放最後

@@ -22,17 +22,18 @@ interface NavItem {
 const routes = router.getRoutes();
 // console.log(Array.from(routes));
 const navItems: NavItem[] = reactive(
-  routes.filter((route) => route.meta.showNav)
-  .map((route) => ({
-    name:
-      typeof route.name === "string"
-        ? route.name.replace(".html", "").replace("/", "")
-        : "",
-    isActive: false,
-    route: toAscii(route.path),
-  }))
+  routes
+    .filter((route) => route.meta.showNav)
+    .map((route) => ({
+      name:
+        typeof route.name === "string"
+          ? route.name.replace(".html", "").replace("/", "")
+          : "",
+      isActive: false,
+      route: toAscii(route.path),
+    }))
 );
-console.log(navItems);
+window.pageCount = navItems.length;
 
 const onNavItemClick = (item) => {
   if (item.route) {
