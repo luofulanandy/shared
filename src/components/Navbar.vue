@@ -70,20 +70,20 @@ const navigation = [
   <Disclosure as="nav" class="bg-gray-800" v-slot="{ open }">
     <div class="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8">
       <div class="relative flex h-16 items-center justify-between">
-        <div class="absolute inset-y-0 left-0 flex items-center sm:hidden">
-          <!-- Left: Logo -->
-          <a
-            href="/"
-            class="flex items-center text-primary font-bold text-lg sm:text-xl lg:text-2xl transition-all duration-300 w-full h-full"
-          >
-            <img
-              src="/logo/J1.com.png"
-              alt="J1Game Portal"
-              class="w-full h-full"
-            />
-          </a>
+        <!-- Logo -->
+        <a
+          href="/"
+          class="flex items-center text-primary font-bold text-lg sm:text-xl lg:text-2xl transition-all duration-300 h-full"
+        >
+          <img
+            src="/logo/J1.com.png"
+            alt="J1Game Portal"
+            class="w-full h-full"
+          />
+        </a>
 
-          <!-- Mobile menu button-->
+        <div class="absolute inset-y-0 left-[100px] flex items-center sm:hidden">
+          <!-- Mobile menu button -->
           <DisclosureButton
             class="relative inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-gray-700 hover:text-white focus:ring-2 focus:ring-white focus:outline-hidden focus:ring-inset"
           >
@@ -98,10 +98,10 @@ const navigation = [
         >
           <div class="hidden sm:ml-6 sm:block">
             <div class="flex space-x-4">
-              <a
-                v-for="item in navigation"
-                :key="item.name"
-                :href="item.href"
+              <!-- <a
+                v-for="item in navItems"
+                :key="item.route"
+                :href="item.route"
                 :class="[
                   item.current
                     ? 'bg-gray-900 text-white'
@@ -109,7 +109,17 @@ const navigation = [
                   'rounded-md px-3 py-2 text-sm font-medium',
                 ]"
                 :aria-current="item.current ? 'page' : undefined"
-                >{{ item.name }}</a
+                >{{ item.label }}</a
+              > -->
+              <a
+                v-for="item in navItems"
+                :key="item.route"
+                :href="item.route"
+                :class="[
+                  'text-gray-300 hover:bg-gray-700 hover:text-white',
+                  'rounded-md px-3 py-2 text-sm font-medium',
+                ]"
+                >{{ item.label }}</a
               >
             </div>
           </div>
@@ -117,6 +127,7 @@ const navigation = [
       </div>
     </div>
 
+    <!-- Mobile Menu -->
     <DisclosurePanel class="sm:hidden">
       <div class="space-y-1 px-2 pt-2 pb-3">
         <DisclosureButton
