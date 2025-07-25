@@ -14,6 +14,7 @@ const routes = [
   {
     path: "/",
     name: "Página Inicial",
+    meta: { showNav: true },
     component: HomePage,
   },
   // {
@@ -25,22 +26,26 @@ const routes = [
   {
     path: "/promocoes",
     name: "Promoções",
+    meta: { showNav: true },
     component: PromotionsPage,
   },
   {
     path: "/slot",
     name: "Slot",
+    meta: { showNav: true },
     component: SlotPage,
   },
   {
     path: "/games",
     name: "Jogos",
+    meta: { showNav: true },
     component: GamesPage,
   },
   // 不圖片卡片頁面
   {
     path: "/baixar",
     name: "Baixar",
+    meta: { showNav: true },
     component: DownloadPage,
   },
   // {
@@ -51,12 +56,14 @@ const routes = [
   {
     path: "/registrar",
     name: "Registrar",
+    meta: { showNav: true },
     component: RegisterPage,
   },
   // Catch-all route for undefined paths 必須放最後
   {
-    path: '/:pathMatch(.*)*',
-    name: 'NotFound',
+    path: "/:pathMatch(.*)*",
+    name: "NotFound",
+    meta: { showNav: false },
     component: HomePage,
   },
 ];
@@ -70,8 +77,8 @@ const router = createRouter({
 });
 router.beforeEach((to, from, next) => {
   // If the path does not end with .html and is not the root, redirect to .html version
-  console.log(decodeURIComponent(to.path));
-  console.log(routes);
+  // console.log(decodeURIComponent(to.path));
+  // console.log(routes);
   if (to.path !== "/" && !to.path.endsWith(".html")) {
     next({
       path: decodeURIComponent(to.path),
@@ -84,7 +91,7 @@ router.beforeEach((to, from, next) => {
 });
 router.afterEach((to, from) => {
   addAlt("J1.com");
-  console.log("upd alt");
+  // console.log("upd alt");
 });
 
 export default router;
