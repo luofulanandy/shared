@@ -26,6 +26,12 @@ const routes = [
   // },
   // 含圖片卡片頁面
   {
+    path: "/test",
+    name: "Promoções",
+    meta: { showNav: true },
+    component: PromotionsPage,
+  },
+  {
     path: "/promocoes",
     name: "Promoções",
     meta: { showNav: true },
