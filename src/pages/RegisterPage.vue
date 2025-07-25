@@ -1,7 +1,7 @@
 <template>
   <section class="">
-    <CardList :cardList="cardList" />
     <PromoCards v-if="data.promoCards" :cards="data.promoCards" />
+    <CardList :cardList="cardList" />
   </section>
 </template>
 

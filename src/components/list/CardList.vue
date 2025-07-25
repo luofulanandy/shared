@@ -1,5 +1,5 @@
 <template>
-  <section :class="containerClass || 'page-wrap'">
+  <div :class="containerClass || ''">
     <h2 v-if="sectionTitle" class="text-2xl font-bold mb-8">
       {{ sectionTitle }}
     </h2>
@@ -66,7 +66,7 @@
         </Card>
       </div>
     </div>
-  </section>
+  </div>
 </template>
 
 <script setup lang="ts">
