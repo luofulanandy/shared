@@ -22,7 +22,7 @@ interface NavItem {
 const routes = router.getRoutes();
 const navItems: NavItem[] = reactive(
   routes.map((route) => ({
-    name: route.name.replace(".html", "").replace("/", ""),
+    name: typeof route.name === 'string' ? route.name.replace('.html', '').replace('/', '') : '',
     isActive: false,
     route: toAscii(route.path),
   }))
@@ -118,8 +118,8 @@ const navigation = [
                 :key="item.route"
                 :href="item.route"
                 :class="[
-                  'text-gray-300 hover:bg-gray-700 hover:text-white',
-                  'rounded-md px-3 py-2 text-sm font-medium',
+                  'rounded-md px-3 py-2 text-sm font-medium hover:bg-gray-700 hover:text-white',
+                  item.isActive ? 'text-primary' : 'text-gray-300'
                 ]"
                 >{{ item.name }}</a
               >
@@ -138,9 +138,8 @@ const navigation = [
           as="a"
           :href="item.route"
           :class="[
-            item.isActive ? 'text-primary' : 'text-white',
-            'text-gray-300 hover:bg-gray-700 hover:text-white',
-            'block rounded-md px-3 py-2 text-base font-medium',
+            'block rounded-md px-3 py-2 text-base font-medium hover:bg-gray-700 hover:text-white',
+            item.isActive ? 'text-primary' : 'text-gray-300'
           ]"
           :aria-current="item.isActive ? 'page' : undefined"
           >{{ item.name }}</DisclosureButton
