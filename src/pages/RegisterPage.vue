@@ -53,7 +53,16 @@
               </div>
             </div>
           </CardContent>
-          <Button :class="card.buttonClass">{{ card.button }}</Button>
+          <Button
+            :class="[
+              card.buttonClass,
+              (index % 2 === 0)
+                ? 'bg-white text-primary'
+                : 'bg-primary text-white'
+            ]"
+          >
+            {{ card.button }}
+          </Button>
         </Card>
       </div>
     </div>
@@ -113,8 +122,7 @@ const cardList = [
       "Comunidade ativa e ambiente seguro",
     ],
     button: "Cadastre-se Agora",
-    buttonClass:
-      "bg-white text-primary font-semibold py-2 px-4 rounded-md text-left mt-4",
+    buttonClass: "font-semibold py-2 px-4 rounded-md text-left mt-4",
     cardClass:
       "bg-primary rounded-lg shadow-md px-6 py-5 text-left flex flex-col items-center text-center",
     titleClass: "text-3xl font-semibold text-white mt-2",
@@ -135,8 +143,7 @@ const cardList = [
       "Equipe treinada e pronta para agir rapidamente",
     ],
     button: "Saiba Mais Sobre Segurança",
-    buttonClass:
-      "bg-primary text-white font-semibold py-2 px-4 rounded-md mt-4",
+    buttonClass: "font-semibold py-2 px-4 rounded-md mt-4",
     cardClass:
       "bg-white rounded-lg shadow-lg px-8 py-6 flex flex-col items-center text-center",
     titleClass: "text-2xl font-bold text-primary",
@@ -157,8 +164,7 @@ const cardList = [
       "Confirmação de cadastro instantânea",
     ],
     button: "Comece Agora",
-    buttonClass:
-      "bg-white text-primary font-semibold py-2 px-6 rounded-md mt-6",
+    buttonClass: "font-semibold py-2 px-6 rounded-md mt-6",
     cardClass:
       "bg-primary rounded-xl shadow-md px-8 py-8 flex flex-col items-center text-center",
     titleClass: "text-2xl font-bold text-white",
@@ -189,7 +195,7 @@ const cardList = [
       },
     ],
     button: "Ver Todas as Promoções",
-    buttonClass: "bg-primary text-white font-bold py-3 px-8 rounded-lg mt-8",
+    buttonClass: "font-bold py-3 px-8 rounded-lg mt-8",
     cardClass:
       "bg-white rounded-2xl shadow-xl px-10 py-10 flex flex-col items-center text-center",
     titleClass: "text-3xl font-extrabold text-primary",
