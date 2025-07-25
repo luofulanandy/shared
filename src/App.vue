@@ -2,12 +2,6 @@
 import Navbar from "./components/Navbar.vue";
 import Footer from "./components/Footer.vue";
 
-// TODO TEST
-import router from "./router";
-console.log(window.location.pathname);
-router.push(window.location.pathname);
-
-// console.log(window.location.pathname);
 </script>
 
 <template>
