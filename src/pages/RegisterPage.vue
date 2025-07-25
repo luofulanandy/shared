@@ -1,47 +1,13 @@
 <template>
   <section class="">
-    <CardList :cardList="cardList" :iconMap="iconMap" />
+    <CardList :cardList="cardList" />
     <PromoCards v-if="data.promoCards" :cards="data.promoCards" />
   </section>
 </template>
 
 <script setup lang="ts">
-import Card from "@/components/ui/card/Card.vue";
-import Accordion from "../components/ui/accordion/Accordion.vue";
-import FAQ from "@/components/ui/faq/FAQ.vue";
-import Button from "@/components/ui/button/Button.vue";
 import CardList from "@/components/list/CardList.vue";
-import { Sparkle, ShieldCheck, UserPlus, Gift } from "lucide-vue-next";
-import { reactive } from "vue";
 import PromoCards from "@/components/PromoCards.vue";
-
-const iconMap = {
-  Sparkle,
-  ShieldCheck,
-  UserPlus,
-  Gift,
-};
-
-const faqList = reactive([
-  {
-    question: "Como faço para me cadastrar?",
-    answer:
-      "Clique em 'Registrar' no topo da página, preencha seus dados pessoais, crie uma senha segura e siga as instruções para concluir o cadastro. Em poucos minutos, sua conta estará pronta para uso!",
-    category: "Conta",
-  },
-  {
-    question: "Como posso fazer um depósito?",
-    answer:
-      "Acesse a área de depósitos, escolha o método desejado (Pix, transferência bancária, boleto, etc.), informe o valor e siga as instruções na tela. O saldo será creditado rapidamente após a confirmação do pagamento.",
-    category: "Depósitos",
-  },
-  {
-    question: "Quais são as regras dos jogos?",
-    answer:
-      "Cada jogo possui regras específicas. Consulte o menu de ajuda dentro do próprio jogo para ver detalhes sobre funcionamento, apostas, bônus e formas de ganhar. Se tiver dúvidas, entre em contato com nosso suporte!",
-    category: "Jogos",
-  },
-]);
 
 const cardList = [
   {

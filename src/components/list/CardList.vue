@@ -13,7 +13,7 @@
           :class="card.cardClass"
         >
           <component
-            :is="iconMap[card.icon]"
+            :is="card.icon"
             class="mb-6 mx-auto"
             :class="[
               index === 2 ? 'w-28 h-28 text-primary' : 'w-20 h-20',
@@ -78,7 +78,6 @@ import Button from "@/components/ui/button/Button.vue";
 
 defineProps<{
   cardList: any[];
-  iconMap: Record<string, any>;
   sectionTitle?: string;
   containerClass?: string;
 }>();

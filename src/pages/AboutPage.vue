@@ -1,69 +1,121 @@
 <template>
-  <main class="">
-    <!-- Hero Section -->
-    <!-- <section class="w-full py-12 bg-gradient-to-br from-primary to-secondary text-center">
-      <div class="container mx-auto px-4 flex flex-col items-center">
-        <img src="@/assets/img/img (1).png" alt="Sobre o J1.comCasino" class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-xl mb-6" />
-        <h1 class="text-4xl md:text-5xl font-extrabold mb-2 drop-shadow-lg text-primary">Sobre o <span class="text-accent">J1</span> Casino</h1>
-        <p class="text-lg md:text-2xl font-medium max-w-2xl mx-auto mb-6 opacity-90 text-primary-foreground">Mais que um cassino, uma experiência confiável e emocionante.</p>
-      </div>
-    </section> -->
-
-    <!-- Features Grid (6 cards, 6 images) -->
-    <!-- <section class="py-12 bg-white">
-      <div class="container mx-auto px-4">
-        <h2 class="text-3xl font-bold mb-8 text-center text-primary">Nossos Diferenciais</h2>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-          <div class="bg-gradient-to-br from-primary/10 to-secondary/10 rounded-xl shadow-lg p-6 flex flex-col items-center">
-            <img src="@/assets/img/img (2).png" alt="Segurança" class="w-20 h-20 rounded-lg mb-4 object-cover" />
-            <h3 class="text-xl font-semibold mb-2 text-primary">Segurança</h3>
-            <p class="text-gray-700 text-center">Transações protegidas por criptografia avançada e licenciamento internacional.</p>
-          </div>
-          <div class="bg-gradient-to-br from-primary/10 to-secondary/10 rounded-xl shadow-lg p-6 flex flex-col items-center">
-            <img src="@/assets/img/img (3).png" alt="Promoções" class="w-20 h-20 rounded-lg mb-4 object-cover" />
-            <h3 class="text-xl font-semibold mb-2 text-primary">Promoções</h3>
-            <p class="text-gray-700 text-center">Bônus de boas-vindas, promoções diárias e sorteios semanais para todos os jogadores.</p>
-          </div>
-          <div class="bg-gradient-to-br from-primary/10 to-secondary/10 rounded-xl shadow-lg p-6 flex flex-col items-center">
-            <img src="@/assets/img/img (4).png" alt="Atendimento" class="w-20 h-20 rounded-lg mb-4 object-cover" />
-            <h3 class="text-xl font-semibold mb-2 text-primary">Atendimento 24h</h3>
-            <p class="text-gray-700 text-center">Suporte em tempo real, 24h, via chat, e-mail e redes sociais.</p>
-          </div>
-          <div class="bg-gradient-to-br from-primary/10 to-secondary/10 rounded-xl shadow-lg p-6 flex flex-col items-center">
-            <img src="@/assets/img/img (5).png" alt="Tecnologia" class="w-20 h-20 rounded-lg mb-4 object-cover" />
-            <h3 class="text-xl font-semibold mb-2 text-primary">Tecnologia</h3>
-            <p class="text-gray-700 text-center">Plataforma moderna, responsiva e com jogos de última geração.</p>
-          </div>
-          <div class="bg-gradient-to-br from-primary/10 to-secondary/10 rounded-xl shadow-lg p-6 flex flex-col items-center">
-            <img src="@/assets/img/img (6).png" alt="Responsabilidade" class="w-20 h-20 rounded-lg mb-4 object-cover" />
-            <h3 class="text-xl font-semibold mb-2 text-primary">Jogo Responsável</h3>
-            <p class="text-gray-700 text-center">Compromisso com práticas de jogo seguro e proteção ao usuário.</p>
-          </div>
-          <div class="bg-gradient-to-br from-primary/10 to-secondary/10 rounded-xl shadow-lg p-6 flex flex-col items-center">
-            <img src="@/assets/img/img (7).png" alt="Comunidade" class="w-20 h-20 rounded-lg mb-4 object-cover" />
-            <h3 class="text-xl font-semibold mb-2 text-primary">Comunidade</h3>
-            <p class="text-gray-700 text-center">Ambiente acolhedor, eventos exclusivos e suporte dedicado para todos.</p>
-          </div>
-        </div>
-      </div>
-    </section> -->
-
-    <!-- Mission Section -->
-    <section class="py-12 bg-gradient-to-br from-primary to-secondary text-white mb-8">
-      <div class="container mx-auto px-4 text-center">
-        <h2 class="text-3xl font-bold mb-4">Nossa Missão</h2>
-        <p class="max-w-2xl mx-auto text-lg">No J1.comCasino, nossa missão é proporcionar uma experiência de entretenimento online segura, envolvente e de alta qualidade. Trabalhamos com paixão para oferecer aos nossos jogadores momentos inesquecíveis, tecnologia de ponta e suporte dedicado. O jogo responsável é a base da diversão duradoura, por isso seguimos padrões rigorosos de conformidade e proteção ao usuário.</p>
-      </div>
-    </section>
-  </main>
+  <section class="">
+    <CardList :cardList="cardList" />
+    <!-- <PromoCards v-if="data.promoCards" :cards="data.promoCards" /> -->
+  </section>
 </template>
 
-<script setup>
-// No icon imports needed, using images for cards
-</script>
+<script setup lang="ts">
+import CardList from "@/components/list/CardList.vue";
+// import PromoCards from "@/components/PromoCards.vue";
 
-<style scoped>
-section, h1, h2, h3, p, span, div {
-  color: #111 !important;
-}
-</style> 
+const cardList = [
+  {
+    icon: "Sparkle",
+    bg: "bg-primary",
+    title: "Por Que Registrar? Descubra os Benefícios Exclusivos",
+    description: `Ao se registrar em nossa plataforma, você desbloqueia uma série de vantagens pensadas para proporcionar a melhor experiência possível. Desde o acesso a jogos exclusivos até promoções personalizadas, cada usuário cadastrado faz parte de uma comunidade que valoriza segurança, transparência e inovação. Nossa equipe trabalha constantemente para oferecer novidades, suporte dedicado e um ambiente digital onde você pode se divertir com tranquilidade. Além disso, usuários registrados têm acesso prioritário a lançamentos, eventos especiais e funcionalidades avançadas, como histórico de jogos, controle de gastos e personalização de perfil. Não perca a chance de fazer parte de um universo onde o entretenimento é levado a sério e o usuário está sempre em primeiro lugar. Cadastre-se agora e comece a aproveitar todos esses benefícios!`,
+    list: [
+      "Acesso a promoções exclusivas e bônus de boas-vindas",
+      "Participação em sorteios e eventos especiais",
+      "Suporte personalizado e atendimento prioritário",
+      "Ferramentas de controle e segurança para sua conta",
+      "Comunidade ativa e ambiente seguro",
+    ],
+    button: "Cadastre-se Agora",
+    buttonClass: "font-semibold py-2 px-4 rounded-md text-left mt-4",
+    cardClass:
+      "bg-primary rounded-lg shadow-md px-6 py-5 text-left flex flex-col items-center text-left",
+    titleClass: "text-3xl font-semibold text-white mt-2",
+    contentClass: "text-white text-base leading-relaxed w-full text-left",
+    listClass: "list-disc ml-6 mt-4 text-left text-white",
+  },
+  {
+    icon: "ShieldCheck",
+    bg: "bg-white",
+    title: "Segurança e Proteção de Dados",
+    description: `A segurança dos seus dados é nossa prioridade máxima. Utilizamos tecnologia de ponta para garantir que todas as informações pessoais e financeiras estejam protegidas contra qualquer tipo de ameaça. Nossa plataforma conta com criptografia avançada, autenticação em duas etapas e monitoramento constante para detectar e prevenir atividades suspeitas. Além disso, seguimos rigorosamente as normas internacionais de proteção de dados, oferecendo total transparência sobre como suas informações são utilizadas. Nossa equipe de especialistas está sempre disponível para esclarecer dúvidas e orientar sobre as melhores práticas de segurança digital. Ao se registrar, você pode confiar que sua privacidade está em boas mãos e que seu lazer será sempre seguro.`,
+    listTitle: "Principais medidas de segurança:",
+    list: [
+      "Criptografia de ponta a ponta em todas as transações",
+      "Verificação de identidade e autenticação em dois fatores",
+      "Monitoramento 24/7 de atividades suspeitas",
+      "Política de privacidade clara e acessível",
+      "Equipe treinada e pronta para agir rapidamente",
+    ],
+    button: "Saiba Mais Sobre Segurança",
+    buttonClass: "font-semibold py-2 px-4 rounded-md mt-4",
+    cardClass:
+      "bg-white rounded-lg shadow-lg px-8 py-6 flex flex-col items-center text-left",
+    titleClass: "text-2xl font-bold text-primary",
+    contentClass: "text-gray-900 text-base leading-relaxed w-full",
+    listClass: "list-decimal ml-6 mt-2 text-left text-gray-900",
+    listTitleClass: "mt-3 font-bold",
+  },
+  {
+    icon: "UserPlus",
+    bg: "bg-primary",
+    title: "Cadastro Simples e Rápido",
+    description: `Pensando na sua comodidade, desenvolvemos um processo de cadastro intuitivo e eficiente. Em poucos minutos, você cria sua conta e já pode começar a explorar todas as funcionalidades da plataforma. Solicitamos apenas as informações essenciais, garantindo agilidade sem abrir mão da segurança. O formulário é claro, objetivo e adaptado para todos os dispositivos, facilitando o acesso tanto pelo computador quanto pelo celular. Se preferir, utilize o cadastro rápido via redes sociais ou e-mail para ainda mais praticidade. Nossa missão é eliminar barreiras e tornar sua experiência a melhor possível desde o primeiro contato.`,
+    list: [
+      "Formulário objetivo e fácil de preencher",
+      "Opção de cadastro rápido com redes sociais",
+      "Interface responsiva para todos os dispositivos",
+      "Suporte disponível para tirar dúvidas em tempo real",
+      "Confirmação de cadastro instantânea",
+    ],
+    button: "Comece Agora",
+    buttonClass: "font-semibold py-2 px-6 rounded-md mt-6",
+    cardClass:
+      "bg-primary rounded-xl shadow-md px-8 py-8 flex flex-col items-center text-left",
+    titleClass: "text-2xl font-bold text-white",
+    contentClass: "text-white text-base leading-relaxed w-full",
+    listClass: "list-disc ml-6 mt-4 text-left text-white",
+  },
+  {
+    icon: "Gift",
+    bg: "bg-white",
+    title: "Promoções e Vantagens Exclusivas para Novos Usuários",
+    description: `Ao se registrar, você garante acesso imediato a uma série de promoções pensadas especialmente para novos usuários. São bônus de boas-vindas, rodadas grátis, cashback e muito mais! Nossas campanhas são atualizadas regularmente para oferecer sempre as melhores oportunidades. Fique atento às notificações e não perca nenhuma novidade. Além disso, usuários ativos participam automaticamente de sorteios e programas de fidelidade, acumulando pontos que podem ser trocados por prêmios incríveis. Aproveite para convidar amigos e ganhar recompensas extras. Aqui, cada cadastro é valorizado e recompensado!`,
+    features: [
+      {
+        title: "Bônus de Boas-Vindas",
+        desc: "Receba um bônus especial no seu primeiro depósito e aumente suas chances de ganhar desde o início.",
+      },
+      {
+        title: "Cashback Semanal",
+        desc: "Parte das suas apostas retorna para você toda semana, aumentando ainda mais sua diversão.",
+      },
+      {
+        title: "Sorteios Exclusivos",
+        desc: "Participe de sorteios mensais com prêmios em dinheiro, viagens e muito mais.",
+      },
+      {
+        title: "Programa de Indicação",
+        desc: "Convide amigos, ganhe bônus e aumente sua rede de benefícios.",
+      },
+    ],
+    button: "Ver Todas as Promoções",
+    buttonClass: "font-bold py-3 px-8 rounded-lg mt-8",
+    cardClass:
+      "bg-white rounded-2xl shadow-xl px-10 py-10 flex flex-col items-center text-left",
+    titleClass: "text-3xl font-extrabold text-primary",
+    contentClass: "text-gray-900 text-lg leading-relaxed w-full",
+    featuresClass: "grid grid-cols-1 md:grid-cols-2 gap-6 mt-6",
+    featureBoxClass: "bg-primary bg-opacity-10 rounded-lg p-4",
+    featureTitleClass: "font-bold text-xl mb-2",
+    featureDescClass: "",
+  },
+];
+
+// const data = {
+//   promoCards: [
+//     {
+//       emoji: "💬",
+//       title: "Atendimento Personalizado",
+//       desc: "Nossa equipe de atendimento está disponível para ajudar você em todas as etapas: dúvidas sobre cadastro, depósitos, saques, promoções e muito mais. Entre em contato pelos nossos canais oficiais e receba suporte rápido, cordial e eficiente, sempre que precisar.",
+//       button: "Fale com o Suporte",
+//     },
+//   ],
+// };
+</script>

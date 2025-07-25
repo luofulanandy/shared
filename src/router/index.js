@@ -48,17 +48,19 @@ const routes = [
     meta: { showNav: true },
     component: DownloadPage,
   },
-  // {
-  //   path: "/sobre",
-  //   name: "Sobre",
-  //   component: AboutPage,
-  // },
+  {
+    path: "/sobre",
+    name: "Sobre",
+    meta: { showNav: true },
+    component: AboutPage,
+  },
   {
     path: "/registrar",
     name: "Registrar",
     meta: { showNav: true },
     component: RegisterPage,
   },
+  // TODO component
   // Catch-all route for undefined paths 必須放最後
   {
     path: "/:pathMatch(.*)*",
