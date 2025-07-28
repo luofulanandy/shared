@@ -12,7 +12,7 @@ import ServicesPage from "@/pages/ServicesPage.vue";
 import { addAlt } from "@/utils/global";
 
 // path用 ASCII 編碼  name用原文 顯示在Navbar用
-const routes = [
+export const routes = [
   {
     path: "/",
     name: "Página Inicial",
