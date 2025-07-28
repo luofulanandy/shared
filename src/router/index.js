@@ -84,30 +84,30 @@ const routes = [
     component: HomePage,
   },
 ];
-routes.forEach((route) => {
-  if (route.path === "/") return;
-  route.path = route.path + ".html";
-});
+// routes.forEach((route) => {
+//   if (route.path === "/") return;
+//   route.path = route.path + ".html";
+// });
 const router = createRouter({
   history: createWebHistory(),
   routes,
 });
-router.beforeEach((to, from, next) => {
-  // If the path does not end with .html and is not the root, redirect to .html version
-  // console.log(decodeURIComponent(to.path));
-  // console.log(routes);
+// router.beforeEach((to, from, next) => {
+//   // If the path does not end with .html and is not the root, redirect to .html version
+//   // console.log(decodeURIComponent(to.path));
+//   // console.log(routes);
 
-  // # Original
-  if (to.path !== "/" && !to.path.endsWith(".html")) {
-    next({
-      path: decodeURIComponent(to.path),
-      query: to.query,
-      hash: to.hash,
-    });
-  } else {
-    next();
-  }
-});
+//   // # Original
+//   if (to.path !== "/" && !to.path.endsWith(".html")) {
+//     next({
+//       path: decodeURIComponent(to.path),
+//       query: to.query,
+//       hash: to.hash,
+//     });
+//   } else {
+//     next();
+//   }
+// });
 router.afterEach((to, from) => {
   addAlt("J1.com");
   // console.log("upd alt");
