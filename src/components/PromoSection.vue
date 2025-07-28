@@ -11,16 +11,15 @@ const title = props.text.title;
 </script>
 
 <template>
-  <section class="px-4 pt-12 pb-4 flex ml-16">
+  <section class="px-4 pt-12 pb-4 flex mt-12 sm:mx-[15vw]">
     <div class="mx-auto text-center relative justify-center">
       <div class="flex flex-col lg:flex-row">
-        <!-- col -->
         <div
-          class="w-full mr-8 flex flex-col items-start ml-0 text-start"
+          class="w-[80vw] sm:w-[350px] mr-8 flex flex-col items-start lg:items-start ml-0 text-left"
         >
-          <h2 class="text-2xl mb-4 text-yellow-300">
+          <h1 class="text-3xl mb-4 text-yellow-300">
             {{ title }}
-          </h2>
+          </h1>
           <p class="mb-6 text-lg text-white hero-desc">{{ props.text.desc }}</p>
           <a
             href="#Registrar"
@@ -41,11 +40,10 @@ const title = props.text.title;
           <a
             href="#"
             target="_blank"
-            rel="nofollow noopener"
             class="w-[320px] h-[320px] sm:w-[480px] sm:h-[480px]"
             title="Ver detalhes do J1"
           >
-            <img src="/logo/J1.com.png" alt="" class="rounded-2xl" />
+            <img src="/logo/J1.com.png" alt="Logo J1.com" class="hero-logo" />
           </a>
         </div>
       </div>

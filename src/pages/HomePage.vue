@@ -152,7 +152,7 @@ setTimeout(() => {
       id="Registrar"
       class="py-[80px] flex justify-center px-4 mt-12 text-yellow-300"
     >
-      <div class="w-2/3 mx-auto">
+      <div class="sm:w-2/3 mx-auto">
         <div class="bg-card rounded-lg shadow p-6 text-center">
           <h3 class="text-xl font-bold text-yellow-300 mb-2">
             Viva a emoção máxima nos jogos da J1.com!
