@@ -67,7 +67,7 @@ const mobileMenuOpen = ref(false);
         <!-- Logo -->
         <a
           href="/"
-          class="flex items-center text-primary font-bold text-lg sm:text-xl lg:text-2xl transition-all duration-300 h-full"
+          class="flex items-center text-primary font-bold text-lg sm:text-xl lg:text-2xl transition-all duration-300 w-[70px] h-[70px]"
         >
           <img
             src="/logo/J1.com.png"
