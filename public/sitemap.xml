@@ -1,5 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <!-- 影片 (手動寫入) -->
+  <url>
+    <loc>https://j1com-j1.com/</loc>
+    <lastmod>2025-07-25</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <!--  影片 1  -->
+    <video:video>
+    <video:title>
+    <![CDATA[ Demo ① – Cassino J1 em Ação ]]>
+    </video:title>
+    <video:description>
+    <![CDATA[ Assista ao vídeo demonstrativo do cassino J1.com com slots, roleta e bônus diários. ]]>
+    </video:description>
+    <video:content_loc> https://j1com-j1.com/video/J1.com-jogo.mp4 </video:content_loc>
+    <video:publication_date>2025-07-25T00:00:00+00:00</video:publication_date>
+    </video:video>
+    <!--  影片 2  -->
+    <video:video>
+    <video:title>
+    <![CDATA[ Demo ② – Aplicativo J1no  Mobile ]]>
+    </video:title>
+    <video:description>
+    <![CDATA[ Veja como apostar no app oficial do J1.com pelo celular. ]]>
+    </video:description>
+    <video:content_loc> https://j1com-j1.com/video/J1.com-jogo2.mp4 </video:content_loc>
+    <video:publication_date>2025-07-25T00:00:00+00:00</video:publication_date>
+    </video:video>
+  </url>
+    
   <!-- 分頁 -->
   <url>
     <loc>https://j1com-j1.com/</loc>
