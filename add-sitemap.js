@@ -13,7 +13,9 @@ const routerPath = join(__dirname, "src/router/index.js");
 const routerContent = readFileSync(routerPath, "utf8");
 
 // Extract routes using regex (simple but effective)
-const routesMatch = routerContent.match(/export const routes = \[([\s\S]*?)\];/);
+const routesMatch = routerContent.match(
+  /export const routes = \[([\s\S]*?)\];/
+);
 if (!routesMatch) {
   console.error("Could not find routes in router file");
   process.exit(1);
@@ -21,14 +23,16 @@ if (!routesMatch) {
 
 // Parse the routes array
 const routesText = routesMatch[1];
-const routeMatches = routesText.matchAll(/{\s*path:\s*"([^"]+)",\s*name:\s*"([^"]+)",\s*meta:\s*{\s*showNav:\s*(true|false)\s*}/g);
+const routeMatches = routesText.matchAll(
+  /{\s*path:\s*"([^"]+)",\s*name:\s*"([^"]+)",\s*meta:\s*{\s*showNav:\s*(true|false)\s*}/g
+);
 
 const routes = [];
 for (const match of routeMatches) {
   routes.push({
     path: match[1],
     name: match[2],
-    meta: { showNav: match[3] === "true" }
+    meta: { showNav: match[3] === "true" },
   });
 }
 
