@@ -77,9 +77,9 @@ const mobileMenuOpen = ref(false);
         </a>
 
         <div
-          class="absolute inset-y-0 left-[100px] flex items-center sm:hidden"
+          class="absolute inset-y-0 left-[100px] flex items-center md:hidden"
         >
-          <!-- Mobile menu button -->
+          <!-- Mobile/Tablet menu button -->
           <DisclosureButton
             class="relative inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-gray-700 hover:text-white focus:ring-2 focus:ring-white focus:outline-hidden focus:ring-inset"
           >
@@ -93,7 +93,7 @@ const mobileMenuOpen = ref(false);
         <div
           class="flex flex-1 items-center justify-center sm:items-stretch sm:justify-start"
         >
-          <div class="hidden sm:ml-6 sm:block">
+          <div class="hidden lg:ml-6 lg:block">
             <div class="flex space-x-4">
               <button
                 v-for="item in navItems"
@@ -130,8 +130,8 @@ const mobileMenuOpen = ref(false);
       </div>
     </div>
 
-    <!-- Mobile Menu -->
-    <DisclosurePanel class="sm:hidden">
+    <!-- Mobile/Tablet Menu -->
+    <DisclosurePanel class="md:block lg:hidden">
       <div class="space-y-1 px-2 pt-2 pb-3">
         <DisclosureButton
           v-for="item in navItems"
