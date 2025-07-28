@@ -7,7 +7,7 @@
     >
       <!-- Emoji Section -->
       <CardHeader
-        class="flex-shrink-0 p-0 md:mr-8 text-7xl flex items-center justify-center"
+        class="flex-shrink-0 p-0 md:mr-8 text-7xl flex items-center justify-center mb-4"
       >
         <span>{{ promo.emoji }}</span>
       </CardHeader>
