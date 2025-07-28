@@ -1,8 +1,10 @@
-import { SitemapStream, streamToPromise } from "sitemap";
+import { SitemapStream } from 'sitemap';
 import { createWriteStream } from "fs";
 import { readFileSync } from "fs";
 import { fileURLToPath } from "url";
 import { dirname, join } from "path";
+import { execSync } from 'child_process';
+import { streamToPromise } from 'sitemap';
 
 // Get current directory
 const __filename = fileURLToPath(import.meta.url);
@@ -40,7 +42,9 @@ const publicRoutes = routes
   .filter((r) => r.meta && r.meta.showNav)
   .map((r) => r.path);
 
-const sitemap = new SitemapStream({ hostname: "https://j1com-j1.com" });
+const branch = execSync('git rev-parse --abbrev-ref HEAD')
+  .toString().trim();
+const sitemap = new SitemapStream({ hostname: `https://${branch}` });
 
 publicRoutes.forEach((route) => {
   sitemap.write({ 
@@ -71,6 +75,5 @@ streamToPromise(sitemap).then((data) => {
     .join('\n');
   
   createWriteStream("./public/sitemap.xml").write(formattedXml);
-  console.log("Sitemap generated successfully!");
   console.log("Generated URLs:", publicRoutes);
 });
