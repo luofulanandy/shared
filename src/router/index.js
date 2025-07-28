@@ -38,7 +38,7 @@ const routes = [
     component: SlotPage,
   },
   {
-    path: "/games",
+    path: "/jogos",
     name: "Jogos",
     meta: { showNav: true },
     component: GamesPage,
