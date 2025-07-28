@@ -89,6 +89,7 @@ const mobileMenuOpen = ref(false);
             <X v-else class="block size-6" aria-hidden="true" />
           </DisclosureButton>
         </div>
+        <!-- Center Navigation -->
         <div
           class="flex flex-1 items-center justify-center sm:items-stretch sm:justify-start"
         >
@@ -106,19 +107,25 @@ const mobileMenuOpen = ref(false);
               >
                 {{ item.name }}
               </button>
-              <!-- 在prod不知為何 用href跳轉出問題 -->
-              <!-- <a
-                v-for="item in navItems"
-                :key="item.route"
-                :href="item.route"
-                :class="[
-                  'rounded-md px-3 py-2 text-sm font-medium hover:bg-gray-700 hover:text-white',
-                  item.isActive ? 'text-primary' : 'text-gray-300',
-                ]"
-                >{{ item.name }}</a
-              > -->
             </div>
           </div>
+        </div>
+        <!-- Right: Auth Buttons -->
+        <div class="flex gap-2 items-center">
+          <Button
+            variant="default"
+            class="text-xs sm:text-sm font-medium bg-secondary hover:scale-110 transition-all duration-300 shadow-lg"
+            @click="navigate"
+          >
+            Login
+          </Button>
+          <Button
+            variant="default"
+            class="text-xs sm:text-sm font-medium transition-all hover:scale-110 duration-300 shadow-lg"
+            @click="navigate"
+          >
+            Registrar
+          </Button>
         </div>
       </div>
     </div>
