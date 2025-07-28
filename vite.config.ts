@@ -17,16 +17,4 @@ export default defineConfig({
       "@": path.resolve(__dirname, "./src"),
     },
   },
-  // Build configuration
-  build: {
-    // Customize asset naming - no hash
-    rollupOptions: {
-      output: {
-        // No hash - clean file names
-        entryFileNames: 'assets/[name].js',
-        chunkFileNames: 'assets/[name].js',
-        assetFileNames: 'assets/[name].[ext]',
-      },
-    },
-  },
 });
