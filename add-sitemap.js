@@ -43,12 +43,34 @@ const publicRoutes = routes
 const sitemap = new SitemapStream({ hostname: "https://j1com-j1.com" });
 
 publicRoutes.forEach((route) => {
-  sitemap.write({ url: route, changefreq: "weekly", priority: 0.8 });
+  sitemap.write({ 
+    url: route, 
+    changefreq: "weekly", 
+    priority: 0.8,
+    lastmod: new Date().toISOString()
+  });
 });
 sitemap.end();
 
 streamToPromise(sitemap).then((data) => {
-  createWriteStream("./public/sitemap.xml").write(data.toString());
+  // Format the XML with proper indentation
+  const xmlString = data.toString();
+  const formattedXml = xmlString
+    .replace(/></g, '>\n<')
+    .replace(/^\s*<urlset/, '<?xml version="1.0" encoding="UTF-8"?>\n<urlset')
+    .split('\n')
+    .map((line, index) => {
+      if (line.includes('<url>')) return '  ' + line;
+      if (line.includes('<loc>')) return '    ' + line;
+      if (line.includes('<lastmod>')) return '    ' + line;
+      if (line.includes('<changefreq>')) return '    ' + line;
+      if (line.includes('<priority>')) return '    ' + line;
+      if (line.includes('</url>')) return '  ' + line;
+      return line;
+    })
+    .join('\n');
+  
+  createWriteStream("./public/sitemap.xml").write(formattedXml);
   console.log("Sitemap generated successfully!");
   console.log("Generated URLs:", publicRoutes);
 });
