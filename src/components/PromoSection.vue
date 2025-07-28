@@ -13,10 +13,9 @@ const title = props.text.title;
 <template>
   <section class="px-4 pt-12 pb-4 flex mt-12 sm:mx-[50px]">
     <div class="mx-auto text-center relative justify-center">
-      <div class="flex flex-col lg:flex-row">
-        <div
-          class="w-[80vw] sm:w-[350px] mr-8 flex flex-col items-start lg:items-start ml-0 text-left"
-        >
+      <div class="flex flex-col lg:flex-row items-center justify-between gap-8">
+        <!-- Text Content -->
+        <div class="flex flex-col items-start text-left order-2 lg:order-1">
           <h1 class="text-3xl mb-4 text-yellow-300">
             {{ title }}
           </h1>
@@ -34,16 +33,16 @@ const title = props.text.title;
             </Button>
           </a>
         </div>
-        <div
-          class="mb-8 mt-4 flex justify-start lg:justify-end hover:scale-110 transition"
-        >
+        
+        <!-- Image -->
+        <div class="order-1 lg:order-2 flex justify-center lg:justify-end hover:scale-110 transition">
           <a
             href="#"
             target="_blank"
-            class="w-[320px] h-[320px] sm:w-[480px] sm:h-[480px]"
+            class="w-[280px] h-[280px] sm:w-[400px] sm:h-[400px] lg:w-[480px] lg:h-[480px]"
             title="Ver detalhes do J1"
           >
-            <img src="/logo/J1.com.png" alt="Logo J1.com" class="hero-logo" />
+            <img src="/logo/J1.com.png" alt="Logo J1.com" class="hero-logo w-full h-full object-contain" />
           </a>
         </div>
       </div>
