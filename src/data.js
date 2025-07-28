@@ -7,7 +7,7 @@ const ldJson = JSON.parse(document.getElementById("j1-ldjson").textContent);
 
 export const cardData = [
   {
-    title: ldJson.name,
+    title: ldJson.headline,
     desc: ldJson.description,
   },
   {

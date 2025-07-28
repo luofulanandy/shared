@@ -62,11 +62,11 @@
         }
       }
     </script> -->
-    <script type="application/ld+json">
+    <script type="application/ld+json" id="j1-ldjson">
       {
         "@context": "https://schema.org",
         "@type": "Article",
-        "headline": " J1.com | Cassino | Brasil | Esports | Online | Slots | J1",
+        "headline": " Descubra o universo do entretenimento digital brasileiro na J1.com: Galaxy, Android, eSports, Celular e Bet. Participe de promoções, ganhe prêmios exclusivos e aproveite novas formas de se divertir com a J1.com",
         "description": "Explore o universo J1.com: cassino online líder no Brasil com bônus diários, torneios de esports e área VIP exclusiva. Ganhe jackpots gigantes, participe de promoções incríveis e jogue com segurança 24 h por dia. Baixe nosso app oficial para Android e iOS e viva a adrenalina dos e-sports, slots e roleta ao vivo em qualquer lugar!",
         "author": {
           "@type": "Organization",
@@ -100,7 +100,7 @@
       const ldJson = JSON.parse(
         document.getElementById("j1-ldjson").textContent
       );
-      document.title = ldJson.name;
+      document.title = ldJson.headline;
     </script>
   </head>
   <body>

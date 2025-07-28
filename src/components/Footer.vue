@@ -12,7 +12,7 @@ const ldJson = JSON.parse(document.getElementById("j1-ldjson").textContent);
         height="100px"
         class="mx-auto my-2"
       />
-      <div>{{ ldJson.name }}</div>
+      <div>{{ ldJson.headline }}</div>
       <small
         >Rua Haddock Lobo, 595 – Cerqueira César, CEP 01414-001, São Paulo - SP,
         Brasil</small
