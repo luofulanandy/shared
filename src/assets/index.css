@@ -6,6 +6,9 @@ html {
   scroll-behavior: smooth;
 }
 
+h2 {
+  @apply text-2xl text-yellow-300;
+}
 /* custom classes */
 .heading-2 {
   @apply text-xl sm:text-2xl font-semibold mb-6;

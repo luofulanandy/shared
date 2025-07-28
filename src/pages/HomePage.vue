@@ -213,6 +213,18 @@ setTimeout(() => {
           </div>
         </div>
       </div>
+      <!-- videos -->
+      <div class="flex flex-col items-center mt-6">
+        <h2>Vídeos de demonstração da J1.com</h2>
+        <div class="flex flex-col sm:flex-row gap-2">
+          <video controls preload="metadata" class="w-[500px] h-[500px]">
+            <source src="/video/J1.com-jogo.mp4" type="video/mp4" />
+          </video>
+          <video controls preload="metadata" class="w-[500px] h-[500px]">
+            <source src="/video/J1.com-jogo2.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </div>
       <!-- external links -->
       <div class="flex justify-center mt-6">
         <div class="flex-col">
