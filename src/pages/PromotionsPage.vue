@@ -144,9 +144,6 @@ const data = {
     </section>
   </div>
 </template>
-
 <style scoped>
-.grid {
-  display: grid;
-}
 </style>
+

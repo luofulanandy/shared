@@ -151,7 +151,4 @@ const data = {
 </template>
 
 <style scoped>
-.grid {
-  display: grid;
-}
 </style>
