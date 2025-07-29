@@ -10,7 +10,8 @@ import CardTitle from "@/components/ui/card/CardTitle.vue";
 import CardContent from "@/components/ui/card/CardContent.vue";
 import PromoCards from "@/components/PromoCards.vue";
 import PromoSection from "@/components/PromoSection.vue";
-import { heroData } from "@/data";
+import { heroData, h2Section } from "@/data";
+import H2Section from "@/components/H2Section.vue";
 
 // Generate 10 items with imgUrl from imgs[1] to imgs[10]
 const list = ref(
@@ -82,67 +83,63 @@ const data = {
   <div>
     <section>
       <PromoSection :text="heroData[1]" :textOnly="true" />
-      <div class="page-wrap mx-auto flex flex-col px-4">
-        <h2 class="text-3xl font-bold mb-8 text-center text-primary">
-          Nossas Promoções
-        </h2>
-        <!-- Hero -->
-        <Hero imgUrl="/banner/img (1).jpg" />
+      <H2Section :h2Section="h2Section[0]" />
+      <!-- Hero -->
+      <Hero imgUrl="/banner/img (1).jpg" />
 
-        <!-- Grid Container (cols num variable) -->
-        <h2 class="text-3xl font-bold mb-8 text-center text-primary">
-          Jogue na 3ss.com
-        </h2>
-        <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+      <!-- Grid Container (cols num variable) -->
+      <h2 class="text-3xl font-bold mb-8 text-center text-primary">
+        Jogue na 3ss.com
+      </h2>
+      <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+        <div
+          v-for="({ imgUrl, title, tag }, index) in list"
+          :key="index"
+          class="w-full max-w-[220px] bg-gradient-to-br from-primary/10 to-secondary/10 rounded-lg shadow border border-primary/20 overflow-hidden hover:scale-105 hover:shadow-xl transition-all duration-300 cursor-pointer flex flex-col mx-auto"
+        >
           <div
-            v-for="({ imgUrl, title, tag }, index) in list"
-            :key="index"
-            class="w-full max-w-[220px] bg-gradient-to-br from-primary/10 to-secondary/10 rounded-lg shadow border border-primary/20 overflow-hidden hover:scale-105 hover:shadow-xl transition-all duration-300 cursor-pointer flex flex-col mx-auto"
+            class="relative flex items-center justify-center overflow-hidden h-50 bg-white"
           >
-            <div
-              class="relative flex items-center justify-center overflow-hidden h-50 bg-white"
+            <img
+              :src="imgUrl"
+              :alt="`Promoção: ${title}`"
+              class="w-full h-full object-contain"
+            />
+            <span
+              v-if="tag"
+              class="absolute top-1 left-1 text-[10px] font-bold px-2 py-0.5 rounded-full shadow-md uppercase tracking-wide bg-primary"
             >
-              <img
-                :src="imgUrl"
-                :alt="`Promoção: ${title}`"
-                class="w-full h-full object-contain"
-              />
-              <span
-                v-if="tag"
-                class="absolute top-1 left-1 text-[10px] font-bold px-2 py-0.5 rounded-full shadow-md uppercase tracking-wide bg-primary"
-              >
-                {{ tag }}
-              </span>
+              {{ tag }}
+            </span>
+          </div>
+          <div class="flex-1 flex flex-col p-2 bg-white">
+            <div
+              class="text-xs font-extrabold text-primary mb-1 leading-tight"
+            >
+              {{ title }}
             </div>
-            <div class="flex-1 flex flex-col p-2 bg-white">
-              <div
-                class="text-xs font-extrabold text-primary mb-1 leading-tight"
-              >
-                {{ title }}
-              </div>
-              <Button
-                class="inline-block mt-auto text-white font-semibold py-1 px-2 rounded shadow hover:brightness-110 transition-colors duration-200 text-center text-xs"
-                @click.stop="handleCardAction(index)"
-              >
-                Saiba Mais
-              </Button>
-            </div>
+            <Button
+              class="inline-block mt-auto text-white font-semibold py-1 px-2 rounded shadow hover:brightness-110 transition-colors duration-200 text-center text-xs"
+              @click.stop="handleCardAction(index)"
+            >
+              Saiba Mais
+            </Button>
           </div>
         </div>
-        <!-- Card - Promo -->
-        <PromoCards :cards="data.promoCards" />
-
-        <!-- Card - How to start -->
-        <HowToStart :steps="data.howToStartSteps" variant="bulletList" />
-        <Card v-for="{ title, desc } in data.cards" :key="title">
-          <CardHeader>
-            <CardTitle>{{ title }}</CardTitle>
-          </CardHeader>
-          <CardContent>
-            {{ desc }}
-          </CardContent>
-        </Card>
       </div>
+      <!-- Card - Promo -->
+      <PromoCards :cards="data.promoCards" />
+
+      <!-- Card - How to start -->
+      <HowToStart :steps="data.howToStartSteps" variant="bulletList" />
+      <Card v-for="{ title, desc } in data.cards" :key="title">
+        <CardHeader>
+          <CardTitle>{{ title }}</CardTitle>
+        </CardHeader>
+        <CardContent>
+          {{ desc }}
+        </CardContent>
+      </Card>
     </section>
   </div>
 </template>

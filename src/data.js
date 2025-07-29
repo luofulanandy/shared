@@ -79,9 +79,12 @@ A plataforma oferece suporte em português, garantindo uma comunicação clara e
 O 3ss.com valoriza a experiência do usuário e trabalha para garantir segurança, transparência e satisfação em cada interação. Se precisar de ajuda, conte com o Suporte – 3ss.com e aproveite todas as funcionalidades do cassino online com tranquilidade e confiança.`,
   },
 ];
-window.customData = {};
-window.customData.heroData = heroData;
-
+export const h2Section = [
+  {
+    title: "Bônus de Boas-Vindas no 3ss.com",
+    desc: `O bônus de boas-vindas do 3ss.com é a porta de entrada perfeita para novos jogadores que desejam aproveitar tudo o que o cassino online 3ss tem a oferecer. Ao criar sua conta e realizar o primeiro depósito, você garante bônus exclusivos para usar em slots, cassino ao vivo e apostas esportivas. Essa promoção aumenta o saldo inicial e permite explorar mais jogos com menos risco. As regras são simples: cadastre-se, deposite e ative a oferta diretamente na área de promoções. Todos os detalhes, incluindo valor mínimo de depósito e requisitos de aposta, estão disponíveis na própria plataforma. Comece sua jornada no 3ss.com com vantagens extras e descubra como o bônus de boas-vindas torna a experiência ainda mais emocionante e segura para quem está iniciando no mundo das apostas online.`,
+  },
+];
 // title: 20 words, desc, 200 words
 export const text = {
   featuredGames: [
