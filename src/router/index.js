@@ -11,6 +11,7 @@ import GamesPage from "../pages/GamesPage.vue";
 import SupportPage from "../pages/SupportPage.vue";
 import ServicesPage from "../pages/ServicesPage.vue";
 import { addAlt } from "../utils/global";
+import { getMetaByPath, getMetaByName } from "../config/meta.js";
 
 // path用 ASCII 編碼  name用原文 顯示在Navbar用
 export const routes = [
@@ -102,35 +103,84 @@ const router = createRouter({
 // router.beforeEach((to, from, next) => {
 // If the path does not end with .html and is not the root, redirect to .html version
 //   // # Original
-//   if (to.path !== "/" && !to.path.endsWith(".html")) {
-//     next({
-//       path: decodeURIComponent(to.path),
-//       query: to.query,
-//       hash: to.hash,
-//     });
-//   } else {
-//     next();
-//   }
+//   //   if (to.path !== "/" && !to.path.endsWith(".html")) {
+//   //     next({
+//   //       path: decodeURIComponent(to.path),
+//   //       query: to.query,
+//   //       hash: to.hash,
+//   //     });
+//   //   } else {
+//   //     next();
+//   //   }
 // });
-// In main.js or wherever your router is set up
 router.afterEach((to, from) => {
   addAlt("3ss.com");
   // console.log("upd alt");
-
-  // HEAD tag
-  const baseUrl = "https://3sscom-3ss.com";
-  const canonicalLink = document.querySelector("link[rel='canonical']");
-
-  const fullUrl = baseUrl + to.fullPath;
-
-  if (canonicalLink) {
-    canonicalLink.setAttribute("href", fullUrl);
-  } else {
-    const newLink = document.createElement("link");
-    newLink.setAttribute("rel", "canonical");
-    newLink.setAttribute("href", fullUrl);
-    document.head.appendChild(newLink);
-  }
+  
+  // Update meta tags dynamically
+  updateMetaTags(to);
 });
+
+// Function to update meta tags
+const updateMetaTags = (route) => {
+  let meta;
+  
+  // Try to get meta by path first, then by name
+  if (route.path === "/") {
+    meta = getMetaByName("Página Inicial");
+  } else {
+    meta = getMetaByPath(route.path) || getMetaByName(route.name);
+  }
+  
+  if (meta) {
+    // Update document title
+    document.title = meta.title;
+    
+    // Update meta description
+    let metaDescription = document.querySelector('meta[name="description"]');
+    if (!metaDescription) {
+      metaDescription = document.createElement('meta');
+      metaDescription.name = 'description';
+      document.head.appendChild(metaDescription);
+    }
+    metaDescription.content = meta.description;
+    
+    // Update Open Graph title
+    let ogTitle = document.querySelector('meta[property="og:title"]');
+    if (!ogTitle) {
+      ogTitle = document.createElement('meta');
+      ogTitle.setAttribute('property', 'og:title');
+      document.head.appendChild(ogTitle);
+    }
+    ogTitle.content = meta.title;
+    
+    // Update Open Graph description
+    let ogDescription = document.querySelector('meta[property="og:description"]');
+    if (!ogDescription) {
+      ogDescription = document.createElement('meta');
+      ogDescription.setAttribute('property', 'og:description');
+      document.head.appendChild(ogDescription);
+    }
+    ogDescription.content = meta.description;
+    
+    // Update Twitter Card title
+    let twitterTitle = document.querySelector('meta[name="twitter:title"]');
+    if (!twitterTitle) {
+      twitterTitle = document.createElement('meta');
+      twitterTitle.name = 'twitter:title';
+      document.head.appendChild(twitterTitle);
+    }
+    twitterTitle.content = meta.title;
+    
+    // Update Twitter Card description
+    let twitterDescription = document.querySelector('meta[name="twitter:description"]');
+    if (!twitterDescription) {
+      twitterDescription = document.createElement('meta');
+      twitterDescription.name = 'twitter:description';
+      document.head.appendChild(twitterDescription);
+    }
+    twitterDescription.content = meta.description;
+  }
+};
 
 export default router;
