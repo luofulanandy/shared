@@ -1,17 +1,15 @@
 <template>
   <section>
     <PromoSection :text="heroData[6]" :textOnly="true" />
+    <H2Section :h2Section="data.h2Section[0]" />
+    <H2Section :h2Section="data.h2Section[1]" />
     <div class="flex flex-col justify-center items-center">
-      <h2 class="text-2xl font-bold">
-        Jogue com segurança no cassino online 3ss.com
-      </h2>
       <img
         src="/img/img (33).jpg"
         alt=""
         class="w-[300px] h-[300px] object-cover"
       />
     </div>
-
     <PromoCards v-if="data.promoCards" :cards="data.promoCards" />
     <CardList :cardList="cardList" />
   </section>
@@ -22,13 +20,16 @@ import CardList from "@/components/list/CardList.vue";
 import PromoCards from "@/components/PromoCards.vue";
 import PromoSection from "@/components/PromoSection.vue";
 import { heroData } from "@/data";
+import H2Section from "@/components/H2Section.vue";
 
 const cardList = [
   {
     icon: "Sparkle",
     bg: "bg-primary",
-    title: "Por Que Registrar? Descubra os Benefícios Exclusivos",
-    description: `Ao se registrar em nossa plataforma, você desbloqueia uma série de vantagens pensadas para proporcionar a melhor experiência possível. Desde o acesso a jogos exclusivos até promoções personalizadas, cada usuário cadastrado faz parte de uma comunidade que valoriza segurança, transparência e inovação. Nossa equipe trabalha constantemente para oferecer novidades, suporte dedicado e um ambiente digital onde você pode se divertir com tranquilidade. Além disso, usuários registrados têm acesso prioritário a lançamentos, eventos especiais e funcionalidades avançadas, como histórico de jogos, controle de gastos e personalização de perfil. Não perca a chance de fazer parte de um universo onde o entretenimento é levado a sério e o usuário está sempre em primeiro lugar. Cadastre-se agora e comece a aproveitar todos esses benefícios!`,
+    title: "Por Que Registrar na 3ss.com? Descubra os Benefícios da 3ss",
+    description: `Ao se registrar na 3ss.com, você desbloqueia uma série de vantagens exclusivas criadas para oferecer a melhor experiência possível. Desde o acesso a jogos exclusivos da 3ss até promoções personalizadas, cada usuário cadastrado faz parte de uma comunidade que valoriza segurança, transparência e inovação. A equipe da 3ss.com trabalha constantemente para trazer novidades, suporte dedicado e um ambiente digital seguro onde você pode se divertir com tranquilidade.
+
+Além disso, quem se registra na 3ss tem acesso prioritário a lançamentos, eventos especiais e recursos avançados, como histórico de jogos, controle de gastos e personalização de perfil. Não perca a chance de fazer parte de um universo onde o entretenimento é levado a sério e o usuário vem sempre em primeiro lugar. Cadastre-se na 3ss.com agora e aproveite todos esses benefícios!`,
     list: [
       "Acesso a promoções exclusivas e bônus de boas-vindas",
       "Participação em sorteios e eventos especiais",
@@ -47,8 +48,12 @@ const cardList = [
   {
     icon: "ShieldCheck",
     bg: "bg-white",
-    title: "Segurança e Proteção de Dados",
-    description: `A segurança dos seus dados é nossa prioridade máxima. Utilizamos tecnologia de ponta para garantir que todas as informações pessoais e financeiras estejam protegidas contra qualquer tipo de ameaça. Nossa plataforma conta com criptografia avançada, autenticação em duas etapas e monitoramento constante para detectar e prevenir atividades suspeitas. Além disso, seguimos rigorosamente as normas internacionais de proteção de dados, oferecendo total transparência sobre como suas informações são utilizadas. Nossa equipe de especialistas está sempre disponível para esclarecer dúvidas e orientar sobre as melhores práticas de segurança digital. Ao se registrar, você pode confiar que sua privacidade está em boas mãos e que seu lazer será sempre seguro.`,
+    title: "Segurança e Proteção de Dados – 3ss.com",
+    description: `A segurança dos seus dados na 3ss.com é nossa prioridade máxima. A 3ss utiliza tecnologia de ponta para garantir que todas as informações pessoais e financeiras estejam protegidas contra qualquer tipo de ameaça. Nossa plataforma conta com criptografia avançada, autenticação em duas etapas e monitoramento constante para detectar e prevenir atividades suspeitas.
+
+Além disso, a 3ss.com segue rigorosamente normas internacionais de proteção de dados, oferecendo total transparência sobre como suas informações são utilizadas. Nossa equipe de especialistas está sempre disponível para esclarecer dúvidas e orientar sobre as melhores práticas de segurança digital.
+
+Ao registrar-se na 3ss, você pode confiar que sua privacidade está em boas mãos e que seu lazer online será sempre seguro e protegido por tecnologia de última geração.`,
     listTitle: "Principais medidas de segurança:",
     list: [
       "Criptografia de ponta a ponta em todas as transações",
@@ -69,8 +74,12 @@ const cardList = [
   {
     icon: "UserPlus",
     bg: "bg-primary",
-    title: "Cadastro Simples e Rápido",
-    description: `Pensando na sua comodidade, desenvolvemos um processo de cadastro intuitivo e eficiente. Em poucos minutos, você cria sua conta e já pode começar a explorar todas as funcionalidades da plataforma. Solicitamos apenas as informações essenciais, garantindo agilidade sem abrir mão da segurança. O formulário é claro, objetivo e adaptado para todos os dispositivos, facilitando o acesso tanto pelo computador quanto pelo celular. Se preferir, utilize o cadastro rápido via redes sociais ou e-mail para ainda mais praticidade. Nossa missão é eliminar barreiras e tornar sua experiência a melhor possível desde o primeiro contato.`,
+    title: "Cadastro Simples e Rápido – 3ss.com",
+    description: `Pensando na sua comodidade, a 3ss.com desenvolveu um processo de cadastro intuitivo e eficiente. Em poucos minutos, você cria sua conta na 3ss e já pode começar a explorar todas as funcionalidades da plataforma. Solicitamos apenas as informações essenciais, garantindo agilidade sem abrir mão da segurança.
+
+O formulário de cadastro da 3ss.com é claro, objetivo e totalmente adaptado para todos os dispositivos, facilitando o acesso tanto pelo computador quanto pelo celular. Se preferir, utilize o cadastro rápido via redes sociais ou e-mail para ainda mais praticidade.
+
+A missão da 3ss é eliminar barreiras e tornar sua experiência a melhor possível desde o primeiro contato, para que você aproveite jogos, promoções e recursos sem complicação.`,
     list: [
       "Formulário objetivo e fácil de preencher",
       "Opção de cadastro rápido com redes sociais",
@@ -89,8 +98,12 @@ const cardList = [
   {
     icon: "Gift",
     bg: "bg-white",
-    title: "Promoções e Vantagens Exclusivas para Novos Usuários",
-    description: `Ao se registrar, você garante acesso imediato a uma série de promoções pensadas especialmente para novos usuários. São bônus de boas-vindas, rodadas grátis, cashback e muito mais! Nossas campanhas são atualizadas regularmente para oferecer sempre as melhores oportunidades. Fique atento às notificações e não perca nenhuma novidade. Além disso, usuários ativos participam automaticamente de sorteios e programas de fidelidade, acumulando pontos que podem ser trocados por prêmios incríveis. Aproveite para convidar amigos e ganhar recompensas extras. Aqui, cada cadastro é valorizado e recompensado!`,
+    title: "Benefícios e Promoções Especiais da 3ss.com para Quem se Cadastra na 3ss",
+    description: `Ao registrar-se na 3ss.com, você garante acesso imediato a uma série de promoções criadas especialmente para novos usuários da 3ss. São bônus de boas-vindas, rodadas grátis, cashback e muito mais! Todas as campanhas da 3ss.com são atualizadas regularmente para oferecer sempre as melhores oportunidades.
+
+Fique atento às notificações para não perder nenhuma novidade. Além disso, usuários ativos da 3ss participam automaticamente de sorteios e programas de fidelidade, acumulando pontos que podem ser trocados por prêmios incríveis.
+
+Convide amigos para a 3ss.com e ganhe recompensas extras. Aqui, cada cadastro é valorizado e recompensado com benefícios exclusivos, tornando sua experiência de entretenimento ainda mais emocionante e vantajosa.`,
     features: [
       {
         title: "Bônus de Boas-Vindas",
@@ -129,6 +142,16 @@ const data = {
       title: "Atendimento Personalizado",
       desc: "Nossa equipe de atendimento está disponível para ajudar você em todas as etapas: dúvidas sobre cadastro, depósitos, saques, promoções e muito mais. Entre em contato pelos nossos canais oficiais e receba suporte rápido, cordial e eficiente, sempre que precisar.",
       button: "Fale com o Suporte",
+    },
+  ],
+  h2Section: [
+    {
+      title: "Como Registrar 3ss.com Passo a Passo",
+      desc: `Registrar 3ss.com é simples, rápido e seguro. Para começar, acesse o site oficial da 3ss.com e clique no botão “Registrar”. Preencha corretamente os dados solicitados, como nome, e‑mail e senha. Em seguida, confirme o cadastro através do link enviado para o seu e‑mail.<br/><br/>Após confirmar, sua conta já estará ativa e pronta para uso. Agora você poderá fazer login e acessar todos os recursos da plataforma: cassino online, caça‑níqueis, pôquer e apostas esportivas.<br/><br/>O processo de registrar 3ss.com foi desenvolvido para ser fácil e intuitivo, garantindo a segurança dos seus dados e permitindo que você comece a jogar em poucos minutos.`,
+    },
+    {
+      title: "Atendimento Personalizado 3ss.com",
+      desc: `A equipe de atendimento da 3ss.com está sempre disponível para ajudar você em todas as etapas: desde dúvidas sobre cadastro na 3ss, depósitos, saques e promoções até qualquer outra necessidade. Ao entrar em contato pelos canais oficiais da 3ss.com, você recebe um suporte rápido, cordial e eficiente sempre que precisar. O objetivo da 3ss é garantir que cada jogador tenha uma experiência tranquila e segura, contando com um atendimento dedicado em todos os momentos.`,
     },
   ],
 };

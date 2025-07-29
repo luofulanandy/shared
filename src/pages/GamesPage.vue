@@ -8,9 +8,10 @@ import Card from "@/components/ui/card/Card.vue";
 import CardHeader from "@/components/ui/card/CardHeader.vue";
 import CardTitle from "@/components/ui/card/CardTitle.vue";
 import CardContent from "@/components/ui/card/CardContent.vue";
-import PromoCards from '@/components/PromoCards.vue';
+import PromoCards from "@/components/PromoCards.vue";
 import PromoSection from "@/components/PromoSection.vue";
 import { heroData } from "@/data";
+import H2Section from "@/components/H2Section.vue";
 
 // Generate 10 items with imgUrl from imgs[1] to imgs[10]
 const list = ref(
@@ -82,6 +83,12 @@ const data = {
       button: "Jogue Agora e Conquiste Grandes Prêmios!",
     },
   ],
+  h2Section: [
+    {
+      title: "Slots e Jackpots no 3ss.com Jogos",
+      desc: `Os slots e jackpots do 3ss.com Jogos oferecem diversão e grandes oportunidades de prêmios para jogadores no Brasil. A plataforma conta com uma seleção completa de caça-níqueis clássicos e modernos, incluindo jogos temáticos e títulos com recursos avançados, como giros grátis, rodadas bônus e multiplicadores. Para quem busca grandes recompensas, os jackpots progressivos são destaque: a cada aposta feita por todos os jogadores, o prêmio cresce até que alguém acerte a combinação vencedora. No 3ss.com, é possível jogar slots diretamente no navegador ou pelo aplicativo, com gráficos de alta qualidade e experiência fluida. Explore diferentes jogos, teste estratégias e aproveite as promoções e bônus oferecidos pela 3ss para deixar cada giro ainda mais emocionante. No 3ss.com Jogos, os slots são sinônimo de entretenimento e emoção a qualquer hora do dia.`,
+    },
+  ],
 };
 </script>
 
@@ -89,10 +96,8 @@ const data = {
   <div>
     <section>
       <PromoSection :text="heroData[3]" :textOnly="true" />
+      <H2Section :h2Section="data.h2Section[0]" />
       <div class="page-wrap mx-auto flex flex-col px-4">
-        <h2 class="text-3xl font-bold mb-8 text-center text-primary">
-          {{ data.promoSection.title }}
-        </h2>
         <!-- Hero -->
         <Hero imgUrl="/banner/img (3).jpg" />
 
@@ -154,5 +159,4 @@ const data = {
   </div>
 </template>
 
-<style scoped>
-</style>
+<style scoped></style>

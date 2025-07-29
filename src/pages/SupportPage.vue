@@ -1,10 +1,8 @@
 <template>
   <section>
     <PromoSection :text="heroData[7]" :textOnly="true" />
+    <H2Section :h2Section="h2SectionData" />
     <div class="flex flex-col justify-center items-center">
-      <h2 class="text-2xl font-bold">
-        Jogue com segurança no cassino online 3ss.com
-      </h2>
       <img
         src="/img/img (32).jpg"
         alt=""
@@ -19,7 +17,13 @@
 <script setup lang="ts">
 import CardList from "@/components/list/CardList.vue";
 import PromoSection from "@/components/PromoSection.vue";
+import H2Section from "@/components/H2Section.vue";
 import { heroData } from "@/data";
+
+const h2SectionData = {
+  title: "Como Entrar em Contato com o Suporte da 3ss.com",
+  desc: "Entrar em contato com o Suporte da 3ss.com é rápido e simples. A plataforma oferece diferentes canais de atendimento para garantir que todas as dúvidas sejam resolvidas da melhor forma. Ao acessar a área de suporte no site oficial, o jogador pode escolher entre chat online, e-mail ou formulário de contato. No chat, o atendimento é imediato, ideal para questões rápidas relacionadas a cassino online, apostas esportivas, bônus e pagamentos. Já o e-mail é recomendado para solicitações mais detalhadas ou envio de documentos. A 3ss prioriza a segurança e a eficiência, oferecendo suporte em português para facilitar a comunicação. Independentemente do canal escolhido, a equipe está pronta para atender todos os usuários com agilidade."
+};
 
 const cardList = [
   {
