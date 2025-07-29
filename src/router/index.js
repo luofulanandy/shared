@@ -1,5 +1,5 @@
 import { createRouter, createWebHistory } from "vue-router";
-// import NotFoundPage from '../pages/NotFoundPage.vue'
+import NotFoundPage from "../pages/NotFoundPage.vue";
 import HomePage from "../pages/HomePage.vue";
 import PromotionsPage from "../pages/PromotionsPage.vue";
 import DownloadPage from "../pages/DownloadPage.vue";
@@ -87,7 +87,7 @@ export const routes = [
     path: "/:pathMatch(.*)*",
     name: "NotFound",
     meta: { showNav: false },
-    component: HomePage,
+    component: NotFoundPage,
   },
 ];
 routes.forEach((route) => {
