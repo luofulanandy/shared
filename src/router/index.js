@@ -90,19 +90,17 @@ export const routes = [
     component: HomePage,
   },
 ];
-// routes.forEach((route) => {
-//   if (route.path === "/") return;
-//   route.path = route.path + ".html";
-// });
+routes.forEach((route) => {
+  if (route.path === "/") return;
+  // for SEO
+  route.path = "/3ss-" + route.path.substring(1);
+});
 const router = createRouter({
   history: createWebHistory(),
   routes,
 });
 // router.beforeEach((to, from, next) => {
-//   // If the path does not end with .html and is not the root, redirect to .html version
-//   // console.log(decodeURIComponent(to.path));
-//   // console.log(routes);
-
+// If the path does not end with .html and is not the root, redirect to .html version
 //   // # Original
 //   if (to.path !== "/" && !to.path.endsWith(".html")) {
 //     next({
