@@ -6,6 +6,7 @@ const props = defineProps<{
     title: string;
     desc: string;
   };
+  textOnly?: boolean;
 }>();
 const title = props.text.title;
 </script>
@@ -19,8 +20,9 @@ const title = props.text.title;
           <h1 class="text-3xl mb-4 text-yellow-300">
             {{ title }}
           </h1>
-          <p class="mb-6 text-lg text-white hero-desc">{{ props.text.desc }}</p>
+          <p class="mb-6 text-lg text-white hero-desc" v-html="props.text.desc"></p>
           <a
+            v-if="!textOnly"
             href="#Registrar"
             rel="nofollow noopener"
             title="Cadastre-se no 3ss"
@@ -33,16 +35,23 @@ const title = props.text.title;
             </Button>
           </a>
         </div>
-        
+
         <!-- Image -->
-        <div class="order-1 lg:order-2 flex justify-center lg:justify-end hover:scale-110 transition">
+        <div
+          v-if="!textOnly"
+          class="order-1 lg:order-2 flex justify-center lg:justify-end hover:scale-110 transition"
+        >
           <a
             href="#"
             target="_blank"
             class="w-[280px] h-[280px] sm:w-[400px] sm:h-[400px] lg:w-[480px] lg:h-[480px]"
             title="Ver detalhes do 3ss"
           >
-            <img src="/logo/3ss.com.png" alt="Logo 3ss.com" class="hero-logo w-full h-full object-contain" />
+            <img
+              src="/logo/3ss.com.png"
+              alt="Logo 3ss.com"
+              class="hero-logo w-full h-full object-contain"
+            />
           </a>
         </div>
       </div>

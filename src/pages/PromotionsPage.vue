@@ -8,7 +8,9 @@ import Card from "@/components/ui/card/Card.vue";
 import CardHeader from "@/components/ui/card/CardHeader.vue";
 import CardTitle from "@/components/ui/card/CardTitle.vue";
 import CardContent from "@/components/ui/card/CardContent.vue";
-import PromoCards from '@/components/PromoCards.vue';
+import PromoCards from "@/components/PromoCards.vue";
+import PromoSection from "@/components/PromoSection.vue";
+import { heroData } from "@/data";
 
 // Generate 10 items with imgUrl from imgs[1] to imgs[10]
 const list = ref(
@@ -80,11 +82,11 @@ const data = {
   <div>
     <section>
       <div class="page-wrap mx-auto flex flex-col px-4">
+        <PromoSection :text="heroData[1]" :textOnly="true" />
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">
           Nossas Promoções
         </h2>
         <!-- Hero -->
-
         <Hero imgUrl="/banner/img (1).jpg" />
 
         <!-- Grid Container (cols num variable) -->
@@ -144,6 +146,4 @@ const data = {
     </section>
   </div>
 </template>
-<style scoped>
-</style>
-
+<style scoped></style>

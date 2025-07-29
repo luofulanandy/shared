@@ -5,44 +5,82 @@
 // 2. title shouldn't be about: security, more about rewards and prices
 const ldJson = JSON.parse(document.getElementById("3ss-ldjson").textContent);
 
-export const cardData = [
+// 每頁hero 文字 h1, p tag 文字
+export const heroData = [
   {
     title: ldJson.headline,
-    desc: ldJson.description,
+    desc: "O 3ss.com é um dos cassinos online mais completos e modernos disponíveis no Brasil. Desenvolvido pela 3ss, o site oferece uma ampla variedade de jogos de cassino online, incluindo caça-níqueis (slots), roleta, blackjack, baccarat e opções ao vivo com crupiês reais. Além disso, o 3ss.com disponibiliza também apostas esportivas, combinando entretenimento e tecnologia de ponta.Os jogadores contam com bônus exclusivos, promoções semanais e um ambiente seguro para realizar depósitos e saques, inclusive com PIX. A plataforma da 3ss é otimizada para computadores e dispositivos móveis, garantindo uma navegação rápida e intuitiva.Seja para iniciantes ou jogadores experientes, o 3ss.com oferece diversão, segurança e promoções atrativas. Cadastre-se e descubra por que o cassino online 3ss vem se tornando referência entre os apostadores brasileiros.",
   },
+  // /promocoes
   {
-    title: "Vantagens Exclusivas para Novos Usuários",
-    desc: "Receba benefícios diferenciados ao se cadastrar e fazer seu primeiro depósito. O 3ss.com oferece promoções especiais para iniciantes, ampliando suas oportunidades de sucesso desde as primeiras partidas e aproveitando cada jogada ao máximo.",
+    title: "3ss.com – Promoções e Bônus Exclusivos da 3ss",
+    desc: `O 3ss.com – Promoções reúne as melhores ofertas da 3ss para quem quer aproveitar ao máximo a experiência em cassino online e apostas esportivas. No site oficial, os jogadores encontram bônus de boas-vindas, rodadas grátis, cashback e promoções semanais criadas para aumentar as chances de ganhar e prolongar o tempo de diversão.<br/>
+<br/>
+Além disso, o 3ss.com disponibiliza bônus exclusivos para cassino ao vivo, slots e apostas esportivas, garantindo vantagens adicionais em cada jogada. Todas as promoções são fáceis de ativar e contam com regras transparentes.<br/>
+<br/>
+Com tecnologia de ponta, segurança e suporte em português, a 3ss transforma o entretenimento em uma experiência completa. Acesse o 3ss.com – Promoções e descubra as vantagens que fazem deste cassino online uma das principais escolhas para apostadores no Brasil.`,
   },
+  // /slots
   {
-    title: "Giros Grátis em Diversos Títulos",
-    desc: "Participe de campanhas semanais e conquiste rodadas grátis em jogos selecionados. Experimente novos lançamentos, explore estilos variados e aumente suas chances de vitória sem custos extras, aproveitando os melhores benefícios do 3ss.",
+    title: "3ss.com Slots – Caça-Níqueis Online no Cassino 3ss",
+    desc: `O 3ss.com Slots é a escolha ideal para quem busca emoção e variedade em caça-níqueis online. A plataforma da 3ss oferece centenas de jogos de slots, desde os clássicos de frutas até os mais modernos, com gráficos avançados, recursos interativos e jackpots progressivos.<br/>
+<br/>
+Com rodadas grátis, bônus exclusivos e promoções semanais, os jogadores têm mais chances de aumentar seus ganhos enquanto se divertem. Além disso, o 3ss.com garante um ambiente seguro e tecnologia de ponta para que você jogue com tranquilidade tanto no computador quanto no celular.<br/>
+<br/>
+Cada slot no 3ss.com é pensado para oferecer diversão, estratégia e prêmios atrativos. Experimente títulos variados, aproveite os bônus e descubra por que o 3ss.com Slots se tornou referência para fãs de caça-níqueis online no Brasil.`,
   },
+  // /jogos
   {
-    title: "Cashback em Todas as Apostas",
-    desc: "Recupere parte do valor apostado com o sistema de cashback do 3ss. Mesmo quando a sorte não estiver ao seu lado, você continua jogando com vantagens exclusivas e mais oportunidades de recuperar e multiplicar seus ganhos.",
+    title: "3ss.com Jogos – Cassino Online e Apostas no Brasil",
+    desc: `O 3ss.com Jogos é a porta de entrada para uma experiência completa no mundo do cassino online e das apostas esportivas no Brasil. Na plataforma da 3ss, você encontra uma ampla variedade de jogos, como slots (caça-níqueis), roleta, blackjack, baccarat e muito mais. Para quem prefere ação em tempo real, o 3ss.com também oferece cassino ao vivo, com crupiês profissionais transmitindo as partidas em HD.<br/>
+<br/>
+Além da variedade de jogos, o 3ss.com garante bônus exclusivos, promoções frequentes e um ambiente seguro para jogar. A plataforma é otimizada para computadores e celulares, permitindo que você jogue onde e quando quiser.<br/>
+<br/>
+Com tecnologia moderna e suporte em português, o 3ss.com Jogos oferece diversão, emoção e a chance de conquistar grandes prêmios, seja você um iniciante ou um jogador experiente.`,
   },
+  // /baixar
   {
-    title: "Torneios com Prêmios Especiais",
-    desc: "Participe de competições emocionantes e dispute recompensas únicas com outros jogadores. Suba no ranking, demonstre suas habilidades e conquiste prêmios diferenciados em eventos promovidos regularmente na plataforma.",
+    title: "Baixar 3ss.com App – Instale e Jogue no Celular",
+    desc: `Quer jogar cassino online, slots e apostas esportivas direto no seu celular? Então está na hora de baixar o 3ss.com app. Com o aplicativo oficial da 3ss.com, você tem acesso rápido e seguro a todos os jogos e promoções, sem precisar abrir o navegador.<br/>
+<br/>
+O download do app 3ss.com é simples: basta acessar o site oficial, escolher a versão para Android ou iOS e seguir as instruções de instalação. Em poucos minutos, você poderá apostar em esportes ao vivo, jogar caça-níqueis, pôquer, roleta e muito mais.<br/>
+<br/>
+Além da praticidade, o aplicativo garante velocidade, interface moderna e total segurança dos seus dados. Baixe agora e leve toda a experiência da 3ss.com para onde você estiver.`,
   },
+  // /sobre
   {
-    title: "Promoções Surpresa Mensais",
-    desc: "Fique atento às campanhas mensais do 3ss, com ofertas relâmpago, sorteios e bônus inesperados. Cada mês traz novas oportunidades para aumentar seus ganhos e viver experiências ainda mais empolgantes.",
+    title: "Sobre a 3ss – Plataforma 3ss.com de Jogos Online",
+    desc: `A 3ss.com é uma plataforma líder em entretenimento digital que reúne tudo em um só lugar: cassino online, caça-níqueis, pôquer e apostas esportivas. Criada para oferecer praticidade e diversão, a 3ss combina tecnologia moderna, interface intuitiva e segurança avançada para jogadores do Brasil e de outros países.<br/>
+<br/>
+Nosso objetivo é proporcionar uma experiência de jogo completa, segura e emocionante. Na 3ss.com, cada detalhe é pensado para garantir velocidade no acesso, transparência nos resultados e promoções exclusivas para novos e antigos usuários.<br/>
+<br/>
+Com um aplicativo próprio e site responsivo, você pode jogar quando e onde quiser. Aposte em esportes ao vivo, desafie a sorte em slots ou aproveite a emoção do cassino ao vivo com crupiês reais.<br/>
+<br/>
+A 3ss é mais do que uma plataforma: é o destino ideal para quem busca entretenimento online com confiança e qualidade.`,
   },
+  // /registrar
   {
-    title: "Clube VIP com Benefícios Exclusivos",
-    desc: "Ao se tornar VIP, você recebe vantagens diferenciadas, como atendimento personalizado, bônus maiores e acesso antecipado a promoções. O 3ss.com reconhece seus jogadores mais fiéis com recompensas especiais.",
+    title: "Registrar 3ss.com – Crie Sua Conta Agora",
+    desc: `Para começar a jogar na 3ss.com, é só seguir o processo de registrar 3ss.com e criar sua conta em poucos minutos. O registro 3ss é simples, seguro e garante acesso imediato a todos os jogos e promoções da plataforma.<br/>
+<br/>
+No site oficial da 3ss.com, preencha os dados básicos — nome, e-mail e senha — e confirme seu cadastro. Com tecnologia de criptografia avançada, a 3ss protege suas informações desde o início.<br/>
+<br/>
+Ao concluir o processo de registrar 3ss.com, você poderá aproveitar cassino online, caça-níqueis, pôquer e apostas esportivas, além de receber bônus exclusivos para novos usuários.<br/>
+<br/>
+Registrar 3ss é o primeiro passo para entrar em um ambiente seguro, moderno e divertido. Faça parte da comunidade 3ss.com e descubra um novo nível de entretenimento digital.`,
   },
+  // /suporte
   {
-    title: "Comunidade de Vencedores",
-    desc: "Participe de uma comunidade ativa de jogadores, compartilhe conquistas e entre em desafios coletivos. O 3ss.com incentiva a interação e celebra cada vitória, tornando a experiência ainda mais divertida e social.",
-  },
-  {
-    title: "Diversão Segura e Responsável",
-    desc: "Aproveite todos os benefícios do 3ss.com com responsabilidade. Ferramentas de controle, limites personalizados e suporte especializado garantem entretenimento saudável, promovendo práticas seguras e assistência sempre que necessário.",
+    title: "Suporte – 3ss.com | Atendimento Rápido e Seguro",
+    desc: `O Suporte – 3ss.com foi criado para oferecer aos jogadores um canal rápido e eficiente para resolver dúvidas e solicitar ajuda sempre que necessário. A equipe de atendimento da 3ss está disponível 24 horas por dia para auxiliar com questões relacionadas a cassino online, apostas esportivas, depósitos, bônus, promoções e cadastro.<br/>
+<br/>
+A plataforma oferece suporte em português, garantindo uma comunicação clara e prática. É possível acessar o atendimento diretamente pelo chat online no site ou aplicativo, além de opções de e-mail para solicitações mais detalhadas.<br/>
+<br/>
+O 3ss.com valoriza a experiência do usuário e trabalha para garantir segurança, transparência e satisfação em cada interação. Se precisar de ajuda, conte com o Suporte – 3ss.com e aproveite todas as funcionalidades do cassino online com tranquilidade e confiança.`,
   },
 ];
+window.customData = {};
+window.customData.heroData = heroData;
 
 // title: 20 words, desc, 200 words
 export const text = {
@@ -200,55 +238,55 @@ export const gamesSection = {
     {
       icon: "Dice3",
       title: "Jogos de Mesa",
-      desc: "Coloque suas habilidades à prova em jogos clássicos como roleta, blackjack e bacará, com mesas modernas e interativas. Ganhe bônus, participe de torneios e troque dicas com outros jogadores. Viva a tradição dos cassinos com inovação e segurança na 3ss.com!"
+      desc: "Coloque suas habilidades à prova em jogos clássicos como roleta, blackjack e bacará, com mesas modernas e interativas. Ganhe bônus, participe de torneios e troque dicas com outros jogadores. Viva a tradição dos cassinos com inovação e segurança na 3ss.com!",
     },
     {
       icon: "Gamepad2",
       title: "E-sports",
-      desc: "Aposte em grandes campeonatos de League of Legends, Dota 2 e CS:GO. Assista partidas ao vivo, aproveite promoções e aposte com segurança. Na 3ss.com, a emoção dos E-sports está garantida!"
+      desc: "Aposte em grandes campeonatos de League of Legends, Dota 2 e CS:GO. Assista partidas ao vivo, aproveite promoções e aposte com segurança. Na 3ss.com, a emoção dos E-sports está garantida!",
     },
     {
       icon: "Smartphone",
       title: "Jogos para Celular",
-      desc: "Jogue quando e onde quiser com títulos feitos para o seu celular. Descubra novidades, bônus e uma experiência personalizada. Compartilhe a diversão com amigos e jogue com segurança!"
+      desc: "Jogue quando e onde quiser com títulos feitos para o seu celular. Descubra novidades, bônus e uma experiência personalizada. Compartilhe a diversão com amigos e jogue com segurança!",
     },
     {
       icon: "Star",
       title: "Favoritos",
-      desc: "Acesse rapidamente os jogos que mais gosta. Monte sua lista personalizada, fique por dentro das novidades e aproveite promoções especiais. Na 3ss.com, tudo o que você adora está sempre à mão!"
-    }
-  ]
+      desc: "Acesse rapidamente os jogos que mais gosta. Monte sua lista personalizada, fique por dentro das novidades e aproveite promoções especiais. Na 3ss.com, tudo o que você adora está sempre à mão!",
+    },
+  ],
 };
 
 export const promotionCards = [
   {
     emoji: "🪙",
     title: "Bônus de 150% até R$1.500",
-    desc: "Ganhe um super bônus no seu primeiro depósito na 3ss.com."
+    desc: "Ganhe um super bônus no seu primeiro depósito na 3ss.com.",
   },
   {
     emoji: "🕹️",
     title: "Mais de 300 Giros Grátis",
-    desc: "Aproveite giros gratuitos em slots especiais escolhidos para você."
+    desc: "Aproveite giros gratuitos em slots especiais escolhidos para você.",
   },
   {
     emoji: "🔁",
     title: "Cashback de 10%",
-    desc: "Receba parte das suas apostas de volta na primeira semana de jogo."
+    desc: "Receba parte das suas apostas de volta na primeira semana de jogo.",
   },
   {
     emoji: "🥇",
     title: "Bilhete Dourado",
-    desc: "Entre em sorteios exclusivos e concorra a prêmios toda semana."
+    desc: "Entre em sorteios exclusivos e concorra a prêmios toda semana.",
   },
   {
     emoji: "🌟",
     title: "VIP Experience",
-    desc: "Tenha acesso a promoções VIP, atendimento especial e recompensas exclusivas para membros fiéis."
+    desc: "Tenha acesso a promoções VIP, atendimento especial e recompensas exclusivas para membros fiéis.",
   },
   {
     emoji: "🎉",
     title: "Bônus Surpresa",
-    desc: "Receba bônus inesperados em datas comemorativas e eventos especiais na 3ss.com."
-  }
+    desc: "Receba bônus inesperados em datas comemorativas e eventos especiais na 3ss.com.",
+  },
 ];

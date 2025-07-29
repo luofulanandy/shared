@@ -16,7 +16,7 @@ import { gamesSection } from "../data.js";
 import { UserPlus, ClipboardEdit, Gift } from "lucide-vue-next";
 import imgs from "../../public/img";
 import { ref } from "vue";
-import { cardData, text, carnavalExperience, promotionCards } from "../data.js";
+import { heroData, text, carnavalExperience, promotionCards } from "../data.js";
 import Button from "../components/ui/button/Button.vue";
 import logo from "/logo/3ss.com.png";
 import LegalSections from "@/components/LegalSections.vue";
@@ -95,7 +95,7 @@ const serviceFeatures = [
 
 const randomizer = true ? true : false;
 const alignmentClass = randomizer ? "text-center" : "text-left";
-const promoText = cardData[0];
+const heroText = heroData[0];
 // const faqs = faq.map((item) => ({
 //   question: item.title,
 //   answer: item.description,
@@ -139,7 +139,7 @@ setTimeout(() => {
 
 <template>
   <section class="py-5 text-white">
-    <PromoSection :text="promoText" />
+    <PromoSection :text="heroText" :textOnly="false"/>
     <!-- separator -->
     <!-- <section class="bg-secondary absolute w-[100vw] h-[70px] py-2">
       <h2 class="text-center text-black align-middle pt-1">
@@ -153,9 +153,9 @@ setTimeout(() => {
     >
       <div class="sm:w-2/3 mx-auto">
         <div class="bg-card rounded-lg shadow p-6 text-center">
-          <h3 class="text-xl font-bold text-yellow-300 mb-2">
+          <h2 class="text-xl font-bold text-yellow-300 mb-2">
             Viva a emoção máxima nos jogos da 3ss.com!
-          </h3>
+          </h2>
           <p class="text-card-foreground text-base my-4">
             Desafios eletrizantes, adrenalina pura e momentos inesquecíveis
             esperam por você. Aqui, cada partida é uma nova oportunidade de
@@ -197,7 +197,7 @@ setTimeout(() => {
               alt="Novo logo da 3ss.com"
             />
             <div class="ms-3">
-              <h4 class="text-yellow-300 text-xl mb-2">Entrar na Plataforma</h4>
+              <h2 class="text-yellow-300 text-xl mb-2">Entrar na Plataforma Online 3ss.com</h2>
               <div
                 class="flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-4"
               >
