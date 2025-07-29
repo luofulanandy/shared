@@ -6,6 +6,12 @@ import { toAscii } from "@/utils/global";
 import { Disclosure, DisclosureButton, DisclosurePanel } from "@headlessui/vue";
 import { Menu, X } from "lucide-vue-next";
 
+interface NavItem {
+  name: string;
+  isActive: boolean;
+  route?: string;
+}
+
 const router = useRouter();
 const route = useRoute();
 
@@ -14,12 +20,6 @@ function navigate(path) {
   navItems.forEach((navItem) => {
     navItem.isActive = false;
   });
-}
-
-interface NavItem {
-  name: string;
-  isActive: boolean;
-  route?: string;
 }
 
 const routes = router.getRoutes();
