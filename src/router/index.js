@@ -33,8 +33,8 @@ export const routes = [
     component: PromotionsPage,
   },
   {
-    path: "/slot",
-    name: "Slot",
+    path: "/slots",
+    name: "Slots",
     meta: { showNav: true },
     component: SlotPage,
   },

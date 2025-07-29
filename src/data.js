@@ -78,7 +78,7 @@ export const text = {
 
 export const faq = [
   {
-    title: "Como funcionam os jogos de slot online?",
+    title: "Como funcionam os jogos de slots online?",
     description:
       "Antes de começar, o jogador define o valor da aposta usando os botões “+” e “–” presentes na maioria das slots. Cada máquina tem suas próprias características, e algumas oferecem mais possibilidades de prêmio. Normalmente, em slots com múltiplas linhas de pagamento, apostar em todas as linhas significa multiplicar o valor por linha pelo número total de linhas. Quanto mais linhas forem ativadas, maior será o valor apostado, mas também aumentam as chances de ganhar.",
   },
@@ -95,7 +95,7 @@ export const faq = [
   {
     title: "Quais slots fazem mais sucesso?",
     description:
-      "Algumas máquinas de slot são constantemente as favoritas dos jogadores. No NetBet, os títulos mais jogados incluem: Starburst da NetEnt; Book of Dead, Fire Joker e Legacy of Dead da Play’n GO; Shining Crown da Amusnet; Wolf Gold da Pragmatic Play; Book of Immortals da iSoftBet.",
+      "Algumas máquinas de slots são constantemente as favoritas dos jogadores. No NetBet, os títulos mais jogados incluem: Starburst da NetEnt; Book of Dead, Fire Joker e Legacy of Dead da Play’n GO; Shining Crown da Amusnet; Wolf Gold da Pragmatic Play; Book of Immortals da iSoftBet.",
   },
   {
     title: "Quais slots oferecem os melhores prêmios?",
