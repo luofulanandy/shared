@@ -7,5 +7,6 @@ const imgs = Object.keys(modules)
     const numB = Number(b.match(/\((\d+)\)/)?.[1]);
     return numA - numB;
   })
-  .map((key) => modules[key].default);
+  .map((key) => modules[key].default.replace("/public", ""));
+console.log(imgs);
 export default imgs;
