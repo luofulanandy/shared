@@ -1,0 +1,25 @@
+{
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "cross-env DEBUG='vite-ssg:*' vite",
+    "build": "cross-env DEBUG='vite-ssg:*' vite-ssg build --base /ssg-base/ --mode ssg",
+    "serve": "vite preview --base /ssg-base/"
+  },
+  "dependencies": {
+    "@unhead/vue": "latest",
+    "vue": "latest"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "latest",
+    "cross-env": "^10.0.0",
+    "prettier": "^3.6.2",
+    "typescript": "latest",
+    "unplugin-vue-components": "latest",
+    "unplugin-vue-markdown": "latest",
+    "vite": "latest",
+    "vite-plugin-pages": "latest",
+    "vite-ssg": "latest",
+    "vue-router": "latest"
+  }
+}
