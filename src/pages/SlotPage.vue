@@ -10,7 +10,8 @@ import CardTitle from "@/components/ui/card/CardTitle.vue";
 import CardContent from "@/components/ui/card/CardContent.vue";
 import PromoCards from '@/components/PromoCards.vue';
 import PromoSection from "@/components/PromoSection.vue";
-import { heroData } from "@/data";
+import { heroData, h2Section } from "@/data";
+import H2Section from "@/components/H2Section.vue";
 
 // Generate 10 items with imgUrl from imgs[1] to imgs[10]
 const list = ref(
@@ -88,6 +89,7 @@ const data = {
   <div>
     <section>
       <PromoSection :text="heroData[2]" :textOnly="true" />
+      <H2Section :h2Section="h2Section[1]" />
       <div class="page-wrap mx-auto flex flex-col px-4">
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">
           {{ data.promoSection.title }}

@@ -84,6 +84,10 @@ export const h2Section = [
     title: "Bônus de Boas-Vindas no 3ss.com",
     desc: `O bônus de boas-vindas do 3ss.com é a porta de entrada perfeita para novos jogadores que desejam aproveitar tudo o que o cassino online 3ss tem a oferecer. Ao criar sua conta e realizar o primeiro depósito, você garante bônus exclusivos para usar em slots, cassino ao vivo e apostas esportivas. Essa promoção aumenta o saldo inicial e permite explorar mais jogos com menos risco. As regras são simples: cadastre-se, deposite e ative a oferta diretamente na área de promoções. Todos os detalhes, incluindo valor mínimo de depósito e requisitos de aposta, estão disponíveis na própria plataforma. Comece sua jornada no 3ss.com com vantagens extras e descubra como o bônus de boas-vindas torna a experiência ainda mais emocionante e segura para quem está iniciando no mundo das apostas online.`,
   },
+  {
+    title: "Jackpots Progressivos no 3ss.com Slots",
+    desc: `Os jackpots progressivos do 3ss.com Slots são ideais para quem busca grandes prêmios. Esses caça-níqueis acumulam parte das apostas feitas por todos os jogadores, aumentando o valor do prêmio a cada rodada até que alguém acerte a combinação vencedora. No 3ss.com, há uma seleção especial de slots progressivos, oferecendo chances reais de ganhos expressivos em um ambiente seguro e confiável. Além disso, você pode acompanhar o crescimento do jackpot em tempo real, o que aumenta ainda mais a emoção de cada giro. Essa é a oportunidade perfeita para quem gosta de arriscar e tem como objetivo conquistar grandes recompensas jogando online.`,
+  },
 ];
 // title: 20 words, desc, 200 words
 export const text = {
