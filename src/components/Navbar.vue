@@ -24,7 +24,6 @@ function navigate(path) {
 
 const routes = router.getRoutes();
 const loginRoute = routes.find((route) => route.name === "Login");
-console.log(loginRoute);
 // console.log(Array.from(routes));
 const navItems: NavItem[] = reactive(
   routes
