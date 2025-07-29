@@ -1,87 +1,56 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-  <!-- 影片 (手動寫入) -->
   <url>
     <loc>https://3sscom-3ss.com/</loc>
-    <lastmod>2025-07-25</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-    <!--  影片 1  -->
-    <video:video>
-    <video:title>
-    <![CDATA[ Demo ① – Cassino 3ss em Ação ]]>
-    </video:title>
-    <video:description>
-    <![CDATA[ Assista ao vídeo demonstrativo do cassino 3ss.com com slots, roleta e bônus diários. ]]>
-    </video:description>
-    <video:content_loc> https://3sscom-3ss.com/video/3ss.com-jogo.mp4 </video:content_loc>
-    <video:publication_date>2025-07-25T00:00:00+00:00</video:publication_date>
-    </video:video>
-    <!--  影片 2  -->
-    <video:video>
-    <video:title>
-    <![CDATA[ Demo ② – Aplicativo 3ssno  Mobile ]]>
-    </video:title>
-    <video:description>
-    <![CDATA[ Veja como apostar no app oficial do 3ss.com pelo celular. ]]>
-    </video:description>
-    <video:content_loc> https://3sscom-3ss.com/video/3ss.com-jogo2.mp4 </video:content_loc>
-    <video:publication_date>2025-07-25T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-    
-  <!-- 分頁 -->
-  <url>
-    <loc>https://3sscom-3ss.com/</loc>
-    <lastmod>2025-07-28T03:46:25.009Z</lastmod>
+    <lastmod>2025-07-29T06:26:23.752Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://3sscom-3ss.com/promocoes</loc>
-    <lastmod>2025-07-28T03:46:25.010Z</lastmod>
+    <loc>https://3sscom-3ss.com/3ss-promocoes</loc>
+    <lastmod>2025-07-29T06:26:23.753Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://3sscom-3ss.com/slot</loc>
-    <lastmod>2025-07-28T03:46:25.010Z</lastmod>
+    <loc>https://3sscom-3ss.com/3ss-slots</loc>
+    <lastmod>2025-07-29T06:26:23.753Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://3sscom-3ss.com/jogos</loc>
-    <lastmod>2025-07-28T03:46:25.010Z</lastmod>
+    <loc>https://3sscom-3ss.com/3ss-jogos</loc>
+    <lastmod>2025-07-29T06:26:23.753Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://3sscom-3ss.com/baixar</loc>
-    <lastmod>2025-07-28T03:46:25.010Z</lastmod>
+    <loc>https://3sscom-3ss.com/3ss-baixar</loc>
+    <lastmod>2025-07-29T06:26:23.753Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://3sscom-3ss.com/sobre</loc>
-    <lastmod>2025-07-28T03:46:25.010Z</lastmod>
+    <loc>https://3sscom-3ss.com/3ss-sobre</loc>
+    <lastmod>2025-07-29T06:26:23.753Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://3sscom-3ss.com/registrar</loc>
-    <lastmod>2025-07-28T03:46:25.010Z</lastmod>
+    <loc>https://3sscom-3ss.com/3ss-registrar</loc>
+    <lastmod>2025-07-29T06:26:23.753Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://3sscom-3ss.com/suporte</loc>
-    <lastmod>2025-07-28T03:46:25.010Z</lastmod>
+    <loc>https://3sscom-3ss.com/3ss-suporte</loc>
+    <lastmod>2025-07-29T06:26:23.753Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://3sscom-3ss.com/servicos</loc>
-    <lastmod>2025-07-28T03:46:25.010Z</lastmod>
+    <loc>https://3sscom-3ss.com/3ss-servicos</loc>
+    <lastmod>2025-07-29T06:26:23.753Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

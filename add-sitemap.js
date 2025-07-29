@@ -39,8 +39,12 @@ for (const match of routeMatches) {
 }
 
 const publicRoutes = routes
-  // .filter((r) => r.meta && r.meta.showNav)
-  .map((r) => r.path);
+  .filter((r) => r.meta && r.meta.showNav)
+  .map((r) => {
+    // Apply the same "3ss-" prefix logic as in the router
+    if (r.path === "/") return r.path;
+    return "/3ss-" + r.path.substring(1);
+  });
 
 const branch = execSync("git rev-parse --abbrev-ref HEAD").toString().trim();
 const sitemap = new SitemapStream({ hostname: `https://${branch}` });

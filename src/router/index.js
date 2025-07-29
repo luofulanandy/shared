@@ -1,16 +1,16 @@
 import { createRouter, createWebHistory } from "vue-router";
-// import NotFoundPage from '@/pages/NotFoundPage.vue'
-import HomePage from "@/pages/HomePage.vue";
-import PromotionsPage from "@/pages/PromotionsPage.vue";
-import DownloadPage from "@/pages/DownloadPage.vue";
-import AboutPage from "@/pages/AboutPage.vue";
-import RegisterPage from "@/pages/RegisterPage.vue";
-import LoginPage from "@/pages/LoginPage.vue";
-import SlotPage from "@/pages/SlotPage.vue";
-import GamesPage from "@/pages/GamesPage.vue";
-import SupportPage from "@/pages/SupportPage.vue";
-import ServicesPage from "@/pages/ServicesPage.vue";
-import { addAlt } from "@/utils/global";
+// import NotFoundPage from '../pages/NotFoundPage.vue'
+import HomePage from "../pages/HomePage.vue";
+import PromotionsPage from "../pages/PromotionsPage.vue";
+import DownloadPage from "../pages/DownloadPage.vue";
+import AboutPage from "../pages/AboutPage.vue";
+import RegisterPage from "../pages/RegisterPage.vue";
+import LoginPage from "../pages/LoginPage.vue";
+import SlotPage from "../pages/SlotPage.vue";
+import GamesPage from "../pages/GamesPage.vue";
+import SupportPage from "../pages/SupportPage.vue";
+import ServicesPage from "../pages/ServicesPage.vue";
+import { addAlt } from "../utils/global";
 
 // path用 ASCII 編碼  name用原文 顯示在Navbar用
 export const routes = [
