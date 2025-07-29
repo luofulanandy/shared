@@ -1,5 +1,4 @@
-const modules = import.meta.glob("./img\\ \\(*\\).jpg", { eager: true });
-
+const modules = import.meta.glob("./img (*.jpg", { eager: true });
 const imgs = Object.keys(modules)
   .sort((a, b) => {
     // Extract the number inside parentheses for sorting: img (3).png
@@ -8,5 +7,4 @@ const imgs = Object.keys(modules)
     return numA - numB;
   })
   .map((key) => modules[key].default.replace("/public", ""));
-console.log(imgs);
 export default imgs;
