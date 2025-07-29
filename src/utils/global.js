@@ -31,13 +31,13 @@ function toAscii(str) {
     .replace(/Ç/g, "C");
 }
 
-// function addKeywords(keyword = "J1.com") {
+// function addKeywords(keyword = "3ss.com") {
 //   setTimeout(() => {
-//     document.querySelectorAll("img").forEach((img) => (img.alt = "J1.com.png"));
+//     document.querySelectorAll("img").forEach((img) => (img.alt = "3ss.com.png"));
 
-//     // const keywordOne = "Junte-se ao J1";
+//     // const keywordOne = "Junte-se ao 3ss";
 //     const keywordOne = "";
-//     const keywordTwo = "Somente em J1.com e J1.";
+//     const keywordTwo = "Somente em 3ss.com e 3ss.";
 //     document.querySelectorAll("p").forEach((p, i) => {
 //       if (p.className.includes("hero-desc")) return;
 //       if (i % 2) {
@@ -49,8 +49,8 @@ function toAscii(str) {
 //   }, 1);
 // }
 function addKeywords(
-  keywordA = "Somente em J1.com e J1.",
-  keywordB = "J1.com"
+  keywordA = "Somente em 3ss.com e 3ss.",
+  keywordB = "3ss.com"
 ) {
   setTimeout(() => {
     const keywordsDiv = document.querySelectorAll(".keywords");
@@ -75,7 +75,7 @@ function addKeywords(
     });
   }, 0);
 }
-function addAlt(keyword = "J1.com") {
+function addAlt(keyword = "3ss.com") {
   setTimeout(() => {
     document.querySelectorAll("img").forEach((img) => (img.alt = keyword));
   }, 1);

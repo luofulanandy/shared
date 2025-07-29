@@ -32,12 +32,12 @@ const data = {
     heroImg: "/banner/img (1).jpg", // or the actual URL if you want to hardcode it
   },
   gridSection: {
-    title: "Divirta-se na J1.com",
+    title: "Divirta-se na 3ss.com",
   },
   howToStartSteps: [
     {
       title: "Escolha Seu Jogo Favorito",
-      desc: "Explore a variedade de jogos de pesca disponíveis na J1.com e selecione aquele que mais desperta seu interesse, como ‘Fishing Frenzy’ ou ‘Fish Hunter’.",
+      desc: "Explore a variedade de jogos de pesca disponíveis na 3ss.com e selecione aquele que mais desperta seu interesse, como ‘Fishing Frenzy’ ou ‘Fish Hunter’.",
     },
     {
       title: "Ajuste o Valor da Aposta",
@@ -61,21 +61,21 @@ const data = {
     },
     {
       title: "Boa sorte e ótimas pescarias!",
-      desc: "Com esses passos, você estará pronto para se divertir e conquistar grandes prêmios nos jogos de pesca da J1.com.",
+      desc: "Com esses passos, você estará pronto para se divertir e conquistar grandes prêmios nos jogos de pesca da 3ss.com.",
     },
   ],
   cards: [
     {
       title:
-        "Participe da Diversão: Veja Por Que Jogadores Amam os Jogos de Pesca na J1.com",
-      desc: `Sinta a emoção que milhares de jogadores já vivenciaram nos jogos de pesca da J1.com! Usuários destacam os gráficos impressionantes e os efeitos sonoros realistas, que transformam cada partida em uma aventura subaquática inesquecível. A adrenalina de capturar peixes raros e conquistar grandes recompensas faz com que todos queiram jogar mais uma vez. Com uma ampla seleção de jogos e mecânicas envolventes, há opções para todos os estilos. Os bônus e promoções frequentes tornam a experiência ainda mais empolgante e aumentam suas chances de ganhar. Não fique de fora dessa diversão — junte-se à comunidade J1.com agora mesmo e descubra por que tantos jogadores estão apaixonados pelos nossos jogos de pesca! Mergulhe e aproveite uma experiência de jogo única!`,
+        "Participe da Diversão: Veja Por Que Jogadores Amam os Jogos de Pesca na 3ss.com",
+      desc: `Sinta a emoção que milhares de jogadores já vivenciaram nos jogos de pesca da 3ss.com! Usuários destacam os gráficos impressionantes e os efeitos sonoros realistas, que transformam cada partida em uma aventura subaquática inesquecível. A adrenalina de capturar peixes raros e conquistar grandes recompensas faz com que todos queiram jogar mais uma vez. Com uma ampla seleção de jogos e mecânicas envolventes, há opções para todos os estilos. Os bônus e promoções frequentes tornam a experiência ainda mais empolgante e aumentam suas chances de ganhar. Não fique de fora dessa diversão — junte-se à comunidade 3ss.com agora mesmo e descubra por que tantos jogadores estão apaixonados pelos nossos jogos de pesca! Mergulhe e aproveite uma experiência de jogo única!`,
     },
   ],
   promoCards: [
     {
       emoji: "🎰",
-      title: "Entre na Onda: Prêmios Incríveis nos Jogos de Pesca da J1.com!",
-      desc: `Viva a aventura dos jogos de pesca na J1.com, onde cada jogada é uma nova chance de capturar peixes valiosos e ganhar recompensas sensacionais. Sinta-se no fundo do mar, aproveitando gráficos coloridos e sons envolventes enquanto utiliza estratégias para fisgar os melhores prêmios. Aproveite também as promoções e bônus exclusivos que só a J1.com oferece para os apaixonados por jogos de pesca. Não perca tempo: venha se divertir, desafiar seus limites e conquistar grandes vitórias!`,
+      title: "Entre na Onda: Prêmios Incríveis nos Jogos de Pesca da 3ss.com!",
+      desc: `Viva a aventura dos jogos de pesca na 3ss.com, onde cada jogada é uma nova chance de capturar peixes valiosos e ganhar recompensas sensacionais. Sinta-se no fundo do mar, aproveitando gráficos coloridos e sons envolventes enquanto utiliza estratégias para fisgar os melhores prêmios. Aproveite também as promoções e bônus exclusivos que só a 3ss.com oferece para os apaixonados por jogos de pesca. Não perca tempo: venha se divertir, desafiar seus limites e conquistar grandes vitórias!`,
       button: "Jogar Agora e Ganhar Prêmios!",
     },
   ],

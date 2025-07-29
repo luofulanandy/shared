@@ -88,10 +88,10 @@
 
     <Card class="my-4 p-8 text-center">
       <h2 class="text-2xl sm:text-3xl font-semibold text-[#4B5563] mb-4">
-        Desbloqueie o Mundo J1: Baixe o App!
+        Desbloqueie o Mundo 3ss: Baixe o App!
       </h2>
       <p class="text-base sm:text-lg text-gray-600 mb-8">
-        Tenha acesso total a jogos exclusivos, bônus incríveis e o melhor desempenho em slots. Instale o app J1.comagora.
+        Tenha acesso total a jogos exclusivos, bônus incríveis e o melhor desempenho em slots. Instale o app 3ss.comagora.
       </p>
       <a
         href=""

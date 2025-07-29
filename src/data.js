@@ -3,7 +3,7 @@
 // Donts
 // 1. have casino or slots text in title, but in desc is ok
 // 2. title shouldn't be about: security, more about rewards and prices
-const ldJson = JSON.parse(document.getElementById("j1-ldjson").textContent);
+const ldJson = JSON.parse(document.getElementById("3ss-ldjson").textContent);
 
 export const cardData = [
   {
@@ -12,15 +12,15 @@ export const cardData = [
   },
   {
     title: "Vantagens Exclusivas para Novos Usuários",
-    desc: "Receba benefícios diferenciados ao se cadastrar e fazer seu primeiro depósito. O J1.com oferece promoções especiais para iniciantes, ampliando suas oportunidades de sucesso desde as primeiras partidas e aproveitando cada jogada ao máximo.",
+    desc: "Receba benefícios diferenciados ao se cadastrar e fazer seu primeiro depósito. O 3ss.com oferece promoções especiais para iniciantes, ampliando suas oportunidades de sucesso desde as primeiras partidas e aproveitando cada jogada ao máximo.",
   },
   {
     title: "Giros Grátis em Diversos Títulos",
-    desc: "Participe de campanhas semanais e conquiste rodadas grátis em jogos selecionados. Experimente novos lançamentos, explore estilos variados e aumente suas chances de vitória sem custos extras, aproveitando os melhores benefícios do J1.",
+    desc: "Participe de campanhas semanais e conquiste rodadas grátis em jogos selecionados. Experimente novos lançamentos, explore estilos variados e aumente suas chances de vitória sem custos extras, aproveitando os melhores benefícios do 3ss.",
   },
   {
     title: "Cashback em Todas as Apostas",
-    desc: "Recupere parte do valor apostado com o sistema de cashback do J1. Mesmo quando a sorte não estiver ao seu lado, você continua jogando com vantagens exclusivas e mais oportunidades de recuperar e multiplicar seus ganhos.",
+    desc: "Recupere parte do valor apostado com o sistema de cashback do 3ss. Mesmo quando a sorte não estiver ao seu lado, você continua jogando com vantagens exclusivas e mais oportunidades de recuperar e multiplicar seus ganhos.",
   },
   {
     title: "Torneios com Prêmios Especiais",
@@ -28,19 +28,19 @@ export const cardData = [
   },
   {
     title: "Promoções Surpresa Mensais",
-    desc: "Fique atento às campanhas mensais do J1, com ofertas relâmpago, sorteios e bônus inesperados. Cada mês traz novas oportunidades para aumentar seus ganhos e viver experiências ainda mais empolgantes.",
+    desc: "Fique atento às campanhas mensais do 3ss, com ofertas relâmpago, sorteios e bônus inesperados. Cada mês traz novas oportunidades para aumentar seus ganhos e viver experiências ainda mais empolgantes.",
   },
   {
     title: "Clube VIP com Benefícios Exclusivos",
-    desc: "Ao se tornar VIP, você recebe vantagens diferenciadas, como atendimento personalizado, bônus maiores e acesso antecipado a promoções. O J1.com reconhece seus jogadores mais fiéis com recompensas especiais.",
+    desc: "Ao se tornar VIP, você recebe vantagens diferenciadas, como atendimento personalizado, bônus maiores e acesso antecipado a promoções. O 3ss.com reconhece seus jogadores mais fiéis com recompensas especiais.",
   },
   {
     title: "Comunidade de Vencedores",
-    desc: "Participe de uma comunidade ativa de jogadores, compartilhe conquistas e entre em desafios coletivos. O J1.com incentiva a interação e celebra cada vitória, tornando a experiência ainda mais divertida e social.",
+    desc: "Participe de uma comunidade ativa de jogadores, compartilhe conquistas e entre em desafios coletivos. O 3ss.com incentiva a interação e celebra cada vitória, tornando a experiência ainda mais divertida e social.",
   },
   {
     title: "Diversão Segura e Responsável",
-    desc: "Aproveite todos os benefícios do J1.com com responsabilidade. Ferramentas de controle, limites personalizados e suporte especializado garantem entretenimento saudável, promovendo práticas seguras e assistência sempre que necessário.",
+    desc: "Aproveite todos os benefícios do 3ss.com com responsabilidade. Ferramentas de controle, limites personalizados e suporte especializado garantem entretenimento saudável, promovendo práticas seguras e assistência sempre que necessário.",
   },
 ];
 
@@ -49,30 +49,30 @@ export const text = {
   featuredGames: [
     {
       title:
-        "Descubra jogos inovadores e criativos para transformar cada rodada em uma experiência inesquecível na J1.",
-      desc: `Na J1, a inovação é essencial: nossa seleção de jogos foi criada para proporcionar aos usuários uma experiência visual e sonora de altíssimo padrão. Cada título é desenvolvido por empresas reconhecidas, trazendo gráficos modernos, trilhas sonoras envolventes e mecânicas de jogo que fogem do comum. Você encontrará desde aventuras históricas e jornadas fantásticas até temas atuais e divertidos, todos com recursos especiais como rodadas extras, multiplicadores e prêmios progressivos. Nossa plataforma é atualizada frequentemente com os lançamentos mais aguardados do setor, garantindo que você sempre tenha novidades para experimentar. Além disso, os jogos da J1.com são otimizados para todos os dispositivos, permitindo que você jogue com fluidez no computador, tablet ou celular. Aproveite promoções exclusivas, torneios e rankings semanais para desafiar outros jogadores e conquistar prêmios incríveis. Na J1, cada rodada é uma nova chance de se surpreender, ganhar recompensas e viver momentos de pura diversão e emoção, seja você um iniciante ou um entusiasta experiente de jogos.`,
+        "Descubra jogos inovadores e criativos para transformar cada rodada em uma experiência inesquecível na 3ss.",
+      desc: `Na 3ss, a inovação é essencial: nossa seleção de jogos foi criada para proporcionar aos usuários uma experiência visual e sonora de altíssimo padrão. Cada título é desenvolvido por empresas reconhecidas, trazendo gráficos modernos, trilhas sonoras envolventes e mecânicas de jogo que fogem do comum. Você encontrará desde aventuras históricas e jornadas fantásticas até temas atuais e divertidos, todos com recursos especiais como rodadas extras, multiplicadores e prêmios progressivos. Nossa plataforma é atualizada frequentemente com os lançamentos mais aguardados do setor, garantindo que você sempre tenha novidades para experimentar. Além disso, os jogos da 3ss.com são otimizados para todos os dispositivos, permitindo que você jogue com fluidez no computador, tablet ou celular. Aproveite promoções exclusivas, torneios e rankings semanais para desafiar outros jogadores e conquistar prêmios incríveis. Na 3ss, cada rodada é uma nova chance de se surpreender, ganhar recompensas e viver momentos de pura diversão e emoção, seja você um iniciante ou um entusiasta experiente de jogos.`,
     },
     {
       title:
         "A cada semana, novas oportunidades de vitória com jogos temáticos, bônus exclusivos e prêmios progressivos aguardam por você.",
-      desc: `A emoção nunca para na J1: semanalmente, adicionamos novos jogos temáticos para manter sua experiência sempre renovada e empolgante. Nossos títulos são desenvolvidos com tecnologia de ponta, oferecendo animações realistas, efeitos visuais impressionantes e funcionalidades inovadoras, como rodadas bônus interativas e símbolos especiais. Os prêmios progressivos aumentam a cada aposta, criando a expectativa de grandes conquistas a qualquer momento. Para os fãs de desafios, promovemos torneios exclusivos onde você pode competir com outros jogadores e subir no ranking para ganhar prêmios em dinheiro, giros grátis e bônus de recarga. Nossa equipe de curadoria garante que cada jogo ofereça não só diversão, mas também chances reais de ganhos, com RTPs competitivos e transparência total. Descubra jogos inspirados em filmes, culturas, mitologia e muito mais, todos disponíveis em uma interface intuitiva e segura. Na J1, cada semana é uma nova aventura, cheia de oportunidades para transformar sua sorte em grandes conquistas.`,
+      desc: `A emoção nunca para na 3ss: semanalmente, adicionamos novos jogos temáticos para manter sua experiência sempre renovada e empolgante. Nossos títulos são desenvolvidos com tecnologia de ponta, oferecendo animações realistas, efeitos visuais impressionantes e funcionalidades inovadoras, como rodadas bônus interativas e símbolos especiais. Os prêmios progressivos aumentam a cada aposta, criando a expectativa de grandes conquistas a qualquer momento. Para os fãs de desafios, promovemos torneios exclusivos onde você pode competir com outros jogadores e subir no ranking para ganhar prêmios em dinheiro, giros grátis e bônus de recarga. Nossa equipe de curadoria garante que cada jogo ofereça não só diversão, mas também chances reais de ganhos, com RTPs competitivos e transparência total. Descubra jogos inspirados em filmes, culturas, mitologia e muito mais, todos disponíveis em uma interface intuitiva e segura. Na 3ss, cada semana é uma nova aventura, cheia de oportunidades para transformar sua sorte em grandes conquistas.`,
     },
   ],
   whyChoose: [
     {
       title:
         "Aproveite bônus exclusivos, participe de campanhas diárias e desfrute de uma plataforma feita para premiar você de verdade.",
-      desc: `A J1.com foi criada para quem busca mais do que apenas jogos: aqui, cada usuário é valorizado com uma série de benefícios exclusivos. Desde o momento do cadastro, você já recebe bônus de boas-vindas generosos para começar sua jornada com o pé direito. Nossa plataforma oferece campanhas diárias, cashback, sorteios e desafios semanais, garantindo que sempre haja uma nova oportunidade de ganhar. O programa de fidelidade recompensa sua dedicação com prêmios crescentes, acesso antecipado a lançamentos e atendimento VIP. Além disso, a J1.com investe em tecnologia de ponta para garantir transações rápidas, seguras e total transparência em todas as operações. Nossa equipe de suporte está disponível 24 horas por dia para ajudar com qualquer dúvida, tornando sua experiência ainda mais tranquila. Junte-se à comunidade J1, participe de torneios exclusivos e descubra por que somos referência em entretenimento, inovação e premiação no universo dos jogos online.`,
+      desc: `A 3ss.com foi criada para quem busca mais do que apenas jogos: aqui, cada usuário é valorizado com uma série de benefícios exclusivos. Desde o momento do cadastro, você já recebe bônus de boas-vindas generosos para começar sua jornada com o pé direito. Nossa plataforma oferece campanhas diárias, cashback, sorteios e desafios semanais, garantindo que sempre haja uma nova oportunidade de ganhar. O programa de fidelidade recompensa sua dedicação com prêmios crescentes, acesso antecipado a lançamentos e atendimento VIP. Além disso, a 3ss.com investe em tecnologia de ponta para garantir transações rápidas, seguras e total transparência em todas as operações. Nossa equipe de suporte está disponível 24 horas por dia para ajudar com qualquer dúvida, tornando sua experiência ainda mais tranquila. Junte-se à comunidade 3ss, participe de torneios exclusivos e descubra por que somos referência em entretenimento, inovação e premiação no universo dos jogos online.`,
     },
     {
       title:
-        "Faça parte da comunidade J1.com e viva a emoção de grandes conquistas, recompensas constantes e suporte dedicado em todos os momentos.",
-      desc: `Na J1, você não está sozinho: nossa comunidade é formada por usuários apaixonados, sempre prontos para compartilhar dicas, celebrar conquistas e participar de eventos especiais. Organizamos torneios regulares, desafios coletivos e rankings que estimulam a competição saudável e premiam os melhores desempenhos. O ambiente é seguro, transparente e pensado para proporcionar diversão sem preocupações, com ferramentas de controle de jogo responsável e limites personalizados. Nossa equipe de suporte é treinada para oferecer atendimento ágil e eficiente, disponível 24/7 para resolver qualquer questão. Além disso, a J1.com investe em campanhas promocionais frequentes, giros grátis, bônus surpresa e cashback, tornando cada visita ao site uma nova oportunidade de ganhar. Venha fazer parte de uma plataforma que valoriza seus usuários, incentiva a interação e transforma cada aposta em uma experiência memorável de entretenimento e recompensa.`,
+        "Faça parte da comunidade 3ss.com e viva a emoção de grandes conquistas, recompensas constantes e suporte dedicado em todos os momentos.",
+      desc: `Na 3ss, você não está sozinho: nossa comunidade é formada por usuários apaixonados, sempre prontos para compartilhar dicas, celebrar conquistas e participar de eventos especiais. Organizamos torneios regulares, desafios coletivos e rankings que estimulam a competição saudável e premiam os melhores desempenhos. O ambiente é seguro, transparente e pensado para proporcionar diversão sem preocupações, com ferramentas de controle de jogo responsável e limites personalizados. Nossa equipe de suporte é treinada para oferecer atendimento ágil e eficiente, disponível 24/7 para resolver qualquer questão. Além disso, a 3ss.com investe em campanhas promocionais frequentes, giros grátis, bônus surpresa e cashback, tornando cada visita ao site uma nova oportunidade de ganhar. Venha fazer parte de uma plataforma que valoriza seus usuários, incentiva a interação e transforma cada aposta em uma experiência memorável de entretenimento e recompensa.`,
     },
   ],
   signUpNow: {
     title: "Cadastre-se e Garanta Bônus de Boas-Vindas!",
-    desc: "Junte-se à J1.com agora e aproveite campanhas exclusivas para novos participantes.",
+    desc: "Junte-se à 3ss.com agora e aproveite campanhas exclusivas para novos participantes.",
   },
 };
 
@@ -90,7 +90,7 @@ export const faq = [
   {
     title: "Os slots online são confiáveis?",
     description:
-      "Na J1, a proteção dos nossos usuários é prioridade máxima. Utilizamos sistemas de segurança e criptografia sempre atualizados para garantir sua tranquilidade. Sua privacidade é essencial, e só trabalhamos com parceiros confiáveis. Assim, você pode jogar com confiança, sabendo que sua segurança está garantida.",
+      "Na 3ss, a proteção dos nossos usuários é prioridade máxima. Utilizamos sistemas de segurança e criptografia sempre atualizados para garantir sua tranquilidade. Sua privacidade é essencial, e só trabalhamos com parceiros confiáveis. Assim, você pode jogar com confiança, sabendo que sua segurança está garantida.",
   },
   {
     title: "Quais slots fazem mais sucesso?",
@@ -110,7 +110,7 @@ export const about = [
     icon: "Award",
     title: "Quais benefícios os bônus de cassino proporcionam?",
     description:
-      "Os bônus em cassinos online aumentam as chances de vitória dos jogadores. No J1, há várias promoções disponíveis. Para aproveitá-las ao máximo, é importante entender as regras, como o rollover. Por exemplo, um bônus de 100 reais com exigência de 30x requer apostas totais de 3.000 reais antes de liberar o saque.",
+      "Os bônus em cassinos online aumentam as chances de vitória dos jogadores. No 3ss, há várias promoções disponíveis. Para aproveitá-las ao máximo, é importante entender as regras, como o rollover. Por exemplo, um bônus de 100 reais com exigência de 30x requer apostas totais de 3.000 reais antes de liberar o saque.",
   },
   {
     icon: "ClipboardList",
@@ -122,19 +122,19 @@ export const about = [
     icon: "Joystick",
     title: "Por que experimentar jogos grátis em cassinos online?",
     description:
-      "A opção de jogar gratuitamente no J1.comé ideal para aprender e se divertir sem riscos financeiros. Você pode testar diferentes jogos, entender as regras e experimentar estratégias antes de apostar dinheiro real. Aproveite para ganhar confiança e explorar vários estilos e modos sem limitações.",
+      "A opção de jogar gratuitamente no 3ss.comé ideal para aprender e se divertir sem riscos financeiros. Você pode testar diferentes jogos, entender as regras e experimentar estratégias antes de apostar dinheiro real. Aproveite para ganhar confiança e explorar vários estilos e modos sem limitações.",
   },
   {
     icon: "Wallet",
     title: "Quais métodos de pagamento estão disponíveis?",
     description:
-      "A praticidade e a segurança nas transações são essenciais. No J1, você pode escolher entre cartões, transferências bancárias ou carteiras digitais. O site utiliza tecnologia avançada para proteger suas operações. Fique atento ao tempo de processamento e possíveis taxas para selecionar a melhor opção para depósitos e saques.",
+      "A praticidade e a segurança nas transações são essenciais. No 3ss, você pode escolher entre cartões, transferências bancárias ou carteiras digitais. O site utiliza tecnologia avançada para proteger suas operações. Fique atento ao tempo de processamento e possíveis taxas para selecionar a melhor opção para depósitos e saques.",
   },
   {
     icon: "Headphones",
     title: "Como funciona o suporte ao cliente?",
     description:
-      "O suporte ao cliente do J1.comestá sempre pronto para ajudar em qualquer situação. Você pode entrar em contato por chat, e-mail ou telefone e receberá um atendimento ágil e eficiente. Conte com a equipe para esclarecer dúvidas sobre pagamentos, promoções ou funcionamento dos jogos sempre que precisar.",
+      "O suporte ao cliente do 3ss.comestá sempre pronto para ajudar em qualquer situação. Você pode entrar em contato por chat, e-mail ou telefone e receberá um atendimento ágil e eficiente. Conte com a equipe para esclarecer dúvidas sobre pagamentos, promoções ou funcionamento dos jogos sempre que precisar.",
   },
 ];
 
@@ -163,7 +163,7 @@ export const vipSection = {
 
 export const carnavalExperience = {
   title: "✨Experiência de Carnaval",
-  desc: "Mergulhe na energia contagiante do Carnaval! Viva momentos únicos, repletos de alegria, cores e experiências inesquecíveis, tudo na J1.com.",
+  desc: "Mergulhe na energia contagiante do Carnaval! Viva momentos únicos, repletos de alegria, cores e experiências inesquecíveis, tudo na 3ss.com.",
   highlights: [
     {
       icon: "PartyPopper",
@@ -195,17 +195,17 @@ export const carnavalExperience = {
 
 export const gamesSection = {
   title: "Tipos de Jogos",
-  desc: "Explore as diferentes opções de jogos na J1.com e encontre a diversão ideal para você. Em Jogos de Mesa, teste suas estratégias em clássicos como roleta, blackjack e bacará, com muita emoção a cada rodada. No mundo dos E-sports, viva disputas intensas e faça parte da comunidade gamer. Os Jogos para Celular trazem praticidade e entretenimento em qualquer lugar, com títulos feitos para dispositivos móveis. Em Favoritos, reúna os jogos que mais curte para acessar rapidamente. Experimente, jogue e conquiste!",
+  desc: "Explore as diferentes opções de jogos na 3ss.com e encontre a diversão ideal para você. Em Jogos de Mesa, teste suas estratégias em clássicos como roleta, blackjack e bacará, com muita emoção a cada rodada. No mundo dos E-sports, viva disputas intensas e faça parte da comunidade gamer. Os Jogos para Celular trazem praticidade e entretenimento em qualquer lugar, com títulos feitos para dispositivos móveis. Em Favoritos, reúna os jogos que mais curte para acessar rapidamente. Experimente, jogue e conquiste!",
   categories: [
     {
       icon: "Dice3",
       title: "Jogos de Mesa",
-      desc: "Coloque suas habilidades à prova em jogos clássicos como roleta, blackjack e bacará, com mesas modernas e interativas. Ganhe bônus, participe de torneios e troque dicas com outros jogadores. Viva a tradição dos cassinos com inovação e segurança na J1.com!"
+      desc: "Coloque suas habilidades à prova em jogos clássicos como roleta, blackjack e bacará, com mesas modernas e interativas. Ganhe bônus, participe de torneios e troque dicas com outros jogadores. Viva a tradição dos cassinos com inovação e segurança na 3ss.com!"
     },
     {
       icon: "Gamepad2",
       title: "E-sports",
-      desc: "Aposte em grandes campeonatos de League of Legends, Dota 2 e CS:GO. Assista partidas ao vivo, aproveite promoções e aposte com segurança. Na J1.com, a emoção dos E-sports está garantida!"
+      desc: "Aposte em grandes campeonatos de League of Legends, Dota 2 e CS:GO. Assista partidas ao vivo, aproveite promoções e aposte com segurança. Na 3ss.com, a emoção dos E-sports está garantida!"
     },
     {
       icon: "Smartphone",
@@ -215,7 +215,7 @@ export const gamesSection = {
     {
       icon: "Star",
       title: "Favoritos",
-      desc: "Acesse rapidamente os jogos que mais gosta. Monte sua lista personalizada, fique por dentro das novidades e aproveite promoções especiais. Na J1.com, tudo o que você adora está sempre à mão!"
+      desc: "Acesse rapidamente os jogos que mais gosta. Monte sua lista personalizada, fique por dentro das novidades e aproveite promoções especiais. Na 3ss.com, tudo o que você adora está sempre à mão!"
     }
   ]
 };
@@ -224,7 +224,7 @@ export const promotionCards = [
   {
     emoji: "🪙",
     title: "Bônus de 150% até R$1.500",
-    desc: "Ganhe um super bônus no seu primeiro depósito na J1.com."
+    desc: "Ganhe um super bônus no seu primeiro depósito na 3ss.com."
   },
   {
     emoji: "🕹️",
@@ -249,6 +249,6 @@ export const promotionCards = [
   {
     emoji: "🎉",
     title: "Bônus Surpresa",
-    desc: "Receba bônus inesperados em datas comemorativas e eventos especiais na J1.com."
+    desc: "Receba bônus inesperados em datas comemorativas e eventos especiais na 3ss.com."
   }
 ];

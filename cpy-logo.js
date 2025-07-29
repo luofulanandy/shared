@@ -7,7 +7,7 @@ const __dirname = path.dirname(__filename);
 
 // ******************************
 // 取LOGO圖 (這個做法僅限雙向同步才可)
-const logoDir = "C:/Users/User/Documents/andy/j1-logo";
+const logoDir = "C:/Users/User/Documents/andy/3ss-logo";
 
 try {
   if (!fs.existsSync(logoDir)) {
@@ -41,7 +41,7 @@ try {
 
       // 3. If successful, rename the img in public img folder to logo.png
       console.log(`Original file name: ${imageFile}`);
-      const logoPublicPath = path.join(publicImgDir, "J1.com.png");
+      const logoPublicPath = path.join(publicImgDir, "3ss.com.png");
       fs.renameSync(copiedImgPath, logoPublicPath);
       console.log(`Renamed ${copiedImgPath} to ${logoPublicPath}`);
     } else {

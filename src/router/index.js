@@ -109,7 +109,7 @@ const router = createRouter({
 //   }
 // });
 router.afterEach((to, from) => {
-  addAlt("J1.com");
+  addAlt("3ss.com");
   // console.log("upd alt");
 });
 

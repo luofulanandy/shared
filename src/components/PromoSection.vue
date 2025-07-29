@@ -23,7 +23,7 @@ const title = props.text.title;
           <a
             href="#Registrar"
             rel="nofollow noopener"
-            title="Cadastre-se no J1"
+            title="Cadastre-se no 3ss"
           >
             <Button
               variant="default"
@@ -40,9 +40,9 @@ const title = props.text.title;
             href="#"
             target="_blank"
             class="w-[280px] h-[280px] sm:w-[400px] sm:h-[400px] lg:w-[480px] lg:h-[480px]"
-            title="Ver detalhes do J1"
+            title="Ver detalhes do 3ss"
           >
-            <img src="/logo/J1.com.png" alt="Logo J1.com" class="hero-logo w-full h-full object-contain" />
+            <img src="/logo/3ss.com.png" alt="Logo 3ss.com" class="hero-logo w-full h-full object-contain" />
           </a>
         </div>
       </div>

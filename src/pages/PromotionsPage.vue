@@ -31,7 +31,7 @@ const data = {
   howToStartSteps: [
     {
       title: "Selecione o Seu Jogo",
-      desc: "Comece explorando a seleção de jogos de pesca disponíveis na J1.com. Escolha um jogo que chame sua atenção, como ‘Fishing Frenzy’ ou ‘Fish Hunter.’",
+      desc: "Comece explorando a seleção de jogos de pesca disponíveis na 3ss.com. Escolha um jogo que chame sua atenção, como ‘Fishing Frenzy’ ou ‘Fish Hunter.’",
     },
     {
       title: "Defina Sua Aposta",
@@ -55,21 +55,21 @@ const data = {
     },
     {
       title: "Boa sorte e boa pescaria!",
-      desc: "Seguindo esses passos, você estará pronto para aproveitar o emocionante mundo dos jogos de pesca na J1.com.",
+      desc: "Seguindo esses passos, você estará pronto para aproveitar o emocionante mundo dos jogos de pesca na 3ss.com.",
     },
   ],
   cards: [
     {
       title:
-        "Junte-se à Diversão: Descubra a Satisfação dos Jogadores com os Jogos de Pesca na J1.com",
-      desc: `Viva a emoção que inúmeros jogadores já experimentaram com os jogos de pesca na J1.com! Muitos usuários elogiam os gráficos envolventes e os efeitos sonoros imersivos que transformam cada sessão em uma verdadeira aventura debaixo d’água. A empolgação de mirar nos peixes maiores e conquistar recompensas impressionantes faz com que os jogadores voltem sempre para mais. Com uma grande variedade de jogos e uma jogabilidade envolvente, há opções para todos os gostos. Além disso, os bônus e promoções atraentes aumentam ainda mais a diversão e as suas chances de ganhar. Não fique de fora dessa emoção—junte-se à comunidade J1.com hoje mesmo e descubra por que tantos jogadores estão fisgados pelos nossos jogos de pesca! Mergulhe e lance sua linha para uma experiência de jogo inesquecível!`,
+        "Junte-se à Diversão: Descubra a Satisfação dos Jogadores com os Jogos de Pesca na 3ss.com",
+      desc: `Viva a emoção que inúmeros jogadores já experimentaram com os jogos de pesca na 3ss.com! Muitos usuários elogiam os gráficos envolventes e os efeitos sonoros imersivos que transformam cada sessão em uma verdadeira aventura debaixo d’água. A empolgação de mirar nos peixes maiores e conquistar recompensas impressionantes faz com que os jogadores voltem sempre para mais. Com uma grande variedade de jogos e uma jogabilidade envolvente, há opções para todos os gostos. Além disso, os bônus e promoções atraentes aumentam ainda mais a diversão e as suas chances de ganhar. Não fique de fora dessa emoção—junte-se à comunidade 3ss.com hoje mesmo e descubra por que tantos jogadores estão fisgados pelos nossos jogos de pesca! Mergulhe e lance sua linha para uma experiência de jogo inesquecível!`,
     },
   ],
   promoCards: [
     {
       emoji: "🎣",
-      title: "Pesque Diversão e Prêmios com os Jogos de Pesca da J1.com!",
-      desc: `Os jogos de pesca no Cassino J1.com oferecem uma experiência única e emocionante que combina estratégia com diversão. Os jogadores são imersos em ambientes subaquáticos vibrantes, onde podem capturar diferentes tipos de peixes, cada um com suas próprias recompensas e bônus. A emoção está na jogabilidade dinâmica, onde precisão e tempo são essenciais para fisgar grandes prêmios. Com gráficos impressionantes e efeitos sonoros envolventes, esses jogos criam uma atmosfera imersiva que faz com que os jogadores queiram voltar sempre. Além disso, a J1.com frequentemente oferece promoções e bônus exclusivos para jogos de pesca, aumentando ainda mais suas chances de ganhar. Junte-se à diversão e descubra como você pode pescar grandes recompensas no Cassino J1.com!`,
+      title: "Pesque Diversão e Prêmios com os Jogos de Pesca da 3ss.com!",
+      desc: `Os jogos de pesca no Cassino 3ss.com oferecem uma experiência única e emocionante que combina estratégia com diversão. Os jogadores são imersos em ambientes subaquáticos vibrantes, onde podem capturar diferentes tipos de peixes, cada um com suas próprias recompensas e bônus. A emoção está na jogabilidade dinâmica, onde precisão e tempo são essenciais para fisgar grandes prêmios. Com gráficos impressionantes e efeitos sonoros envolventes, esses jogos criam uma atmosfera imersiva que faz com que os jogadores queiram voltar sempre. Além disso, a 3ss.com frequentemente oferece promoções e bônus exclusivos para jogos de pesca, aumentando ainda mais suas chances de ganhar. Junte-se à diversão e descubra como você pode pescar grandes recompensas no Cassino 3ss.com!`,
       button: "Jogar Jogos de Pesca Agora!",
     },
   ],
@@ -89,7 +89,7 @@ const data = {
 
         <!-- Grid Container (cols num variable) -->
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">
-          Jogue na J1.com
+          Jogue na 3ss.com
         </h2>
         <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
           <div

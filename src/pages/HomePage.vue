@@ -9,7 +9,7 @@ import FeaturedGamesDescription from "@/components/FeaturedGamesDescription.vue"
 import PromotionCards from "@/components/PromotionCards.vue";
 import TermsAndConditions from "@/components/TermsAndConditions.vue";
 import ImgCard from "@/components/ImgCard.vue";
-import J1SportsFeatures from "@/components/J1SportsFeatures.vue";
+import 3ssSportsFeatures from "@/components/3ssSportsFeatures.vue";
 import HowToStart from "@/components/HowToStart.vue";
 import VipSection from "@/components/variants/VipSection.vue";
 import GamesSection from "@/components/variants/GamesSection.vue";
@@ -19,7 +19,7 @@ import imgs from "../../public/img";
 import { ref } from "vue";
 import { cardData, text, carnavalExperience, promotionCards } from "../data.js";
 import Button from "../components/ui/button/Button.vue";
-import logo from "/logo/J1.com.png";
+import logo from "/logo/3ss.com.png";
 import LegalSections from "@/components/LegalSections.vue";
 import SupportAndPromos from "@/components/SupportAndPromos.vue";
 // Featured games for the highlight section
@@ -29,15 +29,15 @@ const featuredGames = [
     title: "Roleta Relâmpago",
     img: imgs[0],
     image: imgs[0],
-    provider: "J1",
+    provider: "3ss",
     rating: 5,
   },
   {
-    id: "Mega J1",
-    title: "Mega J1",
+    id: "Mega 3ss",
+    title: "Mega 3ss",
     img: imgs[1],
     image: imgs[1],
-    provider: "J1",
+    provider: "3ss",
     rating: 4,
   },
   {
@@ -45,7 +45,7 @@ const featuredGames = [
     title: "Caça-Níquel do Dragão",
     img: imgs[2],
     image: imgs[2],
-    provider: "J1",
+    provider: "3ss",
     rating: 4,
   },
   {
@@ -53,7 +53,7 @@ const featuredGames = [
     title: "Bacará VIP",
     img: imgs[3],
     image: imgs[3],
-    provider: "J1",
+    provider: "3ss",
     rating: 5,
   },
 ];
@@ -62,7 +62,7 @@ const howToStartSteps = [
   {
     icon: UserPlus,
     title: "Passo 1. Registre-se",
-    desc: "Para começar a jogar no cassino on-line J1, clique no botão Registrar no site.",
+    desc: "Para começar a jogar no cassino on-line 3ss, clique no botão Registrar no site.",
   },
   {
     icon: ClipboardEdit,
@@ -121,11 +121,11 @@ const externalLinks = [
 ];
 // 經常性變更，直接批次改img alt
 setTimeout(() => {
-  document.querySelectorAll("img").forEach((img) => (img.alt = "J1.com.png"));
+  document.querySelectorAll("img").forEach((img) => (img.alt = "3ss.com.png"));
 
-  // const keywordOne = "Junte-se ao J1";
+  // const keywordOne = "Junte-se ao 3ss";
   const keywordOne = "";
-  const keywordTwo = "Somente em J1.com e J1.";
+  const keywordTwo = "Somente em 3ss.com e 3ss.";
   document.querySelectorAll("p").forEach((p, i) => {
     if (p.className.includes("hero-desc")) return;
     if (i % 2) {
@@ -144,7 +144,7 @@ setTimeout(() => {
     <!-- separator -->
     <!-- <section class="bg-secondary absolute w-[100vw] h-[70px] py-2">
       <h2 class="text-center text-black align-middle pt-1">
-        Entre para o time vencedor da J1.com!
+        Entre para o time vencedor da 3ss.com!
       </h2>
     </section> -->
 
@@ -155,17 +155,17 @@ setTimeout(() => {
       <div class="sm:w-2/3 mx-auto">
         <div class="bg-card rounded-lg shadow p-6 text-center">
           <h3 class="text-xl font-bold text-yellow-300 mb-2">
-            Viva a emoção máxima nos jogos da J1.com!
+            Viva a emoção máxima nos jogos da 3ss.com!
           </h3>
           <p class="text-card-foreground text-base my-4">
             Desafios eletrizantes, adrenalina pura e momentos inesquecíveis
             esperam por você. Aqui, cada partida é uma nova oportunidade de
-            vitória — para iniciantes e veteranos! Somente em J1.com e J1.
+            vitória — para iniciantes e veteranos! Somente em 3ss.com e 3ss.
           </p>
           <a
             href="#Sobre"
             rel="nofollow noopener noreferrer"
-            title="Comece agora no J1"
+            title="Comece agora no 3ss"
           >
             <Button variant="default"> COMECE AGORA </Button>
           </a>
@@ -182,7 +182,7 @@ setTimeout(() => {
       <!-- <div class="my-12 video-container">
         <h2 class="text-center text-2xl text-yellow-300">Junte-se agora!</h2>
         <video class="w-2/3 h-full mx-auto my-4" controls>
-          <source src="../../public/J1.com.mp4" type="video/mp4" />
+          <source src="../../public/3ss.com.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
       </div> -->
@@ -195,7 +195,7 @@ setTimeout(() => {
             <img
               class="w-[100px] h-[100px]"
               :src="logo"
-              alt="Novo logo da J1.com"
+              alt="Novo logo da 3ss.com"
             />
             <div class="ms-3">
               <h4 class="text-yellow-300 text-xl mb-2">Entrar na Plataforma</h4>
@@ -215,13 +215,13 @@ setTimeout(() => {
       </div>
       <!-- videos -->
       <div class="flex flex-col items-center mt-6">
-        <h2>Vídeos de demonstração da J1.com</h2>
+        <h2>Vídeos de demonstração da 3ss.com</h2>
         <div class="flex flex-col sm:flex-row gap-2">
           <video controls preload="metadata" class="w-[500px] h-[500px]">
-            <source src="/video/J1.com-jogo.mp4" type="video/mp4" />
+            <source src="/video/3ss.com-jogo.mp4" type="video/mp4" />
           </video>
           <video controls preload="metadata" class="w-[500px] h-[500px]">
-            <source src="/video/J1.com-jogo2.mp4" type="video/mp4" />
+            <source src="/video/3ss.com-jogo2.mp4" type="video/mp4" />
           </video>
         </div>
       </div>
