@@ -113,25 +113,24 @@ const router = createRouter({
 //   }
 // });
 // In main.js or wherever your router is set up
-router.afterEach((to) => {
-  const baseUrl = 'https://3sscom-3ss.com';
+router.afterEach((to, from) => {
+  addAlt("3ss.com");
+  // console.log("upd alt");
+
+  // HEAD tag
+  const baseUrl = "https://3sscom-3ss.com";
   const canonicalLink = document.querySelector("link[rel='canonical']");
 
   const fullUrl = baseUrl + to.fullPath;
 
   if (canonicalLink) {
-    canonicalLink.setAttribute('href', fullUrl);
+    canonicalLink.setAttribute("href", fullUrl);
   } else {
-    const newLink = document.createElement('link');
-    newLink.setAttribute('rel', 'canonical');
-    newLink.setAttribute('href', fullUrl);
+    const newLink = document.createElement("link");
+    newLink.setAttribute("rel", "canonical");
+    newLink.setAttribute("href", fullUrl);
     document.head.appendChild(newLink);
   }
-});
-
-router.afterEach((to, from) => {
-  addAlt("3ss.com");
-  // console.log("upd alt");
 });
 
 export default router;
