@@ -76,12 +76,12 @@ export const routes = [
     component: SupportPage,
   },
   // services
-  {
-    path: "/servicos",
-    name: "Serviços",
-    meta: { showNav: true },
-    component: ServicesPage,
-  },
+  // {
+  //   path: "/servicos",
+  //   name: "Serviços",
+  //   meta: { showNav: true },
+  //   component: ServicesPage,
+  // },
   // Catch-all route for undefined paths 必須放最後
   {
     path: "/:pathMatch(.*)*",
