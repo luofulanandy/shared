@@ -1,5 +1,6 @@
 <template>
-  <section class="">
+  <section>
+    <PromoSection :text="heroData[5]" :textOnly="true" />
     <CardList :cardList="cardList" />
     <!-- <PromoCards v-if="data.promoCards" :cards="data.promoCards" /> -->
   </section>
@@ -7,6 +8,8 @@
 
 <script setup lang="ts">
 import CardList from "@/components/list/CardList.vue";
+import PromoSection from "@/components/PromoSection.vue";
+import { heroData } from "@/data";
 // import PromoCards from "@/components/PromoCards.vue";
 
 const cardList = [

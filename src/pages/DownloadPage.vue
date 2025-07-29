@@ -1,5 +1,6 @@
 <template>
   <div class="page-wrap mx-auto px-4 py-4 max-w-screen-md text-center">
+    <PromoSection :text="heroData[4]" :textOnly="true" />
     <div class="space-y-6">
       <Card
         v-for="({ emoji, title, desc, numOfStars, rating }, index) in data.list"
@@ -172,7 +173,7 @@
   </div>
 </template>
 
-<script setup>
+<script setup lang="ts">
 import { reactive } from "vue";
 import Card from "@/components/ui/card/Card.vue";
 import Button from "@/components/ui/button/Button.vue";
@@ -181,6 +182,8 @@ import CardTitle from "@/components/ui/card/CardTitle.vue";
 import CardDescription from "@/components/ui/card/CardDescription.vue";
 import CardContent from "@/components/ui/card/CardContent.vue";
 import { addKeywords } from "@/utils/global";
+import PromoSection from "@/components/PromoSection.vue";
+import { heroData } from "@/data";
 const data = reactive({
   list: [
     {

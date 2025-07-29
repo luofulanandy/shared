@@ -1,5 +1,6 @@
 <template>
-  <section class="">
+  <section>
+    <PromoSection :text="heroData[7]" :textOnly="true" />
     <div class="flex flex-col justify-center items-center">
       <h2 class="text-2xl font-bold">
         Jogue com segurança no cassino online 3ss.com
@@ -17,6 +18,8 @@
 
 <script setup lang="ts">
 import CardList from "@/components/list/CardList.vue";
+import PromoSection from "@/components/PromoSection.vue";
+import { heroData } from "@/data";
 
 const cardList = [
   {

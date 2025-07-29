@@ -81,8 +81,8 @@ const data = {
 <template>
   <div>
     <section>
+      <PromoSection :text="heroData[1]" :textOnly="true" />
       <div class="page-wrap mx-auto flex flex-col px-4">
-        <PromoSection :text="heroData[1]" :textOnly="true" />
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">
           Nossas Promoções
         </h2>
