@@ -5,6 +5,7 @@ import PromotionsPage from "@/pages/PromotionsPage.vue";
 import DownloadPage from "@/pages/DownloadPage.vue";
 import AboutPage from "@/pages/AboutPage.vue";
 import RegisterPage from "@/pages/RegisterPage.vue";
+import LoginPage from "@/pages/LoginPage.vue";
 import SlotPage from "@/pages/SlotPage.vue";
 import GamesPage from "@/pages/GamesPage.vue";
 import SupportPage from "@/pages/SupportPage.vue";
@@ -63,6 +64,12 @@ export const routes = [
     component: RegisterPage,
   },
   {
+    path: "/login",
+    name: "Login",
+    meta: { showNav: false },
+    component: LoginPage,
+  },
+  {
     path: "/suporte",
     name: "Suporte",
     meta: { showNav: true },
@@ -75,7 +82,6 @@ export const routes = [
     meta: { showNav: true },
     component: ServicesPage,
   },
-  // TODO component
   // Catch-all route for undefined paths 必須放最後
   {
     path: "/:pathMatch(.*)*",

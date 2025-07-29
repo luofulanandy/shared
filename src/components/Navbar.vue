@@ -9,8 +9,8 @@ import { Menu, X } from "lucide-vue-next";
 const router = useRouter();
 const route = useRoute();
 
-function navigate() {
-  router.push(route.fullPath);
+function navigate(path) {
+  router.push(path);
 }
 
 interface NavItem {
@@ -115,7 +115,7 @@ const mobileMenuOpen = ref(false);
           <Button
             variant="default"
             class="text-xs sm:text-sm font-medium bg-secondary hover:scale-110 transition-all duration-300 shadow-lg"
-            @click="navigate"
+            @click="navigate('/login')"
           >
             Login
           </Button>
