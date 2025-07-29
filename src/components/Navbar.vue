@@ -11,6 +11,9 @@ const route = useRoute();
 
 function navigate(path) {
   router.push(path);
+  navItems.forEach((navItem) => {
+    navItem.isActive = false;
+  });
 }
 
 interface NavItem {
@@ -61,7 +64,11 @@ const mobileMenuOpen = ref(false);
 </script>
 
 <template>
-  <Disclosure as="nav" class="bg-gray-800 fixed top-0 left-0 right-0 z-50" v-slot="{ open }">
+  <Disclosure
+    as="nav"
+    class="bg-gray-800 fixed top-0 left-0 right-0 z-50"
+    v-slot="{ open }"
+  >
     <div class="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8">
       <div class="relative flex h-16 items-center justify-between">
         <!-- Logo -->
@@ -148,7 +155,6 @@ const mobileMenuOpen = ref(false);
       </div>
     </DisclosurePanel>
   </Disclosure>
-
 </template>
 
 <style scoped>
