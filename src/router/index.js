@@ -116,35 +116,51 @@ const router = createRouter({
 router.afterEach((to, from) => {
   addAlt("3ss.com");
   // console.log("upd alt");
-  
+
   // Update meta tags dynamically
   updateMetaTags(to);
+
+  // TODO merge
+  // HEAD tag
+  const baseUrl = "https://3sscom-3ss.com";
+  const canonicalLink = document.querySelector("link[rel='canonical']");
+
+  const fullUrl = baseUrl + to.fullPath;
+
+  if (canonicalLink) {
+    canonicalLink.setAttribute("href", fullUrl);
+  } else {
+    const newLink = document.createElement("link");
+    newLink.setAttribute("rel", "canonical");
+    newLink.setAttribute("href", fullUrl);
+    document.head.appendChild(newLink);
+  }
 });
 
 // Function to update meta tags
 const updateMetaTags = (route) => {
   let meta;
-  
+
   // Try to get meta by path first, then by name
   if (route.path === "/") {
     meta = getMetaByName("Página Inicial");
   } else {
     meta = getMetaByPath(route.path) || getMetaByName(route.name);
   }
-  
   if (meta) {
     // Update document title
     document.title = meta.title;
-    
+
     // Update meta description
     let metaDescription = document.querySelector('meta[name="description"]');
     if (!metaDescription) {
-      metaDescription = document.createElement('meta');
-      metaDescription.name = 'description';
+      metaDescription = document.createElement("meta");
+      metaDescription.name = "description";
       document.head.appendChild(metaDescription);
     }
     metaDescription.content = meta.description;
-    
+
+    /* 
     // Update Open Graph title
     let ogTitle = document.querySelector('meta[property="og:title"]');
     if (!ogTitle) {
@@ -180,6 +196,7 @@ const updateMetaTags = (route) => {
       document.head.appendChild(twitterDescription);
     }
     twitterDescription.content = meta.description;
+     */
   }
 };
 
