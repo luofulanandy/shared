@@ -9,7 +9,6 @@ import FeaturedGamesDescription from "@/components/FeaturedGamesDescription.vue"
 import PromotionCards from "@/components/PromotionCards.vue";
 import TermsAndConditions from "@/components/TermsAndConditions.vue";
 import ImgCard from "@/components/ImgCard.vue";
-import 3ssSportsFeatures from "@/components/3ssSportsFeatures.vue";
 import HowToStart from "@/components/HowToStart.vue";
 import VipSection from "@/components/variants/VipSection.vue";
 import GamesSection from "@/components/variants/GamesSection.vue";
@@ -220,9 +219,9 @@ setTimeout(() => {
           <video controls preload="metadata" class="w-[500px] h-[500px]">
             <source src="/video/3ss.com-jogo.mp4" type="video/mp4" />
           </video>
-          <video controls preload="metadata" class="w-[500px] h-[500px]">
+          <!-- <video controls preload="metadata" class="w-[500px] h-[500px]">
             <source src="/video/3ss.com-jogo2.mp4" type="video/mp4" />
-          </video>
+          </video> -->
         </div>
       </div>
       <!-- external links -->
