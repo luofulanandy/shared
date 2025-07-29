@@ -23,6 +23,8 @@ function navigate(path) {
 }
 
 const routes = router.getRoutes();
+const loginRoute = routes.find((route) => route.name === "Login");
+console.log(loginRoute);
 // console.log(Array.from(routes));
 const navItems: NavItem[] = reactive(
   routes
@@ -122,9 +124,9 @@ const mobileMenuOpen = ref(false);
           <Button
             variant="default"
             class="text-xs sm:text-sm font-medium bg-secondary hover:scale-110 transition-all duration-300 shadow-lg"
-            @click="navigate('/login')"
+            @click="navigate(loginRoute.path)"
           >
-            Login
+            {{ loginRoute.name }}
           </Button>
           <Button
             variant="default"
