@@ -87,7 +87,7 @@ const data = {
       <!-- Hero -->
       <Hero imgUrl="/banner/img (1).jpg" />
 
-      <!-- Grid Container (cols num variable) -->
+      <!-- Grid Container  -->
       <h2 class="text-3xl font-bold mb-8 text-center text-primary">
         Jogue na 3ss.com
       </h2>

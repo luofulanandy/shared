@@ -22,6 +22,7 @@ const list = ref(
     tag: i % 2 === 0 ? "NOVO" : "HOT",
   }))
 );
+console.log(list.value);
 const handleCardAction = (index: number) => {
   // Handle card action - you can customize this based on your needs
   console.log(`Card ${index} clicked`);
@@ -101,7 +102,7 @@ const data = {
         <!-- Hero -->
         <Hero imgUrl="/banner/img (3).jpg" />
 
-        <!-- Grid Container (cols num variable) -->
+        <!-- Grid Container  -->
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">
           {{ data.gridSection.title }}
         </h2>

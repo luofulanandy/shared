@@ -1,7 +1,7 @@
 import { execSync } from "child_process";
 import fs from "fs";
 import path from "path";
-import { fileURLToPath } from 'url';
+import { fileURLToPath } from "url";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -23,6 +23,8 @@ function copyFolderSync(from, to) {
 }
 
 try {
+  // 0. Prepare
+  execSync("npm run prepare", { stdio: "inherit" });
   // 1. Run build
   console.log("Running build...");
   execSync("npm run build", { stdio: "inherit" });
@@ -64,4 +66,4 @@ try {
 } catch (err) {
   console.error("Error during move-dist process:", err);
   process.exit(1);
-} 
+}

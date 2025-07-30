@@ -138,7 +138,7 @@ Convide amigos para a 3ss.com e ganhe recompensas extras. Aqui, cada cadastro é
 const data = {
   promoCards: [
     {
-      emoji: "💬",
+      emoji: "", // no need
       title: "Atendimento Personalizado",
       desc: "Nossa equipe de atendimento está disponível para ajudar você em todas as etapas: dúvidas sobre cadastro, depósitos, saques, promoções e muito mais. Entre em contato pelos nossos canais oficiais e receba suporte rápido, cordial e eficiente, sempre que precisar.",
       button: "Fale com o Suporte",

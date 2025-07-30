@@ -97,7 +97,7 @@ const data = {
         <!-- Hero -->
         <Hero imgUrl="/banner/img (2).jpg" />
 
-        <!-- Grid Container (cols num variable) -->
+        <!-- Grid Container  -->
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">
           {{ data.gridSection.title }}
         </h2>
