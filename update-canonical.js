@@ -88,10 +88,10 @@ function updateCanonicalUrlsAndMeta() {
       console.log(`  Title: ${metaData.title}`);
       console.log(`  Description: ${metaData.description}`);
       
-      // Replace the existing canonical link
+      // Replace the canonical path placeholder
       let updatedContent = content.replace(
-        /<link rel="canonical" href="[^"]*">/g,
-        `<link rel="canonical" href="${canonicalUrl}">`
+        /{{CANONICAL_PATH}}/g,
+        canonicalPath
       );
       
       // Update title tag

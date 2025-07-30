@@ -1,7 +1,25 @@
 <script setup lang="ts">
+import { computed } from 'vue';
+import { useRoute } from 'vue-router';
+import { useHead } from '@vueuse/head';
 import Navbar from "./components/Navbar.vue";
 import Footer from "./components/Footer.vue";
 
+const route = useRoute();
+
+// Set canonical URL based on current route
+const canonicalUrl = computed(() => {
+  return 'https://3sscom-3ss.com' + route.fullPath;
+});
+
+useHead({
+  link: [
+    {
+      rel: 'canonical',
+      href: canonicalUrl,
+    },
+  ],
+});
 </script>
 
 <template>

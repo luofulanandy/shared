@@ -3,6 +3,7 @@ import App from "./App.vue";
 import "./assets/index.css";
 import { routes, onRouterAfterEach } from "./router";
 import * as lucide from "lucide-vue-next";
+import { createHead } from '@vueuse/head';
 
 export const createApp = ViteSSG(
   App,
@@ -14,6 +15,10 @@ export const createApp = ViteSSG(
         app.component(key, component);
       }
     }
+
+    // Create and use head
+    const head = createHead();
+    app.use(head);
 
     // Router afterEach hook
     router.afterEach((to, from) => {

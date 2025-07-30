@@ -1,5 +1,7 @@
 <script setup lang="ts">
-const ldJson = JSON.parse(document.getElementById("3ss-ldjson").textContent);
+import { ref, onMounted } from 'vue';
+
+const ldJson = ref({ headline: '' });
 const externalLinks = [
   {
     icon: "YoutubeIcon",
@@ -26,6 +28,13 @@ const externalLinks = [
     label: "9D O site de caça-níqueis mais confiável",
   },
 ];
+
+onMounted(() => {
+  const element = document.getElementById("3ss-ldjson");
+  if (element) {
+    ldJson.value = JSON.parse(element.textContent);
+  }
+});
 </script>
 
 <template>
