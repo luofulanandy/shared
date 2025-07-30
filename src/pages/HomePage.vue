@@ -102,18 +102,26 @@ const heroText = heroData[0];
 // }));
 const externalLinks = [
   {
+    icon: "YoutubeIcon",
     href: "https://www.youtube.com/channel/UClLcksIQsuhggEv2TU8_dnA",
     label: "Junte-se Agora",
   },
+  // {
+  //   href: "https://muitobomblogbr.com",
+  //   label: "Jogue Junto",
+  // },
   {
-    href: "https://www.instagram.com/luofulan1111/",
+    icon: "RssIcon",
+    href: "https://brblogonline.com",
     label: "Jogue Junto",
   },
   {
+    icon: "SquareArrowOutUpRightIcon",
     href: "https://8u21.top/",
     label: "Melhores marcas de caça-níqueis 8U",
   },
   {
+    icon: "ExternalLinkIcon",
     href: "https://9d39.top/",
     label: "9D O site de caça-níqueis mais confiável",
   },
@@ -139,7 +147,7 @@ setTimeout(() => {
 
 <template>
   <section class="py-5 text-white">
-    <PromoSection :text="heroText" :textOnly="false"/>
+    <PromoSection :text="heroText" :textOnly="false" />
     <!-- separator -->
     <!-- <section class="bg-secondary absolute w-[100vw] h-[70px] py-2">
       <h2 class="text-center text-black align-middle pt-1">
@@ -197,7 +205,9 @@ setTimeout(() => {
               alt="Novo logo da 3ss.com"
             />
             <div class="ms-3">
-              <h2 class="text-yellow-300 text-xl mb-2">Entrar na Plataforma Online 3ss.com</h2>
+              <h2 class="text-yellow-300 text-xl mb-2">
+                Entrar na Plataforma Online 3ss.com
+              </h2>
               <div
                 class="flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-4"
               >
@@ -227,7 +237,7 @@ setTimeout(() => {
       <!-- external links -->
       <div class="flex justify-center mt-6">
         <div class="flex-col">
-          <div class="flex-col">
+          <div class="flex gap-4">
             <a
               v-for="link in externalLinks"
               :key="link.href"
@@ -236,7 +246,8 @@ setTimeout(() => {
               target="_blank"
               rel="noopener noreferrer"
             >
-              {{ link.label }}
+              <component :is="link.icon" class="w-6 h-6" />
+              <!-- {{ link.label }} -->
             </a>
           </div>
         </div>
