@@ -65,16 +65,16 @@ export const routes = [
     component: RegisterPage,
   },
   {
-    path: "/login",
-    name: "Login",
-    meta: { showNav: false },
-    component: LoginPage,
-  },
-  {
     path: "/suporte",
     name: "Suporte",
     meta: { showNav: true },
     component: SupportPage,
+  },
+  {
+    path: "/login",
+    name: "Login",
+    meta: { showNav: true },
+    component: LoginPage,
   },
   // services
   // {
@@ -126,7 +126,6 @@ export function onRouterAfterEach(router) {
   // Update meta tags dynamically
   // TODO 1
   // updateMetaTags(to);
-
 }
 // Function to update meta tags
 const updateMetaTags = (route) => {
