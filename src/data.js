@@ -1,14 +1,8 @@
-// prompt: redesign => change all text, same words count just in diff expression and diff number
-
-// Donts
-// 1. have casino or slots text in title, but in desc is ok
-// 2. title shouldn't be about: security, more about rewards and prices
-const ldJson = JSON.parse(document.getElementById("3ss-ldjson").textContent);
 
 // 每頁hero 文字 h1, p tag 文字
 export const heroData = [
   {
-    title: ldJson.headline,
+    title: "3ss.com – Cassino Online da 3ss no Brasil",
     desc: "O 3ss.com é um dos cassinos online mais completos e modernos disponíveis no Brasil. Desenvolvido pela 3ss, o site oferece uma ampla variedade de jogos de cassino online, incluindo caça-níqueis (slots), roleta, blackjack, baccarat e opções ao vivo com crupiês reais. Além disso, o 3ss.com disponibiliza também apostas esportivas, combinando entretenimento e tecnologia de ponta.Os jogadores contam com bônus exclusivos, promoções semanais e um ambiente seguro para realizar depósitos e saques, inclusive com PIX. A plataforma da 3ss é otimizada para computadores e dispositivos móveis, garantindo uma navegação rápida e intuitiva.Seja para iniciantes ou jogadores experientes, o 3ss.com oferece diversão, segurança e promoções atrativas. Cadastre-se e descubra por que o cassino online 3ss vem se tornando referência entre os apostadores brasileiros.",
   },
   // /promocoes
