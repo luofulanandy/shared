@@ -6,14 +6,15 @@
   "scripts": {
     "dev": "vite",
     "old_build": "vite build",
-    "build": "vite-ssg build",
-    "build:ssg": "vite-ssg build --mode ssg",
+    "build": "vite-ssg build && node update-canonical.js",
+    "build:ssg": "vite-ssg build --mode ssg && node update-canonical.js",
     "preview": "vite preview"
   },
   "dependencies": {
     "@headlessui/vue": "^1.7.23",
     "@vee-validate/zod": "^4.13.2",
     "@vueuse/core": "^11.1.0",
+    "@vueuse/head": "^2.0.0",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.1",
     "lucide-vue-next": "^0.452.0",

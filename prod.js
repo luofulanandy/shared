@@ -25,7 +25,7 @@ function copyFolderSync(from, to) {
 try {
   // 1. Run build
   console.log("Running build...");
-  execSync("npm run build", { stdio: "inherit" });
+  execSync("npm run build:ssg", { stdio: "inherit" });
 
   // 2. Get current branch name
   const branch = execSync("git rev-parse --abbrev-ref HEAD").toString().trim();

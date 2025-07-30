@@ -127,21 +127,6 @@ export function onRouterAfterEach(router) {
   // TODO 1
   // updateMetaTags(to);
 
-  // TODO 2 merge
-  // HEAD tag
-  // const baseUrl = "https://3sscom-3ss.com";
-  // const canonicalLink = document.querySelector("link[rel='canonical']");
-
-  // const fullUrl = baseUrl + to.fullPath;
-
-  // if (canonicalLink) {
-  //   canonicalLink.setAttribute("href", fullUrl);
-  // } else {
-  //   const newLink = document.createElement("link");
-  //   newLink.setAttribute("rel", "canonical");
-  //   newLink.setAttribute("href", fullUrl);
-  //   document.head.appendChild(newLink);
-  // }
 }
 // Function to update meta tags
 const updateMetaTags = (route) => {
