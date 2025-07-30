@@ -6,6 +6,14 @@ import { dirname, join } from "path";
 import { execSync } from "child_process";
 import { streamToPromise } from "sitemap";
 
+// Function to format date in W3C Datetime format (YYYY-MM-DD)
+function formatW3CDate(date) {
+  const year = date.getFullYear();
+  const month = String(date.getMonth() + 1).padStart(2, '0');
+  const day = String(date.getDate()).padStart(2, '0');
+  return `${year}-${month}-${day}`;
+}
+
 // Get current directory
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -54,7 +62,7 @@ publicRoutes.forEach((route) => {
     url: route,
     changefreq: "weekly",
     priority: 0.8,
-    lastmod: new Date().toISOString(),
+    lastmod: formatW3CDate(new Date()),
   });
 });
 sitemap.end();
