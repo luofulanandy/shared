@@ -44,6 +44,9 @@ export const metaConfig = {
 
 // Helper function to get meta by route path
 export const getMetaByPath = (path) => {
+  if (path === '/') {
+    return metaConfig.home;
+  }
   const cleanPath = path.replace('/3ss-', '').replace('/', '');
   return metaConfig[cleanPath] || metaConfig.notFound;
 };
