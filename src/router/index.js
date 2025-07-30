@@ -96,7 +96,10 @@ routes.forEach((route) => {
   // for SEO
   route.path = "/3ss-" + route.path.substring(1);
 });
-const router = createRouter({
+
+// SPA 寫法
+/* 
+export const router = createRouter({
   history: createWebHistory(),
   routes,
 });
@@ -113,30 +116,33 @@ const router = createRouter({
 //   //     next();
 //   //   }
 // });
-router.afterEach((to, from) => {
-  addAlt("3ss.com");
-  // console.log("upd alt");
 
-  // Update meta tags dynamically
-  updateMetaTags(to);
+ */
+export function onRouterAfterEach(router) {
+  router.afterEach((to, from) => {
+    addAlt("3ss.com");
+    // console.log("upd alt");
 
-  // TODO merge
-  // HEAD tag
-  const baseUrl = "https://3sscom-3ss.com";
-  const canonicalLink = document.querySelector("link[rel='canonical']");
+    // Update meta tags dynamically
+    updateMetaTags(to);
 
-  const fullUrl = baseUrl + to.fullPath;
+    // TODO merge
+    // HEAD tag
+    const baseUrl = "https://3sscom-3ss.com";
+    const canonicalLink = document.querySelector("link[rel='canonical']");
 
-  if (canonicalLink) {
-    canonicalLink.setAttribute("href", fullUrl);
-  } else {
-    const newLink = document.createElement("link");
-    newLink.setAttribute("rel", "canonical");
-    newLink.setAttribute("href", fullUrl);
-    document.head.appendChild(newLink);
-  }
-});
+    const fullUrl = baseUrl + to.fullPath;
 
+    if (canonicalLink) {
+      canonicalLink.setAttribute("href", fullUrl);
+    } else {
+      const newLink = document.createElement("link");
+      newLink.setAttribute("rel", "canonical");
+      newLink.setAttribute("href", fullUrl);
+      document.head.appendChild(newLink);
+    }
+  });
+}
 // Function to update meta tags
 const updateMetaTags = (route) => {
   let meta;
@@ -199,5 +205,3 @@ const updateMetaTags = (route) => {
      */
   }
 };
-
-export default router;
