@@ -90,7 +90,7 @@ const data = {
         </h2>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
           <div
-            v-for="({ imgUrl, title, tag }, index) in list"
+            v-for="({ imgUrl, title, tag, alt }, index) in list"
             :key="index"
             class="w-full max-w-[220px] bg-gradient-to-br from-primary/10 to-secondary/10 rounded-lg shadow border border-primary/20 overflow-hidden hover:scale-105 hover:shadow-xl transition-all duration-300 cursor-pointer flex flex-col mx-auto"
           >
@@ -99,7 +99,7 @@ const data = {
             >
               <img
                 :src="imgUrl"
-                :alt="`Promoção: ${title}`"
+                :alt="alt"
                 class="w-full h-full object-contain"
               />
               <span
