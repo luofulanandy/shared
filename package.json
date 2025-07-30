@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "old_build": "vite build",
-    "build": "vite-ssg build --mode ssg && node add-sitemap.js && node update-canonical.js",
+    "prepare": "git add . && git commit -m 'update' && node add-sitemap.js",
+    "build": "vite-ssg build --mode ssg && node update-canonical.js",
     "_build:ssg": "vite-ssg build --mode ssg && node update-canonical.js",
     "preview": "vite preview"
   },

@@ -34,9 +34,9 @@ function updateCanonicalUrlsAndMeta() {
       // Get meta data for this route
       const metaData = getMetaData(canonicalPath);
       
-      console.log(`Updating ${file} -> ${canonicalUrl}`);
-      console.log(`  Title: ${metaData.title}`);
-      console.log(`  Description: ${metaData.description}`);
+      // console.log(`Updating ${file} -> ${canonicalUrl}`);
+      // console.log(`  Title: ${metaData.title}`);
+      // console.log(`  Description: ${metaData.description}`);
       
       // Replace the canonical path placeholder
       let updatedContent = content.replace(

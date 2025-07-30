@@ -78,5 +78,4 @@ streamToPromise(sitemap).then((data) => {
     .join("\n");
 
   createWriteStream("./public/sitemap.xml").write(formattedXml);
-  console.log("Generated URLs:", publicRoutes);
 });
