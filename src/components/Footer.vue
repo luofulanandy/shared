@@ -1,5 +1,31 @@
 <script setup lang="ts">
 const ldJson = JSON.parse(document.getElementById("3ss-ldjson").textContent);
+const externalLinks = [
+  {
+    icon: "YoutubeIcon",
+    href: "https://www.youtube.com/channel/UClLcksIQsuhggEv2TU8_dnA",
+    label: "Junte-se Agora",
+  },
+  // {
+  //   href: "https://muitobomblogbr.com",
+  //   label: "Jogue Junto",
+  // },
+  {
+    icon: "RssIcon",
+    href: "https://brblogonline.com",
+    label: "Jogue Junto",
+  },
+  {
+    icon: "SquareArrowOutUpRightIcon",
+    href: "https://8u21.top/",
+    label: "Melhores marcas de caça-níqueis 8U",
+  },
+  {
+    icon: "ExternalLinkIcon",
+    href: "https://9d39.top/",
+    label: "9D O site de caça-níqueis mais confiável",
+  },
+];
 </script>
 
 <template>
@@ -13,6 +39,25 @@ const ldJson = JSON.parse(document.getElementById("3ss-ldjson").textContent);
         class="mx-auto my-2"
       />
       <div>{{ ldJson.headline }}</div>
+      <!-- external links -->
+      <div class="flex justify-center mt-6">
+        <div class="flex-col">
+          <div class="flex gap-4">
+            <a
+              v-for="link in externalLinks"
+              :key="link.href"
+              :href="link.href"
+              class="flex items-center py-2 hover:text-white transition-colors text-lg font-medium"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <component :is="link.icon" class="w-[40px] h-[40px]" />
+              <!-- {{ link.label }} -->
+            </a>
+          </div>
+        </div>
+        <br />
+      </div>
       <small
         >Rua Haddock Lobo, 595 – Cerqueira César, CEP 01414-001, São Paulo - SP,
         Brasil</small

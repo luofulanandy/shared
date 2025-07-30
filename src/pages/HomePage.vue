@@ -100,32 +100,6 @@ const heroText = heroData[0];
 //   question: item.title,
 //   answer: item.description,
 // }));
-const externalLinks = [
-  {
-    icon: "YoutubeIcon",
-    href: "https://www.youtube.com/channel/UClLcksIQsuhggEv2TU8_dnA",
-    label: "Junte-se Agora",
-  },
-  // {
-  //   href: "https://muitobomblogbr.com",
-  //   label: "Jogue Junto",
-  // },
-  {
-    icon: "RssIcon",
-    href: "https://brblogonline.com",
-    label: "Jogue Junto",
-  },
-  {
-    icon: "SquareArrowOutUpRightIcon",
-    href: "https://8u21.top/",
-    label: "Melhores marcas de caça-níqueis 8U",
-  },
-  {
-    icon: "ExternalLinkIcon",
-    href: "https://9d39.top/",
-    label: "9D O site de caça-níqueis mais confiável",
-  },
-];
 // 經常性變更，直接批次改img alt
 setTimeout(() => {
   document.querySelectorAll("img").forEach((img) => (img.alt = "3ss.com.png"));
@@ -234,25 +208,6 @@ setTimeout(() => {
           </video>
         </div>
       </div> -->
-      <!-- external links -->
-      <div class="flex justify-center mt-6">
-        <div class="flex-col">
-          <div class="flex gap-4">
-            <a
-              v-for="link in externalLinks"
-              :key="link.href"
-              :href="link.href"
-              class="flex items-center py-2 hover:text-white transition-colors text-lg font-medium "
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <component :is="link.icon" class="w-[40px] h-[40px]" />
-              <!-- {{ link.label }} -->
-            </a>
-          </div>
-        </div>
-        <br />
-      </div>
     </div>
   </section>
 </template>
