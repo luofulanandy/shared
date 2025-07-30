@@ -1,9 +1,10 @@
 <script setup lang="ts">
-import { computed } from "vue";
+import { computed, watchEffect } from "vue";
 import { useRoute } from "vue-router";
 import { useHead } from "@vueuse/head";
 import Navbar from "./components/Navbar.vue";
 import Footer from "./components/Footer.vue";
+import { getMetaByPath } from "./config/meta.js";
 
 const route = useRoute();
 
@@ -11,17 +12,36 @@ const route = useRoute();
 const canonicalUrl = computed(() => {
   return "https://3sscom-3ss.com" + route.fullPath;
 });
+// Get matching meta data for current route
+const metaData = computed(() => {
+  const result = getMetaByPath(route.path);
+  return result;
+});
 
-useHead({
-  htmlAttrs: {
-    lang: "pt-BR",
-  },
-  link: [
-    {
-      rel: "canonical",
-      href: canonicalUrl,
+
+// Use watchEffect to ensure head is updated when route changes
+watchEffect(() => {
+  const currentMeta = metaData.value;
+  const currentCanonical = canonicalUrl.value;
+  
+  useHead({
+    htmlAttrs: {
+      lang: "pt-BR",
     },
-  ],
+    link: [
+      {
+        rel: "canonical",
+        href: currentCanonical,
+      },
+    ],
+    title: currentMeta.title,
+    meta: [
+      {
+        name: "description",
+        content: currentMeta.description,
+      },
+    ],
+  });
 });
 </script>
 

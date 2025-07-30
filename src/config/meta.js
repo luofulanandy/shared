@@ -54,27 +54,21 @@ export const metaConfig = {
 
 // Helper function to get meta by route path
 export const getMetaByPath = (path) => {
-  console.log('getMetaByPath called with path:', path);
   
   if (path === "/") {
-    console.log('Returning home meta');
     return metaConfig.home;
   }
   
   // Handle paths with /3ss- prefix
   if (path.startsWith("/3ss-")) {
     const cleanPath = path.replace("/3ss-", "");
-    console.log('Path starts with /3ss-, cleanPath:', cleanPath);
     const result = metaConfig[cleanPath] || metaConfig.notFound;
-    console.log('Found meta for cleanPath:', cleanPath, 'Result:', result.title);
     return result;
   }
   
   // Handle paths without /3ss- prefix (fallback)
   const cleanPath = path.replace("/", "");
-  console.log('Path without /3ss- prefix, cleanPath:', cleanPath);
   const result = metaConfig[cleanPath] || metaConfig.notFound;
-  console.log('Found meta for cleanPath:', cleanPath, 'Result:', result.title);
   return result;
 };
 
