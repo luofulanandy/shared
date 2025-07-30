@@ -123,8 +123,7 @@ export function onRouterAfterEach(router) {
   addAlt("3ss.com");
   // console.log("upd alt");
 
-  // Update meta tags dynamically
-  // TODO 1
+  // 已改在App useHead 設定
   // updateMetaTags(to);
 }
 // Function to update meta tags
