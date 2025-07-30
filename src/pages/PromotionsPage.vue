@@ -1,7 +1,5 @@
 <script setup lang="ts">
-import { ref } from "vue";
 import Button from "@/components/ui/button/Button.vue";
-import imgs from "../../public/img";
 import Hero from "@/components/ui/hero/Hero.vue";
 import HowToStart from "@/components/HowToStart.vue";
 import Card from "@/components/ui/card/Card.vue";
@@ -12,22 +10,10 @@ import PromoCards from "@/components/PromoCards.vue";
 import PromoSection from "@/components/PromoSection.vue";
 import { heroData, h2Section } from "@/data";
 import H2Section from "@/components/H2Section.vue";
+import { useCardList } from "@/composables/useCardList";
 
-// Generate 10 items with imgUrl from imgs[1] to imgs[10]
-const list = ref(
-  Array.from({ length: 10 }, (_, i) => ({
-    imgUrl: imgs[i + 1],
-    // title: `Promoção ${i + 1}`,
-    // desc: `Descrição da promoção número ${i + 1}.`,
-    tag: i % 2 === 0 ? "NOVO" : "HOT",
-  }))
-);
-
-const handleCardAction = (index: number) => {
-  // Handle card action - you can customize this based on your needs
-  // console.log(`Card ${index} clicked`);
-  // Example: router.push(`/promotion/${index}`);
-};
+// Use the composable for game cards
+const { list, handleCardAction } = useCardList({ startIdx: 1, count: 10 });
 
 // 定義顯示內容
 const data = {
@@ -93,7 +79,7 @@ const data = {
       </h2>
       <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
         <div
-          v-for="({ imgUrl, title, tag }, index) in list"
+          v-for="({ imgUrl, title, tag, alt }, index) in list"
           :key="index"
           class="w-full max-w-[220px] bg-gradient-to-br from-primary/10 to-secondary/10 rounded-lg shadow border border-primary/20 overflow-hidden hover:scale-105 hover:shadow-xl transition-all duration-300 cursor-pointer flex flex-col mx-auto"
         >
@@ -102,7 +88,7 @@ const data = {
           >
             <img
               :src="imgUrl"
-              :alt="`Promoção: ${title}`"
+              :alt="alt"
               class="w-full h-full object-contain"
             />
             <span
@@ -113,9 +99,7 @@ const data = {
             </span>
           </div>
           <div class="flex-1 flex flex-col p-2 bg-white">
-            <div
-              class="text-xs font-extrabold text-primary mb-1 leading-tight"
-            >
+            <div class="text-xs font-extrabold text-primary mb-1 leading-tight">
               {{ title }}
             </div>
             <Button

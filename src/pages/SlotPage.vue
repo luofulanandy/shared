@@ -1,7 +1,5 @@
 <script setup lang="ts">
-import { ref } from "vue";
 import Button from "@/components/ui/button/Button.vue";
-import imgs from "../../public/img";
 import Hero from "@/components/ui/hero/Hero.vue";
 import HowToStart from "@/components/HowToStart.vue";
 import Card from "@/components/ui/card/Card.vue";
@@ -12,21 +10,10 @@ import PromoCards from '@/components/PromoCards.vue';
 import PromoSection from "@/components/PromoSection.vue";
 import { heroData, h2Section } from "@/data";
 import H2Section from "@/components/H2Section.vue";
+import { useCardList } from "@/composables/useCardList";
 
-// Generate 10 items with imgUrl from imgs[1] to imgs[10]
-const list = ref(
-  Array.from({ length: 10 }, (_, i) => ({
-    imgUrl: imgs[i + 10],
-    // title: `Promoção ${i + 1}`,
-    // desc: `Descrição da promoção número ${i + 1}.`,
-    tag: i % 2 === 0 ? "NOVO" : "HOT",
-  }))
-);
-const handleCardAction = (index: number) => {
-  // Handle card action - you can customize this based on your needs
-  // console.log(`Card ${index} clicked`);
-  // Example: router.push(`/promotion/${index}`);
-};
+// Use the composable for game cards
+const { list, handleCardAction } = useCardList({ startIdx: 10, count: 10 });
 
 // 定義顯示內容
 const data = {
