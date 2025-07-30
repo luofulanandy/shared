@@ -124,9 +124,10 @@ export function onRouterAfterEach(router) {
   // console.log("upd alt");
 
   // Update meta tags dynamically
+  // TODO 1
   // updateMetaTags(to);
 
-  // TODO merge
+  // TODO 2 merge
   // HEAD tag
   // const baseUrl = "https://3sscom-3ss.com";
   // const canonicalLink = document.querySelector("link[rel='canonical']");
