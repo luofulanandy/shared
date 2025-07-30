@@ -34,7 +34,9 @@ export const createApp = ViteSSG(
       }
     }
 
-    onRouterAfterEach(router);
+    router.afterEach((to, from) => {
+      onRouterAfterEach(router);
+    });
 
     // You can access the router instance here
     // router.beforeEach and router.afterEach go here
