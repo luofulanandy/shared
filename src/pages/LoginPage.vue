@@ -1,6 +1,6 @@
 <template>
-  <PromoSection :text="heroData[5]" :textOnly="true" />
-  <H2Section :h2Section="h2Section[0]" />
+  <PromoSection :text="heroData[8]" :textOnly="true" />
+  <H2Section :h2Section="h2Section[2]" />
 </template>
 
 <script setup>

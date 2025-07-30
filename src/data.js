@@ -1,4 +1,3 @@
-
 // 每頁hero 文字 h1, p tag 文字
 export const heroData = [
   {
@@ -72,6 +71,15 @@ A plataforma oferece suporte em português, garantindo uma comunicação clara e
 <br/>
 O 3ss.com valoriza a experiência do usuário e trabalha para garantir segurança, transparência e satisfação em cada interação. Se precisar de ajuda, conte com o Suporte – 3ss.com e aproveite todas as funcionalidades do cassino online com tranquilidade e confiança.`,
   },
+  // login
+  {
+    title: "3ss.com Login – Entrar e Jogar Online na 3ss",
+    desc: `Fazer o 3ss.com Login é rápido e seguro. Para acessar sua conta, entre no site oficial do 3ss.com, clique em Login no canto superior da página e insira seu e‑mail e senha cadastrados. Em poucos segundos, você poderá acessar todos os recursos da plataforma 3ss, incluindo cassino online, cassino ao vivo, slots e apostas esportivas.<br/><br/>
+
+Ao fazer login, você terá acesso às principais funcionalidades: realizar depósitos via PIX, sacar seus ganhos, ativar bônus e promoções exclusivas, acompanhar eventos esportivos ao vivo e jogar com crupiês reais.<br/><br/>
+
+Se ainda não possui conta, basta clicar em Registrar e criar seu cadastro para começar a aproveitar os benefícios que o 3ss.com oferece. Faça agora seu 3ss.com Login e descubra uma plataforma completa, segura e moderna para apostas e jogos online no Brasil.`,
+  },
 ];
 export const h2Section = [
   {
@@ -81,6 +89,12 @@ export const h2Section = [
   {
     title: "Jackpots Progressivos no 3ss.com Slots",
     desc: `Os jackpots progressivos do 3ss.com Slots são ideais para quem busca grandes prêmios. Esses caça-níqueis acumulam parte das apostas feitas por todos os jogadores, aumentando o valor do prêmio a cada rodada até que alguém acerte a combinação vencedora. No 3ss.com, há uma seleção especial de slots progressivos, oferecendo chances reais de ganhos expressivos em um ambiente seguro e confiável. Além disso, você pode acompanhar o crescimento do jackpot em tempo real, o que aumenta ainda mais a emoção de cada giro. Essa é a oportunidade perfeita para quem gosta de arriscar e tem como objetivo conquistar grandes recompensas jogando online.`,
+  },
+  {
+    title: "3ss.com Login: Acesse Sua Conta em Segundos",
+    desc: `Fazer o login no 3ss.com é simples e rápido, ideal para quem deseja acessar sua conta e começar a jogar em poucos minutos. Primeiro, acesse o site oficial 3ss.com pelo navegador do seu computador ou celular. Em seguida, clique no botão “Login” localizado no canto superior direito da página inicial. Informe corretamente seu e‑mail e senha cadastrados e clique em Entrar para acessar sua conta.<br/><br/>
+    Depois de concluído o 3ss.com Login, você terá acesso a todos os recursos da plataforma: cassino online, cassino ao vivo, apostas esportivas, slots e promoções exclusivas. Para mais segurança, é recomendado ativar a verificação em duas etapas disponível na conta. Caso tenha esquecido a senha, utilize a opção “Esqueci minha senha” para redefinir rapidamente.<br/><br/>
+    Com esse passo a passo, você garante um acesso seguro e imediato a toda a diversão e aos bônus que o 3ss.com oferece.`,
   },
 ];
 // title: 20 words, desc, 200 words
