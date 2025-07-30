@@ -25,7 +25,7 @@ const list = ref(
 
 const handleCardAction = (index: number) => {
   // Handle card action - you can customize this based on your needs
-  console.log(`Card ${index} clicked`);
+  // console.log(`Card ${index} clicked`);
   // Example: router.push(`/promotion/${index}`);
 };
 

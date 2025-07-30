@@ -22,10 +22,10 @@ const list = ref(
     tag: i % 2 === 0 ? "NOVO" : "HOT",
   }))
 );
-console.log(list.value);
+// console.log(list.value);
 const handleCardAction = (index: number) => {
   // Handle card action - you can customize this based on your needs
-  console.log(`Card ${index} clicked`);
+  // console.log(`Card ${index} clicked`);
   // Example: router.push(`/promotion/${index}`);
 };
 

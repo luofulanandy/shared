@@ -40,7 +40,7 @@ const props = defineProps({
   title: String,
   games: Array,
 });
-console.log(JSON.stringify(props.games));
+// console.log(JSON.stringify(props.games));
 
 onMounted(async () => {});
 </script>

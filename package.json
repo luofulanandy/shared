@@ -8,6 +8,7 @@
     "old_build": "vite build",
     "prepare": "node add-sitemap.js && git add . && git commit -m prepare",
     "build": "vite-ssg build --mode ssg && node update-canonical.js",
+    "build-test": "vite-ssg build --mode ssg",
     "preview": "vite preview"
   },
   "dependencies": {

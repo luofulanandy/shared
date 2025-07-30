@@ -37,7 +37,7 @@ const invalidInputForm = ref<boolean>(false);
 
 const handleSubmit = () => {
   const { firstName, lastName, email, subject, message } = contactForm;
-  console.log(contactForm);
+  // console.log(contactForm);
 
   // 表單驗證可在此加入
   // 寄送 email 的邏輯可使用 mailto 或後端 API

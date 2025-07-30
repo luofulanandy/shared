@@ -53,7 +53,7 @@ const banners = ref([]);
 Images.slice(-4,-3).forEach((url) => {
   banners.value = [...banners.value, { imgUrl: url }];
 });
-console.log(banners.value);
+// console.log(banners.value);
 </script>
 
 <style scoped>
