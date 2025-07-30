@@ -92,7 +92,7 @@ export const routes = [
   },
 ];
 routes.forEach((route) => {
-  if (route.path === "/") return;
+  if (route.path === "/" || route.path.includes("pathMatch")) return;
   // for SEO
   route.path = "/3ss-" + route.path.substring(1);
 });
@@ -119,29 +119,28 @@ export const router = createRouter({
 
  */
 export function onRouterAfterEach(router) {
-  router.afterEach((to, from) => {
-    addAlt("3ss.com");
-    // console.log("upd alt");
+  const { to } = router;
+  addAlt("3ss.com");
+  // console.log("upd alt");
 
-    // Update meta tags dynamically
-    updateMetaTags(to);
+  // Update meta tags dynamically
+  // updateMetaTags(to);
 
-    // TODO merge
-    // HEAD tag
-    const baseUrl = "https://3sscom-3ss.com";
-    const canonicalLink = document.querySelector("link[rel='canonical']");
+  // TODO merge
+  // HEAD tag
+  // const baseUrl = "https://3sscom-3ss.com";
+  // const canonicalLink = document.querySelector("link[rel='canonical']");
 
-    const fullUrl = baseUrl + to.fullPath;
+  // const fullUrl = baseUrl + to.fullPath;
 
-    if (canonicalLink) {
-      canonicalLink.setAttribute("href", fullUrl);
-    } else {
-      const newLink = document.createElement("link");
-      newLink.setAttribute("rel", "canonical");
-      newLink.setAttribute("href", fullUrl);
-      document.head.appendChild(newLink);
-    }
-  });
+  // if (canonicalLink) {
+  //   canonicalLink.setAttribute("href", fullUrl);
+  // } else {
+  //   const newLink = document.createElement("link");
+  //   newLink.setAttribute("rel", "canonical");
+  //   newLink.setAttribute("href", fullUrl);
+  //   document.head.appendChild(newLink);
+  // }
 }
 // Function to update meta tags
 const updateMetaTags = (route) => {
@@ -154,8 +153,10 @@ const updateMetaTags = (route) => {
     meta = getMetaByPath(route.path) || getMetaByName(route.name);
   }
   if (meta) {
+    console.log(meta);
+    console.log(window.document);
     // Update document title
-    document.title = meta.title;
+    window.document.title = meta.title;
 
     // Update meta description
     let metaDescription = document.querySelector('meta[name="description"]');

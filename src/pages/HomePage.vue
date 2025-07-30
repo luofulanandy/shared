@@ -15,7 +15,7 @@ import GamesSection from "@/components/variants/GamesSection.vue";
 import { gamesSection } from "../data.js";
 import { UserPlus, ClipboardEdit, Gift } from "lucide-vue-next";
 import imgs from "../../public/img";
-import { ref } from "vue";
+import { onMounted, ref } from "vue";
 import { heroData, text, carnavalExperience, promotionCards } from "../data.js";
 import Button from "../components/ui/button/Button.vue";
 import logo from "/logo/3ss.com.png";
@@ -101,21 +101,25 @@ const heroText = heroData[0];
 //   answer: item.description,
 // }));
 // 經常性變更，直接批次改img alt
-setTimeout(() => {
-  document.querySelectorAll("img").forEach((img) => (img.alt = "3ss.com.png"));
+onMounted(() => {
+  // setTimeout(() => {
+  //   document
+  //     .querySelectorAll("img")
+  //     .forEach((img) => (img.alt = "3ss.com.png"));
 
-  // const keywordOne = "Junte-se ao 3ss";
-  const keywordOne = "";
-  const keywordTwo = "Somente em 3ss.com e 3ss.";
-  document.querySelectorAll("p").forEach((p, i) => {
-    if (p.className.includes("hero-desc")) return;
-    if (i % 2) {
-      p.textContent = `${keywordTwo} ${p.textContent} ${keywordOne}`;
-      return;
-    }
-    p.textContent = `${keywordOne} ${p.textContent} ${keywordTwo}`;
-  });
-}, 1);
+  //   // const keywordOne = "Junte-se ao 3ss";
+  //   const keywordOne = "";
+  //   const keywordTwo = "Somente em 3ss.com e 3ss.";
+  //   document.querySelectorAll("p").forEach((p, i) => {
+  //     if (p.className.includes("hero-desc")) return;
+  //     if (i % 2) {
+  //       p.textContent = `${keywordTwo} ${p.textContent} ${keywordOne}`;
+  //       return;
+  //     }
+  //     p.textContent = `${keywordOne} ${p.textContent} ${keywordTwo}`;
+  //   });
+  // }, 1);
+});
 // END
 </script>
 
