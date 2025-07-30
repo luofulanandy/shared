@@ -242,11 +242,11 @@ setTimeout(() => {
               v-for="link in externalLinks"
               :key="link.href"
               :href="link.href"
-              class="flex items-center py-2 hover:text-white transition-colors text-lg font-medium"
+              class="flex items-center py-2 hover:text-white transition-colors text-lg font-medium "
               target="_blank"
               rel="noopener noreferrer"
             >
-              <component :is="link.icon" class="w-6 h-6" />
+              <component :is="link.icon" class="w-[40px] h-[40px]" />
               <!-- {{ link.label }} -->
             </a>
           </div>
