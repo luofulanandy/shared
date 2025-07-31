@@ -47,7 +47,7 @@
 
     <!-- 圖文交錯區塊 2 -->
     <section class="content-image-section container">
-      <img src="/images/bonus.png" alt="Bônus e Promoções" />
+      <img src="" alt="Bônus e Promoções" />
       <div class="content-image-text">
         <h2>Ganhe Grandes Prêmios Diariamente</h2>
         <p> Leve a <strong>P5.com</strong> no seu bolso com nosso <strong>aplicativo oficial</strong> para Android e
