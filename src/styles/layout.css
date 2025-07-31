@@ -1,0 +1,20 @@
+/* layout.css - 通用 Hero 區塊樣式 */
+.hero {
+  background: linear-gradient(to bottom, #fff 0%, #f2f2f2 100%);
+  padding: 4rem 2rem;
+  text-align: center;
+  height: 60vh;
+}
+
+.hero h1 {
+  font-size: var(--fs-xl);
+  color: var(--p5-primary);
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: var(--fs-lg);
+  color: var(--p5-text);
+  max-width: 800px;
+  margin: 2rem auto;
+}
