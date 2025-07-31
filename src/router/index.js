@@ -92,11 +92,9 @@ export const routes = [
     name: "Login",
     meta: {
       showNav: true,
-      ...routeTextMap["/login"].meta,
     },
     component: LoginPage,
   },
-  // TODO  test routeTextMap loop ok, then del above meta routeTextMap
 
   // services
   // {
@@ -118,10 +116,6 @@ export const routes = [
   },
 ];
 routes.forEach((route) => {
-  // TODO
-  // route.meta = {
-  //   ...routeTextMap[route.path].meta,
-  // };
   if (routeTextMap[route.path]) {
     route.meta = {
       ...route.meta, // Keep existing meta (e.g., showNav)
