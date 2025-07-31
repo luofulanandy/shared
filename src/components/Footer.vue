@@ -41,7 +41,7 @@ onMounted(() => {
   <footer class="flex justify-center text-center text-white py-5 mx-[20vw]">
     <div>
       <img
-        src="/logo/36t.com.png"
+        src="/logo/36t.png"
         alt="Logo 36t.com no rodapé"
         width="100px"
         height="100px"

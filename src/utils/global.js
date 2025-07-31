@@ -33,7 +33,7 @@ function toAscii(str) {
 
 // function addKeywords(keyword = "36t.com") {
 //   setTimeout(() => {
-//     document.querySelectorAll("img").forEach((img) => (img.alt = "36t.com.png"));
+//     document.querySelectorAll("img").forEach((img) => (img.alt = "36t.png"));
 
 //     // const keywordOne = "Junte-se ao 36t";
 //     const keywordOne = "";

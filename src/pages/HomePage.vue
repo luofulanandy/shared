@@ -18,7 +18,7 @@ import imgs from "../../public/img";
 import { onMounted, ref } from "vue";
 import { heroData, text, carnavalExperience, promotionCards } from "../data.js";
 import Button from "../components/ui/button/Button.vue";
-import logo from "/logo/36t.com.png";
+import logo from "/logo/36t.png";
 import LegalSections from "@/components/LegalSections.vue";
 import SupportAndPromos from "@/components/SupportAndPromos.vue";
 // Featured games for the highlight section
@@ -105,7 +105,7 @@ onMounted(() => {
   // setTimeout(() => {
   //   document
   //     .querySelectorAll("img")
-  //     .forEach((img) => (img.alt = "36t.com.png"));
+  //     .forEach((img) => (img.alt = "36t.png"));
   //   // const keywordOne = "Junte-se ao 36t";
   //   const keywordOne = "";
   //   const keywordTwo = "Somente em 36t.com e 36t.";

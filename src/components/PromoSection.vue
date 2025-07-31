@@ -48,7 +48,7 @@ const title = props.text.title;
             title="Ver detalhes do 36t"
           >
             <img
-              src="/logo/36t.com.png"
+              src="/logo/36t.png"
               alt="Logo 36t.com"
               class="hero-logo w-full h-full object-contain"
             />
