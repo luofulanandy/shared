@@ -1,13 +1,14 @@
 import { ref } from "vue";
 import imgs from "../../public/img";
 import { useRoute } from "vue-router";
-// get current route
-const route = window.location.pathname;
+
 export function useCardList({ startIdx = 0, count = 10 } = {}) {
+  const route = useRoute();
+  
   const list = ref(
     Array.from({ length: count }, (_, i) => ({
       imgUrl: imgs[i + startIdx],
-      alt: `3ss card ${i + 1} ${route}`,
+      alt: `3ss card ${i + 1} ${route.path}`,
       tag: i % 2 === 0 ? "NOVO" : "HOT",
     }))
   );
