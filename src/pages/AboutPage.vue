@@ -1,6 +1,6 @@
 <template>
   <section>
-    <PromoSection :text="heroData[5]" :textOnly="true" />
+    <PromoSection :text="heroText" :textOnly="true" />
     <H2Section :h2Section="h2Section[0]" />
     <H2Section :h2Section="h2Section[1]" />
     <CardList :cardList="cardList" />
@@ -11,8 +11,11 @@
 <script setup lang="ts">
 import CardList from "@/components/list/CardList.vue";
 import PromoSection from "@/components/PromoSection.vue";
-import { heroData } from "@/data";
+import { useRouteBasedText } from "@/composables/useRouteBasedText.js";
 import H2Section from "@/components/H2Section.vue";
+
+// Use route-based text
+const heroText = useRouteBasedText().h1;
 
 const h2Section = [
   {

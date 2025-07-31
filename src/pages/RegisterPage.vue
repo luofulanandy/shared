@@ -1,6 +1,6 @@
 <template>
   <section>
-    <PromoSection :text="heroData[6]" :textOnly="true" />
+    <PromoSection :text="heroText" :textOnly="true" />
     <H2Section :h2Section="data.h2Section[0]" />
     <H2Section :h2Section="data.h2Section[1]" />
     <div class="flex flex-col justify-center items-center">
@@ -19,8 +19,10 @@
 import CardList from "@/components/list/CardList.vue";
 import PromoCards from "@/components/PromoCards.vue";
 import PromoSection from "@/components/PromoSection.vue";
-import { heroData } from "@/data";
+import { useRouteBasedText } from "@/composables/useRouteBasedText.js";
 import H2Section from "@/components/H2Section.vue";
+
+const heroText = useRouteBasedText().h1;
 
 const cardList = [
   {

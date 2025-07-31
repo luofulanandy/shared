@@ -75,10 +75,10 @@ import CardHeader from "@/components/ui/card/CardHeader.vue";
 import CardTitle from "@/components/ui/card/CardTitle.vue";
 import CardContent from "@/components/ui/card/CardContent.vue";
 import Button from "@/components/ui/button/Button.vue";
-
-defineProps<{
+const props = defineProps<{
   cardList: any[];
   sectionTitle?: string;
   containerClass?: string;
 }>();
+console.log(props.cardList);
 </script>

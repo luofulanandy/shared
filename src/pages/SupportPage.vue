@@ -1,6 +1,6 @@
 <template>
   <section>
-    <PromoSection :text="heroData[7]" :textOnly="true" />
+    <PromoSection :text="heroText" :textOnly="true" />
     <H2Section :h2Section="h2SectionData" />
     <div class="flex flex-col justify-center items-center">
       <img
@@ -18,7 +18,10 @@
 import CardList from "@/components/list/CardList.vue";
 import PromoSection from "@/components/PromoSection.vue";
 import H2Section from "@/components/H2Section.vue";
-import { heroData } from "@/data";
+import { useRouteBasedText } from "@/composables/useRouteBasedText.js";
+
+// Use route-based text
+const heroText = useRouteBasedText().h1;
 
 const h2SectionData = {
   title: "Como Entrar em Contato com o Suporte da 36t.com",

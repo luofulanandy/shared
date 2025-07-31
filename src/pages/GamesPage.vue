@@ -8,12 +8,15 @@ import CardTitle from "@/components/ui/card/CardTitle.vue";
 import CardContent from "@/components/ui/card/CardContent.vue";
 import PromoCards from "@/components/PromoCards.vue";
 import PromoSection from "@/components/PromoSection.vue";
-import { heroData } from "@/data";
+import { useRouteBasedText } from "@/composables/useRouteBasedText.js";
 import H2Section from "@/components/H2Section.vue";
 import { useCardList } from "@/composables/useCardList";
 
 // Use the composable for game cards
 const { list, handleCardAction } = useCardList({ startIdx: 20, count: 10 });
+
+// Use route-based text
+const heroText = useRouteBasedText().h1;
 
 // 定義顯示內容
 const data = {
@@ -82,7 +85,7 @@ const data = {
 <template>
   <div>
     <section>
-      <PromoSection :text="heroData[3]" :textOnly="true" />
+      <PromoSection :text="heroText" :textOnly="true" />
       <H2Section :h2Section="data.h2Section[0]" />
       <div class="page-wrap mx-auto flex flex-col px-4">
         <!-- Hero -->

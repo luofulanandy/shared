@@ -1,6 +1,6 @@
 <template>
   <div class="page-wrap mx-auto px-4 py-4 max-w-screen-md text-center">
-    <PromoSection :text="heroData[4]" :textOnly="true" />
+    <PromoSection :text="heroText" :textOnly="true" />
     <div class="space-y-6">
       <Card
         v-for="({ emoji, title, desc, numOfStars, rating }, index) in data.list"
@@ -183,7 +183,10 @@ import CardDescription from "@/components/ui/card/CardDescription.vue";
 import CardContent from "@/components/ui/card/CardContent.vue";
 import { addKeywords } from "@/utils/global";
 import PromoSection from "@/components/PromoSection.vue";
-import { heroData } from "@/data";
+import { useRouteBasedText } from "@/composables/useRouteBasedText.js";
+// Use route-based text
+const heroText = useRouteBasedText().h1;
+
 const data = reactive({
   list: [
     {
