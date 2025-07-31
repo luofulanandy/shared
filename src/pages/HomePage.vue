@@ -16,7 +16,8 @@ import { gamesSection } from "../data.js";
 import { UserPlus, ClipboardEdit, Gift } from "lucide-vue-next";
 import imgs from "../../public/img";
 import { onMounted, ref } from "vue";
-import { heroData, text, carnavalExperience, promotionCards } from "../data.js";
+import { text, carnavalExperience, promotionCards } from "../data.js";
+import { useRouteBasedText } from "../composables/useRouteBasedText.js";
 import Button from "../components/ui/button/Button.vue";
 import logo from "/logo/36t.png";
 import LegalSections from "@/components/LegalSections.vue";
@@ -95,7 +96,7 @@ const serviceFeatures = [
 
 const randomizer = true ? true : false;
 const alignmentClass = randomizer ? "text-center" : "text-left";
-const heroText = heroData[0];
+const heroText = useRouteBasedText().h1;
 // const faqs = faq.map((item) => ({
 //   question: item.title,
 //   answer: item.description,

@@ -8,7 +8,7 @@ export function useCardList({ startIdx = 0, count = 10 } = {}) {
   const list = ref(
     Array.from({ length: count }, (_, i) => ({
       imgUrl: imgs[i + startIdx],
-      alt: `36t card ${i + 1} ${route.path}`,
+      alt: `36t card ${i + 1} ${route.path.replace("/", "")}`,
       tag: i % 2 === 0 ? "NOVO" : "HOT",
     }))
   );
