@@ -48,11 +48,7 @@ for (const match of routeMatches) {
   });
 }
 
-// Debug: Log found routes
-console.log("Found routes:", routes.length);
-routes.forEach(route => {
-  console.log(`- ${route.path} (${route.name}) - showNav: ${route.meta.showNav}`);
-});
+
 
 const publicRoutes = routes
   .filter((r) => r.meta && r.meta.showNav)
@@ -61,9 +57,6 @@ const publicRoutes = routes
     if (r.path === "/") return r.path;
     return "/36t-" + r.path.substring(1);
   });
-
-// Debug: Log public routes
-console.log("Public routes:", publicRoutes);
 
 // Check if we have any routes to add
 if (publicRoutes.length === 0) {
@@ -75,7 +68,6 @@ const branch = execSync("git rev-parse --abbrev-ref HEAD").toString().trim();
 const sitemap = new SitemapStream({ hostname: `https://${branch}` });
 
 publicRoutes.forEach((route) => {
-  console.log(`Adding to sitemap: ${route}`);
   sitemap.write({
     url: route,
     changefreq: "weekly",
