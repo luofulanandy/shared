@@ -79,7 +79,7 @@ const mobileMenuOpen = ref(false);
         >
           <img
             src="/logo/36t.com.png"
-            alt="36tGame Portal"
+            alt="Logo 36t"
             class="w-full h-full"
           />
         </a>
