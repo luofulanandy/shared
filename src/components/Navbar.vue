@@ -115,7 +115,7 @@ const mobileMenuOpen = ref(false);
               >
                 {{ item.name }}
               </button>
-            </div>
+              <a href="/3ss-jogos" style="display: none">Games</a>
           </div>
         </div>
         <!-- Right: Auth Buttons -->
