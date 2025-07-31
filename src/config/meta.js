@@ -1,54 +1,54 @@
 // Meta configuration for all pages
 export const metaConfig = {
   home: {
-    title: "3ss.com – Cassino Online da 3ss no Brasil",
+    title: "36t.com – Cassino Online da 36t no Brasil",
     description:
-      "Jogue no 3ss.com, o cassino online da 3ss no Brasil. Slots, roleta, blackjack e bônus exclusivos com segurança e diversão.",
+      "Jogue no 36t.com, o cassino online da 36t no Brasil. Slots, roleta, blackjack e bônus exclusivos com segurança e diversão.",
   },
   promocoes: {
-    title: "3ss.com – Promoções e Ofertas do Cassino 3ss",
+    title: "36t.com – Promoções e Ofertas do Cassino 36t",
     description:
-      "Acesse o 3ss.com – Promoções imperdíveis da 3ss com bônus de boas-vindas, cashback e ofertas especiais para cassino e apostas.",
+      "Acesse o 36t.com – Promoções imperdíveis da 36t com bônus de boas-vindas, cashback e ofertas especiais para cassino e apostas.",
   },
   slots: {
-    title: "3ss.com Slots – Caça-Níqueis Online da 3ss",
+    title: "36t.com Slots – Caça-Níqueis Online da 36t",
     description:
-      "No 3ss.com Slots você encontra caça-níqueis online com bônus, rodadas grátis e jackpots progressivos em um cassino seguro no Brasil.",
+      "No 36t.com Slots você encontra caça-níqueis online com bônus, rodadas grátis e jackpots progressivos em um cassino seguro no Brasil.",
   },
   jogos: {
-    title: "3ss.com Jogos – Diversão Online e Bônus Especiais",
+    title: "36t.com Jogos – Diversão Online e Bônus Especiais",
     description:
-      "Descubra o 3ss.com Jogos. Diversão online com slots, cassino ao vivo, blackjack e esportes. Bônus e promoções exclusivas da 3ss.",
+      "Descubra o 36t.com Jogos. Diversão online com slots, cassino ao vivo, blackjack e esportes. Bônus e promoções exclusivas da 36t.",
   },
   baixar: {
-    title: "Baixar 3ss.com App – Instale Agora no Seu Celular",
+    title: "Baixar 36t.com App – Instale Agora no Seu Celular",
     description:
-      "Baixe o app 3ss.com e jogue cassinos, slots e esportes no seu celular com rapidez e segurança. Download fácil para Android e iOS.",
+      "Baixe o app 36t.com e jogue cassinos, slots e esportes no seu celular com rapidez e segurança. Download fácil para Android e iOS.",
   },
   sobre: {
-    title: "3ss.com – Sobre a 3ss e Sua Plataforma de Jogos",
+    title: "36t.com – Sobre a 36t e Sua Plataforma de Jogos",
     description:
-      "Descubra a história da 3ss.com, líder em jogos online. Slots, pôquer, esportes e promoções exclusivas com total segurança.",
+      "Descubra a história da 36t.com, líder em jogos online. Slots, pôquer, esportes e promoções exclusivas com total segurança.",
   },
   registrar: {
-    title: "Registrar 3ss.com – Cadastre-se na 3ss com Segurança",
+    title: "Registrar 36t.com – Cadastre-se na 36t com Segurança",
     description:
-      "Crie sua conta na 3ss.com em poucos minutos. Registrar 3ss.com é rápido, seguro e dá acesso a cassino, slots e apostas esportivas exclusivas.",
+      "Crie sua conta na 36t.com em poucos minutos. Registrar 36t.com é rápido, seguro e dá acesso a cassino, slots e apostas esportivas exclusivas.",
   },
   suporte: {
-    title: "Suporte – 3ss.com | Ajuda e Atendimento 24h",
+    title: "Suporte – 36t.com | Ajuda e Atendimento 24h",
     description:
-      "Acesse o Suporte – 3ss.com e receba ajuda 24h em português. Atendimento para depósitos, jogos, bônus e cadastro na 3ss.",
+      "Acesse o Suporte – 36t.com e receba ajuda 24h em português. Atendimento para depósitos, jogos, bônus e cadastro na 36t.",
   },
   login: {
-    title: "3ss.com Login – Entrar na Plataforma 3ss",
+    title: "36t.com Login – Entrar na Plataforma 36t",
     description:
-      "Use o 3ss.com Login para acessar rapidamente sua conta, apostar em esportes e aproveitar cassino online, bônus e promoções da 3ss.",
+      "Use o 36t.com Login para acessar rapidamente sua conta, apostar em esportes e aproveitar cassino online, bônus e promoções da 36t.",
   },
   notFound: {
-    title: "Página Não Encontrada – 3ss.com",
+    title: "Página Não Encontrada – 36t.com",
     description:
-      "A página que você está procurando não foi encontrada. Volte para a página inicial da 3ss.com.",
+      "A página que você está procurando não foi encontrada. Volte para a página inicial da 36t.com.",
   },
 };
 
@@ -59,14 +59,14 @@ export const getMetaByPath = (path) => {
     return metaConfig.home;
   }
   
-  // Handle paths with /3ss- prefix
-  if (path.startsWith("/3ss-")) {
-    const cleanPath = path.replace("/3ss-", "");
+  // Handle paths with /36t- prefix
+  if (path.startsWith("/36t-")) {
+    const cleanPath = path.replace("/36t-", "");
     const result = metaConfig[cleanPath] || metaConfig.notFound;
     return result;
   }
   
-  // Handle paths without /3ss- prefix (fallback)
+  // Handle paths without /36t- prefix (fallback)
   const cleanPath = path.replace("/", "");
   const result = metaConfig[cleanPath] || metaConfig.notFound;
   return result;

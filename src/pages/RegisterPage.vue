@@ -26,10 +26,10 @@ const cardList = [
   {
     icon: "Sparkle",
     bg: "bg-primary",
-    title: "Por Que Registrar na 3ss.com? Descubra os Benefícios da 3ss",
-    description: `Ao se registrar na 3ss.com, você desbloqueia uma série de vantagens exclusivas criadas para oferecer a melhor experiência possível. Desde o acesso a jogos exclusivos da 3ss até promoções personalizadas, cada usuário cadastrado faz parte de uma comunidade que valoriza segurança, transparência e inovação. A equipe da 3ss.com trabalha constantemente para trazer novidades, suporte dedicado e um ambiente digital seguro onde você pode se divertir com tranquilidade.
+    title: "Por Que Registrar na 36t.com? Descubra os Benefícios da 36t",
+    description: `Ao se registrar na 36t.com, você desbloqueia uma série de vantagens exclusivas criadas para oferecer a melhor experiência possível. Desde o acesso a jogos exclusivos da 36t até promoções personalizadas, cada usuário cadastrado faz parte de uma comunidade que valoriza segurança, transparência e inovação. A equipe da 36t.com trabalha constantemente para trazer novidades, suporte dedicado e um ambiente digital seguro onde você pode se divertir com tranquilidade.
 
-Além disso, quem se registra na 3ss tem acesso prioritário a lançamentos, eventos especiais e recursos avançados, como histórico de jogos, controle de gastos e personalização de perfil. Não perca a chance de fazer parte de um universo onde o entretenimento é levado a sério e o usuário vem sempre em primeiro lugar. Cadastre-se na 3ss.com agora e aproveite todos esses benefícios!`,
+Além disso, quem se registra na 36t tem acesso prioritário a lançamentos, eventos especiais e recursos avançados, como histórico de jogos, controle de gastos e personalização de perfil. Não perca a chance de fazer parte de um universo onde o entretenimento é levado a sério e o usuário vem sempre em primeiro lugar. Cadastre-se na 36t.com agora e aproveite todos esses benefícios!`,
     list: [
       "Acesso a promoções exclusivas e bônus de boas-vindas",
       "Participação em sorteios e eventos especiais",
@@ -48,12 +48,12 @@ Além disso, quem se registra na 3ss tem acesso prioritário a lançamentos, eve
   {
     icon: "ShieldCheck",
     bg: "bg-white",
-    title: "Segurança e Proteção de Dados – 3ss.com",
-    description: `A segurança dos seus dados na 3ss.com é nossa prioridade máxima. A 3ss utiliza tecnologia de ponta para garantir que todas as informações pessoais e financeiras estejam protegidas contra qualquer tipo de ameaça. Nossa plataforma conta com criptografia avançada, autenticação em duas etapas e monitoramento constante para detectar e prevenir atividades suspeitas.
+    title: "Segurança e Proteção de Dados – 36t.com",
+    description: `A segurança dos seus dados na 36t.com é nossa prioridade máxima. A 36t utiliza tecnologia de ponta para garantir que todas as informações pessoais e financeiras estejam protegidas contra qualquer tipo de ameaça. Nossa plataforma conta com criptografia avançada, autenticação em duas etapas e monitoramento constante para detectar e prevenir atividades suspeitas.
 
-Além disso, a 3ss.com segue rigorosamente normas internacionais de proteção de dados, oferecendo total transparência sobre como suas informações são utilizadas. Nossa equipe de especialistas está sempre disponível para esclarecer dúvidas e orientar sobre as melhores práticas de segurança digital.
+Além disso, a 36t.com segue rigorosamente normas internacionais de proteção de dados, oferecendo total transparência sobre como suas informações são utilizadas. Nossa equipe de especialistas está sempre disponível para esclarecer dúvidas e orientar sobre as melhores práticas de segurança digital.
 
-Ao registrar-se na 3ss, você pode confiar que sua privacidade está em boas mãos e que seu lazer online será sempre seguro e protegido por tecnologia de última geração.`,
+Ao registrar-se na 36t, você pode confiar que sua privacidade está em boas mãos e que seu lazer online será sempre seguro e protegido por tecnologia de última geração.`,
     listTitle: "Principais medidas de segurança:",
     list: [
       "Criptografia de ponta a ponta em todas as transações",
@@ -74,12 +74,12 @@ Ao registrar-se na 3ss, você pode confiar que sua privacidade está em boas mã
   {
     icon: "UserPlus",
     bg: "bg-primary",
-    title: "Cadastro Simples e Rápido – 3ss.com",
-    description: `Pensando na sua comodidade, a 3ss.com desenvolveu um processo de cadastro intuitivo e eficiente. Em poucos minutos, você cria sua conta na 3ss e já pode começar a explorar todas as funcionalidades da plataforma. Solicitamos apenas as informações essenciais, garantindo agilidade sem abrir mão da segurança.
+    title: "Cadastro Simples e Rápido – 36t.com",
+    description: `Pensando na sua comodidade, a 36t.com desenvolveu um processo de cadastro intuitivo e eficiente. Em poucos minutos, você cria sua conta na 36t e já pode começar a explorar todas as funcionalidades da plataforma. Solicitamos apenas as informações essenciais, garantindo agilidade sem abrir mão da segurança.
 
-O formulário de cadastro da 3ss.com é claro, objetivo e totalmente adaptado para todos os dispositivos, facilitando o acesso tanto pelo computador quanto pelo celular. Se preferir, utilize o cadastro rápido via redes sociais ou e-mail para ainda mais praticidade.
+O formulário de cadastro da 36t.com é claro, objetivo e totalmente adaptado para todos os dispositivos, facilitando o acesso tanto pelo computador quanto pelo celular. Se preferir, utilize o cadastro rápido via redes sociais ou e-mail para ainda mais praticidade.
 
-A missão da 3ss é eliminar barreiras e tornar sua experiência a melhor possível desde o primeiro contato, para que você aproveite jogos, promoções e recursos sem complicação.`,
+A missão da 36t é eliminar barreiras e tornar sua experiência a melhor possível desde o primeiro contato, para que você aproveite jogos, promoções e recursos sem complicação.`,
     list: [
       "Formulário objetivo e fácil de preencher",
       "Opção de cadastro rápido com redes sociais",
@@ -98,12 +98,12 @@ A missão da 3ss é eliminar barreiras e tornar sua experiência a melhor possí
   {
     icon: "Gift",
     bg: "bg-white",
-    title: "Benefícios e Promoções Especiais da 3ss.com para Quem se Cadastra na 3ss",
-    description: `Ao registrar-se na 3ss.com, você garante acesso imediato a uma série de promoções criadas especialmente para novos usuários da 3ss. São bônus de boas-vindas, rodadas grátis, cashback e muito mais! Todas as campanhas da 3ss.com são atualizadas regularmente para oferecer sempre as melhores oportunidades.
+    title: "Benefícios e Promoções Especiais da 36t.com para Quem se Cadastra na 36t",
+    description: `Ao registrar-se na 36t.com, você garante acesso imediato a uma série de promoções criadas especialmente para novos usuários da 36t. São bônus de boas-vindas, rodadas grátis, cashback e muito mais! Todas as campanhas da 36t.com são atualizadas regularmente para oferecer sempre as melhores oportunidades.
 
-Fique atento às notificações para não perder nenhuma novidade. Além disso, usuários ativos da 3ss participam automaticamente de sorteios e programas de fidelidade, acumulando pontos que podem ser trocados por prêmios incríveis.
+Fique atento às notificações para não perder nenhuma novidade. Além disso, usuários ativos da 36t participam automaticamente de sorteios e programas de fidelidade, acumulando pontos que podem ser trocados por prêmios incríveis.
 
-Convide amigos para a 3ss.com e ganhe recompensas extras. Aqui, cada cadastro é valorizado e recompensado com benefícios exclusivos, tornando sua experiência de entretenimento ainda mais emocionante e vantajosa.`,
+Convide amigos para a 36t.com e ganhe recompensas extras. Aqui, cada cadastro é valorizado e recompensado com benefícios exclusivos, tornando sua experiência de entretenimento ainda mais emocionante e vantajosa.`,
     features: [
       {
         title: "Bônus de Boas-Vindas",
@@ -146,12 +146,12 @@ const data = {
   ],
   h2Section: [
     {
-      title: "Como Registrar 3ss.com Passo a Passo",
-      desc: `Registrar 3ss.com é simples, rápido e seguro. Para começar, acesse o site oficial da 3ss.com e clique no botão “Registrar”. Preencha corretamente os dados solicitados, como nome, e‑mail e senha. Em seguida, confirme o cadastro através do link enviado para o seu e‑mail.<br/><br/>Após confirmar, sua conta já estará ativa e pronta para uso. Agora você poderá fazer login e acessar todos os recursos da plataforma: cassino online, caça‑níqueis, pôquer e apostas esportivas.<br/><br/>O processo de registrar 3ss.com foi desenvolvido para ser fácil e intuitivo, garantindo a segurança dos seus dados e permitindo que você comece a jogar em poucos minutos.`,
+      title: "Como Registrar 36t.com Passo a Passo",
+      desc: `Registrar 36t.com é simples, rápido e seguro. Para começar, acesse o site oficial da 36t.com e clique no botão “Registrar”. Preencha corretamente os dados solicitados, como nome, e‑mail e senha. Em seguida, confirme o cadastro através do link enviado para o seu e‑mail.<br/><br/>Após confirmar, sua conta já estará ativa e pronta para uso. Agora você poderá fazer login e acessar todos os recursos da plataforma: cassino online, caça‑níqueis, pôquer e apostas esportivas.<br/><br/>O processo de registrar 36t.com foi desenvolvido para ser fácil e intuitivo, garantindo a segurança dos seus dados e permitindo que você comece a jogar em poucos minutos.`,
     },
     {
-      title: "Atendimento Personalizado 3ss.com",
-      desc: `A equipe de atendimento da 3ss.com está sempre disponível para ajudar você em todas as etapas: desde dúvidas sobre cadastro na 3ss, depósitos, saques e promoções até qualquer outra necessidade. Ao entrar em contato pelos canais oficiais da 3ss.com, você recebe um suporte rápido, cordial e eficiente sempre que precisar. O objetivo da 3ss é garantir que cada jogador tenha uma experiência tranquila e segura, contando com um atendimento dedicado em todos os momentos.`,
+      title: "Atendimento Personalizado 36t.com",
+      desc: `A equipe de atendimento da 36t.com está sempre disponível para ajudar você em todas as etapas: desde dúvidas sobre cadastro na 36t, depósitos, saques e promoções até qualquer outra necessidade. Ao entrar em contato pelos canais oficiais da 36t.com, você recebe um suporte rápido, cordial e eficiente sempre que precisar. O objetivo da 36t é garantir que cada jogador tenha uma experiência tranquila e segura, contando com um atendimento dedicado em todos os momentos.`,
     },
   ],
 };

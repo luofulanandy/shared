@@ -18,7 +18,7 @@ import imgs from "../../public/img";
 import { onMounted, ref } from "vue";
 import { heroData, text, carnavalExperience, promotionCards } from "../data.js";
 import Button from "../components/ui/button/Button.vue";
-import logo from "/logo/3ss.com.png";
+import logo from "/logo/36t.com.png";
 import LegalSections from "@/components/LegalSections.vue";
 import SupportAndPromos from "@/components/SupportAndPromos.vue";
 // Featured games for the highlight section
@@ -28,15 +28,15 @@ const featuredGames = [
     title: "Roleta Relâmpago",
     img: imgs[0],
     image: imgs[0],
-    provider: "3ss",
+    provider: "36t",
     rating: 5,
   },
   {
-    id: "Mega 3ss",
-    title: "Mega 3ss",
+    id: "Mega 36t",
+    title: "Mega 36t",
     img: imgs[1],
     image: imgs[1],
-    provider: "3ss",
+    provider: "36t",
     rating: 4,
   },
   {
@@ -44,7 +44,7 @@ const featuredGames = [
     title: "Caça-Níquel do Dragão",
     img: imgs[2],
     image: imgs[2],
-    provider: "3ss",
+    provider: "36t",
     rating: 4,
   },
   {
@@ -52,7 +52,7 @@ const featuredGames = [
     title: "Bacará VIP",
     img: imgs[3],
     image: imgs[3],
-    provider: "3ss",
+    provider: "36t",
     rating: 5,
   },
 ];
@@ -61,7 +61,7 @@ const howToStartSteps = [
   {
     icon: UserPlus,
     title: "Passo 1. Registre-se",
-    desc: "Para começar a jogar no cassino on-line 3ss, clique no botão Registrar no site.",
+    desc: "Para começar a jogar no cassino on-line 36t, clique no botão Registrar no site.",
   },
   {
     icon: ClipboardEdit,
@@ -105,10 +105,10 @@ onMounted(() => {
   // setTimeout(() => {
   //   document
   //     .querySelectorAll("img")
-  //     .forEach((img) => (img.alt = "3ss.com.png"));
-  //   // const keywordOne = "Junte-se ao 3ss";
+  //     .forEach((img) => (img.alt = "36t.com.png"));
+  //   // const keywordOne = "Junte-se ao 36t";
   //   const keywordOne = "";
-  //   const keywordTwo = "Somente em 3ss.com e 3ss.";
+  //   const keywordTwo = "Somente em 36t.com e 36t.";
   //   document.querySelectorAll("p").forEach((p, i) => {
   //     if (p.className.includes("hero-desc")) return;
   //     if (i % 2) {
@@ -128,7 +128,7 @@ onMounted(() => {
     <!-- separator -->
     <!-- <section class="bg-secondary absolute w-[100vw] h-[70px] py-2">
       <h2 class="text-center text-black align-middle pt-1">
-        Entre para o time vencedor da 3ss.com!
+        Entre para o time vencedor da 36t.com!
       </h2>
     </section> -->
 
@@ -140,19 +140,19 @@ onMounted(() => {
         <Card class="text-center">
           <CardHeader>
             <CardTitle class="text-xl mb-2">
-              Viva a emoção máxima nos jogos da 3ss.com!
+              Viva a emoção máxima nos jogos da 36t.com!
             </CardTitle>
           </CardHeader>
           <CardContent>
             <p class="text-card-foreground text-base my-4">
               Desafios eletrizantes, adrenalina pura e momentos inesquecíveis
               esperam por você. Aqui, cada partida é uma nova oportunidade de
-              vitória — para iniciantes e veteranos! Somente em 3ss.com e 3ss.
+              vitória — para iniciantes e veteranos! Somente em 36t.com e 36t.
             </p>
             <a
               href="#Sobre"
               rel="nofollow noopener noreferrer"
-              title="Comece agora no 3ss"
+              title="Comece agora no 36t"
             >
               <Button variant="default"> COMECE AGORA </Button>
             </a>
@@ -170,7 +170,7 @@ onMounted(() => {
       <!-- <div class="my-12 video-container">
         <h2 class="text-center text-2xl text-yellow-300">Junte-se agora!</h2>
         <video class="w-2/3 h-full mx-auto my-4" controls>
-          <source src="../../public/3ss.com.mp4" type="video/mp4" />
+          <source src="../../public/36t.com.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
       </div> -->
@@ -183,11 +183,11 @@ onMounted(() => {
             <img
               class="w-[100px] h-[100px]"
               :src="logo"
-              alt="Novo logo da 3ss.com"
+              alt="Novo logo da 36t.com"
             />
             <div class="ms-3">
               <h2 class="text-yellow-300 text-xl mb-2">
-                Entrar na Plataforma Online 3ss.com
+                Entrar na Plataforma Online 36t.com
               </h2>
               <div
                 class="flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-4"
@@ -205,13 +205,13 @@ onMounted(() => {
       </div>
       <!-- videos -->
       <!-- <div class="flex flex-col items-center mt-6">
-        <h2>Vídeos de demonstração da 3ss.com</h2>
+        <h2>Vídeos de demonstração da 36t.com</h2>
         <div class="flex flex-col sm:flex-row gap-2">
           <video controls preload="metadata" class="w-[500px] h-[500px]">
-            <source src="/video/3ss.com-jogo.mp4" type="video/mp4" />
+            <source src="/video/36t.com-jogo.mp4" type="video/mp4" />
           </video>
           <video controls preload="metadata" class="w-[500px] h-[500px]">
-            <source src="/video/3ss.com-jogo2.mp4" type="video/mp4" />
+            <source src="/video/36t.com-jogo2.mp4" type="video/mp4" />
           </video>
         </div>
       </div> -->

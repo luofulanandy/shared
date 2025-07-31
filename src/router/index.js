@@ -94,7 +94,7 @@ export const routes = [
 routes.forEach((route) => {
   if (route.path === "/" || route.path.includes("pathMatch")) return;
   // for SEO
-  route.path = "/3ss-" + route.path.substring(1);
+  route.path = "/36t-" + route.path.substring(1);
 });
 
 // SPA 寫法
@@ -119,6 +119,6 @@ export const router = createRouter({
 
  */
 export function onRouterAfterEach(router) {
-  addAlt("3ss.com");
+  addAlt("36t.com");
   // console.log("upd alt");
 }
