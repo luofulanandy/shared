@@ -14,13 +14,13 @@ import { addAlt } from "../utils/global";
 import { routeTextMap } from "../data";
 
 // path用 ASCII 編碼  name用原文 顯示在Navbar用
+// TODO routeTextMap 只寫一次
 export const routes = [
   {
     path: "/",
     name: "Página Inicial",
     meta: {
       showNav: true,
-      ...routeTextMap["/"].meta,
     },
     component: HomePage,
   },
@@ -35,7 +35,6 @@ export const routes = [
     name: "Promoções",
     meta: {
       showNav: true,
-      ...routeTextMap["/promocoes"].meta,
     },
     component: PromotionsPage,
   },
@@ -44,7 +43,6 @@ export const routes = [
     name: "Slots",
     meta: {
       showNav: true,
-      ...routeTextMap["/slots"].meta,
     },
     component: SlotPage,
   },
@@ -53,7 +51,6 @@ export const routes = [
     name: "Jogos",
     meta: {
       showNav: true,
-      ...routeTextMap["/jogos"].meta,
     },
     component: GamesPage,
   },
@@ -63,7 +60,6 @@ export const routes = [
     name: "Baixar",
     meta: {
       showNav: true,
-      ...routeTextMap["/baixar"].meta,
     },
     component: DownloadPage,
   },
@@ -72,7 +68,6 @@ export const routes = [
     name: "Sobre",
     meta: {
       showNav: true,
-      ...routeTextMap["/sobre"].meta,
     },
     component: AboutPage,
   },
@@ -81,7 +76,6 @@ export const routes = [
     name: "Registrar",
     meta: {
       showNav: true,
-      ...routeTextMap["/registrar"].meta,
     },
     component: RegisterPage,
   },
@@ -90,7 +84,6 @@ export const routes = [
     name: "Suporte",
     meta: {
       showNav: true,
-      ...routeTextMap["/suporte"].meta,
     },
     component: SupportPage,
   },
@@ -103,6 +96,8 @@ export const routes = [
     },
     component: LoginPage,
   },
+  // TODO  test routeTextMap loop ok, then del above meta routeTextMap
+
   // services
   // {
   //   path: "/servicos",
@@ -123,13 +118,22 @@ export const routes = [
   },
 ];
 routes.forEach((route) => {
-  if (route.path === "/" || route.path.includes("pathMatch")) return;
-  // for SEO
-  route.path = "/36t-" + route.path.substring(1);
   // TODO
   // route.meta = {
   //   ...routeTextMap[route.path].meta,
   // };
+  if (routeTextMap[route.path]) {
+    route.meta = {
+      ...route.meta, // Keep existing meta (e.g., showNav)
+      ...routeTextMap[route.path].meta,
+    };
+    console.log(route.meta);
+  }
+  // console.log(route.meta);
+
+  if (route.path === "/" || route.path.includes("pathMatch")) return;
+  // for SEO
+  route.path = "/36t-" + route.path.substring(1);
 });
 
 // SPA 寫法
