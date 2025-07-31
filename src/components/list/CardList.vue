@@ -80,5 +80,4 @@ const props = defineProps<{
   sectionTitle?: string;
   containerClass?: string;
 }>();
-console.log(props.cardList);
 </script>

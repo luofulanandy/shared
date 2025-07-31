@@ -19,7 +19,6 @@ import { onMounted, ref } from "vue";
 import { text, carnavalExperience, promotionCards } from "../data.js";
 import { useRouteBasedText } from "../composables/useRouteBasedText.js";
 import Button from "../components/ui/button/Button.vue";
-import logo from "/logo/36t.png";
 import LegalSections from "@/components/LegalSections.vue";
 import SupportAndPromos from "@/components/SupportAndPromos.vue";
 // Featured games for the highlight section
@@ -183,7 +182,7 @@ onMounted(() => {
           <div class="flex justify-center align-items-center py-5">
             <img
               class="w-[100px] h-[100px]"
-              :src="logo"
+              src="/logo/36t.png"
               alt="Novo logo da 36t.com"
             />
             <div class="ms-3">
