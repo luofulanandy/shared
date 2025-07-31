@@ -1,4 +1,4 @@
-const keyword = "36t"
+export const keyword = "36t"
 // 每頁hero 文字 h1, p tag 文字
 export const heroData = [
   // home
