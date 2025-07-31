@@ -14,7 +14,6 @@ import { addAlt } from "../utils/global";
 import { routeTextMap } from "../data";
 
 // path用 ASCII 編碼  name用原文 顯示在Navbar用
-// TODO routeTextMap 只寫一次
 export const routes = [
   {
     path: "/",
@@ -121,12 +120,10 @@ routes.forEach((route) => {
       ...route.meta, // Keep existing meta (e.g., showNav)
       ...routeTextMap[route.path].meta,
     };
-    console.log(route.meta);
   }
-  // console.log(route.meta);
 
+  // 加入前綴  SEO用
   if (route.path === "/" || route.path.includes("pathMatch")) return;
-  // for SEO
   route.path = "/36t-" + route.path.substring(1);
 });
 
@@ -136,20 +133,6 @@ export const router = createRouter({
   history: createWebHistory(),
   routes,
 });
-// router.beforeEach((to, from, next) => {
-// If the path does not end with .html and is not the root, redirect to .html version
-//   // # Original
-//   //   if (to.path !== "/" && !to.path.endsWith(".html")) {
-//   //     next({
-//   //       path: decodeURIComponent(to.path),
-//   //       query: to.query,
-//   //       hash: to.hash,
-//   //     });
-//   //   } else {
-//   //     next();
-//   //   }
-// });
-
  */
 export function onRouterAfterEach(router) {
   addAlt("36t.com");
