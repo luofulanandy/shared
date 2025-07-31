@@ -7,7 +7,17 @@ const __dirname = path.dirname(__filename);
 
 // ******************************
 // 取LOGO圖 (這個做法僅限雙向同步才可)
-const logoDir = "C:/Users/User/Documents/andy/3ss-logo";
+const logoDir = "H:\\.shortcut-targets-by-id\\12eFB7-z4e4-x4ZFt3acw20NcLwzaVCa5\\公司網站資料\\SE美編網站圖檔\\LOGO\\ANDY";
+
+// Get search argument from command line
+const searchArg = process.argv[2];
+if (!searchArg) {
+  console.error("Usage: node cpy-logo.js <search_string>");
+  console.error("Example: node cpy-logo.js 36t");
+  process.exit(1);
+}
+
+console.log(`Searching for images containing: "${searchArg}"`);
 
 try {
   if (!fs.existsSync(logoDir)) {
@@ -16,7 +26,10 @@ try {
   }
 
   const files = fs.readdirSync(logoDir);
-  const imageFile = files.find((f) => /\.(jpg|jpeg|png|svg)$/i.test(f));
+  const imageFile = files.find((f) => 
+    /\.(jpg|jpeg|png|svg)$/i.test(f) && 
+    f.toLowerCase().includes(searchArg.toLowerCase())
+  );
 
   if (imageFile) {
     const srcPath = path.join(logoDir, imageFile);
@@ -31,7 +44,7 @@ try {
 
     // 2. In 使用過, find exact file name and copy to public/img folder
     if (fs.existsSync(usedDest)) {
-      const publicImgDir = path.join(__dirname, "public", "img");
+      const publicImgDir = path.join(__dirname, "public", "logo");
       if (!fs.existsSync(publicImgDir)) {
         fs.mkdirSync(publicImgDir, { recursive: true });
       }
@@ -48,7 +61,8 @@ try {
       console.error(`File not found in 使用過: ${usedDest}`);
     }
   } else {
-    console.error("No image file found in", logoDir);
+    console.error(`No image file found containing "${searchArg}" in`, logoDir);
+    console.log("Available files:", files.filter(f => /\.(jpg|jpeg|png|svg)$/i.test(f)));
   }
 } catch (err) {
   console.error("Error during logo copy process:", err);
