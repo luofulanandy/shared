@@ -24,7 +24,7 @@ function copyFolderSync(from, to) {
 
 try {
   // 0. Prepare
-  execSync("npm run preBuild", { stdio: "inherit" });
+  // execSync("npm run preBuild", { stdio: "inherit" });
   // 1. Run build
   console.log("Running build...");
   execSync("npm run build", { stdio: "inherit" });
