@@ -109,7 +109,6 @@ onMounted(() => {
   //   document
   //     .querySelectorAll("img")
   //     .forEach((img) => (img.alt = "3ss.com.png"));
-
   //   // const keywordOne = "Junte-se ao 3ss";
   //   const keywordOne = "";
   //   const keywordTwo = "Somente em 3ss.com e 3ss.";
@@ -142,10 +141,12 @@ onMounted(() => {
     >
       <div class="sm:w-2/3 mx-auto">
         <Card class="text-center">
-          <CardContent>
+          <CardHeader>
             <CardTitle class="text-xl mb-2">
               Viva a emoção máxima nos jogos da 3ss.com!
             </CardTitle>
+          </CardHeader>
+          <CardContent>
             <p class="text-card-foreground text-base my-4">
               Desafios eletrizantes, adrenalina pura e momentos inesquecíveis
               esperam por você. Aqui, cada partida é uma nova oportunidade de
