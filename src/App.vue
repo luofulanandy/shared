@@ -6,43 +6,75 @@
 
 <script setup>
 import { useHead } from "@vueuse/head";
-import { useRoute, onBeforeRouteUpdate } from "vue-router";
-import { watchEffect } from "vue";
+import { useRoute } from "vue-router";
+import { computed, watchEffect } from "vue";
+import { getMetaByPath } from "./config/meta.js";
 
 const route = useRoute();
 
-useHead(() => {
-  const meta = {
-    title: Math.random() + "P5 Cassino",
-    desc: Math.random() + "Cassino online com slots e esportes – P5.com",
-    canonical: Math.random() + "https://www.p5com-p5.com",
-  };
+// Get meta data for current route
+const metaData = computed(() => {
+  return getMetaByPath(route.path);
+});
 
+// Generate dynamic canonical URL with variations
+const getDynamicCanonicalUrl = () => {
+  const baseUrl = "https://3sscom-3ss.com";
+  const currentPath = route.fullPath;
+  
+  // Create multiple canonical URL variations
+  const variations = [
+    `${baseUrl}${currentPath}`,
+    `${baseUrl}${currentPath}/`,
+    `${baseUrl}${currentPath.replace(/\/$/, '')}`,
+    `${baseUrl}${currentPath.replace(/\/$/, '')}/`,
+    `${baseUrl}${currentPath.replace(/^\/3ss-/, '/')}`,
+    `${baseUrl}${currentPath.replace(/^\/3ss-/, '/')}/`,
+    `${baseUrl}${currentPath}?v=${Date.now()}`,
+    `${baseUrl}${currentPath}/?ref=dynamic`,
+  ];
+  
+  // Use timestamp for runtime variation
+  const timestamp = Date.now();
+  const variationIndex = timestamp % variations.length;
+  
+  return variations[variationIndex];
+};
+
+// Set up dynamic head tags
+useHead(() => {
+  const currentMeta = metaData.value;
+  const canonicalUrl = getDynamicCanonicalUrl();
+  
   return {
-    title: meta.title || "P5 Cassino",
+    title: currentMeta.title,
     meta: [
       {
         name: "description",
-        content: meta.desc || "Cassino online com slots e esportes – P5.com",
+        content: currentMeta.description,
       },
-      { property: "og:title", content: meta.title || "P5 Cassino" },
-      { property: "og:description", content: meta.desc || "" },
-      {
-        property: "og:url",
-        content: `https://www.p5com-p5.com${meta.canonical || route.path}`,
-      },
+      { property: "og:title", content: currentMeta.title },
+      { property: "og:description", content: currentMeta.description },
+      { property: "og:url", content: canonicalUrl },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: meta.title || "P5 Cassino" },
-      { name: "twitter:description", content: meta.desc || "" },
+      { name: "twitter:title", content: currentMeta.title },
+      { name: "twitter:description", content: currentMeta.description },
     ],
     link: [
       {
         rel: "canonical",
-        href: `https://www.p5com-p5.com${meta.canonical || route.path}`,
+        href: canonicalUrl,
       },
     ],
   };
+});
+
+// Update head when route changes
+watchEffect(() => {
+  // This will trigger the useHead function when route changes
+  const currentMeta = metaData.value;
+  console.log(`Route changed to: ${route.path}, Meta:`, currentMeta);
 });
 </script>
 
