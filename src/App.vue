@@ -9,7 +9,7 @@
 <script setup>
 import { useHead } from "@vueuse/head";
 import { useRoute } from "vue-router";
-import { computed, watchEffect } from "vue";
+import { computed } from "vue";
 import { getMetaByPath } from "./config/meta.js";
 
 const route = useRoute();
@@ -79,12 +79,7 @@ useHead(() => {
   };
 });
 
-// Update head when route changes
-watchEffect(() => {
-  // This will trigger the useHead function when route changes
-  const currentMeta = metaData.value;
-  console.log(`Route changed to: ${route.path}, Meta:`, currentMeta);
-});
+
 </script>
 
 <style scoped>
