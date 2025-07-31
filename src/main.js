@@ -22,16 +22,3 @@ export const createApp = ViteSSG(
     });
   }
 );
-// main.js
-// ViteSSG integration: ViteSSG automatically provides the head instance as a parameter to the callback function. You don't need to manually create it with createHead().
-
-
-// export const createApp = ViteSSG(
-//   App,
-//   { routes, dirStyle: "nested" },
-//   ({ head }) => {
-//     head.push({
-//       htmlAttrs: { lang: "pt-BR" },
-//     });
-//   }
-// );

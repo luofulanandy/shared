@@ -1,7 +1,9 @@
 <template>
-  <div id="app">
+  <Navbar />
+  <main class="py-[80px] mx-[20px] sm:mx-[230px]">
     <router-view />
-  </div>
+  </main>
+  <Footer />
 </template>
 
 <script setup>
@@ -21,23 +23,23 @@ const metaData = computed(() => {
 const getDynamicCanonicalUrl = () => {
   const baseUrl = "https://3sscom-3ss.com";
   const currentPath = route.fullPath;
-  
+
   // Create multiple canonical URL variations
   const variations = [
     `${baseUrl}${currentPath}`,
     `${baseUrl}${currentPath}/`,
-    `${baseUrl}${currentPath.replace(/\/$/, '')}`,
-    `${baseUrl}${currentPath.replace(/\/$/, '')}/`,
-    `${baseUrl}${currentPath.replace(/^\/3ss-/, '/')}`,
-    `${baseUrl}${currentPath.replace(/^\/3ss-/, '/')}/`,
+    `${baseUrl}${currentPath.replace(/\/$/, "")}`,
+    `${baseUrl}${currentPath.replace(/\/$/, "")}/`,
+    `${baseUrl}${currentPath.replace(/^\/3ss-/, "/")}`,
+    `${baseUrl}${currentPath.replace(/^\/3ss-/, "/")}/`,
     `${baseUrl}${currentPath}?v=${Date.now()}`,
     `${baseUrl}${currentPath}/?ref=dynamic`,
   ];
-  
+
   // Use timestamp for runtime variation
   const timestamp = Date.now();
   const variationIndex = timestamp % variations.length;
-  
+
   return variations[variationIndex];
 };
 
@@ -45,8 +47,11 @@ const getDynamicCanonicalUrl = () => {
 useHead(() => {
   const currentMeta = metaData.value;
   const canonicalUrl = getDynamicCanonicalUrl();
-  
+
   return {
+    htmlAttrs: {
+      lang: "pt-BR",
+    },
     title: currentMeta.title,
     meta: [
       {
