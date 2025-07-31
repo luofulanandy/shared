@@ -18,6 +18,9 @@ import imgs from "../../public/img";
 import { onMounted, ref } from "vue";
 import { heroData, text, carnavalExperience, promotionCards } from "../data.js";
 import Button from "../components/ui/button/Button.vue";
+import Card from "../components/ui/card/Card.vue";
+import CardContent from "../components/ui/card/CardContent.vue";
+import CardTitle from "../components/ui/card/CardTitle.vue";
 import logo from "/logo/3ss.com.png";
 import LegalSections from "@/components/LegalSections.vue";
 import SupportAndPromos from "@/components/SupportAndPromos.vue";
@@ -138,23 +141,25 @@ onMounted(() => {
       class="py-[80px] flex justify-center px-4 mt-12 text-yellow-300"
     >
       <div class="sm:w-2/3 mx-auto">
-        <div class="bg-card rounded-lg shadow p-6 text-center">
-          <h2 class="text-xl font-bold text-yellow-300 mb-2">
-            Viva a emoção máxima nos jogos da 3ss.com!
-          </h2>
-          <p class="text-card-foreground text-base my-4">
-            Desafios eletrizantes, adrenalina pura e momentos inesquecíveis
-            esperam por você. Aqui, cada partida é uma nova oportunidade de
-            vitória — para iniciantes e veteranos! Somente em 3ss.com e 3ss.
-          </p>
-          <a
-            href="#Sobre"
-            rel="nofollow noopener noreferrer"
-            title="Comece agora no 3ss"
-          >
-            <Button variant="default"> COMECE AGORA </Button>
-          </a>
-        </div>
+        <Card class="text-center">
+          <CardContent>
+            <CardTitle class="text-xl mb-2">
+              Viva a emoção máxima nos jogos da 3ss.com!
+            </CardTitle>
+            <p class="text-card-foreground text-base my-4">
+              Desafios eletrizantes, adrenalina pura e momentos inesquecíveis
+              esperam por você. Aqui, cada partida é uma nova oportunidade de
+              vitória — para iniciantes e veteranos! Somente em 3ss.com e 3ss.
+            </p>
+            <a
+              href="#Sobre"
+              rel="nofollow noopener noreferrer"
+              title="Comece agora no 3ss"
+            >
+              <Button variant="default"> COMECE AGORA </Button>
+            </a>
+          </CardContent>
+        </Card>
       </div>
     </section>
     <div id="Sobre" class="">
