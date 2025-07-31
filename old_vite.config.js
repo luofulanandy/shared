@@ -6,7 +6,7 @@ import Components from "unplugin-vue-components/vite";
 
 import tailwind from "tailwindcss";
 import autoprefixer from "autoprefixer";
-
+// 
 export default defineConfig({
   css: {
     postcss: {
@@ -18,11 +18,15 @@ export default defineConfig({
     vue({
       include: [/\.vue$/],
     }),
+
     Components({
       extensions: ["vue"],
       include: [/\.vue$/, /\.vue\?vue/],
     }),
   ],
+  ssgOptions: {
+    dirStyle: "nested",
+  },
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
