@@ -10,13 +10,12 @@
 import { useHead } from "@vueuse/head";
 import { useRoute } from "vue-router";
 import { computed } from "vue";
-import { getMetaByPath } from "./config/meta.js";
 
 const route = useRoute();
 
 // Get meta data for current route
 const metaData = computed(() => {
-  return getMetaByPath(route.path);
+  return route.meta || { title: "36t.com", description: "Cassino online da 36t no Brasil" };
 });
 
 // Generate dynamic canonical URL with variations

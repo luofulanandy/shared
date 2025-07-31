@@ -33,8 +33,10 @@ if (!routesMatch) {
 
 // Parse the routes array
 const routesText = routesMatch[1];
+
+// More robust regex to handle the new meta format
 const routeMatches = routesText.matchAll(
-  /{\s*path:\s*"([^"]+)",\s*name:\s*"([^"]+)",\s*meta:\s*{\s*showNav:\s*(true|false)\s*}/g
+  /{\s*path:\s*"([^"]+)",\s*name:\s*"([^"]+)",\s*meta:\s*{[^}]*showNav:\s*(true|false)[^}]*}/g
 );
 
 const routes = [];
@@ -46,6 +48,12 @@ for (const match of routeMatches) {
   });
 }
 
+// Debug: Log found routes
+console.log("Found routes:", routes.length);
+routes.forEach(route => {
+  console.log(`- ${route.path} (${route.name}) - showNav: ${route.meta.showNav}`);
+});
+
 const publicRoutes = routes
   .filter((r) => r.meta && r.meta.showNav)
   .map((r) => {
@@ -54,10 +62,20 @@ const publicRoutes = routes
     return "/36t-" + r.path.substring(1);
   });
 
+// Debug: Log public routes
+console.log("Public routes:", publicRoutes);
+
+// Check if we have any routes to add
+if (publicRoutes.length === 0) {
+  console.error("No public routes found! Check the regex pattern.");
+  process.exit(1);
+}
+
 const branch = execSync("git rev-parse --abbrev-ref HEAD").toString().trim();
 const sitemap = new SitemapStream({ hostname: `https://${branch}` });
 
 publicRoutes.forEach((route) => {
+  console.log(`Adding to sitemap: ${route}`);
   sitemap.write({
     url: route,
     changefreq: "weekly",
