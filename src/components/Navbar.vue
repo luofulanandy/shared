@@ -103,19 +103,21 @@ const mobileMenuOpen = ref(false);
         >
           <div class="hidden lg:ml-6 lg:block">
             <div class="flex space-x-4">
-              <button
-                v-for="item in navItems"
-                :key="item.route"
-                :href="item.route"
-                :class="[
-                  'rounded-md px-3 py-2 text-sm font-medium hover:bg-gray-700 hover:text-white',
-                  item.isActive ? 'text-primary' : 'text-gray-300',
-                ]"
-                @click="onNavItemClick(item)"
-              >
-                {{ item.name }}
-              </button>
-              <a href="/3ss-jogos" style="display: none">Games</a>
+              <template v-for="item in navItems" :key="item.route">
+                <button
+                  :href="item.route"
+                  :class="[
+                    'rounded-md px-3 py-2 text-sm font-medium hover:bg-gray-700 hover:text-white',
+                    item.isActive ? 'text-primary' : 'text-gray-300',
+                  ]"
+                  @click="onNavItemClick(item)"
+                >
+                  {{ item.name }}
+                </button>
+                 <!-- 爬蟲用 -->
+                <a :href="item.route" style="display: none">{{ item.name }}</a>
+              </template>
+            </div>
           </div>
         </div>
         <!-- Right: Auth Buttons -->
