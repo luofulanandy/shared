@@ -20,20 +20,24 @@ const metaData = computed(() => {
 });
 
 // Generate dynamic canonical URL with variations
+// TODO refactor
 const getDynamicCanonicalUrl = () => {
   const baseUrl = "https://3sscom-3ss.com";
   const currentPath = route.fullPath;
 
+  // Clean the path to prevent double slashes
+  const cleanPath = currentPath.replace(/^\/+/, '/').replace(/\/+$/, '');
+  
   // Create multiple canonical URL variations
   const variations = [
-    `${baseUrl}${currentPath}`,
-    `${baseUrl}${currentPath}/`,
-    `${baseUrl}${currentPath.replace(/\/$/, "")}`,
-    `${baseUrl}${currentPath.replace(/\/$/, "")}/`,
-    `${baseUrl}${currentPath.replace(/^\/3ss-/, "/")}`,
-    `${baseUrl}${currentPath.replace(/^\/3ss-/, "/")}/`,
-    `${baseUrl}${currentPath}?v=${Date.now()}`,
-    `${baseUrl}${currentPath}/?ref=dynamic`,
+    `${baseUrl}${cleanPath}`,
+    `${baseUrl}${cleanPath}/`,
+    `${baseUrl}${cleanPath.replace(/\/$/, "")}`,
+    `${baseUrl}${cleanPath.replace(/\/$/, "")}/`,
+    `${baseUrl}${cleanPath.replace(/^\/3ss-/, "/")}`,
+    `${baseUrl}${cleanPath.replace(/^\/3ss-/, "/")}/`,
+    `${baseUrl}${cleanPath}?v=${Date.now()}`,
+    `${baseUrl}${cleanPath}/?ref=dynamic`,
   ];
 
   // Use timestamp for runtime variation
