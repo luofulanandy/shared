@@ -27,31 +27,31 @@ const data = {
   howToStartSteps: [
     {
       title: "Selecione Seu Jogo de Pesca Preferido",
-      desc: "Descubra o universo de jogos de pesca disponíveis na 36t.com e escolha aquele que mais chama sua atenção, como ‘Fishing Frenzy’ ou ‘Fish Hunter’. Cada jogo oferece uma experiência única, com diferentes níveis de desafio, gráficos envolventes e mecânicas inovadoras. Ao explorar as opções, você poderá encontrar títulos que se adaptam ao seu estilo de jogo, seja você um iniciante ou um pescador virtual experiente. Aproveite para ler as descrições e conferir as avaliações de outros jogadores, garantindo assim uma escolha certeira para sua diversão. Não se esqueça de experimentar diferentes jogos para ampliar suas chances de encontrar aquele que se tornará seu favorito e proporcionará horas de entretenimento e emoção.",
+      desc: "Descubra os jogos de pesca da 36t.com como 'Fishing Frenzy' e 'Fish Hunter'. Cada jogo oferece experiência única com gráficos envolventes. Encontre títulos que se adaptam ao seu estilo, seja iniciante ou experiente. Leia descrições e avaliações para escolher o jogo ideal.",
     },
     {
       title: "Configure o Valor da Sua Aposta",
-      desc: "Depois de selecionar o jogo ideal, ajuste o valor da sua aposta utilizando os controles intuitivos disponíveis na tela. Cada título permite que você personalize o valor apostado conforme seu orçamento e preferências, tornando a experiência acessível para todos os perfis de jogadores. Experimente diferentes estratégias de aposta para maximizar seus ganhos e aumentar a emoção a cada rodada. Lembre-se de jogar com responsabilidade, definindo limites que estejam de acordo com suas possibilidades. Com apostas flexíveis, você pode se divertir sem preocupações e aproveitar ao máximo cada momento nos jogos de pesca da 36t.com.",
+      desc: "Ajuste o valor da sua aposta usando os controles na tela. Personalize conforme seu orçamento e preferências. Experimente diferentes estratégias para maximizar ganhos. Jogue com responsabilidade, definindo limites adequados.",
     },
     {
       title: "Mire e Lance Sua Linha Virtual",
-      desc: "O objetivo principal é capturar o maior número possível de peixes utilizando sua vara de pesca virtual. Use o joystick ou os botões de controle para mirar com precisão nos peixes que nadam pela tela e, em seguida, pressione o botão de lançar para jogar a linha. Cada peixe capturado pode render prêmios e bônus especiais, tornando cada jogada uma nova oportunidade de vitória. Treine sua pontaria e desenvolva técnicas para aumentar suas chances de sucesso, aproveitando ao máximo os recursos oferecidos pelo jogo. Quanto mais você jogar, mais habilidoso se tornará, tornando a experiência ainda mais gratificante.",
+      desc: "Capture peixes usando sua vara de pesca virtual. Use joystick ou botões para mirar nos peixes e pressione para lançar a linha. Cada peixe capturado pode render prêmios e bônus. Treine sua pontaria para aumentar chances de sucesso.",
     },
     {
       title: "Aproveite ao Máximo os Bônus e Power-Ups",
-      desc: "Diversos jogos de pesca na 36t.com oferecem bônus exclusivos e power-ups que podem ser ativados durante as partidas. Fique atento a esses recursos especiais, pois eles podem ajudar a capturar peixes maiores, desbloquear rodadas extras ou multiplicar seus ganhos de forma significativa. Utilize os bônus no momento certo para potencializar seus resultados e transformar uma jogada comum em uma grande vitória. Explore todas as possibilidades e descubra as melhores estratégias para tirar proveito dessas vantagens, tornando sua experiência de jogo ainda mais emocionante e recompensadora.",
+      desc: "Jogos de pesca na 36t.com oferecem bônus exclusivos e power-ups. Eles ajudam a capturar peixes maiores e multiplicar ganhos. Use os bônus no momento certo para potencializar resultados.",
     },
     {
       title: "Desfrute de Gráficos e Sons Imersivos",
-      desc: "Enquanto se diverte nos jogos de pesca, aproveite os gráficos vibrantes e os efeitos sonoros realistas que tornam cada partida uma verdadeira aventura subaquática. Cada título foi desenvolvido para proporcionar uma experiência visual e auditiva envolvente, transportando você para cenários incríveis e cheios de detalhes. Sinta-se parte do universo dos jogos de pesca da 36t.com, onde cada desafio é acompanhado por trilhas sonoras animadas e animações de alta qualidade. Permita-se mergulhar de cabeça nessa experiência única e aproveite cada momento de diversão.",
+      desc: "Aproveite gráficos vibrantes e efeitos sonoros realistas que tornam cada partida uma aventura subaquática. Cada título oferece experiência visual e auditiva envolvente. Sinta-se parte do universo dos jogos de pesca da 36t.com.",
     },
     {
       title: "Saque Seus Prêmios com Facilidade",
-      desc: "Ao finalizar sua sessão de jogo, siga as instruções da plataforma para sacar seus ganhos de maneira rápida, prática e segura. A 36t.com oferece diferentes métodos de retirada, garantindo que você possa receber suas recompensas sem complicações. Fique atento aos requisitos e prazos para saque, e aproveite para consultar o suporte caso tenha dúvidas. Com um processo transparente e eficiente, você pode desfrutar de seus prêmios e celebrar suas conquistas sempre que desejar.",
+      desc: "Siga as instruções da plataforma para sacar seus ganhos de forma rápida e segura. A 36t.com oferece diferentes métodos de retirada. Fique atento aos requisitos e prazos para saque.",
     },
     {
       title: "Desejamos Boas Pescarias e Muito Sucesso!",
-      desc: "Com todas essas dicas, você está pronto para embarcar em uma jornada repleta de diversão e grandes prêmios nos jogos de pesca da 36t.com. Aproveite cada etapa, desafie seus limites e compartilhe suas conquistas com outros jogadores. Que a sorte esteja ao seu lado e que suas pescarias sejam sempre repletas de emoção, alegria e recompensas incríveis! Prepare-se para viver momentos inesquecíveis e tornar-se um verdadeiro campeão dos mares virtuais da 36t.com.",
+      desc: "Com essas dicas, você está pronto para embarcar em uma jornada de diversão e prêmios nos jogos de pesca da 36t.com. Aproveite cada etapa e desafie seus limites. Que a sorte esteja ao seu lado!",
     },
   ],
   cards: [

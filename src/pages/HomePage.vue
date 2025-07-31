@@ -61,17 +61,17 @@ const howToStartSteps = [
   {
     icon: UserPlus,
     title: "Passo 1. Registre-se",
-    desc: "Para começar a jogar no cassino on-line 36t, clique no botão Registrar no site.",
+    desc: "Clique no botão Registrar no site da 36t.",
   },
   {
     icon: ClipboardEdit,
     title: "Passo 2. Preencha seus dados",
-    desc: "Preencha todas as informações necessárias e passe para a próxima etapa!",
+    desc: "Preencha as informações necessárias.",
   },
   {
     icon: Gift,
     title: "Passo 3. Solicite seu prêmio",
-    desc: "Depois de completar o seu registro, você pode solicitar o seu bônus de boas-vindas para novos membros e começar a jogar!",
+    desc: "Solicite seu bônus de boas-vindas e comece a jogar!",
   },
 ];
 // Service features for the three-column section

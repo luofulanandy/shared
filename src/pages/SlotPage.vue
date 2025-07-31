@@ -27,31 +27,31 @@ const data = {
   howToStartSteps: [
     {
       title: "Escolha Seu Jogo Favorito",
-      desc: "Explore a variedade de jogos de pesca disponíveis na 36t.com e selecione aquele que mais desperta seu interesse, como ‘Fishing Frenzy’ ou ‘Fish Hunter’.",
+      desc: "Explore os jogos de pesca da 36t.com e selecione um que desperte seu interesse.",
     },
     {
       title: "Ajuste o Valor da Aposta",
-      desc: "Após escolher o jogo, defina o valor da sua aposta utilizando os controles na tela. Cada jogo permite personalizar o valor conforme seu orçamento e preferência.",
+      desc: "Defina o valor da sua aposta usando os controles na tela conforme seu orçamento.",
     },
     {
       title: "Aponte e Lance a Linha",
-      desc: "O objetivo é capturar peixes usando sua vara de pesca virtual. Utilize o joystick ou os botões para mirar nos peixes e pressione o botão de lançar para jogar a linha.",
+      desc: "Capture peixes usando sua vara de pesca virtual. Use joystick para mirar e pressione para lançar.",
     },
     {
       title: "Aproveite os Bônus Especiais",
-      desc: "Diversos jogos de pesca oferecem power-ups e bônus exclusivos. Fique atento a esses recursos, pois eles podem ajudar a capturar peixes maiores ou aumentar seus ganhos. Use-os no momento certo para potencializar seus resultados!",
+      desc: "Jogos oferecem power-ups e bônus. Use-os no momento certo para potencializar resultados!",
     },
     {
       title: "Desfrute da Experiência de Jogo",
-      desc: "Enquanto joga, aproveite os gráficos vibrantes e os efeitos sonoros imersivos que tornam a experiência ainda mais divertida. Cada título traz desafios e recompensas únicas.",
+      desc: "Aproveite gráficos vibrantes e efeitos sonoros imersivos que tornam a experiência divertida.",
     },
     {
       title: "Retire Seus Prêmios",
-      desc: "Quando terminar de jogar, siga as instruções da plataforma para sacar seus ganhos e garantir suas recompensas de forma rápida e segura.",
+      desc: "Siga as instruções da plataforma para sacar seus ganhos de forma rápida e segura.",
     },
     {
       title: "Boa sorte e ótimas pescarias!",
-      desc: "Com esses passos, você estará pronto para se divertir e conquistar grandes prêmios nos jogos de pesca da 36t.com.",
+      desc: "Com esses passos, você estará pronto para se divertir e conquistar prêmios na 36t.com.",
     },
   ],
   cards: [
