@@ -18,7 +18,6 @@ const { list, handleCardAction } = useCardList({ startIdx: 1, count: 10 });
 
 // Use route-based text
 const heroText = useRouteBasedText().h1;
-console.log(heroText.h1);
 // 定義顯示內容
 const data = {
   howToStartSteps: [
