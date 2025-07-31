@@ -1,7 +1,7 @@
 import path from "path";
 import { defineConfig } from "vite";
 import vue from "@vitejs/plugin-vue";
-import { VitePluginHead } from '@vueuse/head'
+import { VitePluginHead } from "@vueuse/head";
 import Components from "unplugin-vue-components/vite";
 
 import tailwind from "tailwindcss";
@@ -14,10 +14,10 @@ export default defineConfig({
     },
   },
   plugins: [
+    VitePluginHead(),
     vue({
       include: [/\.vue$/],
     }),
-    VitePluginHead(),
     Components({
       extensions: ["vue"],
       include: [/\.vue$/, /\.vue\?vue/],
