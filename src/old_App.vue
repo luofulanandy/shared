@@ -16,7 +16,7 @@ const canonicalUrl = computed(() => {
 const metaData = computed(() => {
   const result = getMetaByPath(route.path);
   return result;
-});
+});1221
 
 
 // Use watchEffect to ensure head is updated when route changes

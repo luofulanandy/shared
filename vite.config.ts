@@ -1,6 +1,7 @@
 import path from "path";
 import { defineConfig } from "vite";
 import vue from "@vitejs/plugin-vue";
+import { VitePluginHead } from '@vueuse/head'
 import Components from "unplugin-vue-components/vite";
 
 import tailwind from "tailwindcss";
@@ -16,6 +17,7 @@ export default defineConfig({
     vue({
       include: [/\.vue$/],
     }),
+    VitePluginHead(),
     Components({
       extensions: ["vue"],
       include: [/\.vue$/, /\.vue\?vue/],
@@ -24,21 +26,6 @@ export default defineConfig({
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
-    },
-  },
-  build: {
-    rollupOptions: {
-      output: {
-        assetFileNames: (assetInfo) => {
-          if (!assetInfo.name) return 'assets/[name].[ext]';
-          const info = assetInfo.name.split('.');
-          const ext = info[info.length - 1];
-          if (/png|jpe?g|svg|gif|tiff|bmp|ico/i.test(ext)) {
-            return `assets/img/[name].[ext]`;
-          }
-          return `assets/[name].[ext]`;
-        },
-      },
     },
   },
 });
