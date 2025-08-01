@@ -17,14 +17,14 @@
       <div class="flex flex-col sm:flex-row gap-4 justify-center">
         <button 
           @click="goBack" 
-          class="flex items-center justify-center gap-2 px-6 py-3 bg-gray-600 text-black rounded-lg hover:bg-gray-700 transition-colors"
+          class="flex items-center justify-center gap-2 px-6 py-3 bg-gray-600 rounded-lg hover:bg-gray-700 transition-colors"
         >
           <ArrowLeft class="h-5 w-5" />
           Go Back
         </button>
         <button 
           @click="goHome" 
-          class="flex items-center justify-center gap-2 px-6 py-3 bg-blue-600 text-black rounded-lg hover:bg-blue-700 transition-colors"
+          class="flex items-center justify-center gap-2 px-6 py-3 bg-blue-600  rounded-lg hover:bg-blue-700 transition-colors"
         >
           <Home class="h-5 w-5" />
           Go Home
