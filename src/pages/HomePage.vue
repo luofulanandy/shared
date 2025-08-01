@@ -1,10 +1,5 @@
 ﻿<script setup lang="ts">
 import PromoSection from "../components/PromoSection.vue";
-import Hero from "@/components/Hero.vue";
-import GameCard from "@/components/GameCard.vue";
-import GameList from "@/components/GameList.vue";
-import Footer from "@/components/Footer.vue";
-import FeaturedGamesDescription from "@/components/FeaturedGamesDescription.vue";
 import PromotionCards from "@/components/PromotionCards.vue";
 import TermsAndConditions from "@/components/TermsAndConditions.vue";
 import ImgCard from "@/components/ImgCard.vue";

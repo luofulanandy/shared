@@ -20,7 +20,6 @@ const heroText = useRouteBasedText().h1;
 const data = {
   promoSection: {
     title: "Jogos de Ação na 36t.com",
-    heroImg: "/banner/img (1).jpg", // or the actual URL if you want to hardcode it
   },
   gridSection: {
     title: "Entretenimento Garantido na 36t.com",
