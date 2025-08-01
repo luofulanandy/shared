@@ -5,7 +5,7 @@
         Jogue com segurança no cassino online 36t.com
       </h2>
       <img
-        src="/img/img (31).jpg"
+        src=""
         alt=""
         class="w-[300px] h-[300px] object-cover"
       />
