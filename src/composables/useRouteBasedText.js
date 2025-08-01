@@ -4,7 +4,7 @@ import { routeTextMap, keyword } from "../data.js";
 
 export function useRouteBasedText() {
   const route = useRoute();
-  const path = route.path.replace(keyword + "-", "").replace(/\/$/, "");
-  console.log(path);
-  return routeTextMap[path];
+  const path = route.path.replace(keyword + "-", "");
+  const formattedPath = path === "/" ? path : path.replace(/\/$/, "");
+  return routeTextMap[formattedPath];
 }
