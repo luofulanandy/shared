@@ -4,7 +4,7 @@
     <H2Section :h2Section="h2Text[0]" />
     <div class="flex flex-col justify-center items-center">
       <img
-        src="/img/img (32).jpg"
+        src="/img/img (28).jpg"
         alt=""
         class="w-[300px] h-[300px] object-cover"
       />
