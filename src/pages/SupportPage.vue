@@ -1,7 +1,7 @@
 <template>
   <section>
     <PromoSection :text="heroText" :textOnly="true" />
-    <H2Section :h2Section="h2SectionData" />
+    <H2Section :h2Section="h2Text[0]" />
     <div class="flex flex-col justify-center items-center">
       <img
         src="/img/img (32).jpg"
@@ -22,11 +22,7 @@ import { useRouteBasedText } from "@/composables/useRouteBasedText.js";
 
 // Use route-based text
 const heroText = useRouteBasedText().h1;
-
-const h2SectionData = {
-  title: "Como Entrar em Contato com o Suporte da 36t.com",
-  desc: "Entrar em contato com o Suporte da 36t.com é rápido e simples. A plataforma oferece diferentes canais de atendimento para garantir que todas as dúvidas sejam resolvidas da melhor forma. Ao acessar a área de suporte no site oficial, o jogador pode escolher entre chat online, e-mail ou formulário de contato. No chat, o atendimento é imediato, ideal para questões rápidas relacionadas a cassino online, apostas esportivas, bônus e pagamentos. Já o e-mail é recomendado para solicitações mais detalhadas ou envio de documentos. A 36t prioriza a segurança e a eficiência, oferecendo suporte em português para facilitar a comunicação. Independentemente do canal escolhido, a equipe está pronta para atender todos os usuários com agilidade."
-};
+const h2Text = useRouteBasedText().h2;
 
 const cardList = [
   {

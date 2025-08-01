@@ -16,16 +16,20 @@ const title = props.text.title;
     <div class="mx-auto text-center relative justify-center">
       <div class="flex flex-col lg:flex-row items-center justify-between gap-8">
         <!-- Text Content -->
-        <div class="flex flex-col items-start text-left order-2 lg:order-1">
-          <h1 class="text-3xl mb-4 text-yellow-300">
+        <div class="flex flex-col items-start text-center order-2 lg:order-1">
+          <h1 class="text-3xl mx-auto text-yellow-300">
             {{ title }}
           </h1>
-          <p class="mb-6 text-lg text-white hero-desc" v-html="props.text.desc"></p>
+          <p
+            class="mb-6 text-lg text-white hero-desc"
+            v-html="props.text.desc"
+          ></p>
           <a
             v-if="!textOnly"
             href="#Registrar"
             rel="nofollow noopener"
             title="Cadastre-se no 36t"
+            class="mx-auto"
           >
             <Button
               variant="default"

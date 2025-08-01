@@ -1,8 +1,8 @@
 <template>
   <section>
     <PromoSection :text="heroText" :textOnly="true" />
-    <H2Section :h2Section="data.h2Section[0]" />
-    <H2Section :h2Section="data.h2Section[1]" />
+    <H2Section :h2Section="h2Text[0]" />
+    <H2Section :h2Section="h2Text[1]" />
     <div class="flex flex-col justify-center items-center">
       <img
         src="/img/img (33).jpg"
@@ -23,6 +23,7 @@ import { useRouteBasedText } from "@/composables/useRouteBasedText.js";
 import H2Section from "@/components/H2Section.vue";
 
 const heroText = useRouteBasedText().h1;
+const h2Text = useRouteBasedText().h2;
 
 const cardList = [
   {
@@ -144,16 +145,6 @@ const data = {
       title: "Atendimento Personalizado",
       desc: "Nossa equipe de atendimento está disponível para ajudar você em todas as etapas: dúvidas sobre cadastro, depósitos, saques, promoções e muito mais. Entre em contato pelos nossos canais oficiais e receba suporte rápido, cordial e eficiente, sempre que precisar.",
       button: "Fale com o Suporte",
-    },
-  ],
-  h2Section: [
-    {
-      title: "Como Registrar 36t.com Passo a Passo",
-      desc: `Registrar 36t.com é simples, rápido e seguro. Para começar, acesse o site oficial da 36t.com e clique no botão “Registrar”. Preencha corretamente os dados solicitados, como nome, e‑mail e senha. Em seguida, confirme o cadastro através do link enviado para o seu e‑mail.<br/><br/>Após confirmar, sua conta já estará ativa e pronta para uso. Agora você poderá fazer login e acessar todos os recursos da plataforma: cassino online, caça‑níqueis, pôquer e apostas esportivas.<br/><br/>O processo de registrar 36t.com foi desenvolvido para ser fácil e intuitivo, garantindo a segurança dos seus dados e permitindo que você comece a jogar em poucos minutos.`,
-    },
-    {
-      title: "Atendimento Personalizado 36t.com",
-      desc: `A equipe de atendimento da 36t.com está sempre disponível para ajudar você em todas as etapas: desde dúvidas sobre cadastro na 36t, depósitos, saques e promoções até qualquer outra necessidade. Ao entrar em contato pelos canais oficiais da 36t.com, você recebe um suporte rápido, cordial e eficiente sempre que precisar. O objetivo da 36t é garantir que cada jogador tenha uma experiência tranquila e segura, contando com um atendimento dedicado em todos os momentos.`,
     },
   ],
 };

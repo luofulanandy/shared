@@ -17,6 +17,7 @@ const { list, handleCardAction } = useCardList({ startIdx: 20, count: 10 });
 
 // Use route-based text
 const heroText = useRouteBasedText().h1;
+const h2Text = useRouteBasedText().h2;
 
 // 定義顯示內容
 const data = {
@@ -73,12 +74,6 @@ const data = {
       button: "Jogue Agora e Conquiste Grandes Prêmios!",
     },
   ],
-  h2Section: [
-    {
-      title: "Slots e Jackpots no 36t.com Jogos",
-      desc: `Os slots e jackpots do 36t.com Jogos oferecem diversão e grandes oportunidades de prêmios para jogadores no Brasil. A plataforma conta com uma seleção completa de caça-níqueis clássicos e modernos, incluindo jogos temáticos e títulos com recursos avançados, como giros grátis, rodadas bônus e multiplicadores. Para quem busca grandes recompensas, os jackpots progressivos são destaque: a cada aposta feita por todos os jogadores, o prêmio cresce até que alguém acerte a combinação vencedora. No 36t.com, é possível jogar slots diretamente no navegador ou pelo aplicativo, com gráficos de alta qualidade e experiência fluida. Explore diferentes jogos, teste estratégias e aproveite as promoções e bônus oferecidos pela 36t para deixar cada giro ainda mais emocionante. No 36t.com Jogos, os slots são sinônimo de entretenimento e emoção a qualquer hora do dia.`,
-    },
-  ],
 };
 </script>
 
@@ -86,7 +81,7 @@ const data = {
   <div>
     <section>
       <PromoSection :text="heroText" :textOnly="true" />
-      <H2Section :h2Section="data.h2Section[0]" />
+      <H2Section :h2Section="h2Text[0]" />
       <div class="page-wrap mx-auto flex flex-col px-4">
         <!-- Hero -->
         <Hero imgUrl="/banner/img (3).jpg" />

@@ -1,21 +1,6 @@
 export const keyword = "36t";
-// 每頁hero 文字 h1, p tag 文字
-export const h2Section = [
-  {
-    title: "Bônus de Boas-Vindas no 36t.com",
-    desc: `O bônus de boas-vindas do 36t.com é a porta de entrada perfeita para novos jogadores que desejam aproveitar tudo o que o cassino online 36t tem a oferecer. Ao criar sua conta e realizar o primeiro depósito, você garante bônus exclusivos para usar em slots, cassino ao vivo e apostas esportivas. Essa promoção aumenta o saldo inicial e permite explorar mais jogos com menos risco. As regras são simples: cadastre-se, deposite e ative a oferta diretamente na área de promoções. Todos os detalhes, incluindo valor mínimo de depósito e requisitos de aposta, estão disponíveis na própria plataforma. Comece sua jornada no 36t.com com vantagens extras e descubra como o bônus de boas-vindas torna a experiência ainda mais emocionante e segura para quem está iniciando no mundo das apostas online.`,
-  },
-  {
-    title: "Jackpots Progressivos no 36t.com Slots",
-    desc: `Os jackpots progressivos do 36t.com Slots são ideais para quem busca grandes prêmios. Esses caça-níqueis acumulam parte das apostas feitas por todos os jogadores, aumentando o valor do prêmio a cada rodada até que alguém acerte a combinação vencedora. No 36t.com, há uma seleção especial de slots progressivos, oferecendo chances reais de ganhos expressivos em um ambiente seguro e confiável. Além disso, você pode acompanhar o crescimento do jackpot em tempo real, o que aumenta ainda mais a emoção de cada giro. Essa é a oportunidade perfeita para quem gosta de arriscar e tem como objetivo conquistar grandes recompensas jogando online.`,
-  },
-  {
-    title: "36t.com Login: Acesse Sua Conta em Segundos",
-    desc: `Fazer o login no 36t.com é simples e rápido, ideal para quem deseja acessar sua conta e começar a jogar em poucos minutos. Primeiro, acesse o site oficial 36t.com pelo navegador do seu computador ou celular. Em seguida, clique no botão “Login” localizado no canto superior direito da página inicial. Informe corretamente seu e‑mail e senha cadastrados e clique em Entrar para acessar sua conta.<br/><br/>
-    Depois de concluído o 36t.com Login, você terá acesso a todos os recursos da plataforma: cassino online, cassino ao vivo, apostas esportivas, slots e promoções exclusivas. Para mais segurança, é recomendado ativar a verificação em duas etapas disponível na conta. Caso tenha esquecido a senha, utilize a opção “Esqueci minha senha” para redefinir rapidamente.<br/><br/>
-    Com esse passo a passo, você garante um acesso seguro e imediato a toda a diversão e aos bônus que o 36t.com oferece.`,
-  },
-];
+// rules:
+// each h2 desc should be at least 50 words
 export const routeTextMap = {
   "/": {
     meta: {
@@ -116,6 +101,10 @@ export const routeTextMap = {
         title: "Sobre a 36t.com",
         desc: "A 36t.com é uma plataforma líder em jogos online, oferecendo slots, pôquer, esportes e promoções exclusivas com total segurança e confiança.",
       },
+      {
+        title: "Nossa Missão",
+        desc: "Na 36t.com, nossa missão é oferecer uma experiência de entretenimento digital que seja segura, moderna e emocionante para todos os usuários. Acreditamos que tecnologia e diversão devem caminhar juntas, e por isso desenvolvemos uma plataforma completa que reúne cassino online, caça-níqueis, pôquer e apostas esportivas em um único lugar.",
+      },
     ],
   },
   "/registrar": {
@@ -132,6 +121,10 @@ export const routeTextMap = {
       {
         title: "Cadastre-se na 36t.com",
         desc: "Registrar na 36t.com é rápido e seguro. Crie sua conta em poucos minutos e tenha acesso a cassino, slots e apostas esportivas exclusivas.",
+      },
+      {
+        title: "Por Que Registrar na 36t.com? Descubra os Benefícios da 36t",
+        desc: "Ao se registrar na 36t.com, você desbloqueia uma série de vantagens exclusivas criadas para oferecer a melhor experiência possível. Desde o acesso a jogos exclusivos da 36t até promoções personalizadas, cada usuário cadastrado faz parte de uma comunidade que valoriza segurança, transparência e inovação. A equipe da 36t.com trabalha constantemente para trazer novidades, suporte dedicado e um ambiente digital seguro onde você pode se divertir com tranquilidade. Além disso, quem se registra na 36t tem acesso prioritário a lançamentos, eventos especiais e recursos avançados, como histórico de jogos, controle de gastos e personalização de perfil. Não perca a chance de fazer parte de um universo onde o entretenimento é levado a sério e o usuário vem sempre em primeiro lugar. Cadastre-se na 36t.com agora e aproveite todos esses benefícios!",
       },
     ],
   },

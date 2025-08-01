@@ -1,8 +1,8 @@
 <template>
   <section>
     <PromoSection :text="heroText" :textOnly="true" />
-    <H2Section :h2Section="h2Section[0]" />
-    <H2Section :h2Section="h2Section[1]" />
+    <H2Section :h2Section="h2Text[0]" />
+    <H2Section :h2Section="h2Text[1]" />
     <CardList :cardList="cardList" />
     <!-- <PromoCards v-if="data.promoCards" :cards="data.promoCards" /> -->
   </section>
@@ -16,18 +16,8 @@ import H2Section from "@/components/H2Section.vue";
 
 // Use route-based text
 const heroText = useRouteBasedText().h1;
-
-const h2Section = [
-  {
-    title: "Quem Somos – 36t.com",
-    desc: `A 36t.com é uma plataforma inovadora dedicada a oferecer a melhor experiência em entretenimento digital. Desde a fundação da 36t.com, unimos tecnologia, segurança e diversão em um só lugar, criando um ambiente confiável e cheio de oportunidades para nossos usuários.<br/><br/>A equipe da 36t.com é formada por profissionais apaixonados por jogos, tecnologia e atendimento ao cliente, sempre empenhados em superar expectativas e criar novas possibilidades para a comunidade.<br/><br/>Nossos diferenciais:<br/>• Anos de experiência no mercado digital<br/>• Equipe multidisciplinar e apaixonada<br/>• Compromisso com a inovação<br/>• Foco total na satisfação do usuário<br/>• Ambiente seguro e transparente<br/><br/>Na 36t.com, acreditamos que o entretenimento online deve ser seguro, moderno e acessível para todos os jogadores.`,
-  },
-  {
-    title: "Nossa Missão – 36t.com",
-    desc: `Na 36t.com, nossa missão é oferecer uma experiência de entretenimento digital que seja segura, moderna e emocionante para todos os usuários. Acreditamos que tecnologia e diversão devem caminhar juntas, e por isso desenvolvemos uma plataforma completa que reúne cassino online, caça-níqueis, pôquer e apostas esportivas em um único lugar.<br/><br/>Trabalhamos para que a 36t.com seja referência em inovação e qualidade. Cada funcionalidade, promoção e recurso do nosso site e aplicativo é pensada para proporcionar mais praticidade, rapidez e transparência ao jogador.<br/><br/>Nossa equipe busca constantemente superar expectativas, oferecendo um ambiente de confiança, com suporte dedicado e ferramentas de proteção de dados avançadas. Queremos que cada usuário encontre na 36t.com um espaço onde a diversão seja segura e as oportunidades estejam sempre ao alcance.<br/><br/>Mais do que uma plataforma, a 36t.com tem a missão de transformar o entretenimento online em uma experiência única.`,
-  },
-];
-
+const h2Text = useRouteBasedText().h2;
+console.log(h2Text);
 const cardList = [
   {
     icon: "Building",

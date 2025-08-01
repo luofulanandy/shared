@@ -8,7 +8,6 @@ import CardTitle from "@/components/ui/card/CardTitle.vue";
 import CardContent from "@/components/ui/card/CardContent.vue";
 import PromoCards from '@/components/PromoCards.vue';
 import PromoSection from "@/components/PromoSection.vue";
-import { h2Section } from "@/data";
 import { useRouteBasedText } from "@/composables/useRouteBasedText.js";
 import H2Section from "@/components/H2Section.vue";
 import { useCardList } from "@/composables/useCardList";
@@ -18,6 +17,7 @@ const { list, handleCardAction } = useCardList({ startIdx: 10, count: 10 });
 
 // Use route-based text
 const heroText = useRouteBasedText().h1;
+const h2Text = useRouteBasedText().h2;
 
 // 定義顯示內容
 const data = {
@@ -80,7 +80,7 @@ const data = {
   <div>
     <section>
       <PromoSection :text="heroText" :textOnly="true" />
-      <H2Section :h2Section="h2Section[1]" />
+      <H2Section :h2Section="h2Text[0]" />
       <div class="page-wrap mx-auto flex flex-col px-4">
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">
           {{ data.promoSection.title }}

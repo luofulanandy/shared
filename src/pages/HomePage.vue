@@ -192,10 +192,10 @@ onMounted(() => {
               <div
                 class="flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-4"
               >
-                <Button variant="default" class="hover:scale-110 transition">
+                <Button variant="default" class="hover:scale-110 transition w-1/2">
                   Acessar Conta
                 </Button>
-                <Button variant="default" class="hover:scale-110 transition">
+                <Button variant="default" class="hover:scale-110 transition w-1/2">
                   Criar Conta
                 </Button>
               </div>
