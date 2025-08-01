@@ -8,9 +8,13 @@ import CardTitle from "@/components/ui/card/CardTitle.vue";
 import CardContent from "@/components/ui/card/CardContent.vue";
 import PromoCards from "@/components/PromoCards.vue";
 import { useCardList } from "@/composables/useCardList";
+import { useRouteBasedText } from "@/composables/useRouteBasedText";
 
 // Use the composable for game cards
 const { list, handleCardAction } = useCardList({ startIdx: 20, count: 10 });
+
+// Get hero text from route-based text
+const heroText = useRouteBasedText().h1;
 
 // 定義顯示內容
 const data = {
@@ -74,8 +78,9 @@ const data = {
   <div>
     <section>
       <div class="page-wrap mx-auto flex flex-col px-4">
+        <PromoSection :text="heroText" :textOnly="true" />
         <!-- Hero -->
-        <Hero imgUrl="/banner/img (3).jpg" :title="data.promoSection.title" />
+        <Hero imgUrl="/banner/img (3).jpg" />
 
         <!-- Grid Container  -->
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">
