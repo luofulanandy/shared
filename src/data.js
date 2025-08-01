@@ -4,161 +4,153 @@ export const keyword = "36t";
 export const routeTextMap = {
   "/": {
     meta: {
-      title: `36t.com – Cassino Online da 36t.com no Brasil`,
-      description: "description...",
+      title: `36t.com – A Central de Entretenimento Digital da 36t no Brasil`,
+      description: "Explore a 36t.com, sua principal fonte de entretenimento digital no Brasil. Apostas esportivas, jogos online e muito mais em uma plataforma segura e moderna.",
     },
     h1: {
-      title: "36t.com – Cassino Online da 36t no Brasil1",
-      desc: "O 36t.com é um dos cassinos online mais completos e modernos disponíveis no Brasil. Desenvolvido pela 36t, o site oferece uma ampla variedade de jogos de cassino online, incluindo caça-níqueis (slots), roleta, blackjack, baccarat e opções ao vivo com crupiês reais. Além disso, o 36t.com disponibiliza também apostas esportivas, combinando entretenimento e tecnologia de ponta.Os jogadores contam com bônus exclusivos, promoções semanais e um ambiente seguro para realizar depósitos e saques, inclusive com PIX. A plataforma da 36t é otimizada para computadores e dispositivos móveis, garantindo uma navegação rápida e intuitiva.Seja para iniciantes ou jogadores experientes, o 36t.com oferece diversão, segurança e promoções atrativas. Cadastre-se e descubra por que o cassino online 36t vem se tornando referência entre os apostadores brasileiros.",
+      title: "36t.com – Seu Destino para Diversão Digital de Alta Qualidade",
+      desc: "Na 36t.com, você acessa o que há de mais atual no entretenimento online. Com uma biblioteca completa de jogos como roleta, blackjack, caça-níqueis modernos e esportes ao vivo, nossa plataforma combina inovação e emoção em um só lugar. Desenvolvida para atender às preferências dos brasileiros, a 36t.com oferece uma navegação ágil em todos os dispositivos, além de bônus e promoções atrativas para novos e antigos usuários. Tudo isso com a confiança e segurança que você procura. Faça parte da comunidade 36t.com e viva experiências digitais incomparáveis.",
     },
     h2: [
       {
-        title: "Bônus de Boas-Vindas no 36t.com",
-        desc: "O bônus de boas-vindas do 36t.com é a porta de entrada perfeita para novos jogadores que desejam aproveitar tudo o que o cassino online 36t tem a oferecer. Ao criar sua conta e realizar o primeiro depósito, você garante bônus exclusivos para usar em slots, cassino ao vivo e apostas esportivas. Essa promoção aumenta o saldo inicial e permite explorar mais jogos com menos risco. As regras são simples: cadastre-se, deposite e ative a oferta diretamente na área de promoções. Todos os detalhes, incluindo valor mínimo de depósito e requisitos de aposta, estão disponíveis na própria plataforma. Comece sua jornada no 36t.com com vantagens extras e descubra como o bônus de boas-vindas torna a experiência ainda mais emocionante e segura para quem está iniciando no mundo das apostas online.",
+        title: "Boas-Vindas Exclusivas para Novos Usuários da 36t.com",
+        desc: "Quem se registra na 36t.com aproveita benefícios exclusivos desde o primeiro depósito. Ganhe vantagens extras para explorar os jogos disponíveis e aumente suas chances de vitória. O processo é rápido: crie sua conta, faça seu primeiro aporte e ative as promoções diretamente no painel de usuário. Todos os detalhes das ofertas estão disponíveis de forma transparente em nosso site.",
       },
     ],
   },
   "/promocoes": {
     meta: {
-      title: "36t.com – Promoções e Ofertas do Cassino 36t",
-      description:
-        "Acesse o 36t.com – Promoções imperdíveis da 36t com bônus de boas-vindas, cashback e ofertas especiais para cassino e apostas.",
+      title: "36t.com – Promoções, Cashback e Vantagens Únicas",
+      description: "Confira as campanhas promocionais da 36t.com com cashback, bônus e vantagens exclusivas em apostas esportivas e jogos digitais.",
     },
     h1: {
-      title: "Promoções 36t.com – Ofertas Exclusivas do Cassino",
-      desc: "Descubra as melhores promoções da 36t.com com bônus de boas-vindas, cashback e ofertas especiais. Aproveite campanhas exclusivas para cassino e apostas esportivas.",
+      title: "Ofertas da 36t.com – Vantagens Incríveis para Você",
+      desc: "Descubra as promoções mais vantajosas da 36t.com com recompensas especiais, bônus e retornos em dinheiro. Uma seleção de campanhas para quem busca diversão e retorno.",
     },
     h2: [
       {
-        title: "Bônus de Boas-Vindas na 36t.com",
-        desc: "O bônus de boas-vindas da 36t.com oferece vantagens exclusivas para novos jogadores. Cadastre-se e receba bônus generosos para slots, cassino ao vivo e apostas esportivas.",
+        title: "Ofertas Especiais para Quem Está Começando",
+        desc: "Usuários iniciantes contam com bônus exclusivos. Aproveite os primeiros passos com benefícios diferenciados, ideais para conhecer a plataforma e aumentar suas oportunidades nos jogos e apostas.",
       },
     ],
   },
   "/slots": {
     meta: {
-      title: "36t.com Slots – Caça-Níqueis Online da 36t",
-      description:
-        "No 36t.com Slots você encontra caça-níqueis online com bônus, rodadas grátis e jackpots progressivos em um cassino seguro no Brasil.",
+      title: "36t.com Slots – Máquinas Digitais com Grandes Recompensas",
+      description: "Explore os melhores jogos de slots na 36t.com com giros grátis, jackpots progressivos e total segurança para jogadores no Brasil.",
     },
     h1: {
-      title: "Slots 36t.com – Caça-Níqueis Online",
-      desc: "Jogue slots online na 36t.com com bônus, rodadas grátis e jackpots progressivos. Encontre caça-níqueis seguros e divertidos no melhor cassino do Brasil.",
+      title: "Slots 36t.com – Diversão com Recompensas Progressivas",
+      desc: "Na seção de slots da 36t.com, você encontra uma seleção rica em máquinas digitais com prêmios progressivos e giros gratuitos. Jogue com segurança em uma plataforma confiável e bem avaliada.",
     },
     h2: [
       {
-        title: "Jackpots Progressivos no 36t.com Slots",
-        desc: "Os jackpots progressivos do 36t.com Slots são ideais para quem busca grandes prêmios. Esses caça-níqueis acumulam parte das apostas feitas por todos os jogadores, aumentando o valor do prêmio a cada rodada até que alguém acerte a combinação vencedora.",
+        title: "Ganhos Crescentes nos Slots 36t.com",
+        desc: "Nossos jogos com jackpots acumulativos crescem a cada rodada jogada por qualquer usuário. Isso proporciona grandes oportunidades de vitória para quem acerta a combinação ideal.",
       },
     ],
   },
   "/jogos": {
     meta: {
-      title: "36t.com Jogos – Diversão Online e Bônus Especiais",
-      description:
-        "Descubra o 36t.com Jogos. Diversão online com slots, cassino ao vivo, blackjack e esportes. Bônus e promoções exclusivas da 36t.",
+      title: "36t.com Jogos – Diversão Variada e Benefícios Online",
+      description: "Navegue pela seção de jogos da 36t.com. Entretenimento ao vivo, esportes, slots e muito mais com recompensas e promoções exclusivas.",
     },
     h1: {
-      title: "Jogos 36t.com – Diversão Online Completa",
-      desc: "Explore os melhores jogos online na 36t.com. Slots, cassino ao vivo, blackjack e esportes com bônus e promoções exclusivas da 36t.",
+      title: "Jogos na 36t.com – Tudo em Um Só Lugar",
+      desc: "Explore uma variedade de jogos na 36t.com, incluindo apostas esportivas, blackjack, slots e opções com dealers ao vivo. Tudo com benefícios extras para usuários cadastrados.",
     },
     h2: [
       {
-        title: "Slots e Jackpots no 36t.com Jogos",
-        desc: "Os slots e jackpots do 36t.com Jogos oferecem diversão e grandes oportunidades de prêmios para jogadores no Brasil. A plataforma conta com uma seleção completa de caça-níqueis clássicos e modernos.",
+        title: "Jogos Clássicos e Modernos em um Só Portal",
+        desc: "A 36t.com oferece jogos digitais para todos os gostos, dos clássicos aos mais modernos, com bônus que aumentam sua experiência e chances de ganhar.",
       },
     ],
   },
   "/baixar": {
     meta: {
-      title: "Baixar 36t.com App – Instale Agora no Seu Celular",
-      description:
-        "Baixe o app 36t.com e jogue cassinos, slots e esportes no seu celular com rapidez e segurança. Download fácil para Android e iOS.",
+      title: "App 36t.com – Baixe Agora no iOS ou Android",
+      description: "Instale o aplicativo oficial da 36t.com e leve a diversão com você. Compatível com Android e iOS, oferece acesso rápido e seguro aos jogos e apostas.",
     },
     h1: {
-      title: "Baixar App 36t.com – Jogue no Celular",
-      desc: "Baixe o app 36t.com e jogue cassinos, slots e esportes no seu celular. Download fácil para Android e iOS com rapidez e segurança.",
+      title: "App Oficial 36t.com – Jogue no Celular ou Tablet",
+      desc: "Baixe o app da 36t.com e aproveite entretenimento digital, apostas e slots diretamente do seu smartphone. Segurança e performance na palma da mão.",
     },
     h2: [
       {
-        title: "App 36t.com – Jogue em Qualquer Lugar",
-        desc: "O app 36t.com permite jogar cassinos, slots e esportes no seu celular. Download disponível para Android e iOS com interface otimizada.",
+        title: "Jogue com Liberdade – Baixe o App da 36t.com",
+        desc: "Leve a experiência 36t.com para onde quiser. Disponível para Android e iOS, o app oferece interface fluida e recursos completos para jogar onde estiver.",
       },
     ],
   },
   "/sobre": {
     meta: {
-      title: "36t.com – Sobre a 36t e Sua Plataforma de Jogos",
-      description:
-        "Descubra a história da 36t.com, líder em jogos online. Slots, pôquer, esportes e promoções exclusivas com total segurança.",
+      title: "Sobre a 36t.com – Conheça Nossa Trajetória",
+      description: "Saiba mais sobre a 36t.com, referência em entretenimento digital. Uma história de confiança, tecnologia e inovação em apostas e jogos online.",
     },
     h1: {
-      title: "Sobre 36t.com – Nossa História",
-      desc: "Conheça a história da 36t.com, líder em jogos online. Slots, pôquer, esportes e promoções exclusivas com total segurança e confiança.",
+      title: "Quem Somos – A História da 36t.com",
+      desc: "A 36t.com é sinônimo de entretenimento digital de qualidade. Com anos de atuação no mercado, oferecemos uma plataforma robusta, segura e repleta de opções para diversão online.",
     },
     h2: [
       {
-        title: "Sobre a 36t.com",
-        desc: "A 36t.com é uma plataforma líder em jogos online, oferecendo slots, pôquer, esportes e promoções exclusivas com total segurança e confiança.",
+        title: "Conheça a 36t.com",
+        desc: "Plataforma de referência no Brasil, a 36t.com disponibiliza slots, poker, apostas e promoções com total credibilidade e suporte em português.",
       },
       {
-        title: "Nossa Missão",
-        desc: "Na 36t.com, nossa missão é oferecer uma experiência de entretenimento digital que seja segura, moderna e emocionante para todos os usuários. Acreditamos que tecnologia e diversão devem caminhar juntas, e por isso desenvolvemos uma plataforma completa que reúne cassino online, caça-níqueis, pôquer e apostas esportivas em um único lugar.",
+        title: "Missão e Compromisso da 36t.com",
+        desc: "Nossa missão é unir diversão e segurança em um só ambiente digital. Trabalhamos para entregar uma experiência inovadora, acessível e confiável para todos os nossos usuários.",
       },
     ],
   },
   "/registrar": {
     meta: {
-      title: "Registrar 36t.com – Cadastre-se na 36t com Segurança",
-      description:
-        "Crie sua conta na 36t.com em poucos minutos. Registrar 36t.com é rápido, seguro e dá acesso a cassino, slots e apostas esportivas exclusivas.",
+      title: "Crie Sua Conta na 36t.com – Cadastro Rápido e Seguro",
+      description: "Cadastre-se na 36t.com e comece a aproveitar jogos, apostas e promoções exclusivas com segurança total. Processo rápido e sem burocracia.",
     },
     h1: {
-      title: "Registrar na 36t.com – Cadastre-se Agora",
-      desc: "Crie sua conta na 36t.com em poucos minutos. Registrar é rápido, seguro e dá acesso a cassino, slots e apostas esportivas exclusivas.",
+      title: "Cadastro 36t.com – Comece em Poucos Passos",
+      desc: "Criar uma conta na 36t.com é simples. Garanta acesso a bônus, jogos e esportes digitais com total segurança. Entre agora e jogue com vantagens.",
     },
     h2: [
       {
-        title: "Cadastre-se na 36t.com",
-        desc: "Registrar na 36t.com é rápido e seguro. Crie sua conta em poucos minutos e tenha acesso a cassino, slots e apostas esportivas exclusivas.",
+        title: "Como Criar Sua Conta na 36t.com",
+        desc: "Complete o cadastro em poucos minutos e comece a se divertir com os melhores jogos do mercado. Aproveite as promoções exclusivas para usuários registrados.",
       },
       {
-        title: "Por Que Registrar na 36t.com? Descubra os Benefícios da 36t",
-        desc: "Ao se registrar na 36t.com, você desbloqueia uma série de vantagens exclusivas criadas para oferecer a melhor experiência possível. Desde o acesso a jogos exclusivos da 36t até promoções personalizadas, cada usuário cadastrado faz parte de uma comunidade que valoriza segurança, transparência e inovação. A equipe da 36t.com trabalha constantemente para trazer novidades, suporte dedicado e um ambiente digital seguro onde você pode se divertir com tranquilidade. Além disso, quem se registra na 36t tem acesso prioritário a lançamentos, eventos especiais e recursos avançados, como histórico de jogos, controle de gastos e personalização de perfil. Não perca a chance de fazer parte de um universo onde o entretenimento é levado a sério e o usuário vem sempre em primeiro lugar. Cadastre-se na 36t.com agora e aproveite todos esses benefícios!",
+        title: "Por Que se Registrar na 36t.com",
+        desc: "Ao se cadastrar, você desbloqueia recursos premium, promoções personalizadas e prioridade em eventos especiais. Tudo isso em um ambiente digital seguro e moderno.",
       },
     ],
   },
   "/suporte": {
     meta: {
-      title: "Suporte – 36t.com | Ajuda e Atendimento 24h",
-      description:
-        "Acesse o Suporte – 36t.com e receba ajuda 24h em português. Atendimento para depósitos, jogos, bônus e cadastro na 36t.",
+      title: "Ajuda 36t.com – Atendimento Online 24 Horas",
+      description: "Precisa de ajuda? O suporte da 36t.com está disponível 24h por dia em português. Atendimento rápido para dúvidas, depósitos, bônus e muito mais.",
     },
     h1: {
-      title: "Suporte 36t.com – Atendimento 24h",
-      desc: "Acesse o suporte da 36t.com e receba ajuda 24h em português. Atendimento completo para depósitos, jogos, bônus e cadastro.",
+      title: "Suporte da 36t.com – Ajuda Sempre que Precisar",
+      desc: "Nosso time de atendimento está disponível a qualquer hora para resolver dúvidas e prestar suporte sobre jogos, depósitos, bônus e cadastro.",
     },
     h2: [
       {
-        title: "Suporte 36t.com – 24h por Dia",
-        desc: "O suporte da 36t.com está disponível 24h por dia em português. Atendimento completo para depósitos, jogos, bônus e cadastro.",
+        title: "Atendimento 24h da 36t.com",
+        desc: "Oferecemos suporte contínuo em português, com uma equipe pronta para ajudar em qualquer questão relacionada à sua experiência na 36t.com.",
       },
     ],
   },
   "/login": {
     meta: {
-      title: "36t.com Login – Entrar na Plataforma 36t",
-      description:
-        "Use o 36t.com Login para acessar rapidamente sua conta, apostar em esportes e aproveitar cassino online, bônus e promoções da 36t.",
+      title: "Login 36t.com – Entre na Sua Conta e Comece a Jogar",
+      description: "Use o login da 36t.com para acessar sua conta, apostar com segurança e aproveitar todas as vantagens da plataforma em segundos.",
     },
     h1: {
-      title: "Login 36t.com – Acesse Sua Conta",
-      desc: "Use o login da 36t.com para acessar rapidamente sua conta. Aposte em esportes e aproveite cassino online, bônus e promoções exclusivas.",
+      title: "Acesse Sua Conta na 36t.com com Facilidade",
+      desc: "Entre agora na 36t.com e comece a jogar. Faça login para explorar jogos, apostas e promoções exclusivas disponíveis para você.",
     },
     h2: [
       {
-        title: "36t.com Login: Acesse Sua Conta em Segundos",
-        desc: "Fazer o login no 36t.com é simples e rápido, ideal para quem deseja acessar sua conta e começar a jogar em poucos minutos. Primeiro, acesse o site oficial 36t.com pelo navegador do seu computador ou celular.",
+        title: "Login Rápido e Seguro na 36t.com",
+        desc: "Acesse sua conta com apenas alguns cliques. Basta ir ao site oficial da 36t.com e utilizar seu login para desbloquear todos os recursos disponíveis.",
       },
     ],
   },
