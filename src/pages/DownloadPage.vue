@@ -134,40 +134,6 @@
           </svg>
         </a>
 
-        <section
-          class="mb-4 bg-primaryrounded-lg shadow-md overflow-hidden p-4 sm:p-6"
-        >
-          <div class="flex items-start mb-4">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              viewBox="0 0 24 24"
-              fill="currentColor"
-              class="w-6 h-6 text-primary mr-3 flex-shrink-0"
-            >
-              <path
-                fill-rule="evenodd"
-                d="M12.586 2.586a2 2 0 00-2.828 0L6.343 5.025A2 2 0 005.025 6.343L2.586 9.757a2 2 0 000 2.828l2.439 3.414a2 2 0 001.318 1.318l3.414 2.439a2 2 0 002.828 0l3.414-2.439a2 2 0 001.318-1.318l2.439-3.414a2 2 0 000-2.828L18.975 6.343a2 2 0 00-1.318-1.318L14.243 2.586zM12 13.364l4.95-4.95a1 1 0 111.414 1.414l-5.657 5.657a1 1 0 01-1.414 0L7.343 9.828a1 1 0 011.414-1.414L12 11.536V13.364z"
-                clip-rule="evenodd"
-              ></path>
-            </svg>
-            <p class="text-sm leading-relaxed" v-html="section.safetyText"></p>
-          </div>
-
-          <div class="space-y-2">
-            <div class="flex justify-between items-center">
-              <p class="text-sm">Versão Atual:</p>
-              <p class="text-sm font-medium">
-                {{ section.version }}
-              </p>
-            </div>
-            <div class="flex justify-between items-center">
-              <p class="text-sm">Atualizado em:</p>
-              <p class="text-sm font-medium">
-                {{ section.updatedOn }}
-              </p>
-            </div>
-          </div>
-        </section>
       </div>
     </div>
   </div>
@@ -251,11 +217,6 @@ const iosSections = [
       </span>`,
     downloadLink: "",
     downloadText: "Baixe o App 36t.com Agora",
-    safetyText: `Aplicativo oficial e genuíno, verificado para sua segurança. Baixe com confiança.`,
-    version: "V2.3.5",
-    updatedOn: "2024-03-15",
-    fileSize: "Approx. 45 MB",
-    supportLink: "",
   },
 ];
 addKeywords();
