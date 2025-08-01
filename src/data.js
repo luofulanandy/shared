@@ -30,48 +30,48 @@ export const routeTextMap = {
       title: "36t.com – Promoções, Cashback e Vantagens Únicas",
       description: "Confira as campanhas promocionais da 36t.com com cashback, bônus e vantagens exclusivas em apostas esportivas e jogos digitais.",
     },
-    h1: {
-      title: "Ofertas da 36t.com – Vantagens Incríveis para Você",
-      desc: "Descubra as promoções mais vantajosas da 36t.com com recompensas especiais, bônus e retornos em dinheiro. Uma seleção de campanhas para quem busca diversão e retorno.",
-    },
-    h2: [
-      {
-        title: "Ofertas Especiais para Quem Está Começando",
-        desc: "Usuários iniciantes contam com bônus exclusivos. Aproveite os primeiros passos com benefícios diferenciados, ideais para conhecer a plataforma e aumentar suas oportunidades nos jogos e apostas. Nossa equipe de suporte está sempre disponível para esclarecer dúvidas e orientar sobre as melhores estratégias para aproveitar ao máximo cada oferta disponível.",
-      },
-    ],
+    // h1: {
+    //   title: "Ofertas da 36t.com – Vantagens Incríveis para Você",
+    //   desc: "Descubra as promoções mais vantajosas da 36t.com com recompensas especiais, bônus e retornos em dinheiro. Uma seleção de campanhas para quem busca diversão e retorno.",
+    // },
+    // h2: [
+    //   {
+    //     title: "Ofertas Especiais para Quem Está Começando",
+    //     desc: "Usuários iniciantes contam com bônus exclusivos. Aproveite os primeiros passos com benefícios diferenciados, ideais para conhecer a plataforma e aumentar suas oportunidades nos jogos e apostas. Nossa equipe de suporte está sempre disponível para esclarecer dúvidas e orientar sobre as melhores estratégias para aproveitar ao máximo cada oferta disponível.",
+    //   },
+    // ],
   },
   "/slots": {
     meta: {
       title: "36t.com Slots – Máquinas Digitais com Grandes Recompensas",
       description: "Explore os melhores jogos de slots na 36t.com com giros grátis, jackpots progressivos e total segurança para jogadores no Brasil.",
     },
-    h1: {
-      title: "Slots 36t.com – Diversão com Recompensas Progressivas",
-      desc: "Na seção de slots da 36t.com, você encontra uma seleção rica em máquinas digitais com prêmios progressivos e giros gratuitos. Jogue com segurança em uma plataforma confiável e bem avaliada.",
-    },
-    h2: [
-      {
-        title: "Ganhos Crescentes nos Slots 36t.com",
-        desc: "Nossos jogos com jackpots acumulativos crescem a cada rodada jogada por qualquer usuário. Isso proporciona grandes oportunidades de vitória para quem acerta a combinação ideal. Cada aposta contribui para o crescimento do prêmio, criando uma atmosfera de expectativa e emoção que torna cada giro ainda mais especial e recompensador.",
-      },
-    ],
+    // h1: {
+    //   title: "Slots 36t.com – Diversão com Recompensas Progressivas",
+    //   desc: "Na seção de slots da 36t.com, você encontra uma seleção rica em máquinas digitais com prêmios progressivos e giros gratuitos. Jogue com segurança em uma plataforma confiável e bem avaliada.",
+    // },
+    // h2: [
+    //   {
+    //     title: "Ganhos Crescentes nos Slots 36t.com",
+    //     desc: "Nossos jogos com jackpots acumulativos crescem a cada rodada jogada por qualquer usuário. Isso proporciona grandes oportunidades de vitória para quem acerta a combinação ideal. Cada aposta contribui para o crescimento do prêmio, criando uma atmosfera de expectativa e emoção que torna cada giro ainda mais especial e recompensador.",
+    //   },
+    // ],
   },
   "/jogos": {
     meta: {
       title: "36t.com Jogos – Diversão Variada e Benefícios Online",
       description: "Navegue pela seção de jogos da 36t.com. Entretenimento ao vivo, esportes, slots e muito mais com recompensas e promoções exclusivas.",
     },
-    h1: {
-      title: "Jogos na 36t.com – Tudo em Um Só Lugar",
-      desc: "Explore uma variedade de jogos na 36t.com, incluindo apostas esportivas, blackjack, slots e opções com dealers ao vivo. Tudo com benefícios extras para usuários cadastrados.",
-    },
-    h2: [
-      {
-        title: "Jogos Clássicos e Modernos em um Só Portal",
-        desc: "A 36t.com oferece jogos digitais para todos os gostos, dos clássicos aos mais modernos, com bônus que aumentam sua experiência e chances de ganhar. Nossa plataforma é constantemente atualizada com novos títulos e funcionalidades, garantindo que você sempre tenha acesso às últimas novidades do mercado de entretenimento digital.",
-      },
-    ],
+    // h1: {
+    //   title: "Jogos na 36t.com – Tudo em Um Só Lugar",
+    //   desc: "Explore uma variedade de jogos na 36t.com, incluindo apostas esportivas, blackjack, slots e opções com dealers ao vivo. Tudo com benefícios extras para usuários cadastrados.",
+    // },
+    // h2: [
+    //   {
+    //     title: "Jogos Clássicos e Modernos em um Só Portal",
+    //     desc: "A 36t.com oferece jogos digitais para todos os gostos, dos clássicos aos mais modernos, com bônus que aumentam sua experiência e chances de ganhar. Nossa plataforma é constantemente atualizada com novos títulos e funcionalidades, garantindo que você sempre tenha acesso às últimas novidades do mercado de entretenimento digital.",
+    //   },
+    // ],
   },
   "/baixar": {
     meta: {

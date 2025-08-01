@@ -10,7 +10,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const source =
   "H:\\.shortcut-targets-by-id\\1I5Sh1wRs7zrpUBrpwBFKoRO6H1Bw2Er9\\512x512";
 const usedFolder = path.join(source, "使用過_Andy");
-const dest = path.join(__dirname, "src", "assets", "img");
+const dest = path.join(__dirname, "public", "img");
 
 // Ensure the destination and used folders exist
 if (!fs.existsSync(dest)) fs.mkdirSync(dest, { recursive: true });
