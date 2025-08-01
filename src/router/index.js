@@ -12,7 +12,7 @@ import SupportPage from "../pages/SupportPage.vue";
 import ServicesPage from "../pages/ServicesPage.vue";
 import { addAlt } from "../utils/global";
 import { routeTextMap } from "../data";
-
+ 
 // path用 ASCII 編碼  name用原文 顯示在Navbar用
 export const routes = [
   {
