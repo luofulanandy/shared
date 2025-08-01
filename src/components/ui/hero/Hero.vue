@@ -1,5 +1,5 @@
 <template>
-  <h2 class="text-3xl font-bold mb-8 text-center text-primary">
+  <h2 v-if="title" class="text-3xl font-bold mb-8 text-center text-primary">
     {{ title }}
   </h2>
   <div class="mx-auto mb-8 sm:h-[400px] overflow-hidden">
@@ -8,5 +8,5 @@
 </template>
 
 <script setup lang="ts">
-defineProps<{ imgUrl: string; title: string }>();
+defineProps<{ imgUrl: string; title?: string }>();
 </script>

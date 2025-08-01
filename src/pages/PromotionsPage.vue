@@ -7,10 +7,15 @@ import CardHeader from "@/components/ui/card/CardHeader.vue";
 import CardTitle from "@/components/ui/card/CardTitle.vue";
 import CardContent from "@/components/ui/card/CardContent.vue";
 import PromoCards from "@/components/PromoCards.vue";
+import PromoSection from "@/components/PromoSection.vue";
 import { useCardList } from "@/composables/useCardList";
+import { useRouteBasedText } from "@/composables/useRouteBasedText";
 
 // Use the composable for game cards
 const { list, handleCardAction } = useCardList({ startIdx: 1, count: 10 });
+
+// Get hero text from route-based text
+const heroText = useRouteBasedText().h1;
 
 // 定義顯示內容
 const data = {
@@ -57,7 +62,8 @@ const data = {
   promoCards: [
     {
       emoji: "🎯",
-      title: "Estratégia e Diversão: Prêmios com os Jogos de Estratégia da 36t.com!",
+      title:
+        "Estratégia e Diversão: Prêmios com os Jogos de Estratégia da 36t.com!",
       desc: `Os jogos de estratégia na Plataforma 36t.com oferecem uma experiência única e emocionante que combina tática com diversão. Os jogadores são imersos em ambientes táticos vibrantes, onde podem desenvolver diferentes estratégias, cada uma com suas próprias recompensas e bônus. A emoção está na jogabilidade dinâmica, onde precisão e planejamento são essenciais para conquistar grandes prêmios. Com gráficos impressionantes e efeitos sonoros envolventes, esses jogos criam uma atmosfera imersiva que faz com que os jogadores queiram retornar sempre. Além disso, a 36t.com frequentemente oferece promoções e bônus exclusivos para jogos de estratégia, aumentando ainda mais suas chances de ganhar. Junte-se à diversão e descubra como você pode conquistar grandes recompensas com estratégia na Plataforma 36t.com!`,
       button: "Jogar Jogos de Estratégia Agora!",
     },
@@ -68,8 +74,10 @@ const data = {
 <template>
   <div>
     <section class="page-wrap">
+      <PromoSection :text="heroText" :textOnly="true" />
+
       <!-- Hero -->
-      <Hero imgUrl="/banner/img (1).jpg" :title="data.promoSection.title" />
+      <Hero imgUrl="/banner/img (1).jpg" />
 
       <!-- Grid Container  -->
       <h2 class="text-3xl font-bold mb-8 text-center text-primary">
