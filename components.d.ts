@@ -33,7 +33,7 @@ declare module 'vue' {
     GameList: typeof import('./src/components/GameList.vue')['default']
     GamesSection: typeof import('./src/components/variants/GamesSection.vue')['default']
     H2Section: typeof import('./src/components/H2Section.vue')['default']
-    Hero: typeof import('./src/components/ui/hero/Hero.vue')['default']
+    Hero: typeof import('./src/components/Hero.vue')['default']
     HeroSwiper: typeof import('./src/components/HeroSwiper.vue')['default']
     HowToStart: typeof import('./src/components/HowToStart.vue')['default']
     ImgCard: typeof import('./src/components/ImgCard.vue')['default']
