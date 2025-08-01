@@ -1,10 +1,16 @@
-const modules = import.meta.glob("./img (*.jpg", { eager: true });
-const imgs = Object.keys(modules)
+// Support both old pattern img (n).jpg and new pattern img-n.jpg
+const oldModules = import.meta.glob("./img (*.jpg", { eager: true });
+const newModules = import.meta.glob("./img-*.jpg", { eager: true });
+
+// Combine both patterns
+const allModules = { ...oldModules, ...newModules };
+
+const imgs = Object.keys(allModules)
   .sort((a, b) => {
-    // Extract the number inside parentheses for sorting: img (3).png
-    const numA = Number(a.match(/\((\d+)\)/)?.[1]);
-    const numB = Number(b.match(/\((\d+)\)/)?.[1]);
+    // Extract the number for sorting: img (3).jpg or img-3.jpg
+    const numA = Number(a.match(/\((\d+)\)/)?.[1] || a.match(/img-(\d+)\.jpg/)?.[1]);
+    const numB = Number(b.match(/\((\d+)\)/)?.[1] || b.match(/img-(\d+)\.jpg/)?.[1]);
     return numA - numB;
   })
-  .map((key) => modules[key].default.replace("/public", ""));
+  .map((key) => allModules[key].default.replace("/public", ""));
 export default imgs;

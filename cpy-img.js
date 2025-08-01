@@ -70,7 +70,7 @@ selectedImageFiles.forEach((imageFile) => {
 function getNextImageIndex(dest) {
   const files = fs.readdirSync(dest);
   let maxIndex = 0;
-  const regex = /^img \((\d+)\)\.jpg$/i;
+  const regex = /^img-(\d+)\.jpg$/i;
   for (const file of files) {
     const match = file.match(regex);
     if (match) {
@@ -86,7 +86,7 @@ function renameAndConvertToJpg(src, dest, files) {
   for (const file of files) {
     const srcPath = path.join(src, file);
     if (fs.lstatSync(srcPath).isFile()) {
-      const newFileName = `img (${counter}).jpg`;
+      const newFileName = `img-${counter}.jpg`;
       const destPath = path.join(dest, newFileName);
 
       // Convert to JPG using sharp
