@@ -43,12 +43,12 @@ export const routeTextMap = {
   },
   "/slots": {
     meta: {
-      title: "36t.com Slots – Máquinas Digitais com Grandes Recompensas",
-      description: "Explore os melhores jogos de slots na 36t.com com giros grátis, jackpots progressivos e total segurança para jogadores no Brasil.",
+      title: "36t Slots – Caça-Níqueis e Jackpots na Plataforma Oficial",
+      description: "Jogue 36t Slots e descubra caça-níqueis clássicos e modernos com jackpots progressivos, bônus e promoções exclusivas da 36t no Brasil.",
     },
     h1: {
-      title: "Slots 36t.com – Diversão com Recompensas Progressivas",
-      desc: "Na seção de slots da 36t.com, você encontra uma seleção rica em máquinas digitais com prêmios progressivos e giros gratuitos. Jogue com segurança em uma plataforma confiável e bem avaliada.",
+      title: "36t Slots – Caça-Níqueis e Jackpots na Plataforma Oficial",
+      desc: "Os 36t Slots são destaque na plataforma oficial da 36t, oferecendo uma experiência completa para os amantes de caça-níqueis online.<br/><br/>Com uma enorme variedade de jogos, você encontra desde slots clássicos até títulos modernos com jackpots progressivos, onde cada giro pode transformar sua sorte.<br/><br/>Na seção 36t Slots, os jogadores aproveitam gráficos de alta qualidade, temas variados e recursos inovadores, como rodadas grátis e bônus especiais. Todos os jogos são otimizados para funcionar em computadores e dispositivos móveis, garantindo diversão em qualquer lugar.<br/><br/>Além disso, a 36t oferece promoções exclusivas para os fãs de slots, incluindo rodadas grátis, torneios semanais e bônus de depósito. Com segurança, praticidade e suporte 24h, os 36t Slots são perfeitos para quem quer diversão e chances reais de ganhar.<br/><br/>Descubra agora por que a seção de slots da 36t é uma das mais completas do Brasil.",
     },
     // h2: [
     //   {
@@ -59,12 +59,12 @@ export const routeTextMap = {
   },
   "/jogos": {
     meta: {
-      title: "36t.com Jogos – Diversão Variada e Benefícios Online",
-      description: "Navegue pela seção de jogos da 36t.com. Entretenimento ao vivo, esportes, slots e muito mais com recompensas e promoções exclusivas.",
+      title: "36t Jogos – Cassino Online Completo e Seguro",
+      description: "No 36t Jogos você encontra slots, esportes e cassino ao vivo. Diversão, bônus especiais e jackpots na plataforma oficial 36t.",
     },
     h1: {
-      title: "Jogos na 36t.com – Tudo em Um Só Lugar",
-      desc: "Explore uma variedade de jogos na 36t.com, incluindo apostas esportivas, blackjack, slots e opções com dealers ao vivo. Tudo com benefícios extras para usuários cadastrados.",
+      title: "36t Jogos – Slots, Esportes e Cassino na Plataforma Oficial",
+      desc: "Os 36t Jogos reúnem tudo o que você procura em entretenimento online na plataforma oficial 36t.<br/><br/>Aqui, os jogadores têm acesso a uma ampla seleção de títulos que incluem slots modernos, jogos de cassino ao vivo como roleta, blackjack e baccarat, além de apostas esportivas em tempo real.<br/><br/>Com tecnologia de ponta e interface intuitiva, os 36t Jogos oferecem qualidade em gráficos, jogabilidade fluida e segurança total em todas as sessões. Além disso, a 36t conta com promoções exclusivas, bônus de boas-vindas e rodadas grátis que tornam sua experiência ainda mais emocionante.<br/><br/>Todos os jogos são otimizados para computador e dispositivos móveis, garantindo acesso fácil onde quer que você esteja. Aposte, jogue e divirta-se em um ambiente seguro e confiável.<br/><br/>Descubra por que os 36t Jogos são uma referência para quem busca diversão online no Brasil.",
     },
     // h2: [
     //   {
@@ -75,12 +75,12 @@ export const routeTextMap = {
   },
   "/baixar": {
     meta: {
-      title: "App 36t.com – Baixe Agora no iOS ou Android",
-      description: "Instale o aplicativo oficial da 36t.com e leve a diversão com você. Compatível com Android e iOS, oferece acesso rápido e seguro aos jogos e apostas.",
+      title: "Baixar 36t – Jogue Online com o App da Plataforma Oficial",
+      description: "Com o Baixar 36t, aposte e jogue direto no celular. Cassino, apostas esportivas e bônus exclusivos da plataforma oficial 36t.",
     },
     h1: {
-      title: "App Oficial 36t.com – Jogue no Celular ou Tablet",
-      desc: "Baixe o app da 36t.com e aproveite diversão virtual, apostas e slots diretamente do seu smartphone. Segurança e performance na palma da mão.",
+      title: "Baixar 36t – App Oficial da Plataforma 36t para Android e iOS",
+      desc: "O Baixar 36t é a forma mais prática de acessar a plataforma oficial 36t direto do seu celular.<br/><br/>Com o aplicativo oficial, disponível para Android e iOS, você leva toda a experiência da 36t para onde quiser, jogando slots, cassino ao vivo, roleta, blackjack e apostas esportivas com total comodidade.<br/><br/>Ao baixar o app 36t, você garante acesso rápido, login seguro e a possibilidade de aproveitar promoções exclusivas criadas especialmente para os usuários do aplicativo. Além disso, depósitos e saques podem ser feitos com agilidade usando PIX e outros métodos seguros.<br/><br/>O 36t app oferece interface moderna, desempenho rápido e suporte em português 24 horas. Baixar 36t é simples: acesse o site oficial, siga as instruções e aproveite uma plataforma completa no seu dispositivo.<br/><br/>Com o app 36t, jogar ficou ainda mais fácil e divertido.",
     },
     h2: [
       {
@@ -91,12 +91,12 @@ export const routeTextMap = {
   },
   "/sobre": {
     meta: {
-      title: "Sobre a 36t.com – Conheça Nossa Trajetória",
-      description: "Saiba mais sobre a 36t.com, referência em diversão virtual. Uma história de confiança, tecnologia e inovação em apostas e jogos online.",
+      title: "Sobre 36t – Conheça a Plataforma Oficial 36t",
+      description: "Saiba tudo sobre a 36t: plataforma oficial de cassino, apostas esportivas, bônus e segurança para jogadores no Brasil.",
     },
     h1: {
-      title: "Quem Somos – A História da 36t.com",
-      desc: "A 36t.com é sinônimo de diversão virtual de qualidade. Com anos de atuação no mercado, oferecemos uma plataforma robusta, segura e repleta de opções para entretenimento online.",
+      title: "Tudo Sobre a 36t: A Plataforma de Jogos Mais Completa do Brasil",
+      desc: "A página Sobre 36t apresenta tudo o que você precisa saber sobre a plataforma oficial 36t, referência em cassino online, apostas esportivas e jogos ao vivo no Brasil.<br/><br/>Criada para unir tecnologia, segurança e diversão, a 36t oferece um ambiente moderno com centenas de opções de entretenimento: slots, roleta, blackjack, baccarat e apostas esportivas em tempo real. Além disso, disponibiliza bônus de boas-vindas, promoções frequentes e suporte 24h em português, garantindo uma experiência completa para iniciantes e apostadores experientes.<br/><br/>Com métodos de pagamento rápidos como PIX, design responsivo e um aplicativo otimizado, a 36t permite jogar no computador ou no celular com total praticidade.<br/><br/>Se você busca uma plataforma segura, inovadora e reconhecida, conheça agora mesmo tudo Sobre a 36t e descubra por que ela é uma das melhores opções para diversão online no Brasil.",
     },
     h2: [
       {
@@ -111,12 +111,12 @@ export const routeTextMap = {
   },
   "/registrar": {
     meta: {
-      title: "Crie Sua Conta na 36t.com – Cadastro Rápido e Seguro",
-      description: "Cadastre-se na 36t.com e comece a aproveitar jogos, apostas e promoções exclusivas com segurança total. Processo rápido e sem burocracia.",
+      title: "Registrar 36t – Crie Sua Conta na Plataforma Oficial",
+      description: "Registrar 36t é rápido e seguro. Abra sua conta na plataforma oficial 36t e aproveite slots, esportes e bônus exclusivos",
     },
     h1: {
-      title: "Cadastro 36t.com – Comece em Poucos Passos",
-      desc: "Criar uma conta na 36t.com é simples. Garanta acesso a bônus, jogos e esportes digitais com total segurança. Entre agora e jogue com vantagens.",
+      title: "Registrar 36t – Crie Sua Conta e Jogue na Plataforma Oficial",
+      desc: "Registrar-se na 36t é simples, rápido e seguro.<br/><br/>Ao fazer o registrar 36t na plataforma oficial, você garante acesso imediato a um ambiente completo de slots, cassino ao vivo e apostas esportivas.<br/><br/>Para criar sua conta, basta acessar o site oficial da 36t, clicar em Registrar, preencher seus dados básicos e confirmar o cadastro. Em poucos minutos você estará pronto para aproveitar bônus de boas-vindas, rodadas grátis e promoções exclusivas.<br/><br/>A plataforma oficial 36t oferece pagamentos seguros via PIX, suporte em português 24h e interface otimizada para desktop e celular. Após se registrar, você poderá fazer depósitos, sacar ganhos e participar de eventos e torneios.<br/><br/>Não perca tempo: registrar 36t é o primeiro passo para entrar em uma das plataformas mais modernas e confiáveis do Brasil. Abra sua conta e descubra todas as vantagens da 36t hoje mesmo!",
     },
     h2: [
       {
@@ -131,12 +131,12 @@ export const routeTextMap = {
   },
   "/suporte": {
     meta: {
-      title: "Ajuda 36t.com – Atendimento Online 24 Horas",
-      description: "Precisa de ajuda? O suporte da 36t.com está disponível 24h por dia em português. Atendimento rápido para dúvidas, depósitos, bônus e muito mais.",
+      title: "36t Suporte – Atendimento 24h na Plataforma Oficial",
+      description: "Precisa de ajuda? O 36t Suporte oferece atendimento em português 24h para jogadores de cassino, slots e apostas esportivas.",
     },
     h1: {
-      title: "Suporte da 36t.com – Ajuda Sempre que Precisar",
-      desc: "Nosso time de atendimento está disponível a qualquer hora para resolver dúvidas e prestar suporte sobre jogos, depósitos, bônus e cadastro.",
+      title: "36t Suporte – Atendimento Oficial 24h em Português",
+      desc: "O 36t Suporte é o canal oficial de atendimento da plataforma 36t, desenvolvido para oferecer assistência rápida, segura e em português para todos os jogadores.<br/><br/>Disponível 24 horas por dia, o suporte 36t ajuda com cadastro, login, depósitos via PIX, saques, promoções e dúvidas sobre jogos, garantindo uma experiência tranquila e sem complicações.<br/><br/>O acesso ao 36t Suporte pode ser feito diretamente pelo site oficial, pelo chat ao vivo ou pelo aplicativo da plataforma. Assim, você tem sempre um canal aberto para esclarecer questões ou resolver problemas, seja no cassino ao vivo, apostas esportivas ou slots.<br/><br/>Com uma equipe especializada e pronta para ajudar, o suporte oficial 36t reforça o compromisso da marca com segurança, transparência e qualidade no atendimento. Conte com o 36t Suporte sempre que precisar de ajuda durante sua jornada na plataforma.",
     },
     h2: [
       {
@@ -147,12 +147,12 @@ export const routeTextMap = {
   },
   "/login": {
     meta: {
-      title: "Login 36t.com – Entre na Sua Conta e Comece a Jogar",
-      description: "Use o login da 36t.com para acessar sua conta, apostar com segurança e aproveitar todas as vantagens da plataforma em segundos.",
+      title: "36t Login – Entrar e Apostar Online na 36t",
+      description: "Use o 36t Login para acessar sua conta e jogar slots, apostas esportivas e cassino. Plataforma 36t segura com suporte 24h.",
     },
     h1: {
-      title: "Acesse Sua Conta na 36t.com com Facilidade",
-      desc: "Entre agora na 36t.com e comece a jogar. Faça login para explorar jogos, apostas e promoções exclusivas disponíveis para você.",
+      title: "Login 36t: Entre com Segurança no Cassino e Apostas",
+      desc: "O 36t Login é o seu acesso exclusivo à plataforma oficial 36t, onde você encontra tudo em um só lugar: slots, cassino ao vivo, apostas esportivas e promoções exclusivas.<br/><br/>Ao fazer login na sua conta 36t, você tem acesso imediato a todos os recursos e vantagens da plataforma.<br/><br/>Para entrar, basta acessar o site oficial ou aplicativo da 36t, clicar em Login, inserir seus dados e confirmar. Em poucos segundos, você poderá jogar, participar de torneios, depositar via PIX e resgatar bônus exclusivos.<br/><br/>O 36t Login garante navegação segura, tecnologia avançada para proteção de dados e suporte em português 24h.<br/><br/>Ainda não tem conta? Faça seu cadastro, ative os bônus e comece agora a aproveitar tudo o que a 36t oferece. Entrar no 36t Login é o primeiro passo para jogar com confiança no Brasil.",
     },
     h2: [
       {

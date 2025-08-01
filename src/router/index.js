@@ -28,7 +28,6 @@ export const routes = [
   //   name: "Products",
   //   component: ProductPage,
   // },
-  // 含圖片卡片頁面
   {
     path: "/promocoes",
     name: "Promoções",
@@ -53,23 +52,6 @@ export const routes = [
     },
     component: GamesPage,
   },
-  {
-    path: "/registrar",
-    name: "Registrar",
-    meta: {
-      showNav: true,
-    },
-    component: RegisterPage,
-  },
-  {
-    path: "/suporte",
-    name: "Suporte",
-    meta: {
-      showNav: true,
-    },
-    component: SupportPage,
-  },
-  // END 含圖片卡片頁面
   // 不圖片卡片頁面
   {
     path: "/baixar",
@@ -86,6 +68,23 @@ export const routes = [
       showNav: true,
     },
     component: AboutPage,
+  },
+  // END 不圖片卡片頁面
+  {
+    path: "/registrar",
+    name: "Registrar",
+    meta: {
+      showNav: true,
+    },
+    component: RegisterPage,
+  },
+  {
+    path: "/suporte",
+    name: "Suporte",
+    meta: {
+      showNav: true,
+    },
+    component: SupportPage,
   },
   {
     path: "/login",
