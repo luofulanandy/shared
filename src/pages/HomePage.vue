@@ -3,7 +3,6 @@ import PromoSection from "../components/PromoSection.vue";
 import Hero from "@/components/Hero.vue";
 import GameCard from "@/components/GameCard.vue";
 import GameList from "@/components/GameList.vue";
-import PromotionalBanner from "@/components/PromotionalBanner.vue";
 import Footer from "@/components/Footer.vue";
 import FeaturedGamesDescription from "@/components/FeaturedGamesDescription.vue";
 import PromotionCards from "@/components/PromotionCards.vue";
@@ -21,7 +20,9 @@ import { useRouteBasedText } from "../composables/useRouteBasedText.js";
 import Button from "../components/ui/button/Button.vue";
 import LegalSections from "@/components/LegalSections.vue";
 import SupportAndPromos from "@/components/SupportAndPromos.vue";
+import H2Section from "@/components/H2Section.vue";
 // Featured games for the highlight section
+/* 
 const featuredGames = [
   {
     id: "Roleta Relâmpago",
@@ -56,51 +57,18 @@ const featuredGames = [
     rating: 5,
   },
 ];
-
-const howToStartSteps = [
-  {
-    icon: UserPlus,
-    title: "Passo 1. Registre-se",
-    desc: "Clique no botão Registrar no site da 36t.",
-  },
-  {
-    icon: ClipboardEdit,
-    title: "Passo 2. Preencha seus dados",
-    desc: "Preencha as informações necessárias.",
-  },
-  {
-    icon: Gift,
-    title: "Passo 3. Solicite seu prêmio",
-    desc: "Solicite seu bônus de boas-vindas e comece a jogar!",
-  },
-];
-// Service features for the three-column section
-const serviceFeatures = [
-  {
-    icon: "GiftIcon",
-    title: "Bônus Diários",
-    desc: "Ganhe recompensas todos os dias ao jogar!",
-  },
-  {
-    icon: "LockClosedIcon",
-    title: "Segurança Garantida",
-    desc: "Proteção total para seus dados e transações.",
-  },
-  {
-    icon: "BoltIcon",
-    title: "Pagamentos Rápidos",
-    desc: "Saques e depósitos instantâneos.",
-  },
-];
+ */
 
 const randomizer = true ? true : false;
 const alignmentClass = randomizer ? "text-center" : "text-left";
+// Use route-based text
 const heroText = useRouteBasedText().h1;
+const h2Text = useRouteBasedText().h2;
 // const faqs = faq.map((item) => ({
 //   question: item.title,
 //   answer: item.description,
 // }));
-// 經常性變更，直接批次改img alt
+// 經常性變更，直接批次改img alt (SSG不適用)
 onMounted(() => {
   // setTimeout(() => {
   //   document
@@ -119,7 +87,6 @@ onMounted(() => {
   //   });
   // }, 1);
 });
-// END
 </script>
 
 <template>
@@ -139,15 +106,13 @@ onMounted(() => {
       <div class="sm:w-2/3 mx-auto">
         <Card class="text-center">
           <CardHeader>
-            <CardTitle class="text-xl mb-2">
-              Viva a emoção máxima nos jogos da 36t.com!
+            <CardTitle class="mb-2">
+              {{ h2Text[0].title }}
             </CardTitle>
           </CardHeader>
           <CardContent>
             <p class="text-card-foreground text-base my-4">
-              Desafios eletrizantes, adrenalina pura e momentos inesquecíveis
-              esperam por você. Aqui, cada partida é uma nova oportunidade de
-              vitória — para iniciantes e veteranos! Somente em 36t.com e 36t.
+              {{ h2Text[0].desc }}
             </p>
             <a
               href="#Sobre"
@@ -162,7 +127,8 @@ onMounted(() => {
     </section>
     <div id="Sobre" class="">
       <!-- *** 這裡動態加入不同元素跟排版 *** -->
-      <SupportAndPromos sectionClass="py-8 text-white text-center" />
+      <H2Section :h2Section="h2Text[1]" />
+      <H2Section :h2Section="h2Text[2]" />
       <!-- <HowToStart :steps="howToStartSteps" /> -->
       <PromotionCards :cards="promotionCards" />
       <!-- <FAQ :faqs="faqs" theme="dark" class="my-12" /> -->

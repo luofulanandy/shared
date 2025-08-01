@@ -24,6 +24,8 @@ import { useRouteBasedText } from "@/composables/useRouteBasedText.js";
 const heroText = useRouteBasedText().h1;
 const h2Text = useRouteBasedText().h2;
 
+// Card list containing support and help information sections
+// These cards provide different types of support and assistance to users
 const cardList = [
   {
     icon: "HelpCircle",
@@ -49,7 +51,7 @@ const cardList = [
     icon: "Headphones",
     bg: "bg-white",
     title: "Atendimento ao Cliente",
-    description: `Nossa equipe de atendimento está disponível para ajudar você em todas as etapas da sua experiência. Seja para esclarecer dúvidas, resolver problemas técnicos ou receber sugestões, nosso suporte é rápido, cordial e eficiente. Entre em contato pelos nossos canais oficiais e receba assistência personalizada sempre que precisar.`,
+    description: `Nossa equipe de atendimento está disponível para auxiliar você em todas as etapas da sua experiência. Seja para esclarecer dúvidas, resolver problemas técnicos ou receber sugestões, nosso suporte é rápido, cordial e eficiente. Entre em contato pelos nossos canais oficiais e receba assistência personalizada sempre que precisar.`,
     list: [
       "Chat ao vivo 24/7",
       "Suporte por e-mail",

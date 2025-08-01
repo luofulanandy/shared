@@ -53,6 +53,23 @@ export const routes = [
     },
     component: GamesPage,
   },
+  {
+    path: "/registrar",
+    name: "Registrar",
+    meta: {
+      showNav: true,
+    },
+    component: RegisterPage,
+  },
+  {
+    path: "/suporte",
+    name: "Suporte",
+    meta: {
+      showNav: true,
+    },
+    component: SupportPage,
+  },
+  // END 含圖片卡片頁面
   // 不圖片卡片頁面
   {
     path: "/baixar",
@@ -69,22 +86,6 @@ export const routes = [
       showNav: true,
     },
     component: AboutPage,
-  },
-  {
-    path: "/registrar",
-    name: "Registrar",
-    meta: {
-      showNav: true,
-    },
-    component: RegisterPage,
-  },
-  {
-    path: "/suporte",
-    name: "Suporte",
-    meta: {
-      showNav: true,
-    },
-    component: SupportPage,
   },
   {
     path: "/login",

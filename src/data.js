@@ -1,20 +1,27 @@
 export const keyword = "36t";
 // rules:
-// each h2 desc should be at least 50 words
 export const routeTextMap = {
   "/": {
     meta: {
-      title: `36t.com – A Central de Entretenimento Digital da 36t no Brasil`,
-      description: "Explore a 36t.com, sua principal fonte de entretenimento digital no Brasil. Apostas esportivas, jogos online e muito mais em uma plataforma segura e moderna.",
+      title: `36t.com – A Central de Diversão Online da 36t no Brasil`,
+      description: "Explore a 36t.com, sua principal fonte de diversão online no Brasil. Apostas esportivas, jogos digitais e muito mais em uma plataforma segura e moderna.",
     },
     h1: {
-      title: "36t.com – Seu Destino para Diversão Digital de Alta Qualidade",
-      desc: "Na 36t.com, você acessa o que há de mais atual no entretenimento online. Com uma biblioteca completa de jogos como roleta, blackjack, caça-níqueis modernos e esportes ao vivo, nossa plataforma combina inovação e emoção em um só lugar. Desenvolvida para atender às preferências dos brasileiros, a 36t.com oferece uma navegação ágil em todos os dispositivos, além de bônus e promoções atrativas para novos e antigos usuários. Tudo isso com a confiança e segurança que você procura. Faça parte da comunidade 36t.com e viva experiências digitais incomparáveis.",
+      title: "36t.com – Seu Destino para Diversão Online de Alta Qualidade",
+      desc: "Na 36t.com, você acessa o que há de mais atual no entretenimento virtual. Com uma biblioteca completa de jogos como roleta, blackjack, caça-níqueis modernos e esportes ao vivo, nossa plataforma combina inovação e emoção em um só lugar. Desenvolvida para atender às preferências dos brasileiros, a 36t.com oferece uma navegação ágil em todos os dispositivos, além de bônus e promoções atrativas para novos e antigos usuários. Tudo isso com a confiança e segurança que você procura. Faça parte da comunidade 36t.com e viva experiências virtuais incomparáveis.",
     },
     h2: [
       {
         title: "Boas-Vindas Exclusivas para Novos Usuários da 36t.com",
-        desc: "Quem se registra na 36t.com aproveita benefícios exclusivos desde o primeiro depósito. Ganhe vantagens extras para explorar os jogos disponíveis e aumente suas chances de vitória. O processo é rápido: crie sua conta, faça seu primeiro aporte e ative as promoções diretamente no painel de usuário. Todos os detalhes das ofertas estão disponíveis de forma transparente em nosso site.",
+        desc: "Quem se registra na 36t.com aproveita benefícios exclusivos desde o primeiro depósito. Ganhe vantagens extras para explorar os jogos disponíveis e aumente suas chances de vitória. O processo é rápido: crie sua conta, faça seu primeiro aporte e ative as promoções diretamente no painel de usuário. Todos os detalhes das ofertas estão disponíveis de forma transparente em nosso site. Nossa equipe está sempre pronta para ajudar você a aproveitar ao máximo todas as oportunidades disponíveis.",
+      },
+      {
+        title: "Suporte & Pagamentos 36t.com",
+        desc: "A plataforma 36t.com disponibiliza atendimento completo em português através de chat disponível 24 horas por dia, além de processar depósitos através de múltiplas opções incluindo cartão de crédito, boleto bancário e transferência Pix Imediato. Nossa tecnologia avançada de segurança protege todas as transações financeiras e disponibiliza relatórios detalhados de jogo responsável para usuários brasileiros, garantindo total praticidade e confiança em cada operação realizada na plataforma.",
+      },
+      {
+        title: "Promoções Imperdíveis 36t.com",
+        desc: "Registre-se imediatamente na 36t.com e receba 150 giros gratuitos, 100% de benefícios no primeiro depósito e acesso exclusivo ao Clube VIP 36t. Semanalmente, nas segundas-feiras, todos os jogadores da 36t acumulam Cashback Turbo de até 50% sobre apostas não vencedoras, aproveitando vantagens exclusivas que são renovadas toda semana para manter a emoção e as oportunidades de ganho sempre ativas.",
       },
     ],
   },
@@ -30,7 +37,7 @@ export const routeTextMap = {
     h2: [
       {
         title: "Ofertas Especiais para Quem Está Começando",
-        desc: "Usuários iniciantes contam com bônus exclusivos. Aproveite os primeiros passos com benefícios diferenciados, ideais para conhecer a plataforma e aumentar suas oportunidades nos jogos e apostas.",
+        desc: "Usuários iniciantes contam com bônus exclusivos. Aproveite os primeiros passos com benefícios diferenciados, ideais para conhecer a plataforma e aumentar suas oportunidades nos jogos e apostas. Nossa equipe de suporte está sempre disponível para esclarecer dúvidas e orientar sobre as melhores estratégias para aproveitar ao máximo cada oferta disponível.",
       },
     ],
   },
@@ -46,7 +53,7 @@ export const routeTextMap = {
     h2: [
       {
         title: "Ganhos Crescentes nos Slots 36t.com",
-        desc: "Nossos jogos com jackpots acumulativos crescem a cada rodada jogada por qualquer usuário. Isso proporciona grandes oportunidades de vitória para quem acerta a combinação ideal.",
+        desc: "Nossos jogos com jackpots acumulativos crescem a cada rodada jogada por qualquer usuário. Isso proporciona grandes oportunidades de vitória para quem acerta a combinação ideal. Cada aposta contribui para o crescimento do prêmio, criando uma atmosfera de expectativa e emoção que torna cada giro ainda mais especial e recompensador.",
       },
     ],
   },
@@ -62,7 +69,7 @@ export const routeTextMap = {
     h2: [
       {
         title: "Jogos Clássicos e Modernos em um Só Portal",
-        desc: "A 36t.com oferece jogos digitais para todos os gostos, dos clássicos aos mais modernos, com bônus que aumentam sua experiência e chances de ganhar.",
+        desc: "A 36t.com oferece jogos digitais para todos os gostos, dos clássicos aos mais modernos, com bônus que aumentam sua experiência e chances de ganhar. Nossa plataforma é constantemente atualizada com novos títulos e funcionalidades, garantindo que você sempre tenha acesso às últimas novidades do mercado de entretenimento digital.",
       },
     ],
   },
@@ -73,32 +80,32 @@ export const routeTextMap = {
     },
     h1: {
       title: "App Oficial 36t.com – Jogue no Celular ou Tablet",
-      desc: "Baixe o app da 36t.com e aproveite entretenimento digital, apostas e slots diretamente do seu smartphone. Segurança e performance na palma da mão.",
+      desc: "Baixe o app da 36t.com e aproveite diversão virtual, apostas e slots diretamente do seu smartphone. Segurança e performance na palma da mão.",
     },
     h2: [
       {
         title: "Jogue com Liberdade – Baixe o App da 36t.com",
-        desc: "Leve a experiência 36t.com para onde quiser. Disponível para Android e iOS, o app oferece interface fluida e recursos completos para jogar onde estiver.",
+        desc: "Leve a experiência 36t.com para onde quiser. Disponível para Android e iOS, o app oferece interface fluida e recursos completos para jogar onde estiver. Nossa equipe de desenvolvimento trabalha constantemente para garantir que você tenha a melhor experiência possível, com atualizações regulares e melhorias contínuas.",
       },
     ],
   },
   "/sobre": {
     meta: {
       title: "Sobre a 36t.com – Conheça Nossa Trajetória",
-      description: "Saiba mais sobre a 36t.com, referência em entretenimento digital. Uma história de confiança, tecnologia e inovação em apostas e jogos online.",
+      description: "Saiba mais sobre a 36t.com, referência em diversão virtual. Uma história de confiança, tecnologia e inovação em apostas e jogos online.",
     },
     h1: {
       title: "Quem Somos – A História da 36t.com",
-      desc: "A 36t.com é sinônimo de entretenimento digital de qualidade. Com anos de atuação no mercado, oferecemos uma plataforma robusta, segura e repleta de opções para diversão online.",
+      desc: "A 36t.com é sinônimo de diversão virtual de qualidade. Com anos de atuação no mercado, oferecemos uma plataforma robusta, segura e repleta de opções para entretenimento online.",
     },
     h2: [
       {
         title: "Conheça a 36t.com",
-        desc: "Plataforma de referência no Brasil, a 36t.com disponibiliza slots, poker, apostas e promoções com total credibilidade e suporte em português.",
+        desc: "Plataforma de referência no Brasil, a 36t.com disponibiliza slots, poker, apostas e promoções com total credibilidade e suporte em português. Nossa missão é proporcionar uma experiência de entretenimento segura e confiável, sempre priorizando a satisfação e bem-estar de nossos usuários.",
       },
       {
         title: "Missão e Compromisso da 36t.com",
-        desc: "Nossa missão é unir diversão e segurança em um só ambiente digital. Trabalhamos para entregar uma experiência inovadora, acessível e confiável para todos os nossos usuários.",
+        desc: "Nossa missão é unir diversão e segurança em um só ambiente digital. Trabalhamos para entregar uma experiência inovadora, acessível e confiável para todos os nossos usuários. Acreditamos que tecnologia e entretenimento devem caminhar juntas, criando oportunidades únicas de diversão e recompensa.",
       },
     ],
   },
@@ -114,11 +121,11 @@ export const routeTextMap = {
     h2: [
       {
         title: "Como Criar Sua Conta na 36t.com",
-        desc: "Complete o cadastro em poucos minutos e comece a se divertir com os melhores jogos do mercado. Aproveite as promoções exclusivas para usuários registrados.",
+        desc: "Complete o cadastro em poucos minutos e comece a se divertir com os melhores jogos do mercado. Aproveite as promoções exclusivas para usuários registrados. Nossa equipe de suporte está sempre disponível para ajudar durante todo o processo, garantindo que sua experiência seja tranquila e satisfatória.",
       },
       {
         title: "Por Que se Registrar na 36t.com",
-        desc: "Ao se cadastrar, você desbloqueia recursos premium, promoções personalizadas e prioridade em eventos especiais. Tudo isso em um ambiente digital seguro e moderno.",
+        desc: "Ao se cadastrar, você desbloqueia recursos premium, promoções personalizadas e prioridade em eventos especiais. Tudo isso em um ambiente digital seguro e moderno. Nossa plataforma oferece ferramentas avançadas de controle e personalização, permitindo que você aproveite ao máximo cada momento de diversão.",
       },
     ],
   },
@@ -134,7 +141,7 @@ export const routeTextMap = {
     h2: [
       {
         title: "Atendimento 24h da 36t.com",
-        desc: "Oferecemos suporte contínuo em português, com uma equipe pronta para ajudar em qualquer questão relacionada à sua experiência na 36t.com.",
+        desc: "Oferecemos suporte contínuo em português, com uma equipe pronta para ajudar em qualquer questão relacionada à sua experiência na 36t.com. Nossos especialistas são treinados para resolver problemas rapidamente e fornecer orientações claras sobre todos os aspectos da plataforma.",
       },
     ],
   },
@@ -150,7 +157,7 @@ export const routeTextMap = {
     h2: [
       {
         title: "Login Rápido e Seguro na 36t.com",
-        desc: "Acesse sua conta com apenas alguns cliques. Basta ir ao site oficial da 36t.com e utilizar seu login para desbloquear todos os recursos disponíveis.",
+        desc: "Acesse sua conta com apenas alguns cliques. Basta ir ao site oficial da 36t.com e utilizar seu login para desbloquear todos os recursos disponíveis. Nossa plataforma utiliza tecnologia avançada de segurança para proteger suas informações e garantir que sua experiência seja sempre segura e confiável.",
       },
     ],
   },

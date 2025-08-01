@@ -1,9 +1,12 @@
 <template>
+  <h2 class="text-3xl font-bold mb-8 text-center text-primary">
+    {{ title }}
+  </h2>
   <div class="mx-auto mb-8 sm:h-[400px] overflow-hidden">
     <img :src="imgUrl" alt="Hero Banner" />
   </div>
 </template>
 
 <script setup lang="ts">
-defineProps<{ imgUrl: string }>();
+defineProps<{ imgUrl: string; title: string }>();
 </script>

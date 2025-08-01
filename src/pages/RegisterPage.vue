@@ -25,16 +25,18 @@ import H2Section from "@/components/H2Section.vue";
 const heroText = useRouteBasedText().h1;
 const h2Text = useRouteBasedText().h2;
 
+// Card list containing registration benefits and information sections
+// These cards explain why users should register and what benefits they get
 const cardList = [
   {
     icon: "Sparkle",
     bg: "bg-primary",
     title: "Por Que Registrar na 36t.com? Descubra os Benefícios da 36t",
-    description: `Ao se registrar na 36t.com, você desbloqueia uma série de vantagens exclusivas criadas para oferecer a melhor experiência possível. Desde o acesso a jogos exclusivos da 36t até promoções personalizadas, cada usuário cadastrado faz parte de uma comunidade que valoriza segurança, transparência e inovação. A equipe da 36t.com trabalha constantemente para trazer novidades, suporte dedicado e um ambiente digital seguro onde você pode se divertir com tranquilidade.
+    description: `Ao se cadastrar na 36t.com, você obtém acesso a uma série de vantagens únicas desenvolvidas para proporcionar a melhor experiência possível. Desde o acesso a jogos exclusivos da 36t até promoções personalizadas, cada usuário registrado integra uma comunidade que prioriza segurança, transparência e inovação. A equipe da 36t.com trabalha continuamente para trazer novidades, suporte dedicado e um ambiente digital seguro onde você pode se divertir com tranquilidade.
 
-Além disso, quem se registra na 36t tem acesso prioritário a lançamentos, eventos especiais e recursos avançados, como histórico de jogos, controle de gastos e personalização de perfil. Não perca a chance de fazer parte de um universo onde o entretenimento é levado a sério e o usuário vem sempre em primeiro lugar. Cadastre-se na 36t.com agora e aproveite todos esses benefícios!`,
+Além disso, quem se cadastra na 36t possui acesso prioritário a lançamentos, eventos especiais e recursos avançados, como histórico de jogos, controle de gastos e personalização de perfil. Não perca a oportunidade de fazer parte de um universo onde o entretenimento é levado a sério e o usuário vem sempre em primeiro lugar. Cadastre-se na 36t.com agora e aproveite todos esses benefícios!`,
     list: [
-      "Acesso a promoções exclusivas e bônus de boas-vindas",
+      "Acesso a promoções exclusivas e benefícios especiais",
       "Participação em sorteios e eventos especiais",
       "Suporte personalizado e atendimento prioritário",
       "Ferramentas de controle e segurança para sua conta",
@@ -52,11 +54,11 @@ Além disso, quem se registra na 36t tem acesso prioritário a lançamentos, eve
     icon: "ShieldCheck",
     bg: "bg-white",
     title: "Segurança e Proteção de Dados – 36t.com",
-    description: `A segurança dos seus dados na 36t.com é nossa prioridade máxima. A 36t utiliza tecnologia de ponta para garantir que todas as informações pessoais e financeiras estejam protegidas contra qualquer tipo de ameaça. Nossa plataforma conta com criptografia avançada, autenticação em duas etapas e monitoramento constante para detectar e prevenir atividades suspeitas.
+    description: `A proteção dos seus dados na 36t.com é nossa prioridade absoluta. A 36t emprega tecnologia de ponta para garantir que todas as informações pessoais e financeiras estejam protegidas contra qualquer tipo de ameaça. Nossa plataforma dispõe de criptografia avançada, autenticação em duas etapas e monitoramento contínuo para detectar e prevenir atividades suspeitas.
 
 Além disso, a 36t.com segue rigorosamente normas internacionais de proteção de dados, oferecendo total transparência sobre como suas informações são utilizadas. Nossa equipe de especialistas está sempre disponível para esclarecer dúvidas e orientar sobre as melhores práticas de segurança digital.
 
-Ao registrar-se na 36t, você pode confiar que sua privacidade está em boas mãos e que seu lazer online será sempre seguro e protegido por tecnologia de última geração.`,
+Ao cadastrar-se na 36t, você pode confiar que sua privacidade está em boas mãos e que seu lazer online será sempre seguro e protegido por tecnologia de última geração.`,
     listTitle: "Principais medidas de segurança:",
     list: [
       "Criptografia de ponta a ponta em todas as transações",
@@ -78,7 +80,7 @@ Ao registrar-se na 36t, você pode confiar que sua privacidade está em boas mã
     icon: "UserPlus",
     bg: "bg-primary",
     title: "Cadastro Simples e Rápido – 36t.com",
-    description: `Pensando na sua comodidade, a 36t.com desenvolveu um processo de cadastro intuitivo e eficiente. Em poucos minutos, você cria sua conta na 36t e já pode começar a explorar todas as funcionalidades da plataforma. Solicitamos apenas as informações essenciais, garantindo agilidade sem abrir mão da segurança.
+    description: `Pensando na sua conveniência, a 36t.com desenvolveu um processo de cadastro intuitivo e eficiente. Em poucos minutos, você cria sua conta na 36t e já pode começar a explorar todas as funcionalidades da plataforma. Solicitamos apenas as informações essenciais, garantindo agilidade sem abrir mão da segurança.
 
 O formulário de cadastro da 36t.com é claro, objetivo e totalmente adaptado para todos os dispositivos, facilitando o acesso tanto pelo computador quanto pelo celular. Se preferir, utilize o cadastro rápido via redes sociais ou e-mail para ainda mais praticidade.
 
@@ -102,30 +104,30 @@ A missão da 36t é eliminar barreiras e tornar sua experiência a melhor possí
     icon: "Gift",
     bg: "bg-white",
     title: "Benefícios e Promoções Especiais da 36t.com para Quem se Cadastra na 36t",
-    description: `Ao registrar-se na 36t.com, você garante acesso imediato a uma série de promoções criadas especialmente para novos usuários da 36t. São bônus de boas-vindas, rodadas grátis, cashback e muito mais! Todas as campanhas da 36t.com são atualizadas regularmente para oferecer sempre as melhores oportunidades.
+    description: `Ao cadastrar-se na 36t.com, você garante acesso imediato a uma série de promoções criadas especialmente para novos usuários da 36t. São benefícios especiais, rodadas gratuitas, cashback e muito mais! Todas as campanhas da 36t.com são atualizadas regularmente para oferecer sempre as melhores oportunidades.
 
 Fique atento às notificações para não perder nenhuma novidade. Além disso, usuários ativos da 36t participam automaticamente de sorteios e programas de fidelidade, acumulando pontos que podem ser trocados por prêmios incríveis.
 
 Convide amigos para a 36t.com e ganhe recompensas extras. Aqui, cada cadastro é valorizado e recompensado com benefícios exclusivos, tornando sua experiência de entretenimento ainda mais emocionante e vantajosa.`,
     features: [
       {
-        title: "Bônus de Boas-Vindas",
-        desc: "Receba um bônus especial no seu primeiro depósito e aumente suas chances de ganhar desde o início.",
+        title: "Benefícios Especiais",
+        desc: "Receba um benefício especial no seu primeiro depósito e aumente suas chances de ganhar desde o início.",
       },
       {
         title: "Cashback Semanal",
         desc: "Parte das suas apostas retorna para você toda semana, aumentando ainda mais sua diversão.",
       },
       {
-        title: "Sorteios Exclusivos",
-        desc: "Participe de sorteios mensais com prêmios em dinheiro, viagens e muito mais.",
+        title: "Programa de Fidelidade",
+        desc: "Acumule pontos a cada jogo e troque por prêmios exclusivos da 36t.com.",
       },
       {
-        title: "Programa de Indicação",
-        desc: "Convide amigos, ganhe bônus e aumente sua rede de benefícios.",
+        title: "Promoções Exclusivas",
+        desc: "Acesso a ofertas especiais criadas apenas para usuários cadastrados na plataforma.",
       },
     ],
-    button: "Ver Todas as Promoções",
+    button: "Veja Todos os Benefícios",
     buttonClass: "font-bold py-3 px-8 rounded-lg mt-8",
     cardClass:
       "bg-white rounded-2xl shadow-xl px-10 py-10 flex flex-col items-center text-left",
@@ -138,6 +140,8 @@ Convide amigos para a 36t.com e ganhe recompensas extras. Aqui, cada cadastro é
   },
 ];
 
+// Promotional cards data for registration page
+// Contains additional promotional content and support information
 const data = {
   promoCards: [
     {

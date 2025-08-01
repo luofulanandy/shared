@@ -7,22 +7,15 @@ import CardHeader from "@/components/ui/card/CardHeader.vue";
 import CardTitle from "@/components/ui/card/CardTitle.vue";
 import CardContent from "@/components/ui/card/CardContent.vue";
 import PromoCards from "@/components/PromoCards.vue";
-import PromoSection from "@/components/PromoSection.vue";
-import { useRouteBasedText } from "@/composables/useRouteBasedText.js";
-import H2Section from "@/components/H2Section.vue";
 import { useCardList } from "@/composables/useCardList";
 
 // Use the composable for game cards
 const { list, handleCardAction } = useCardList({ startIdx: 20, count: 10 });
 
-// Use route-based text
-const heroText = useRouteBasedText().h1;
-const h2Text = useRouteBasedText().h2;
-
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Ofertas Exclusivas para Você",
+    title: "Jogos de Ação na 36t.com",
     heroImg: "/banner/img (1).jpg", // or the actual URL if you want to hardcode it
   },
   gridSection: {
@@ -30,47 +23,47 @@ const data = {
   },
   howToStartSteps: [
     {
-      title: "Selecione Seu Jogo de Pesca Preferido",
-      desc: "Descubra os jogos de pesca da 36t.com como 'Fishing Frenzy' e 'Fish Hunter'. Cada jogo oferece experiência única com gráficos envolventes. Encontre títulos que se adaptam ao seu estilo, seja iniciante ou experiente. Leia descrições e avaliações para escolher o jogo ideal.",
+      title: "Selecione Seu Jogo Preferido",
+      desc: "Descubra os jogos de ação da 36t.com como 'Action Hero' e 'Speed Runner'. Cada jogo oferece experiência única com gráficos envolventes. Encontre títulos que se adaptam ao seu estilo, seja iniciante ou experiente. Leia descrições detalhadas e escolha o que mais combina com você.",
     },
     {
-      title: "Configure o Valor da Sua Aposta",
-      desc: "Ajuste o valor da sua aposta usando os controles na tela. Personalize conforme seu orçamento e preferências. Experimente diferentes estratégias para maximizar ganhos. Jogue com responsabilidade, definindo limites adequados.",
+      title: "Configure o Valor da Aposta",
+      desc: "Defina o valor da sua aposta utilizando os controles disponíveis na tela de acordo com seu orçamento. Inicie com valores menores para se familiarizar com o jogo.",
     },
     {
-      title: "Mire e Lance Sua Linha Virtual",
-      desc: "Capture peixes usando sua vara de pesca virtual. Use joystick ou botões para mirar nos peixes e pressione para lançar a linha. Cada peixe capturado pode render prêmios e bônus. Treine sua pontaria para aumentar chances de sucesso.",
+      title: "Aponte e Execute a Ação",
+      desc: "Alcance objetivos utilizando sua ferramenta virtual. Utilize joystick para mirar e pressione para executar. A precisão é fundamental para maximizar seus ganhos.",
     },
     {
-      title: "Aproveite ao Máximo os Bônus e Power-Ups",
-      desc: "Jogos de pesca na 36t.com oferecem bônus exclusivos e power-ups. Eles ajudam a capturar peixes maiores e multiplicar ganhos. Use os bônus no momento certo para potencializar resultados.",
+      title: "Ative os Bônus Especiais",
+      desc: "Jogos de ação na 36t.com disponibilizam bônus exclusivos e power-ups. Eles ajudam a conquistar objetivos maiores e multiplicar ganhos. Utilize os bônus no momento ideal para potencializar resultados.",
     },
     {
-      title: "Desfrute de Gráficos e Sons Imersivos",
-      desc: "Aproveite gráficos vibrantes e efeitos sonoros realistas que tornam cada partida uma aventura subaquática. Cada título oferece experiência visual e auditiva envolvente. Sinta-se parte do universo dos jogos de pesca da 36t.com.",
+      title: "Desfrute da Experiência Completa",
+      desc: "Aproveite gráficos vibrantes e efeitos sonoros imersivos que tornam a experiência completamente envolvente. Sinta-se parte do universo dos jogos de ação da 36t.com.",
     },
     {
-      title: "Saque Seus Prêmios com Facilidade",
-      desc: "Siga as instruções da plataforma para sacar seus ganhos de forma rápida e segura. A 36t.com oferece diferentes métodos de retirada. Fique atento aos requisitos e prazos para saque.",
+      title: "Resgate Seus Prêmios",
+      desc: "Siga as instruções da plataforma para resgatar seus ganhos de forma rápida e segura. A 36t.com oferece diferentes métodos de retirada. Fique atento aos requisitos e prazos para saque.",
     },
     {
-      title: "Desejamos Boas Pescarias e Muito Sucesso!",
-      desc: "Com essas dicas, você está pronto para embarcar em uma jornada de diversão e prêmios nos jogos de pesca da 36t.com. Aproveite cada etapa e desafie seus limites. Que a sorte esteja ao seu lado!",
+      title: "Desejamos Excelentes Aventuras e Muito Sucesso!",
+      desc: "Com essas orientações, você está completamente preparado para embarcar em uma jornada de diversão e prêmios nos jogos de ação da 36t.com. Aproveite cada etapa e desafie seus limites. Que a sorte esteja ao seu lado!",
     },
   ],
   cards: [
     {
       title:
-        "Mergulhe na Diversão: Descubra Por Que os Jogadores Adoram os Jogos de Pesca da 36t.com",
-      desc: `Entre em um universo de entretenimento onde a emoção nunca acaba! Os jogos de pesca da 36t.com conquistaram milhares de jogadores graças aos seus gráficos de tirar o fôlego e efeitos sonoros que transportam você para o fundo do mar. Cada partida é uma nova aventura, repleta de desafios, recompensas e a chance de capturar peixes raros que podem render prêmios incríveis. A comunidade de jogadores é ativa e sempre pronta para compartilhar dicas e experiências, tornando a diversão ainda mais envolvente. Além disso, as promoções frequentes e os bônus exclusivos aumentam suas chances de ganhar, tornando cada sessão única e empolgante. Não perca a oportunidade de fazer parte desse universo: junte-se à 36t.com, explore todos os jogos de pesca disponíveis e descubra por que tantos jogadores se apaixonaram por essa experiência! Venha mergulhar e aproveite cada momento dessa jornada subaquática cheia de surpresas e conquistas!`,
+        "Mergulhe na Diversão: Descubra Por Que os Jogadores Adoram os Jogos de Ação da 36t.com",
+      desc: `Entre em um universo de entretenimento onde a emoção nunca acaba! Os jogos de ação da 36t.com conquistaram milhares de jogadores graças aos seus gráficos de tirar o fôlego e efeitos sonoros que transportam você para cenários épicos. Cada partida é uma nova aventura, repleta de desafios, recompensas e a chance de conquistar objetivos raros que podem render prêmios incríveis. A comunidade de jogadores é ativa e sempre pronta para compartilhar dicas e experiências, tornando a diversão ainda mais envolvente. Além disso, as promoções frequentes e os bônus exclusivos aumentam suas chances de ganhar, tornando cada sessão única e empolgante. Não perca a oportunidade de fazer parte desse universo: junte-se à 36t.com, explore todos os jogos de ação disponíveis e descubra por que tantos jogadores se apaixonaram por essa experiência! Venha mergulhar e aproveite cada momento dessa jornada cheia de surpresas e conquistas!`,
     },
   ],
   promoCards: [
     {
-      emoji: "🐟",
+      emoji: "⚡",
       title:
-        "Surfe na Diversão: Prêmios Surpreendentes nos Jogos de Pesca da 36t.com!",
-      desc: `Prepare-se para viver uma aventura inesquecível nos jogos de pesca da 36t.com, onde cada jogada é uma nova oportunidade de capturar peixes valiosos e conquistar recompensas extraordinárias. Sinta-se como um verdadeiro pescador, explorando cenários coloridos e ouvindo sons que tornam a experiência ainda mais realista. Use suas habilidades e estratégias para fisgar os melhores prêmios, aproveitando ao máximo as promoções e bônus exclusivos que só a 36t.com oferece para os apaixonados por jogos de pesca. Não deixe a diversão para depois: venha desafiar seus limites, competir com outros jogadores e celebrar grandes vitórias! Aqui, cada momento é uma chance de superar desafios e conquistar seu lugar entre os melhores pescadores virtuais!`,
+        "Surfe na Diversão: Prêmios Surpreendentes nos Jogos de Ação da 36t.com!",
+      desc: `Prepare-se para viver uma aventura inesquecível nos jogos de ação da 36t.com, onde cada jogada é uma nova oportunidade de conquistar objetivos valiosos e conquistar recompensas extraordinárias. Sinta-se como um verdadeiro herói, explorando cenários coloridos e ouvindo sons que tornam a experiência ainda mais realista. Use suas habilidades e estratégias para alcançar os melhores prêmios, aproveitando ao máximo as promoções e bônus exclusivos que só a 36t.com oferece para os apaixonados por jogos de ação. Não deixe a diversão para depois: venha desafiar seus limites, competir com outros jogadores e celebrar grandes vitórias! Aqui, cada momento é uma chance de superar desafios e conquistar seu lugar entre os melhores jogadores virtuais!`,
       button: "Jogue Agora e Conquiste Grandes Prêmios!",
     },
   ],
@@ -80,11 +73,9 @@ const data = {
 <template>
   <div>
     <section>
-      <PromoSection :text="heroText" :textOnly="true" />
-      <H2Section :h2Section="h2Text[0]" />
       <div class="page-wrap mx-auto flex flex-col px-4">
         <!-- Hero -->
-        <Hero imgUrl="/banner/img (3).jpg" />
+        <Hero imgUrl="/banner/img (3).jpg" :title="data.promoSection.title" />
 
         <!-- Grid Container  -->
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">

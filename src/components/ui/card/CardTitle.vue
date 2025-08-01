@@ -8,11 +8,11 @@ const props = defineProps<{
 </script>
 
 <template>
-  <h3
+  <h2
     :class="
       cn('text-2xl font-semibold leading-none tracking-tight text-yellow-300', props.class)
     "
   >
     <slot />
-  </h3>
+  </h2>
 </template>

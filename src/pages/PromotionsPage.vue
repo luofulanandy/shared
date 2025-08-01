@@ -7,62 +7,59 @@ import CardHeader from "@/components/ui/card/CardHeader.vue";
 import CardTitle from "@/components/ui/card/CardTitle.vue";
 import CardContent from "@/components/ui/card/CardContent.vue";
 import PromoCards from "@/components/PromoCards.vue";
-import PromoSection from "@/components/PromoSection.vue";
-import H2Section from "@/components/H2Section.vue";
 import { useCardList } from "@/composables/useCardList";
-import { useRouteBasedText } from "@/composables/useRouteBasedText.js";
 
 // Use the composable for game cards
 const { list, handleCardAction } = useCardList({ startIdx: 1, count: 10 });
 
-// Use route-based text
-const heroText = useRouteBasedText().h1;
-const h2Text = useRouteBasedText().h2;
 // 定義顯示內容
 const data = {
+  promoSection: {
+    title: "Jogos de Estratégia na 36t.com",
+  },
   howToStartSteps: [
     {
-      title: "Selecione o Seu Jogo",
-      desc: "Explore os jogos de pesca da 36t.com e escolha um que chame sua atenção.",
+      title: "Escolha Seu Jogo Preferido",
+      desc: "Navegue pela coleção de jogos de estratégia da 36t.com e selecione um título que desperte seu interesse.",
     },
     {
-      title: "Defina Sua Aposta",
-      desc: "Ajuste o valor da sua aposta usando os controles na tela conforme seu orçamento.",
+      title: "Configure Sua Aposta",
+      desc: "Defina o valor da sua aposta utilizando os controles disponíveis na tela de acordo com seu orçamento disponível.",
     },
     {
-      title: "Mire e Dispare",
-      desc: "Capture peixes mirando e disparando com sua vara de pesca virtual. Use joystick para mirar e pressione para lançar.",
+      title: "Aponte e Execute",
+      desc: "Alcance objetivos utilizando sua ferramenta virtual. Utilize joystick para mirar e pressione para executar.",
     },
     {
-      title: "Utilize Power-Ups",
-      desc: "Jogos oferecem power-ups e bônus especiais. Ative-os no momento certo para obter vantagem!",
+      title: "Ative os Power-Ups",
+      desc: "Os jogos disponibilizam power-ups e bônus especiais. Ative-os no momento ideal para obter vantagem competitiva!",
     },
     {
-      title: "Aproveite o Jogo",
-      desc: "Aproveite gráficos vibrantes e efeitos sonoros que tornam a experiência envolvente.",
+      title: "Desfrute da Experiência",
+      desc: "Aproveite gráficos vibrantes e efeitos sonoros que tornam a experiência completamente envolvente.",
     },
     {
-      title: "Saque Seus Ganhos",
-      desc: "Siga as instruções de saque na plataforma para garantir suas recompensas.",
+      title: "Resgate Seus Prêmios",
+      desc: "Siga as instruções de resgate na plataforma para garantir suas recompensas de forma segura.",
     },
     {
-      title: "Boa sorte e boa pescaria!",
-      desc: "Seguindo esses passos, você estará pronto para aproveitar os jogos de pesca na 36t.com.",
+      title: "Boa sorte e excelente estratégia!",
+      desc: "Seguindo essas orientações, você estará completamente preparado para aproveitar os jogos de estratégia na 36t.com.",
     },
   ],
   cards: [
     {
       title:
-        "Junte-se à Diversão: Descubra a Satisfação dos Jogadores com os Jogos de Pesca na 36t.com",
-      desc: `Viva a emoção que inúmeros jogadores já experimentaram com os jogos de pesca na 36t.com! Muitos usuários elogiam os gráficos envolventes e os efeitos sonoros imersivos que transformam cada sessão em uma verdadeira aventura debaixo d’água. A empolgação de mirar nos peixes maiores e conquistar recompensas impressionantes faz com que os jogadores voltem sempre para mais. Com uma grande variedade de jogos e uma jogabilidade envolvente, há opções para todos os gostos. Além disso, os bônus e promoções atraentes aumentam ainda mais a diversão e as suas chances de ganhar. Não fique de fora dessa emoção—junte-se à comunidade 36t.com hoje mesmo e descubra por que tantos jogadores estão fisgados pelos nossos jogos de pesca! Mergulhe e lance sua linha para uma experiência de jogo inesquecível!`,
+        "Participe da Diversão: Descubra a Satisfação dos Jogadores com os Jogos de Estratégia na 36t.com",
+      desc: `Experimente a emoção que inúmeros jogadores já vivenciaram com os jogos de estratégia na 36t.com! Muitos usuários destacam os gráficos envolventes e os efeitos sonoros imersivos que transformam cada sessão em uma verdadeira batalha tática. A empolgação de planejar estratégias e conquistar recompensas impressionantes faz com que os jogadores retornem sempre para mais experiências. Com uma grande variedade de jogos e uma jogabilidade envolvente, há opções para todos os gostos. Além disso, os bônus e promoções atraentes aumentam ainda mais a diversão e as suas chances de ganhar. Não fique de fora dessa emoção—junte-se à comunidade 36t.com hoje mesmo e descubra por que tantos jogadores estão fascinados pelos nossos jogos de estratégia! Planeje e execute sua estratégia para uma experiência de jogo inesquecível!`,
     },
   ],
   promoCards: [
     {
-      emoji: "🎣",
-      title: "Pesque Diversão e Prêmios com os Jogos de Pesca da 36t.com!",
-      desc: `Os jogos de pesca no Cassino 36t.com oferecem uma experiência única e emocionante que combina estratégia com diversão. Os jogadores são imersos em ambientes subaquáticos vibrantes, onde podem capturar diferentes tipos de peixes, cada um com suas próprias recompensas e bônus. A emoção está na jogabilidade dinâmica, onde precisão e tempo são essenciais para fisgar grandes prêmios. Com gráficos impressionantes e efeitos sonoros envolventes, esses jogos criam uma atmosfera imersiva que faz com que os jogadores queiram voltar sempre. Além disso, a 36t.com frequentemente oferece promoções e bônus exclusivos para jogos de pesca, aumentando ainda mais suas chances de ganhar. Junte-se à diversão e descubra como você pode pescar grandes recompensas no Cassino 36t.com!`,
-      button: "Jogar Jogos de Pesca Agora!",
+      emoji: "🎯",
+      title: "Estratégia e Diversão: Prêmios com os Jogos de Estratégia da 36t.com!",
+      desc: `Os jogos de estratégia na Plataforma 36t.com oferecem uma experiência única e emocionante que combina tática com diversão. Os jogadores são imersos em ambientes táticos vibrantes, onde podem desenvolver diferentes estratégias, cada uma com suas próprias recompensas e bônus. A emoção está na jogabilidade dinâmica, onde precisão e planejamento são essenciais para conquistar grandes prêmios. Com gráficos impressionantes e efeitos sonoros envolventes, esses jogos criam uma atmosfera imersiva que faz com que os jogadores queiram retornar sempre. Além disso, a 36t.com frequentemente oferece promoções e bônus exclusivos para jogos de estratégia, aumentando ainda mais suas chances de ganhar. Junte-se à diversão e descubra como você pode conquistar grandes recompensas com estratégia na Plataforma 36t.com!`,
+      button: "Jogar Jogos de Estratégia Agora!",
     },
   ],
 };
@@ -71,10 +68,8 @@ const data = {
 <template>
   <div>
     <section>
-      <PromoSection :text="heroText" :textOnly="true" />
-      <H2Section :h2Section="h2Text[0]" />
       <!-- Hero -->
-      <Hero imgUrl="/banner/img (1).jpg" />
+      <Hero imgUrl="/banner/img (1).jpg" :title="data.promoSection.title" />
 
       <!-- Grid Container  -->
       <h2 class="text-3xl font-bold mb-8 text-center text-primary">

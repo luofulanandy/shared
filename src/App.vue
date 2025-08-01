@@ -15,7 +15,7 @@ const route = useRoute();
 
 // Get meta data for current route
 const metaData = computed(() => {
-  return route.meta || { title: "36t.com", description: "Cassino online da 36t no Brasil" };
+  return route.meta || { title: "", description: "" };
 });
 
 // Generate dynamic canonical URL with variations
