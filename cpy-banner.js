@@ -2,6 +2,7 @@ import fs from "fs";
 import path from "path";
 import sharp from "sharp"; // Use sharp for image conversion to PNG
 import { fileURLToPath } from "url";
+import { keyword } from "./src/data.js";
 // ******************************
 // 取素材圖 (todo)
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -42,7 +43,7 @@ function renameAndConvertToJpg(src, dest, files) {
   for (const file of files) {
     const srcPath = path.join(src, file);
     if (fs.lstatSync(srcPath).isFile()) {
-      const newFileName = `img (${counter}).jpg`;
+      const newFileName = `banner-${keyword}-${counter}.jpg`;
       const destPath = path.join(dest, newFileName);
 
       // Convert to JPG using sharp
