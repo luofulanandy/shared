@@ -67,7 +67,7 @@ const data = {
 
 <template>
   <div>
-    <section>
+    <section class="page-wrap">
       <!-- Hero -->
       <Hero imgUrl="/banner/img (1).jpg" :title="data.promoSection.title" />
 
