@@ -59,10 +59,6 @@ onMounted(() => {
       navItem.isActive = true;
     }
   });
-  // 部屬環境產生的問題 除去trailing slash
-  if (window.location.pathname.endsWith("/")) {
-    window.location.pathname = window.location.pathname.slice(0, -1);
-  }
 });
 
 const mobileMenuOpen = ref(false);
