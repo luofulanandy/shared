@@ -11,7 +11,7 @@ import { useCardList } from "@/composables/useCardList";
 import { useRouteBasedText } from "@/composables/useRouteBasedText";
 
 // Use the composable for game cards
-const { list, handleCardAction } = useCardList({ startIdx: 10, count: 10 });
+const { list, handleCardAction } = useCardList({ startIdx: 10, count: 8 });
 
 // Get hero text from route-based text
 const heroText = useRouteBasedText().h1;

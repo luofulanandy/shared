@@ -11,8 +11,8 @@ import PromoSection from "@/components/PromoSection.vue";
 import { useCardList } from "@/composables/useCardList";
 import { useRouteBasedText } from "@/composables/useRouteBasedText";
 
-// Use the composable for game cards
-const { list, handleCardAction } = useCardList({ startIdx: 1, count: 10 });
+// Use the composable for game cards【
+const { list, handleCardAction } = useCardList({ startIdx: 0, count: 10 });
 
 // Get hero text from route-based text
 const heroText = useRouteBasedText().h1;

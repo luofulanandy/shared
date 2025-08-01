@@ -52,12 +52,12 @@ export const routes = [
     },
     component: GamesPage,
   },
-  // 不圖片卡片頁面
   {
     path: "/baixar",
     name: "Baixar",
     meta: {
       showNav: true,
+      hasImg: false,
     },
     component: DownloadPage,
   },
@@ -66,10 +66,10 @@ export const routes = [
     name: "Sobre",
     meta: {
       showNav: true,
+      hasImg: false,
     },
     component: AboutPage,
   },
-  // END 不圖片卡片頁面
   {
     path: "/registrar",
     name: "Registrar",
@@ -91,6 +91,7 @@ export const routes = [
     name: "Login",
     meta: {
       showNav: true,
+      hasImg: false,
     },
     component: LoginPage,
   },
@@ -108,8 +109,6 @@ export const routes = [
     name: "NotFound",
     meta: {
       showNav: false,
-      title: "",
-      description: "",
     },
     component: NotFoundPage,
   },
@@ -117,8 +116,8 @@ export const routes = [
 routes.forEach((route) => {
   if (routeTextMap[route.path]) {
     route.meta = {
-      ...route.meta, // Keep existing meta (e.g., showNav)
-      ...routeTextMap[route.path].meta,
+      ...route.meta, // Keep existing meta
+      ...routeTextMap[route.path].meta, // Route matching meta text
     };
   }
 
