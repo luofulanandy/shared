@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import Button from "@/components/ui/button/Button.vue";
-import Hero from "@/components/ui/hero/Hero.vue";
 import HowToStart from "@/components/HowToStart.vue";
 import Card from "@/components/ui/card/Card.vue";
 import CardHeader from "@/components/ui/card/CardHeader.vue";
