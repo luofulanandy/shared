@@ -27,12 +27,12 @@ export const routeTextMap = {
   },
   "/promocoes": {
     meta: {
-      title: "36t.com – Promoções, Cashback e Vantagens Únicas",
-      description: "Confira as campanhas promocionais da 36t.com com cashback, bônus e vantagens exclusivas em apostas esportivas e jogos digitais.",
+      title: "36t Promoções – Bônus Exclusivos da Plataforma Oficial",
+      description: "Confira as promoções da 36t: bônus de boas-vindas, rodadas grátis e cashback. Vantagens únicas para novos e veteranos na plataforma oficial.",
     },
     h1: {
-      title: "Ofertas da 36t.com – Vantagens Incríveis para Você",
-      desc: "Descubra as promoções mais vantajosas da 36t.com com recompensas especiais, bônus e retornos em dinheiro. Uma seleção de campanhas para quem busca diversão e retorno.",
+      title: "36t Promoções – Ofertas Imperdíveis para Jogadores no Brasil",
+      desc: "As 36t Promoções foram criadas para oferecer aos jogadores da plataforma oficial 36t vantagens reais em cada aposta.Ao se cadastrar, você já garante um bônus de boas-vindas para começar com saldo extra em slots, cassino ao vivo e apostas esportivas.<br/><br/>Além disso, a 36t oferece promoções diárias, cashback nas perdas, rodadas grátis, torneios especiais e um programa VIP com benefícios exclusivos. Todas as promoções são fáceis de ativar e totalmente transparentes, garantindo mais emoção e chances de ganhar.<br/><br/>Seja você um jogador novo ou veterano, a 36t Promoções tem uma oferta pensada para o seu perfil. Com suporte 24h e pagamentos rápidos via PIX, a 36t garante uma experiência completa e segura no universo das apostas online.<br/><br/>Não perca tempo: aproveite agora mesmo as promoções da 36t e jogue com mais vantagens na plataforma oficial!",
     },
     // h2: [
     //   {

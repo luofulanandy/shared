@@ -17,7 +17,7 @@ const title = props.text.title;
       <div class="flex flex-col lg:flex-row items-center justify-between gap-8">
         <!-- Text Content -->
         <div class="flex flex-col items-start text-center order-2 lg:order-1">
-          <h1 class="text-3xl mx-auto text-yellow-300">
+          <h1 class="text-3xl mx-auto text-yellow-300 pb-2">
             {{ title }}
           </h1>
           <p
