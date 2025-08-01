@@ -69,6 +69,7 @@ const data = {
     },
   ],
 };
+const bannerUrl = "/banner/img (1).jpg";
 </script>
 
 <template>
@@ -77,7 +78,7 @@ const data = {
       <PromoSection :text="heroText" :textOnly="true" />
 
       <!-- Hero -->
-      <Hero imgUrl="/banner/img (1).jpg" />
+      <Hero :imgUrl="bannerUrl" />
 
       <!-- Grid Container  -->
       <h2 class="text-3xl font-bold mb-8 text-center text-primary">
