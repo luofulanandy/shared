@@ -2,8 +2,19 @@ import fs from "fs";
 import path from "path";
 import sharp from "sharp"; // Use sharp for image conversion to PNG
 import { fileURLToPath } from "url";
+
 // ******************************
 // 取素材圖 (todo)
+// 
+// Usage examples:
+// node cpy-img.js 1 10        // Get images, name from 1 to 10
+// node cpy-img.js 11 20       // Get images, name from 11 to 20
+//
+// Parameters:
+// - First: Starting index for naming
+// - Second: Ending index for naming
+// ******************************
+
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 // const source = "H:\\.shortcut-targets-by-id\\1YmagolqU1bvOo9NG8bBy8lcThbUc042E\\詳情頁主圖800×800，400x400";
@@ -16,17 +27,37 @@ const dest = path.join(__dirname, "public", "img");
 if (!fs.existsSync(dest)) fs.mkdirSync(dest, { recursive: true });
 if (!fs.existsSync(usedFolder)) fs.mkdirSync(usedFolder, { recursive: true });
 
-// Get number of images to process from command line args
-const numImages = parseInt(process.argv[2], 10) || Infinity;
+// Get start and end index from command line args
+const startIndex = parseInt(process.argv[2], 10) || 1;
+const endIndex = parseInt(process.argv[3], 10) || 10;
 
-// 1. Move the target files to 使用過, don't change name
+// Calculate number of images needed
+const numImages = endIndex - startIndex + 1;
+
+console.log(`Requesting ${numImages} images (from ${startIndex} to ${endIndex})`);
+
+// 1. Check if there are enough images in the source folder
 const files = fs.readdirSync(source);
-const imageFiles = files.filter((f) => /\.(jpg|jpeg|png|svg)$/i.test(f)).slice(0, numImages);
+const imageFiles = files.filter((f) => /\.(jpg|jpeg|png|svg)$/i.test(f));
+
+console.log(`Found ${imageFiles.length} images in source folder`);
+
+// Check if there are enough images
+if (imageFiles.length < numImages) {
+  console.log(`❌ Not enough images! Found ${imageFiles.length}, but requested ${numImages}`);
+  console.log(`Aborting...`);
+  process.exit(1);
+}
+
+console.log(`✅ Found enough images. Proceeding with ${numImages} images...`);
+
+// Take only the requested number of images
+const selectedImageFiles = imageFiles.slice(0, numImages);
 
 // Track files moved in this run
 const movedFiles = [];
 
-imageFiles.forEach((imageFile) => {
+selectedImageFiles.forEach((imageFile) => {
   const srcPath = path.join(source, imageFile);
   const usedDest = path.join(usedFolder, imageFile);
   if (fs.existsSync(srcPath)) {
@@ -51,7 +82,7 @@ function getNextImageIndex(dest) {
 }
 
 function renameAndConvertToJpg(src, dest, files) {
-  let counter = getNextImageIndex(dest);
+  let counter = startIndex; // Use the starting index from command line
   for (const file of files) {
     const srcPath = path.join(src, file);
     if (fs.lstatSync(srcPath).isFile()) {

@@ -17,7 +17,6 @@ import H2Section from "@/components/H2Section.vue";
 // Use route-based text
 const heroText = useRouteBasedText().h1;
 const h2Text = useRouteBasedText().h2;
-console.log(h2Text);
 const cardList = [
   {
     icon: "Building",
