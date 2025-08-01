@@ -3,12 +3,12 @@ export const keyword = "36t";
 export const routeTextMap = {
   "/": {
     meta: {
-      title: `36t.com – A Central de Diversão Online da 36t no Brasil`,
-      description: "Explore a 36t.com, sua principal fonte de diversão online no Brasil. Apostas esportivas, jogos digitais e muito mais em uma plataforma segura e moderna.",
+      title: "36t – Plataforma Oficial de Apostas Online",
+      description: "Conheça a 36t, a plataforma oficial de apostas online com cassino, esportes, bônus exclusivos e total segurança no Brasil.",
     },
     h1: {
-      title: "36t.com – Seu Destino para Diversão Online de Alta Qualidade",
-      desc: "Na 36t.com, você acessa o que há de mais atual no entretenimento virtual. Com uma biblioteca completa de jogos como roleta, blackjack, caça-níqueis modernos e esportes ao vivo, nossa plataforma combina inovação e emoção em um só lugar. Desenvolvida para atender às preferências dos brasileiros, a 36t.com oferece uma navegação ágil em todos os dispositivos, além de bônus e promoções atrativas para novos e antigos usuários. Tudo isso com a confiança e segurança que você procura. Faça parte da comunidade 36t.com e viva experiências virtuais incomparáveis.",
+      title: "36t – Plataforma Oficial de Apostas Online no Brasil",
+      desc: "A 36t é a plataforma oficial de apostas online que oferece uma experiência completa, segura e moderna para jogadores no Brasil.<br/><br/>Com um portfólio de jogos que inclui cassino ao vivo, caça-níqueis, apostas esportivas e roleta, a 36t combina tecnologia de ponta com promoções imperdíveis.<br/><br/>Ao acessar a plataforma 36t, você conta com bônus de boas-vindas, cashback, rodadas grátis e suporte 24 horas, tudo com interface responsiva para computador e celular. Os depósitos e saques são rápidos e seguros, com métodos como PIX, garantindo praticidade total.<br/><br/>A 36t – plataforma oficial também se destaca por sua transparência e compromisso com o jogo responsável. Seja para quem está começando ou já é apostador experiente, a 36t é a escolha ideal para quem busca diversão com confiança.<br/><br/>Cadastre-se hoje na 36t e explore o melhor do entretenimento online no Brasil!",
     },
     h2: [
       {
