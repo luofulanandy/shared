@@ -65,7 +65,7 @@ if (publicRoutes.length === 0) {
 }
 
 const branch = execSync("git rev-parse --abbrev-ref HEAD").toString().trim();
-const sitemap = new SitemapStream({ hostname: `https://${branch}` });
+const sitemap = new SitemapStream({ hostname: `https://www.${branch}` });
 
 publicRoutes.forEach((route) => {
   sitemap.write({
