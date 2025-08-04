@@ -3,170 +3,152 @@ export const keyword = "95b";
 export const routeTextMap = {
   "/": {
     meta: {
-      title: "95b.com – Apostas Online 95b com Emoção e Segurança",
+      title: "95b: Cassino Online para Jogar e Ganhar no Brasil",
       description:
-        "O 95b.com traz cassino, esportes e jackpots. Aposte online na 95b, receba bônus especiais e jogue com confiança no Brasil.",
+        "Com o 95b você tem jogos incríveis, bônus especiais e total segurança. Faça seu cadastro e aproveite agora o melhor cassino online.",
     },
     h1: {
-      title: "95b.com – Plataforma Oficial 95b de Cassino e Apostas",
-      desc: "O 95b.com é a plataforma oficial da 95b, referência em cassino online, apostas esportivas e jogos de slots no Brasil. Com tecnologia avançada e segurança de ponta, a 95b.com oferece uma experiência completa para jogadores que buscam diversão e oportunidades reais de ganho.<br/><br/>Na 95b, você encontra slots modernos, roleta, blackjack, baccarat e apostas em esportes ao vivo, sempre com odds competitivas e bônus exclusivos. A plataforma também disponibiliza promoções semanais, cashback e rodadas grátis, tornando cada jogo ainda mais emocionante.<br/><br/>Compatível com computadores e dispositivos móveis, o 95b.com garante depósitos rápidos via PIX, retiradas seguras e suporte em português 24 horas.<br/><br/>Cadastre-se hoje na 95b.com, descubra todas as vantagens e faça parte de uma das plataformas mais modernas e confiáveis para jogar e apostar online no Brasil.",
+      title: "95b: Entre, Jogue e Divirta-se no Cassino Online",
+      desc: "Quer se divertir e ainda concorrer a prêmios? O 95b é a escolha certa para quem gosta de jogos online. A plataforma é fácil de usar e oferece tudo o que você precisa: slots modernos, jogos de mesa e promoções que dão aquela força extra no saldo.<br/><br/>Com um cadastro rápido, você já pode começar a jogar e, de cara, garantir bônus exclusivos. E o melhor é que dá para acessar o 95b tanto no computador quanto no celular, jogando onde e quando quiser.<br/><br/>Além da diversão, a segurança é prioridade. Todas as transações são protegidas, e o suporte está sempre disponível para ajudar. No 95b, jogar online é simples e divertido.",
     },
     h2: [
       {
-        title: "Boas-Vindas Exclusivas para Novos Usuários da 95b.com",
-        desc: "Novos membros da 95b.com recebem privilégios especiais logo após o primeiro depósito. Obtenha benefícios adicionais para descobrir nossa coleção de jogos e eleve suas probabilidades de sucesso. O procedimento é simples: registre-se, realize seu primeiro investimento e ative as ofertas através do painel de controle. Todas as informações sobre as promoções são apresentadas de maneira clara e acessível em nossa plataforma. Nossa equipe de suporte está disponível para orientar você sobre como maximizar todas as vantagens oferecidas.",
+        title: "Benefícios Exclusivos para Novos Membros da 95b.com",
+        desc: "Novos usuários da 95b.com recebem vantagens especiais imediatamente após o primeiro depósito. Obtenha benefícios adicionais para explorar nossa coleção de jogos e aumentar suas probabilidades de sucesso. O processo é simples: registre-se, faça seu primeiro investimento e ative as ofertas através do painel de controle. Todas as informações sobre as promoções são apresentadas de maneira clara e acessível em nossa plataforma. Nossa equipe de suporte está disponível para orientar você sobre como maximizar todas as vantagens oferecidas.",
       },
       {
-        title: "Suporte & Pagamentos 95b.com",
-        desc: "A plataforma 95b.com oferece assistência integral em português via chat ativo 24 horas diárias, além de gerenciar depósitos através de diversas alternativas como cartão de crédito, boleto bancário e transferência Pix Instantâneo. Nossa infraestrutura tecnológica de proteção resguarda todas as operações financeiras e fornece relatórios completos de jogo responsável para usuários brasileiros, assegurando máxima conveniência e credibilidade em cada transação executada na plataforma.",
+        title: "Assistência & Transações 95b.com",
+        desc: "A plataforma 95b.com disponibiliza suporte completo em português através de chat ativo 24 horas por dia, além de administrar depósitos por meio de múltiplas opções como cartão de crédito, boleto bancário e transferência Pix Instantâneo. Nossa infraestrutura tecnológica de segurança protege todas as operações financeiras e disponibiliza relatórios completos de jogo responsável para usuários brasileiros, garantindo máxima conveniência e confiabilidade em cada transação realizada na plataforma.",
       },
       {
-        title: "Promoções Imperdíveis 95b.com",
+        title: "Ofertas Imperdíveis 95b.com",
         desc: "Cadastre-se agora na 95b.com e obtenha 150 giros gratuitos, 100% de benefícios no primeiro depósito e entrada exclusiva ao Clube VIP 95b. Toda segunda-feira, todos os participantes da 95b recebem Cashback Turbo de até 50% sobre apostas perdidas, desfrutando de vantagens únicas que são atualizadas semanalmente para preservar a excitação e as possibilidades de vitória sempre ativas.",
       },
     ],
   },
   "/promocoes": {
     meta: {
-      title: "95b Promoções – Ofertas Imperdíveis para Jogadores",
+      title: "95b Promocoes: Ganhe Bônus e Premios Especiais",
       description:
-        "Com as 95b Promoções você aproveita bônus, jackpots e cashback. Mais chances e diversão na plataforma oficial 95b.",
+        "Com as 95b promocoes você aproveita bônus imperdíveis e mais chances de ganhar. Entre no cassino online 95b e participe agora mesmo!",
     },
     h1: {
-      title: "95b Promoções – Mais Vantagens para Jogar e Ganhar",
-      desc: "As 95b Promoções foram criadas para oferecer aos jogadores da plataforma oficial 95b mais vantagens e oportunidades de ganhos. Logo após criar sua conta na 95b, você já pode aproveitar bônus de boas-vindas, que aumentam seu saldo inicial para começar com mais chances em slots, apostas esportivas e cassino ao vivo.<br/><br/>Além disso, as promoções da 95b incluem cashback, rodadas grátis, bônus em depósitos e torneios exclusivos, pensadas para todos os perfis de jogadores. As regras são claras e simples, garantindo uma experiência justa e transparente.<br/><br/>Seja iniciante ou experiente, as 95b Promoções permitem aproveitar ao máximo cada aposta. Cadastre-se hoje mesmo, ative seus bônus e descubra por que a 95b é uma das plataformas mais vantajosas e seguras para apostar e se divertir online no Brasil.",
+      title: "95b Promocoes: Entre, Ative e Ganhe Bônus Especiais",
+      desc: "No cassino 95b, a diversão vai além dos jogos. As 95b promocoes são a forma mais prática de começar com saldo extra e ter mais oportunidades de ganhar. Assim que você faz login, encontra ofertas imperdíveis, como bônus de boas-vindas, promoções semanais e eventos exclusivos.<br/><br/>Participar é simples: escolha a promoção, siga as regras e aproveite os benefícios diretamente na sua conta. Além disso, as ofertas são válidas em diferentes tipos de jogos, garantindo diversão para todos os estilos de jogadores.<br/><br/>Aproveitar as 95b promocoes é estar um passo à frente. Ative agora mesmo e jogue com mais vantagens no melhor cassino online.",
     },
-    // h2: [
-    //   {
-    //     title: "Ofertas Especiais para Quem Está Começando",
-    //     desc: "Usuários iniciantes contam com bônus exclusivos. Aproveite os primeiros passos com benefícios diferenciados, ideais para conhecer a plataforma e aumentar suas oportunidades nos jogos e apostas. Nossa equipe de suporte está sempre disponível para esclarecer dúvidas e orientar sobre as melhores estratégias para aproveitar ao máximo cada oferta disponível.",
-    //   },
-    // ],
   },
   "/slots": {
     meta: {
-      title: "95b Slots – Gire, Ganhe e Divirta-se no Cassino 95b",
+      title: "95b Slots: Diversão Garantida em Caça-Níqueis",
       description:
-        "Com os 95b Slots, você joga caça-níqueis emocionantes, participa de promoções e concorre a grandes prêmios na 95b.",
+        "Descubra os 95b Slots e jogue caça-níqueis de todos os tipos. Ganhe bônus, rodadas grátis e divirta-se no cassino online mais confiável.",
     },
     h1: {
-      title: "95b Slots – Ganhe Mais com Jackpots e Rodadas Grátis",
-      desc: "Quer aumentar suas chances de ganhar? Então venha jogar nos 95b Slots! Na plataforma oficial 95b, você encontra caça-níqueis modernos, jackpots progressivos e promoções exclusivas para todos os gostos. Além de diversão, os 95b Slots oferecem bônus de boas-vindas, rodadas grátis e recursos que multiplicam suas chances de vitória. Com tecnologia de ponta e interface fácil, é possível jogar pelo computador ou celular com total segurança. Participe também dos torneios e aproveite as recompensas oferecidas para jogadores mais ativos. Entre agora nos 95b Slots e descubra um novo nível de emoção em caça-níqueis online.",
+      title: "95b Slots: A Melhor Experiência de Caça-Níqueis no Brasil",
+      desc: "Prepare-se para girar os rolos com os 95b Slots, onde a diversão não tem limites! Aqui você encontra uma seleção incrível de caça-níqueis online, com gráficos envolventes, sons realistas e muitas oportunidades de ganhar.<br/><br/>Os 95b Slots são feitos para todos: desde quem joga por diversão até quem busca grandes prêmios. Com bônus de boas-vindas, rodadas grátis e promoções semanais, cada giro é uma nova chance de ganhar.<br/><br/>Seguros, rápidos e disponíveis 24h, os 95b Slots podem ser jogados em qualquer dispositivo. Entre, escolha seu jogo favorito e descubra um mundo de entretenimento.",
     },
-    // h2: [
-    //   {
-    //     title: "Ganhos Crescentes nos Slots 95b.com",
-    //     desc: "Nossos jogos com jackpots acumulativos crescem a cada rodada jogada por qualquer usuário. Isso proporciona grandes oportunidades de vitória para quem acerta a combinação ideal. Cada aposta contribui para o crescimento do prêmio, criando uma atmosfera de expectativa e emoção que torna cada giro ainda mais especial e recompensador.",
-    //   },
-    // ],
   },
   "/jogos": {
     meta: {
-      title: "95b Jogos – Toda a Diversão em um Só Lugar",
+      title: "95b Jogos: Entre Agora e Jogue Sem Limites",
       description:
-        "Com os 95b Jogos você vive a emoção dos slots, esportes e cassino online. Experiência completa e segura na 95b.",
+        "Descubra os 95b Jogos, ative bônus e viva a emoção do cassino online. Slots, roleta e jackpots esperando por você no 95b.",
     },
     h1: {
-      title: "95b Jogos – Slots, Cassino e Apostas em um Só Lugar",
-      desc: "Os 95b Jogos oferecem uma experiência completa para quem busca entretenimento online. Na plataforma oficial 95b, você encontra slots clássicos e modernos, cassino ao vivo e apostas esportivas em um ambiente seguro. Com tecnologia avançada, os jogos funcionam de forma rápida e estável tanto em computadores quanto em celulares. Além disso, os usuários podem aproveitar bônus exclusivos, promoções frequentes e suporte em português 24h. A seção Jogos 95b é constantemente atualizada para garantir variedade e qualidade, atendendo tanto iniciantes quanto jogadores experientes. Explore o catálogo de 95b Jogos e descubra porque a 95b é uma das plataformas mais completas do Brasil.",
+      title: "95b Jogos: Plataforma Completa de Cassino Online no Brasil",
+      desc: "Os 95b Jogos oferecem uma experiência completa para quem procura entretenimento online seguro e variado no Brasil. Dentro da plataforma, é possível jogar caça-níqueis, roleta, blackjack e diversos outros títulos populares. Cada jogo é desenvolvido com tecnologia moderna para garantir gráficos de alta qualidade e rodadas justas.<br/><br/>Além da variedade, o 95b disponibiliza bônus de boas-vindas e promoções semanais que aumentam o saldo dos jogadores, tornando a experiência ainda mais atrativa. Outro destaque é a facilidade de uso: tanto em computadores quanto em dispositivos móveis, os 95b Jogos funcionam de forma fluida e rápida.<br/><br/>Com uma interface amigável e atendimento dedicado, o 95b se consolidou como um dos cassinos online preferidos do público brasileiro. Jogue, explore novas opções e aproveite toda a segurança que a plataforma oferece.",
     },
-    // h2: [
-    //   {
-    //     title: "Jogos Clássicos e Modernos em um Só Portal",
-    //     desc: "A 95b.com oferece jogos digitais para todos os gostos, dos clássicos aos mais modernos, com bônus que aumentam sua experiência e chances de ganhar. Nossa plataforma é constantemente atualizada com novos títulos e funcionalidades, garantindo que você sempre tenha acesso às últimas novidades do mercado de entretenimento digital.",
-    //   },
-    // ],
   },
   "/baixar": {
     meta: {
-      title: "Baixar 95b – Aplicativo Oficial para Android e iOS",
+      title: "Baixar 95b: Instale o App e Jogue Onde Estiver",
       description:
-        "Saiba como baixar 95b e instalar o app oficial. Jogue cassino, slots e esportes direto no celular com segurança e rapidez.",
+        "Com o app 95b, você joga caça-níqueis, roleta e blackjack direto do seu celular. Baixe agora o apk 95b e aproveite bônus no cassino online!",
     },
     h1: {
-      title: "Baixar 95b – Instale o Aplicativo Oficial no Seu Celular",
-      desc: "Com o Baixar 95b, você instala o aplicativo oficial da plataforma 95b e leva a diversão para onde estiver. O app é leve, rápido e seguro, oferecendo acesso a slots, cassino ao vivo e apostas esportivas no seu celular ou tablet. O processo é simples: basta acessar o site oficial, clicar em Baixar 95b, seguir as instruções de instalação e em poucos minutos começar a jogar. O aplicativo oferece depósitos via PIX, saques rápidos, promoções exclusivas e suporte em português 24h. A experiência é otimizada para quem quer praticidade sem abrir mão da segurança. Baixe agora o 95b e aproveite todas as vantagens da plataforma diretamente no seu dispositivo móvel.",
+      title: "Baixar 95b: Viva a Emoção do Cassino Online no Seu Celular",
+      desc: "O 95b é mais do que um site: é uma experiência completa de cassino na palma da sua mão. Ao Baixar 95b, você leva para o seu celular os melhores jogos, como slots online, roleta ao vivo e blackjack com crupiês reais.<br/><br/>O app 95b oferece tudo o que os jogadores buscam: segurança, velocidade, bônus generosos e jogabilidade de alto nível. O apk 95b é atualizado constantemente, com novos jogos e melhorias de desempenho.<br/><br/>Com poucos toques, você instala e acessa uma plataforma com promoções exclusivas para quem usa o aplicativo. Seja no ônibus, em casa ou na pausa do trabalho — o cassino está sempre com você.<br/><br/>Baixe agora o 95b e descubra por que ele é um dos apps de cassino mais populares do Brasil.",
     },
     h2: [
       {
         title: "Jogue com Liberdade – Baixe o App da 95b.com",
-        desc: "Transporte a experiência 95b.com para qualquer lugar. Compatível com Android e iOS, o aplicativo proporciona interface suave e funcionalidades integrais para jogar em qualquer local. Nossa equipe de desenvolvimento atua continuamente para assegurar que você desfrute da melhor experiência possível, com atualizações periódicas e aprimoramentos constantes.",
+        desc: "Leve a experiência 95b.com para qualquer lugar. Compatível com Android e iOS, o aplicativo oferece interface suave e funcionalidades completas para jogar em qualquer local. Nossa equipe de desenvolvimento trabalha continuamente para garantir que você aproveite a melhor experiência possível, com atualizações regulares e melhorias constantes.",
       },
     ],
   },
   "/sobre": {
     meta: {
-      title: "Sobre a 95b – História, Missão e Diferenciais 95b",
+      title: "Sobre a 95b: Tudo o Que Você Precisa Saber Para Começar",
       description:
-        "Conheça a 95b, sua história e valores. Plataforma de cassino, apostas esportivas e slots com tecnologia e diversão.",
+        "Quer saber mais sobre a 95b? Descubra como funciona o cassino online, os tipos de jogos, slots, bônus e como jogar com segurança no celular.",
     },
     h1: {
-      title: "Sobre a 95b – Por Que Escolher a Plataforma 95b?",
-      desc: "Quer entender por que tantos jogadores escolhem a 95b? Na página Sobre a 95b, você descobre uma plataforma criada para quem busca slots modernos, cassino ao vivo e apostas esportivas com a máxima segurança. Além de jogos variados, a 95b oferece bônus de boas-vindas, rodadas grátis, cashback e promoções semanais, tudo em um ambiente estável e fácil de usar. Com pagamentos rápidos via PIX e suporte 24h, a 95b garante que cada experiência seja simples e vantajosa. Explore a seção Sobre a 95b e descubra porque esta plataforma está se tornando a favorita no Brasil para quem quer diversão e chances reais de ganhar.",
+      title: "Sobre a 95b: Uma Plataforma Completa de Cassino Online no Brasil",
+      desc: "Quando se fala em cassino online no Brasil, a 95b se destaca como uma das plataformas mais completas e seguras do mercado. Ao saber mais sobre a 95b, você descobre uma empresa focada em oferecer jogos de aposta com alta qualidade, desde slots modernos até roleta ao vivo e blackjack.<br/><br/>A plataforma é totalmente otimizada para dispositivos móveis, permitindo jogar com segurança a qualquer hora. Além disso, o cassino 95b oferece suporte ao cliente 24h, pagamentos rápidos e bônus promocionais para novos e antigos jogadores.<br/><br/>Sobre a 95b, vale destacar também o compromisso com a privacidade e a transparência. Tudo funciona de forma legal e confiável, o que atrai milhares de usuários em todo o país. Se você busca entretenimento digital com emoção e confiança, a 95b é a escolha certa.",
     },
     h2: [
       {
-        title: "Conheça a 95b.com",
-        desc: "Plataforma líder no Brasil, a 95b.com oferece slots, poker, apostas e promoções com absoluta confiabilidade e atendimento em português. Nossa missão é criar uma experiência de entretenimento protegida e segura, sempre colocando em primeiro lugar a satisfação e o bem-estar de nossos usuários.",
+        title: "Descubra a 95b.com",
+        desc: "Plataforma líder no Brasil, a 95b.com disponibiliza slots, poker, apostas e promoções com total confiabilidade e atendimento em português. Nossa missão é criar uma experiência de entretenimento segura e protegida, sempre priorizando a satisfação e o bem-estar de nossos usuários.",
       },
       {
-        title: "Missão e Compromisso da 95b.com",
-        desc: "Nossa missão é integrar diversão e segurança em um único ambiente digital. Trabalhamos para proporcionar uma experiência inovadora, acessível e confiável para todos os nossos usuários. Acreditamos que tecnologia e entretenimento devem andar juntas, gerando oportunidades únicas de diversão e recompensa.",
+        title: "Visão e Compromisso da 95b.com",
+        desc: "Nossa visão é unir diversão e segurança em um único ambiente digital. Trabalhamos para oferecer uma experiência inovadora, acessível e confiável para todos os nossos usuários. Acreditamos que tecnologia e entretenimento devem caminhar juntas, criando oportunidades únicas de diversão e recompensa.",
       },
     ],
   },
   "/registrar": {
     meta: {
-      title: "Registre-se no 95b e Comece a Jogar Agora",
+      title: "Registrar 95b: Crie Sua Conta e Jogue com Vantagem",
       description:
-        "Faça seu cadastro no 95b, aproveite bônus especiais e jogue com segurança no melhor cassino online do Brasil.",
+        "Quer apostar? Registrar 95b te dá bônus de entrada, apostas ao vivo, caça-níqueis e promoções diárias. Cadastre-se fácil no celular ou PC!",
     },
     h1: {
-      title: "Como Registrar 95b e Começar a Se Divertir com Jogos Online",
-      desc: "Quer começar a jogar no 95b? Registrar-se é super fácil e rápido! O processo é simples e, em poucos minutos, você terá acesso a uma enorme variedade de jogos online, desde as máquinas caça-níqueis até os clássicos jogos de mesa. Ao fazer seu cadastro, você ainda ganha bônus incríveis para começar com o pé direito! O 95b Cassino oferece uma experiência de jogo divertida e segura, com um site intuitivo e várias opções de pagamento. Não perca tempo e registre-se agora para aproveitar tudo o que esse cassino tem a oferecer!",
+      title: "Registrar 95b: Cadastre-se em Minutos e Jogue com Bônus Exclusivos",
+      desc: "Quer começar a apostar com estilo? Registrar 95b é fácil, rápido e cheio de benefícios. Com apenas alguns cliques, você ativa seu bônus de boas-vindas e já pode entrar no mundo das apostas esportivas, caça-níqueis e roleta ao vivo.<br/><br/>A navegação na plataforma é simples, os jogos carregam rápido e o suporte está sempre disponível. Tudo funciona direto no celular, sem complicação.<br/><br/>Se você procura uma plataforma segura, divertida e com promoções frequentes, o 95b é a escolha certa. Cadastre-se e jogue com vantagem desde o início!",
     },
     h2: [
       {
         title: "Como Criar Sua Conta na 95b.com",
-        desc: "Finalize o registro em alguns minutos e inicie sua diversão com os melhores jogos disponíveis. Desfrute das ofertas exclusivas para membros cadastrados. Nossa equipe de suporte permanece disponível para auxiliar durante todo o procedimento, assegurando que sua jornada seja serena e gratificante.",
+        desc: "Complete o registro em alguns minutos e comece sua diversão com os melhores jogos disponíveis. Aproveite as ofertas exclusivas para membros cadastrados. Nossa equipe de suporte permanece disponível para ajudar durante todo o processo, garantindo que sua jornada seja tranquila e gratificante.",
       },
       {
         title: "Por Que se Registrar na 95b.com",
-        desc: "Ao se registrar, você libera funcionalidades premium, ofertas personalizadas e preferência em eventos especiais. Tudo isso em um ambiente digital protegido e contemporâneo. Nossa plataforma disponibiliza instrumentos avançados de controle e customização, possibilitando que você aproveite ao máximo cada instante de entretenimento.",
+        desc: "Ao se registrar, você desbloqueia funcionalidades premium, ofertas personalizadas e prioridade em eventos especiais. Tudo isso em um ambiente digital seguro e moderno. Nossa plataforma disponibiliza ferramentas avançadas de controle e personalização, permitindo que você aproveite ao máximo cada momento de entretenimento.",
       },
     ],
   },
   "/suporte": {
     meta: {
-      title: "95b Suporte – Fale Conosco em Poucos Minutos",
+      title: "95b Suporte: Atendimento Rápido e Solução de Problemas",
       description:
-        "O 95b Suporte está pronto para ajudar! Tire dúvidas e resolva tudo fácil e rápido para aproveitar ao máximo seus jogos online.",
+        "Acesse o 95b Suporte e resolva dúvidas sobre login, cadastro, pagamentos e apostas. Atendimento 24h via chat, app ou e-mail. Plataforma segura.",
     },
     h1: {
-      title: "95b Suporte 24h – Jogar com Segurança Nunca Foi Tão Fácil",
-      desc: "No 95b Cassino, diversão e segurança caminham juntas. Por isso, o 95b Suporte está disponível 24 horas por dia para atender jogadores que precisam de ajuda. Seja no chat ao vivo ou por e-mail, a equipe está pronta para solucionar qualquer problema, desde dificuldades no login até dúvidas sobre bônus, depósitos ou retiradas.<br/><br/>O atendimento rápido garante que você não perca tempo e volte a se divertir em poucos minutos. Esse suporte foi pensado para dar tranquilidade: basta entrar em contato e explicar sua situação. Em pouco tempo, você terá a solução ideal para continuar jogando sem preocupações.<br/><br/>O 95b Suporte é um grande diferencial do cassino online, oferecendo um serviço próximo e confiável para jogadores em todo o Brasil. Não importa a hora, você sempre terá alguém pronto para ajudar.<br/><br/>",
+      title: "95b Suporte: Resolveu? Aqui Você Tem Resposta Rápida e Sem Complicação",
+      desc: "Se deu erro no login, esqueceu a senha, ou o bônus não caiu na conta, o 95b Suporte resolve na hora. O atendimento é rápido, funciona 24h e está sempre pronto pra te ajudar com qualquer problema.<br/><br/>Você pode chamar no chat, mandar mensagem pelo app ou acessar o FAQ com as respostas mais buscadas. Tudo isso direto do seu celular, sem enrolação.<br/><br/>No 95b, o suporte é parte do jogo — e a gente joga do seu lado.",
     },
     h2: [
       {
-        title: "Atendimento 24h da 95b.com",
-        desc: "Prestamos assistência ininterrupta em português, com uma equipe preparada para auxiliar em qualquer dúvida relacionada à sua vivência na 95b.com. Nossos especialistas são capacitados para solucionar questões rapidamente e oferecer diretrizes claras sobre todos os elementos da plataforma.",
+        title: "Suporte 24h da 95b.com",
+        desc: "Oferecemos assistência contínua em português, com uma equipe preparada para ajudar em qualquer dúvida relacionada à sua experiência na 95b.com. Nossos especialistas são treinados para resolver questões rapidamente e fornecer orientações claras sobre todos os aspectos da plataforma.",
       },
     ],
   },
   "/login": {
     meta: {
-      title: "95b Login – Faça Seu Acesso Rápido e Jogue",
+      title: "95b Login: Entrar no Site e Apostar é Muito Fácil",
       description:
-        "Use o 95b Login para acessar sua conta em segundos. Entre e descubra jogos, promoções e bônus exclusivos no cassino online 95b.",
+        "Com o 95b Login você entra fácil, aposta rápido e curte jogos online com bônus. Acesse pelo celular ou computador e comece a jogar agora!",
     },
     h1: {
-      title: "95b Login – Acesse Sua Conta e Ganhe Bônus Especiais",
-      desc: "O 95b Login é o primeiro passo para quem quer transformar diversão em emoção no cassino online 95b. Ao fazer login, você libera promoções exclusivas, recebe bônus especiais e entra em um ambiente de jogo seguro, feito sob medida para jogadores no Brasil.<br/><br/>Com poucos cliques, sua conta está aberta e pronta para aproveitar caça-níqueis, blackjack, roleta e outros jogos de cassino que fazem sucesso no mundo todo.<br/><br/>O login é rápido, protegido e disponível 24h. Não importa se está no computador ou no celular, basta entrar com seus dados para acessar tudo. Quer bônus e diversão? Faça seu login no 95b agora mesmo!",
+      title: "95b Login: Entre Rápido e Aposte com Vantagens no Seu Celular",
+      desc: "Quer apostar agora mesmo? Com o 95b Login você entra em segundos e já pode acessar sua conta direto do celular ou computador. A navegação é rápida, o sistema é leve e você não perde tempo com complicações.<br/><br/>Depois de logado, é só escolher seu jogo favorito: futebol ao vivo, caça-níqueis, roleta ou blackjack — todos com promoções ativas e bônus especiais pra quem joga de verdade.<br/><br/>Esqueceu a senha? Sem stress: o 95b tem recuperação simples e suporte em português sempre pronto pra ajudar.",
     },
     h2: [
       {
-        title: "Login Rápido e Seguro na 95b.com",
-        desc: "Entre em sua conta com poucos cliques. Simplesmente acesse o site oficial da 95b.com e use seu login para liberar todos os recursos disponíveis. Nossa plataforma emprega tecnologia avançada de proteção para resguardar seus dados e assegurar que sua experiência seja sempre protegida e confiável.",
+        title: "Acesso Rápido e Seguro na 95b.com",
+        desc: "Entre em sua conta com poucos cliques. Simplesmente acesse o site oficial da 95b.com e utilize seu login para desbloquear todos os recursos disponíveis. Nossa plataforma utiliza tecnologia avançada de proteção para proteger seus dados e garantir que sua experiência seja sempre segura e confiável.",
       },
     ],
   },
