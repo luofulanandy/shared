@@ -21,7 +21,7 @@ const metaData = computed(() => {
 // Generate dynamic canonical URL with variations
 // TODO refactor
 const getDynamicCanonicalUrl = () => {
-  const baseUrl = "https://www.55ccom-55c.com";
+  const baseUrl = "https://www.95bcom-95b.com";
   const currentPath = route.fullPath;
 
   // Clean the path to prevent double slashes
@@ -33,8 +33,8 @@ const getDynamicCanonicalUrl = () => {
     `${baseUrl}${cleanPath}/`,
     `${baseUrl}${cleanPath.replace(/\/$/, "")}`,
     `${baseUrl}${cleanPath.replace(/\/$/, "")}/`,
-    `${baseUrl}${cleanPath.replace(/^\/55c-/, "/")}`,
-    `${baseUrl}${cleanPath.replace(/^\/55c-/, "/")}/`,
+    `${baseUrl}${cleanPath.replace(/^\/95b-/, "/")}`,
+    `${baseUrl}${cleanPath.replace(/^\/95b-/, "/")}/`,
     `${baseUrl}${cleanPath}?v=${Date.now()}`,
     `${baseUrl}${cleanPath}/?ref=dynamic`,
   ];

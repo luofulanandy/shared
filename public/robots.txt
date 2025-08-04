@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.55ccom-55c.com/sitemap.xml
+Sitemap: https://www.95bcom-95b.com/sitemap.xml

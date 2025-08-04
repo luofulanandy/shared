@@ -24,15 +24,15 @@ const featuredGames = [
     title: "Roleta Relâmpago",
     img: imgs[0],
     image: imgs[0],
-    provider: "55c",
+    provider: "95b",
     rating: 5,
   },
   {
-    id: "Mega 55c",
-    title: "Mega 55c",
+    id: "Mega 95b",
+    title: "Mega 95b",
     img: imgs[1],
     image: imgs[1],
-    provider: "55c",
+    provider: "95b",
     rating: 4,
   },
   {
@@ -40,7 +40,7 @@ const featuredGames = [
     title: "Caça-Níquel do Dragão",
     img: imgs[2],
     image: imgs[2],
-    provider: "55c",
+    provider: "95b",
     rating: 4,
   },
   {
@@ -48,7 +48,7 @@ const featuredGames = [
     title: "Bacará VIP",
     img: imgs[3],
     image: imgs[3],
-    provider: "55c",
+    provider: "95b",
     rating: 5,
   },
 ];
@@ -68,10 +68,10 @@ onMounted(() => {
   // setTimeout(() => {
   //   document
   //     .querySelectorAll("img")
-  //     .forEach((img) => (img.alt = "55c.png"));
-  //   // const keywordOne = "Junte-se ao 55c";
+  //     .forEach((img) => (img.alt = "95b.png"));
+  //   // const keywordOne = "Junte-se ao 95b";
   //   const keywordOne = "";
-  //   const keywordTwo = "Somente em 55c.com e 55c.";
+  //   const keywordTwo = "Somente em 95b.com e 95b.";
   //   document.querySelectorAll("p").forEach((p, i) => {
   //     if (p.className.includes("hero-desc")) return;
   //     if (i % 2) {
@@ -90,7 +90,7 @@ onMounted(() => {
     <!-- separator -->
     <!-- <section class="bg-secondary absolute w-[100vw] h-[70px] py-2">
       <h2 class="text-center text-black align-middle pt-1">
-        Entre para o time vencedor da 55c.com!
+        Entre para o time vencedor da 95b.com!
       </h2>
     </section> -->
 
@@ -112,7 +112,7 @@ onMounted(() => {
             <a
               href="#Sobre"
               rel="nofollow noopener noreferrer"
-              title="Comece agora no 55c"
+              title="Comece agora no 95b"
             >
               <Button variant="default"> COMECE AGORA </Button>
             </a>
@@ -131,7 +131,7 @@ onMounted(() => {
       <!-- <div class="my-12 video-container">
         <h2 class="text-center text-2xl text-yellow-300">Junte-se agora!</h2>
         <video class="w-2/3 h-full mx-auto my-4" controls>
-          <source src="../../public/55c.com.mp4" type="video/mp4" />
+          <source src="../../public/95b.com.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
       </div> -->
@@ -143,12 +143,12 @@ onMounted(() => {
           <div class="flex justify-center align-items-center py-5">
             <img
               class="w-[100px] h-[100px]"
-              src="/logo/55c.png"
-              alt="Novo logo da 55c.com"
+              src="/logo/95b.png"
+              alt="Novo logo da 95b.com"
             />
             <div class="ms-3">
               <h2 class="text-yellow-300 text-xl mb-2">
-                Entrar na Plataforma Online 55c.com
+                Entrar na Plataforma Online 95b.com
               </h2>
               <div
                 class="flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-4"
@@ -172,13 +172,13 @@ onMounted(() => {
       </div>
       <!-- videos -->
       <!-- <div class="flex flex-col items-center mt-6">
-        <h2>Vídeos de demonstração da 55c.com</h2>
+        <h2>Vídeos de demonstração da 95b.com</h2>
         <div class="flex flex-col sm:flex-row gap-2">
           <video controls preload="metadata" class="w-[500px] h-[500px]">
-            <source src="/video/55c.com-jogo.mp4" type="video/mp4" />
+            <source src="/video/95b.com-jogo.mp4" type="video/mp4" />
           </video>
           <video controls preload="metadata" class="w-[500px] h-[500px]">
-            <source src="/video/55c.com-jogo2.mp4" type="video/mp4" />
+            <source src="/video/95b.com-jogo2.mp4" type="video/mp4" />
           </video>
         </div>
       </div> -->

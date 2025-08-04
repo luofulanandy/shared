@@ -18,12 +18,12 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Jogos de Estratégia na 55c.com",
+    title: "Jogos de Estratégia na 95b.com",
   },
   howToStartSteps: [
     {
       title: "Selecione Seu Jogo Preferido",
-      desc: "Navegue pela biblioteca de jogos de estratégia da 55c.com e encontre um título que capture sua atenção.",
+      desc: "Navegue pela biblioteca de jogos de estratégia da 95b.com e encontre um título que capture sua atenção.",
     },
     {
       title: "Configure Sua Aposta",
@@ -47,22 +47,22 @@ const data = {
     },
     {
       title: "Boa sorte e excelente estratégia!",
-      desc: "Seguindo essas orientações, você estará totalmente preparado para aproveitar os jogos de estratégia na 55c.com.",
+      desc: "Seguindo essas orientações, você estará totalmente preparado para aproveitar os jogos de estratégia na 95b.com.",
     },
   ],
   cards: [
     {
       title:
-        "Participe da Diversão: Descubra a Satisfação dos Jogadores com os Jogos de Estratégia na 55c.com",
-      desc: `Vivencie a emoção que milhares de jogadores já experimentaram com os jogos de estratégia na 55c.com! Muitos usuários ressaltam os gráficos envolventes e os efeitos sonoros imersivos que transformam cada sessão em uma verdadeira batalha tática. A empolgação de planejar estratégias e conquistar recompensas impressionantes faz com que os jogadores retornem sempre para mais experiências. Com uma grande variedade de jogos e uma jogabilidade envolvente, há opções para todos os gostos. Além disso, os bônus e promoções atraentes aumentam ainda mais a diversão e as suas chances de ganhar. Não fique de fora dessa emoção—junte-se à comunidade 55c.com hoje mesmo e descubra por que tantos jogadores estão fascinados pelos nossos jogos de estratégia! Planeje e execute sua estratégia para uma experiência de jogo inesquecível!`,
+        "Participe da Diversão: Descubra a Satisfação dos Jogadores com os Jogos de Estratégia na 95b.com",
+      desc: `Vivencie a emoção que milhares de jogadores já experimentaram com os jogos de estratégia na 95b.com! Muitos usuários ressaltam os gráficos envolventes e os efeitos sonoros imersivos que transformam cada sessão em uma verdadeira batalha tática. A empolgação de planejar estratégias e conquistar recompensas impressionantes faz com que os jogadores retornem sempre para mais experiências. Com uma grande variedade de jogos e uma jogabilidade envolvente, há opções para todos os gostos. Além disso, os bônus e promoções atraentes aumentam ainda mais a diversão e as suas chances de ganhar. Não fique de fora dessa emoção—junte-se à comunidade 95b.com hoje mesmo e descubra por que tantos jogadores estão fascinados pelos nossos jogos de estratégia! Planeje e execute sua estratégia para uma experiência de jogo inesquecível!`,
     },
   ],
   promoCards: [
     {
       emoji: "🎯",
       title:
-        "Estratégia e Diversão: Prêmios com os Jogos de Estratégia da 55c.com!",
-      desc: `Os jogos de estratégia na Plataforma 55c.com oferecem uma experiência única e emocionante que combina tática com diversão. Os jogadores são imersos em ambientes táticos vibrantes, onde podem desenvolver diferentes estratégias, cada uma com suas próprias recompensas e bônus. A emoção está na jogabilidade dinâmica, onde precisão e planejamento são essenciais para conquistar grandes prêmios. Com gráficos impressionantes e efeitos sonoros envolventes, esses jogos criam uma atmosfera imersiva que faz com que os jogadores queiram retornar sempre. Além disso, a 55c.com frequentemente oferece promoções e bônus exclusivos para jogos de estratégia, aumentando ainda mais suas chances de ganhar. Junte-se à diversão e descubra como você pode conquistar grandes recompensas com estratégia na Plataforma 55c.com!`,
+        "Estratégia e Diversão: Prêmios com os Jogos de Estratégia da 95b.com!",
+      desc: `Os jogos de estratégia na Plataforma 95b.com oferecem uma experiência única e emocionante que combina tática com diversão. Os jogadores são imersos em ambientes táticos vibrantes, onde podem desenvolver diferentes estratégias, cada uma com suas próprias recompensas e bônus. A emoção está na jogabilidade dinâmica, onde precisão e planejamento são essenciais para conquistar grandes prêmios. Com gráficos impressionantes e efeitos sonoros envolventes, esses jogos criam uma atmosfera imersiva que faz com que os jogadores queiram retornar sempre. Além disso, a 95b.com frequentemente oferece promoções e bônus exclusivos para jogos de estratégia, aumentando ainda mais suas chances de ganhar. Junte-se à diversão e descubra como você pode conquistar grandes recompensas com estratégia na Plataforma 95b.com!`,
       button: "Jogar Jogos de Estratégia Agora!",
     },
   ],
@@ -75,11 +75,11 @@ const data = {
       <PromoSection :text="heroText" :textOnly="true" />
 
       <!-- Hero -->
-      <Hero imgUrl="/banner/banner-55c-1.jpg" />
+      <Hero imgUrl="/banner/banner-95b-1.jpg" />
 
       <!-- Grid Container  -->
       <h2 class="text-3xl font-bold mb-8 text-center text-primary">
-        Jogue na 55c.com
+        Jogue na 95b.com
       </h2>
       <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
         <div

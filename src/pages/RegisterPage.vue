@@ -34,10 +34,10 @@ const cardList = [
     icon: "Sparkle",
     bg: "bg-primary",
     title:
-      "Vantagens Exclusivas do Cadastro na 55c.com - Descubra os Benefícios Únicos da 55c",
-    description: `Ao realizar seu cadastro na 55c.com, você conquista acesso a um conjunto de vantagens extraordinárias desenvolvidas para proporcionar a experiência mais excepcional possível. Desde o acesso privilegiado a jogos exclusivos da 55c até promoções personalizadas, cada usuário registrado integra uma comunidade que prioriza segurança máxima, transparência total e inovação constante. A equipe da 55c.com trabalha incessentemente para trazer novidades, suporte dedicado e um ambiente digital protegido onde você pode se divertir com total tranquilidade.
+      "Vantagens Exclusivas do Cadastro na 95b.com - Descubra os Benefícios Únicos da 95b",
+    description: `Ao realizar seu cadastro na 95b.com, você conquista acesso a um conjunto de vantagens extraordinárias desenvolvidas para proporcionar a experiência mais excepcional possível. Desde o acesso privilegiado a jogos exclusivos da 95b até promoções personalizadas, cada usuário registrado integra uma comunidade que prioriza segurança máxima, transparência total e inovação constante. A equipe da 95b.com trabalha incessentemente para trazer novidades, suporte dedicado e um ambiente digital protegido onde você pode se divertir com total tranquilidade.
 
-Além disso, quem se cadastra na 55c possui acesso prioritário a lançamentos, eventos especiais e recursos avançados, como histórico detalhado de jogos, controle de gastos e personalização completa de perfil. Não perca a oportunidade de fazer parte de um universo onde o entretenimento é tratado com seriedade e o usuário sempre vem em primeiro lugar. Cadastre-se na 55c.com agora e aproveite todos esses benefícios extraordinários!`,
+Além disso, quem se cadastra na 95b possui acesso prioritário a lançamentos, eventos especiais e recursos avançados, como histórico detalhado de jogos, controle de gastos e personalização completa de perfil. Não perca a oportunidade de fazer parte de um universo onde o entretenimento é tratado com seriedade e o usuário sempre vem em primeiro lugar. Cadastre-se na 95b.com agora e aproveite todos esses benefícios extraordinários!`,
     list: [
       "Acesso a promoções exclusivas e benefícios especiais",
       "Participação em sorteios e eventos especiais",
@@ -56,12 +56,12 @@ Além disso, quem se cadastra na 55c possui acesso prioritário a lançamentos, 
   {
     icon: "ShieldCheck",
     bg: "bg-white",
-    title: "Proteção Total e Segurança de Dados – 55c.com",
-    description: `A proteção integral dos seus dados na 55c.com é nossa prioridade absoluta. A 55c utiliza tecnologia de última geração para garantir que todas as informações pessoais e financeiras estejam completamente protegidas contra qualquer tipo de ameaça. Nossa plataforma dispõe de criptografia avançada, autenticação em múltiplas etapas e monitoramento contínuo para detectar e prevenir atividades suspeitas.
+    title: "Proteção Total e Segurança de Dados – 95b.com",
+    description: `A proteção integral dos seus dados na 95b.com é nossa prioridade absoluta. A 95b utiliza tecnologia de última geração para garantir que todas as informações pessoais e financeiras estejam completamente protegidas contra qualquer tipo de ameaça. Nossa plataforma dispõe de criptografia avançada, autenticação em múltiplas etapas e monitoramento contínuo para detectar e prevenir atividades suspeitas.
 
-Além disso, a 55c.com segue rigorosamente normas internacionais de proteção de dados, oferecendo total transparência sobre como suas informações são utilizadas. Nossa equipe de especialistas está sempre disponível para esclarecer dúvidas e orientar sobre as melhores práticas de segurança digital.
+Além disso, a 95b.com segue rigorosamente normas internacionais de proteção de dados, oferecendo total transparência sobre como suas informações são utilizadas. Nossa equipe de especialistas está sempre disponível para esclarecer dúvidas e orientar sobre as melhores práticas de segurança digital.
 
-Ao cadastrar-se na 55c, você pode confiar plenamente que sua privacidade está em excelentes mãos e que seu lazer online será sempre seguro e protegido por tecnologia de última geração.`,
+Ao cadastrar-se na 95b, você pode confiar plenamente que sua privacidade está em excelentes mãos e que seu lazer online será sempre seguro e protegido por tecnologia de última geração.`,
     listTitle: "Principais medidas de segurança:",
     list: [
       "Criptografia de ponta a ponta em todas as transações",
@@ -82,12 +82,12 @@ Ao cadastrar-se na 55c, você pode confiar plenamente que sua privacidade está 
   {
     icon: "UserPlus",
     bg: "bg-primary",
-    title: "Cadastro Intuitivo e Eficiente – 55c.com",
-    description: `Pensando na sua máxima conveniência, a 55c.com desenvolveu um processo de cadastro extremamente intuitivo e eficiente. Em poucos minutos, você cria sua conta na 55c e já pode começar a explorar todas as funcionalidades da plataforma. Solicitamos apenas as informações essenciais, garantindo agilidade sem comprometer a segurança.
+    title: "Cadastro Intuitivo e Eficiente – 95b.com",
+    description: `Pensando na sua máxima conveniência, a 95b.com desenvolveu um processo de cadastro extremamente intuitivo e eficiente. Em poucos minutos, você cria sua conta na 95b e já pode começar a explorar todas as funcionalidades da plataforma. Solicitamos apenas as informações essenciais, garantindo agilidade sem comprometer a segurança.
 
-O formulário de cadastro da 55c.com é claro, objetivo e totalmente adaptado para todos os dispositivos, facilitando o acesso tanto pelo computador quanto pelo celular. Se preferir, utilize o cadastro rápido via redes sociais ou e-mail para ainda mais praticidade.
+O formulário de cadastro da 95b.com é claro, objetivo e totalmente adaptado para todos os dispositivos, facilitando o acesso tanto pelo computador quanto pelo celular. Se preferir, utilize o cadastro rápido via redes sociais ou e-mail para ainda mais praticidade.
 
-A missão da 55c é eliminar todas as barreiras e tornar sua experiência a melhor possível desde o primeiro contato, para que você aproveite jogos, promoções e recursos sem qualquer complicação.`,
+A missão da 95b é eliminar todas as barreiras e tornar sua experiência a melhor possível desde o primeiro contato, para que você aproveite jogos, promoções e recursos sem qualquer complicação.`,
     list: [
       "Formulário objetivo e fácil de preencher",
       "Opção de cadastro rápido com redes sociais",
@@ -107,12 +107,12 @@ A missão da 55c é eliminar todas as barreiras e tornar sua experiência a melh
     icon: "Gift",
     bg: "bg-white",
     title:
-      "Benefícios e Promoções Especiais da 55c.com para Quem se Cadastra na 55c",
-    description: `Ao cadastrar-se na 55c.com, você garante acesso imediato a uma série de promoções criadas especialmente para novos usuários da 55c. São benefícios especiais, rodadas gratuitas, cashback e muito mais! Todas as campanhas da 55c.com são atualizadas regularmente para oferecer sempre as melhores oportunidades.
+      "Benefícios e Promoções Especiais da 95b.com para Quem se Cadastra na 95b",
+    description: `Ao cadastrar-se na 95b.com, você garante acesso imediato a uma série de promoções criadas especialmente para novos usuários da 95b. São benefícios especiais, rodadas gratuitas, cashback e muito mais! Todas as campanhas da 95b.com são atualizadas regularmente para oferecer sempre as melhores oportunidades.
 
-Fique atento às notificações para não perder nenhuma novidade. Além disso, usuários ativos da 55c participam automaticamente de sorteios e programas de fidelidade, acumulando pontos que podem ser trocados por prêmios incríveis.
+Fique atento às notificações para não perder nenhuma novidade. Além disso, usuários ativos da 95b participam automaticamente de sorteios e programas de fidelidade, acumulando pontos que podem ser trocados por prêmios incríveis.
 
-Convide amigos para a 55c.com e ganhe recompensas extras. Aqui, cada cadastro é valorizado e recompensado com benefícios exclusivos, tornando sua experiência de entretenimento ainda mais emocionante e vantajosa.`,
+Convide amigos para a 95b.com e ganhe recompensas extras. Aqui, cada cadastro é valorizado e recompensado com benefícios exclusivos, tornando sua experiência de entretenimento ainda mais emocionante e vantajosa.`,
     features: [
       {
         title: "Benefícios Especiais",
@@ -124,7 +124,7 @@ Convide amigos para a 55c.com e ganhe recompensas extras. Aqui, cada cadastro é
       },
       {
         title: "Programa de Fidelidade",
-        desc: "Acumule pontos a cada jogo e troque por prêmios exclusivos da 55c.com.",
+        desc: "Acumule pontos a cada jogo e troque por prêmios exclusivos da 95b.com.",
       },
       {
         title: "Promoções Exclusivas",

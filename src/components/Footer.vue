@@ -30,7 +30,7 @@ const externalLinks = [
 ];
 
 onMounted(() => {
-  const element = document.getElementById("55c-ldjson");
+  const element = document.getElementById("95b-ldjson");
   if (element) {
     ldJson.value = JSON.parse(element.textContent);
   }
@@ -41,8 +41,8 @@ onMounted(() => {
   <footer class="flex justify-center text-center text-white py-5 mx-[20vw]">
     <div>
       <img
-        src="/logo/55c.png"
-        alt="Logo 55c.com no rodapé"
+        src="/logo/95b.png"
+        alt="Logo 95b.com no rodapé"
         width="100px"
         height="100px"
         class="mx-auto my-2"
@@ -71,7 +71,7 @@ onMounted(() => {
         >Rua Haddock Lobo, 595 – Cerqueira César, CEP 01414-001, São Paulo - SP,
         Brasil</small
       ><br />
-      <small>© 2025 55c.com — Todos os direitos reservados.</small>
+      <small>© 2025 95b.com — Todos os direitos reservados.</small>
     </div>
   </footer>
 </template>

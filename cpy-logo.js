@@ -1,7 +1,7 @@
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from 'url';
-
+import { keyword } from "./src/data.js";
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
@@ -10,12 +10,7 @@ const __dirname = path.dirname(__filename);
 const logoDir = "H:\\.shortcut-targets-by-id\\12eFB7-z4e4-x4ZFt3acw20NcLwzaVCa5\\公司網站資料\\SE美編網站圖檔\\LOGO\\ANDY";
 
 // Get search argument from command line
-const searchArg = "55c";
-if (!searchArg) {
-  console.error("Usage: node cpy-logo.js <search_string>");
-  process.exit(1);
-}
-
+const searchArg = keyword;
 console.log(`Searching for images containing: "${searchArg}"`);
 
 try {
@@ -53,7 +48,7 @@ try {
 
       // 3. If successful, rename the img in public img folder to logo.png
       console.log(`Original file name: ${imageFile}`);
-      const logoPublicPath = path.join(publicImgDir, "55c.png");
+      const logoPublicPath = path.join(publicImgDir, "95b.png");
       fs.renameSync(copiedImgPath, logoPublicPath);
       console.log(`Renamed ${copiedImgPath} to ${logoPublicPath}`);
     } else {

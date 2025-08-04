@@ -18,15 +18,15 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Jogos de Ação na 55c.com",
+    title: "Jogos de Ação na 95b.com",
   },
   gridSection: {
-    title: "Entretenimento Garantido na 55c.com",
+    title: "Entretenimento Garantido na 95b.com",
   },
   howToStartSteps: [
     {
       title: "Selecione Seu Jogo Preferido",
-      desc: "Navegue pelos jogos de ação da 55c.com como 'Action Hero' e 'Speed Runner'. Cada jogo oferece experiência única com gráficos envolventes. Encontre títulos que se adaptam ao seu estilo, seja iniciante ou experiente. Leia descrições detalhadas e escolha o que mais combina com você.",
+      desc: "Navegue pelos jogos de ação da 95b.com como 'Action Hero' e 'Speed Runner'. Cada jogo oferece experiência única com gráficos envolventes. Encontre títulos que se adaptam ao seu estilo, seja iniciante ou experiente. Leia descrições detalhadas e escolha o que mais combina com você.",
     },
     {
       title: "Configure o Valor da Aposta",
@@ -38,42 +38,42 @@ const data = {
     },
     {
       title: "Ative os Bônus Especiais",
-      desc: "Jogos de ação na 55c.com oferecem bônus exclusivos e power-ups. Eles ajudam a conquistar objetivos maiores e multiplicar ganhos. Use os bônus no momento certo para potencializar resultados.",
+      desc: "Jogos de ação na 95b.com oferecem bônus exclusivos e power-ups. Eles ajudam a conquistar objetivos maiores e multiplicar ganhos. Use os bônus no momento certo para potencializar resultados.",
     },
     {
       title: "Desfrute da Experiência Completa",
-      desc: "Aproveite gráficos vibrantes e efeitos sonoros imersivos que tornam a experiência totalmente envolvente. Sinta-se parte do universo dos jogos de ação da 55c.com.",
+      desc: "Aproveite gráficos vibrantes e efeitos sonoros imersivos que tornam a experiência totalmente envolvente. Sinta-se parte do universo dos jogos de ação da 95b.com.",
     },
     {
       title: "Resgate Seus Prêmios",
-      desc: "Siga as instruções da plataforma para resgatar seus ganhos de forma rápida e segura. A 55c.com oferece diferentes métodos de retirada. Fique atento aos requisitos e prazos para saque.",
+      desc: "Siga as instruções da plataforma para resgatar seus ganhos de forma rápida e segura. A 95b.com oferece diferentes métodos de retirada. Fique atento aos requisitos e prazos para saque.",
     },
     {
       title: "Desejamos Excelentes Aventuras e Muito Sucesso!",
-      desc: "Com essas orientações, você está totalmente preparado para embarcar em uma jornada de diversão e prêmios nos jogos de ação da 55c.com. Aproveite cada etapa e desafie seus limites. Que a sorte esteja ao seu lado!",
+      desc: "Com essas orientações, você está totalmente preparado para embarcar em uma jornada de diversão e prêmios nos jogos de ação da 95b.com. Aproveite cada etapa e desafie seus limites. Que a sorte esteja ao seu lado!",
     },
   ],
   cards: [
     {
       title:
-        "Mergulhe na Diversão: Descubra Por Que os Jogadores Adoram os Jogos de Ação da 55c.com",
-      desc: `Entre em um universo de entretenimento onde a emoção nunca acaba! Os jogos de ação da 55c.com conquistaram milhares de jogadores graças aos seus gráficos impressionantes e efeitos sonoros que transportam você para cenários épicos. Cada partida é uma nova aventura, repleta de desafios, recompensas e a chance de conquistar objetivos raros que podem render prêmios incríveis. A comunidade de jogadores é ativa e sempre pronta para compartilhar dicas e experiências, tornando a diversão ainda mais envolvente. Além disso, as promoções frequentes e os bônus exclusivos aumentam suas chances de ganhar, tornando cada sessão única e empolgante. Não perca a oportunidade de fazer parte desse universo: junte-se à 55c.com, explore todos os jogos de ação disponíveis e descubra por que tantos jogadores se apaixonaram por essa experiência! Venha mergulhar e aproveite cada momento dessa jornada cheia de surpresas e conquistas!`,
+        "Mergulhe na Diversão: Descubra Por Que os Jogadores Adoram os Jogos de Ação da 95b.com",
+      desc: `Entre em um universo de entretenimento onde a emoção nunca acaba! Os jogos de ação da 95b.com conquistaram milhares de jogadores graças aos seus gráficos impressionantes e efeitos sonoros que transportam você para cenários épicos. Cada partida é uma nova aventura, repleta de desafios, recompensas e a chance de conquistar objetivos raros que podem render prêmios incríveis. A comunidade de jogadores é ativa e sempre pronta para compartilhar dicas e experiências, tornando a diversão ainda mais envolvente. Além disso, as promoções frequentes e os bônus exclusivos aumentam suas chances de ganhar, tornando cada sessão única e empolgante. Não perca a oportunidade de fazer parte desse universo: junte-se à 95b.com, explore todos os jogos de ação disponíveis e descubra por que tantos jogadores se apaixonaram por essa experiência! Venha mergulhar e aproveite cada momento dessa jornada cheia de surpresas e conquistas!`,
     },
     {
       title: "Mecânicas Inovadoras - Tecnologia de Ponta",
-      desc: `Os jogos de ação da 55c.com utilizam mecânicas revolucionárias que elevam a experiência a um novo patamar. Com sistemas de física avançados, animações fluidas e inteligência artificial sofisticada, cada interação se torna mais realista e envolvente. A tecnologia empregada garante que cada jogada seja única, oferecendo desafios dinâmicos que se adaptam ao seu estilo de jogo.`,
+      desc: `Os jogos de ação da 95b.com utilizam mecânicas revolucionárias que elevam a experiência a um novo patamar. Com sistemas de física avançados, animações fluidas e inteligência artificial sofisticada, cada interação se torna mais realista e envolvente. A tecnologia empregada garante que cada jogada seja única, oferecendo desafios dinâmicos que se adaptam ao seu estilo de jogo.`,
     },
     {
       title: "Comunidade Ativa - Compartilhe Experiências",
-      desc: `Faça parte de uma comunidade vibrante de jogadores apaixonados por ação e adrenalina. Na 55c.com, você pode compartilhar estratégias, participar de discussões e formar alianças com outros jogadores. A interação social adiciona uma dimensão extra à diversão, criando laços duradouros e amizades através do jogo.`,
+      desc: `Faça parte de uma comunidade vibrante de jogadores apaixonados por ação e adrenalina. Na 95b.com, você pode compartilhar estratégias, participar de discussões e formar alianças com outros jogadores. A interação social adiciona uma dimensão extra à diversão, criando laços duradouros e amizades através do jogo.`,
     },
   ],
   promoCards: [
     {
       emoji: "⚡",
       title:
-        "Surfe na Diversão: Prêmios Surpreendentes nos Jogos de Ação da 55c.com!",
-      desc: `Prepare-se para viver uma aventura inesquecível nos jogos de ação da 55c.com, onde cada jogada é uma nova oportunidade de conquistar objetivos valiosos e conquistar recompensas extraordinárias. Sinta-se como um verdadeiro herói, explorando cenários coloridos e ouvindo sons que tornam a experiência ainda mais realista. Use suas habilidades e estratégias para alcançar os melhores prêmios, aproveitando ao máximo as promoções e bônus exclusivos que só a 55c.com oferece para os apaixonados por jogos de ação. Não deixe a diversão para depois: venha desafiar seus limites, competir com outros jogadores e celebrar grandes vitórias! Aqui, cada momento é uma chance de superar desafios e conquistar seu lugar entre os melhores jogadores virtuais!`,
+        "Surfe na Diversão: Prêmios Surpreendentes nos Jogos de Ação da 95b.com!",
+      desc: `Prepare-se para viver uma aventura inesquecível nos jogos de ação da 95b.com, onde cada jogada é uma nova oportunidade de conquistar objetivos valiosos e conquistar recompensas extraordinárias. Sinta-se como um verdadeiro herói, explorando cenários coloridos e ouvindo sons que tornam a experiência ainda mais realista. Use suas habilidades e estratégias para alcançar os melhores prêmios, aproveitando ao máximo as promoções e bônus exclusivos que só a 95b.com oferece para os apaixonados por jogos de ação. Não deixe a diversão para depois: venha desafiar seus limites, competir com outros jogadores e celebrar grandes vitórias! Aqui, cada momento é uma chance de superar desafios e conquistar seu lugar entre os melhores jogadores virtuais!`,
       button: "Jogue Agora e Conquiste Grandes Prêmios!",
     },
   ],
@@ -86,7 +86,7 @@ const data = {
       <div class="page-wrap mx-auto flex flex-col px-4">
         <PromoSection :text="heroText" :textOnly="true" />
         <!-- Hero -->
-        <Hero imgUrl="/banner/banner-55c-3.jpg" />
+        <Hero imgUrl="/banner/banner-95b-3.jpg" />
 
         <!-- Grid Container  -->
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">

@@ -138,33 +138,33 @@ const data = {
   list: [
     {
       emoji: "📱",
-      title: "Aplicativo Oficial 55c.com",
-      desc: `O aplicativo oficial da 55c.com oferece acesso completo a todos os jogos, promoções e funcionalidades da plataforma. Desenvolvido com tecnologia de ponta, o app garante uma experiência fluida e responsiva em qualquer dispositivo móvel. Baixe agora e leve a diversão para onde estiver!`,
+      title: "Aplicativo Oficial 95b.com",
+      desc: `O aplicativo oficial da 95b.com oferece acesso completo a todos os jogos, promoções e funcionalidades da plataforma. Desenvolvido com tecnologia de ponta, o app garante uma experiência fluida e responsiva em qualquer dispositivo móvel. Baixe agora e leve a diversão para onde estiver!`,
     },
     {
       emoji: "⚡",
       title: "Instalação Rápida e Segura",
-      desc: `O processo de instalação do aplicativo 55c.com é simples e seguro. Em poucos minutos você terá acesso a toda a plataforma, incluindo jogos, apostas e promoções exclusivas. O app é constantemente atualizado para garantir a melhor experiência possível.`,
+      desc: `O processo de instalação do aplicativo 95b.com é simples e seguro. Em poucos minutos você terá acesso a toda a plataforma, incluindo jogos, apostas e promoções exclusivas. O app é constantemente atualizado para garantir a melhor experiência possível.`,
     },
     {
       emoji: "🎮",
       title: "Jogos Otimizados para Mobile",
-      desc: `Todos os jogos da 55c.com são otimizados para funcionar perfeitamente em dispositivos móveis. Desfrute de gráficos de alta qualidade, controles intuitivos e performance excepcional em qualquer tela. A experiência mobile é igual à versão desktop!`,
+      desc: `Todos os jogos da 95b.com são otimizados para funcionar perfeitamente em dispositivos móveis. Desfrute de gráficos de alta qualidade, controles intuitivos e performance excepcional em qualquer tela. A experiência mobile é igual à versão desktop!`,
     },
     {
       emoji: "💳",
       title: "Pagamentos Integrados",
-      desc: `O aplicativo 55c.com oferece múltiplas opções de pagamento, incluindo PIX, cartões de crédito e transferências bancárias. Todas as transações são protegidas com criptografia avançada para sua segurança total.`,
+      desc: `O aplicativo 95b.com oferece múltiplas opções de pagamento, incluindo PIX, cartões de crédito e transferências bancárias. Todas as transações são protegidas com criptografia avançada para sua segurança total.`,
     },
     {
       emoji: "🎁",
       title: "Bônus Exclusivos para App",
-      desc: `Usuários do aplicativo 55c.com recebem bônus exclusivos e promoções especiais. Aproveite vantagens únicas disponíveis apenas para quem joga através do app oficial da plataforma.`,
+      desc: `Usuários do aplicativo 95b.com recebem bônus exclusivos e promoções especiais. Aproveite vantagens únicas disponíveis apenas para quem joga através do app oficial da plataforma.`,
     },
     {
       emoji: "🔒",
       title: "Segurança Garantida",
-      desc: `O aplicativo 55c.com utiliza protocolos de segurança avançados para proteger seus dados e transações. Sua privacidade e segurança são nossas prioridades absolutas.`,
+      desc: `O aplicativo 95b.com utiliza protocolos de segurança avançados para proteger seus dados e transações. Sua privacidade e segurança são nossas prioridades absolutas.`,
     },
   ],
   cards: [
@@ -188,7 +188,7 @@ const data = {
   iosInstructions: [
     {
       title: "Acesse o Site Oficial",
-      desc: "Abra o Safari e navegue até o site oficial da 55c.com para iniciar o download.",
+      desc: "Abra o Safari e navegue até o site oficial da 95b.com para iniciar o download.",
     },
     {
       title: "Toque em Instalar",
@@ -204,7 +204,7 @@ const data = {
     },
     {
       title: "Inicie o Aplicativo",
-      desc: "Após a instalação, abra o app e faça login com suas credenciais da 55c.com.",
+      desc: "Após a instalação, abra o app e faça login com suas credenciais da 95b.com.",
     },
   ],
   androidInstructions: [
@@ -214,7 +214,7 @@ const data = {
     },
     {
       title: "Baixe o APK",
-      desc: "Acesse o site oficial da 55c.com e clique no botão de download para Android.",
+      desc: "Acesse o site oficial da 95b.com e clique no botão de download para Android.",
     },
     {
       title: "Instale o Aplicativo",
@@ -226,7 +226,7 @@ const data = {
     },
     {
       title: "Comece a Jogar",
-      desc: "Abra o app, faça login e aproveite todos os jogos e promoções da 55c.com!",
+      desc: "Abra o app, faça login e aproveite todos os jogos e promoções da 95b.com!",
     },
   ],
   features: [
@@ -267,10 +267,10 @@ const iosSections = [
       <strong class="font-medium">"Confiar"</strong>.
       <br /><br />
       <span class="text-sm ">
-      Se o app 55c.com estiver disponível na App Store, basta procurar por "55c" e instalar diretamente por lá.
+      Se o app 95b.com estiver disponível na App Store, basta procurar por "95b" e instalar diretamente por lá.
       </span>`,
     downloadLink: "",
-    downloadText: "Baixe o App 55c.com Agora",
+    downloadText: "Baixe o App 95b.com Agora",
   },
 ];
 addKeywords();
