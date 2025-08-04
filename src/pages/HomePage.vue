@@ -10,7 +10,7 @@ import { gamesSection } from "../data.js";
 import { UserPlus, ClipboardEdit, Gift } from "lucide-vue-next";
 import imgs from "../../public/img";
 import { onMounted, ref } from "vue";
-import { text, carnavalExperience, promotionCards } from "../data.js";
+import { text, promotionCards } from "../data.js";
 import { useRouteBasedText } from "../composables/useRouteBasedText.js";
 import Button from "../components/ui/button/Button.vue";
 import LegalSections from "@/components/LegalSections.vue";
@@ -153,10 +153,16 @@ onMounted(() => {
               <div
                 class="flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-4"
               >
-                <Button variant="default" class="hover:scale-110 transition w-1/2">
+                <Button
+                  variant="default"
+                  class="hover:scale-110 transition w-1/2"
+                >
                   Acessar Conta
                 </Button>
-                <Button variant="default" class="hover:scale-110 transition w-1/2">
+                <Button
+                  variant="default"
+                  class="hover:scale-110 transition w-1/2"
+                >
                   Criar Conta
                 </Button>
               </div>

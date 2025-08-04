@@ -14,15 +14,15 @@ export const routeTextMap = {
     h2: [
       {
         title: "Boas-Vindas Exclusivas para Novos Usuários da 55c.com",
-        desc: "Quem se registra na 55c.com aproveita benefícios exclusivos desde o primeiro depósito. Ganhe vantagens extras para explorar os jogos disponíveis e aumente suas chances de vitória. O processo é rápido: crie sua conta, faça seu primeiro aporte e ative as promoções diretamente no painel de usuário. Todos os detalhes das ofertas estão disponíveis de forma transparente em nosso site. Nossa equipe está sempre pronta para ajudar você a aproveitar ao máximo todas as oportunidades disponíveis.",
+        desc: "Novos membros da 55c.com recebem privilégios especiais logo após o primeiro depósito. Obtenha benefícios adicionais para descobrir nossa coleção de jogos e eleve suas probabilidades de sucesso. O procedimento é simples: registre-se, realize seu primeiro investimento e ative as ofertas através do painel de controle. Todas as informações sobre as promoções são apresentadas de maneira clara e acessível em nossa plataforma. Nossa equipe de suporte está disponível para orientar você sobre como maximizar todas as vantagens oferecidas.",
       },
       {
         title: "Suporte & Pagamentos 55c.com",
-        desc: "A plataforma 55c.com disponibiliza atendimento completo em português através de chat disponível 24 horas por dia, além de processar depósitos através de múltiplas opções incluindo cartão de crédito, boleto bancário e transferência Pix Imediato. Nossa tecnologia avançada de segurança protege todas as transações financeiras e disponibiliza relatórios detalhados de jogo responsável para usuários brasileiros, garantindo total praticidade e confiança em cada operação realizada na plataforma.",
+        desc: "A plataforma 55c.com oferece assistência integral em português via chat ativo 24 horas diárias, além de gerenciar depósitos através de diversas alternativas como cartão de crédito, boleto bancário e transferência Pix Instantâneo. Nossa infraestrutura tecnológica de proteção resguarda todas as operações financeiras e fornece relatórios completos de jogo responsável para usuários brasileiros, assegurando máxima conveniência e credibilidade em cada transação executada na plataforma.",
       },
       {
         title: "Promoções Imperdíveis 55c.com",
-        desc: "Registre-se imediatamente na 55c.com e receba 150 giros gratuitos, 100% de benefícios no primeiro depósito e acesso exclusivo ao Clube VIP 55c. Semanalmente, nas segundas-feiras, todos os jogadores da 55c acumulam Cashback Turbo de até 50% sobre apostas não vencedoras, aproveitando vantagens exclusivas que são renovadas toda semana para manter a emoção e as oportunidades de ganho sempre ativas.",
+        desc: "Cadastre-se agora na 55c.com e obtenha 150 giros gratuitos, 100% de benefícios no primeiro depósito e entrada exclusiva ao Clube VIP 55c. Toda segunda-feira, todos os participantes da 55c recebem Cashback Turbo de até 50% sobre apostas perdidas, desfrutando de vantagens únicas que são atualizadas semanalmente para preservar a excitação e as possibilidades de vitória sempre ativas.",
       },
     ],
   },
@@ -90,7 +90,7 @@ export const routeTextMap = {
     h2: [
       {
         title: "Jogue com Liberdade – Baixe o App da 55c.com",
-        desc: "Leve a experiência 55c.com para onde quiser. Disponível para Android e iOS, o app oferece interface fluida e recursos completos para jogar onde estiver. Nossa equipe de desenvolvimento trabalha constantemente para garantir que você tenha a melhor experiência possível, com atualizações regulares e melhorias contínuas.",
+        desc: "Transporte a experiência 55c.com para qualquer lugar. Compatível com Android e iOS, o aplicativo proporciona interface suave e funcionalidades integrais para jogar em qualquer local. Nossa equipe de desenvolvimento atua continuamente para assegurar que você desfrute da melhor experiência possível, com atualizações periódicas e aprimoramentos constantes.",
       },
     ],
   },
@@ -107,11 +107,11 @@ export const routeTextMap = {
     h2: [
       {
         title: "Conheça a 55c.com",
-        desc: "Plataforma de referência no Brasil, a 55c.com disponibiliza slots, poker, apostas e promoções com total credibilidade e suporte em português. Nossa missão é proporcionar uma experiência de entretenimento segura e confiável, sempre priorizando a satisfação e bem-estar de nossos usuários.",
+        desc: "Plataforma líder no Brasil, a 55c.com oferece slots, poker, apostas e promoções com absoluta confiabilidade e atendimento em português. Nossa missão é criar uma experiência de entretenimento protegida e segura, sempre colocando em primeiro lugar a satisfação e o bem-estar de nossos usuários.",
       },
       {
         title: "Missão e Compromisso da 55c.com",
-        desc: "Nossa missão é unir diversão e segurança em um só ambiente digital. Trabalhamos para entregar uma experiência inovadora, acessível e confiável para todos os nossos usuários. Acreditamos que tecnologia e entretenimento devem caminhar juntas, criando oportunidades únicas de diversão e recompensa.",
+        desc: "Nossa missão é integrar diversão e segurança em um único ambiente digital. Trabalhamos para proporcionar uma experiência inovadora, acessível e confiável para todos os nossos usuários. Acreditamos que tecnologia e entretenimento devem andar juntas, gerando oportunidades únicas de diversão e recompensa.",
       },
     ],
   },
@@ -128,11 +128,11 @@ export const routeTextMap = {
     h2: [
       {
         title: "Como Criar Sua Conta na 55c.com",
-        desc: "Complete o cadastro em poucos minutos e comece a se divertir com os melhores jogos do mercado. Aproveite as promoções exclusivas para usuários registrados. Nossa equipe de suporte está sempre disponível para ajudar durante todo o processo, garantindo que sua experiência seja tranquila e satisfatória.",
+        desc: "Finalize o registro em alguns minutos e inicie sua diversão com os melhores jogos disponíveis. Desfrute das ofertas exclusivas para membros cadastrados. Nossa equipe de suporte permanece disponível para auxiliar durante todo o procedimento, assegurando que sua jornada seja serena e gratificante.",
       },
       {
         title: "Por Que se Registrar na 55c.com",
-        desc: "Ao se cadastrar, você desbloqueia recursos premium, promoções personalizadas e prioridade em eventos especiais. Tudo isso em um ambiente digital seguro e moderno. Nossa plataforma oferece ferramentas avançadas de controle e personalização, permitindo que você aproveite ao máximo cada momento de diversão.",
+        desc: "Ao se registrar, você libera funcionalidades premium, ofertas personalizadas e preferência em eventos especiais. Tudo isso em um ambiente digital protegido e contemporâneo. Nossa plataforma disponibiliza instrumentos avançados de controle e customização, possibilitando que você aproveite ao máximo cada instante de entretenimento.",
       },
     ],
   },
@@ -149,7 +149,7 @@ export const routeTextMap = {
     h2: [
       {
         title: "Atendimento 24h da 55c.com",
-        desc: "Oferecemos suporte contínuo em português, com uma equipe pronta para ajudar em qualquer questão relacionada à sua experiência na 55c.com. Nossos especialistas são treinados para resolver problemas rapidamente e fornecer orientações claras sobre todos os aspectos da plataforma.",
+        desc: "Prestamos assistência ininterrupta em português, com uma equipe preparada para auxiliar em qualquer dúvida relacionada à sua vivência na 55c.com. Nossos especialistas são capacitados para solucionar questões rapidamente e oferecer diretrizes claras sobre todos os elementos da plataforma.",
       },
     ],
   },
@@ -166,7 +166,7 @@ export const routeTextMap = {
     h2: [
       {
         title: "Login Rápido e Seguro na 55c.com",
-        desc: "Acesse sua conta com apenas alguns cliques. Basta ir ao site oficial da 55c.com e utilizar seu login para desbloquear todos os recursos disponíveis. Nossa plataforma utiliza tecnologia avançada de segurança para proteger suas informações e garantir que sua experiência seja sempre segura e confiável.",
+        desc: "Entre em sua conta com poucos cliques. Simplesmente acesse o site oficial da 55c.com e use seu login para liberar todos os recursos disponíveis. Nossa plataforma emprega tecnologia avançada de proteção para resguardar seus dados e assegurar que sua experiência seja sempre protegida e confiável.",
       },
     ],
   },
@@ -176,7 +176,7 @@ export const text = {
     {
       title:
         "Descubra jogos inovadores e criativos para transformar cada rodada em uma experiência inesquecível na 55c.",
-      desc: `Na 55c, a inovação é essencial: nossa seleção de jogos foi criada para proporcionar aos usuários uma experiência visual e sonora de altíssimo padrão. Cada título é desenvolvido por empresas reconhecidas, trazendo gráficos modernos, trilhas sonoras envolventes e mecânicas de jogo que fogem do comum. Você encontrará desde aventuras históricas e jornadas fantásticas até temas atuais e divertidos, todos com recursos especiais como rodadas extras, multiplicadores e prêmios progressivos. Nossa plataforma é atualizada frequentemente com os lançamentos mais aguardados do setor, garantindo que você sempre tenha novidades para experimentar. Além disso, os jogos da 55c.com são otimizados para todos os dispositivos, permitindo que você jogue com fluidez no computador, tablet ou celular. Aproveite promoções exclusivas, torneios e rankings semanais para desafiar outros jogadores e conquistar prêmios incríveis. Na 55c, cada rodada é uma nova chance de se surpreender, ganhar recompensas e viver momentos de pura diversão e emoção, seja você um iniciante ou um entusiasta experiente de jogos.`,
+      desc: `Na 55c, a inovação é fundamental: nossa coleção de jogos foi desenvolvida para proporcionar aos usuários uma experiência visual e sonora de excelência. Cada título é criado por empresas reconhecidas, trazendo gráficos modernos, trilhas sonoras envolventes e mecânicas de jogo que fogem do comum. Você encontrará desde aventuras históricas e jornadas fantásticas até temas atuais e divertidos, todos com recursos especiais como rodadas extras, multiplicadores e prêmios progressivos. Nossa plataforma é atualizada frequentemente com os lançamentos mais aguardados do setor, garantindo que você sempre tenha novidades para experimentar. Além disso, os jogos da 55c.com são otimizados para todos os dispositivos, permitindo que você jogue com fluidez no computador, tablet ou celular. Aproveite promoções exclusivas, torneios e rankings semanais para desafiar outros jogadores e conquistar prêmios incríveis. Na 55c, cada rodada é uma nova chance de se surpreender, ganhar recompensas e viver momentos de pura diversão e emoção, seja você um iniciante ou um entusiasta experiente de jogos.`,
     },
     {
       title:
@@ -236,7 +236,7 @@ export const about = [
     icon: "Award",
     title: "Quais benefícios os bônus de cassino proporcionam?",
     description:
-      "Os bônus em cassinos online aumentam as chances de vitória dos jogadores. No 55c, há várias promoções disponíveis. Para aproveitá-las ao máximo, é importante entender as regras, como o rollover. Por exemplo, um bônus de 100 reais com exigência de 30x requer apostas totais de 3.000 reais antes de liberar o saque.",
+      "Os bônus em cassinos online elevam as chances de vitória dos jogadores. No 55c, há várias promoções disponíveis. Para aproveitá-las ao máximo, é importante entender as regras, como o rollover. Por exemplo, um bônus de 100 reais com exigência de 30x requer apostas totais de 3.000 reais antes de liberar o saque.",
   },
   {
     icon: "ClipboardList",
@@ -248,7 +248,7 @@ export const about = [
     icon: "Joystick",
     title: "Por que experimentar jogos grátis em cassinos online?",
     description:
-      "A opção de jogar gratuitamente no 55c.comé ideal para aprender e se divertir sem riscos financeiros. Você pode testar diferentes jogos, entender as regras e experimentar estratégias antes de apostar dinheiro real. Aproveite para ganhar confiança e explorar vários estilos e modos sem limitações.",
+      "A opção de jogar gratuitamente no 55c.com é ideal para aprender e se divertir sem riscos financeiros. Você pode testar diferentes jogos, entender as regras e experimentar estratégias antes de apostar dinheiro real. Aproveite para ganhar confiança e explorar vários estilos e modos sem limitações.",
   },
   {
     icon: "Wallet",
@@ -260,7 +260,7 @@ export const about = [
     icon: "Headphones",
     title: "Como funciona o suporte ao cliente?",
     description:
-      "O suporte ao cliente do 55c.comestá sempre pronto para ajudar em qualquer situação. Você pode entrar em contato por chat, e-mail ou telefone e receberá um atendimento ágil e eficiente. Conte com a equipe para esclarecer dúvidas sobre pagamentos, promoções ou funcionamento dos jogos sempre que precisar.",
+      "O suporte ao cliente do 55c.com está sempre pronto para ajudar em qualquer situação. Você pode entrar em contato por chat, e-mail ou telefone e receberá um atendimento ágil e eficiente. Conte com a equipe para esclarecer dúvidas sobre pagamentos, promoções ou funcionamento dos jogos sempre que precisar.",
   },
 ];
 
@@ -272,12 +272,12 @@ export const vipSection = {
     {
       icon: "Crown",
       title: "Acesso Prioritário",
-      desc: "Receba suporte dedicado e acesso antecipado a promoções especiais reservadas para membros VIP.",
+      desc: "Obtenha suporte dedicado e entrada antecipada a promoções especiais reservadas para membros VIP.",
     },
     {
       icon: "Star",
       title: "Bônus Exclusivos",
-      desc: "Aproveite bônus diferenciados, cashback ampliado e recompensas únicas em cada etapa do seu progresso.",
+      desc: "Desfrute de bônus diferenciados, cashback ampliado e recompensas únicas em cada etapa do seu progresso.",
     },
     {
       icon: "Gem",
@@ -294,12 +294,12 @@ export const carnavalExperience = {
     {
       icon: "PartyPopper",
       title: "Alegria sem limites",
-      desc: "Sinta a vibração do Carnaval com festas, prêmios e diversão garantida para todos os jogadores.",
+      desc: "Experimente a vibração do Carnaval com festas, prêmios e entretenimento garantido para todos os jogadores.",
     },
     {
       icon: "Music",
       title: "Música e Ritmo",
-      desc: "Entre no clima com trilhas sonoras animadas e efeitos especiais que trazem a energia do samba e do axé.",
+      desc: "Entre no clima com trilhas sonoras vibrantes e efeitos especiais que trazem a energia do samba e do axé.",
     },
     {
       icon: "Users",
@@ -326,7 +326,7 @@ export const gamesSection = {
     {
       icon: "Dice3",
       title: "Jogos de Mesa",
-      desc: "Coloque suas habilidades à prova em jogos clássicos como roleta, blackjack e bacará, com mesas modernas e interativas. Ganhe bônus, participe de torneios e troque dicas com outros jogadores. Viva a tradição dos cassinos com inovação e segurança na 55c.com!",
+      desc: "Teste suas habilidades em jogos clássicos como roleta, blackjack e bacará, com mesas modernas e interativas. Obtenha bônus, participe de torneios e troque dicas com outros jogadores. Viva a tradição dos cassinos com inovação e segurança na 55c.com!",
     },
     {
       icon: "Gamepad2",
@@ -350,27 +350,27 @@ export const promotionCards = [
   {
     emoji: "🪙",
     title: "Bônus de 150% até R$1.500",
-    desc: "Ganhe um super bônus no seu primeiro depósito na 55c.com.",
+    desc: "Obtenha um bônus extraordinário no seu primeiro depósito na 55c.com.",
   },
   {
     emoji: "🕹️",
     title: "Mais de 300 Giros Grátis",
-    desc: "Aproveite giros gratuitos em slots especiais escolhidos para você.",
+    desc: "Desfrute de giros gratuitos em slots selecionados especialmente para você.",
   },
   {
     emoji: "🔁",
     title: "Cashback de 10%",
-    desc: "Receba parte das suas apostas de volta na primeira semana de jogo.",
+    desc: "Recupere uma parte das suas apostas de volta na primeira semana de jogo.",
   },
   {
     emoji: "🥇",
     title: "Bilhete Dourado",
-    desc: "Entre em sorteios exclusivos e concorra a prêmios toda semana.",
+    desc: "Participe de sorteios exclusivos e concorra a prêmios semanalmente.",
   },
   {
     emoji: "🌟",
     title: "VIP Experience",
-    desc: "Tenha acesso a promoções VIP, atendimento especial e recompensas exclusivas para membros fiéis.",
+    desc: "Acesse promoções VIP, atendimento diferenciado e recompensas únicas para membros leais.",
   },
   {
     emoji: "🎉",
