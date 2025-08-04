@@ -123,7 +123,7 @@ routes.forEach((route) => {
 
   // 加入前綴  SEO用
   if (route.path === "/" || route.path.includes("pathMatch")) return;
-  route.path = "/36t-" + route.path.substring(1);
+  route.path = "/55c-" + route.path.substring(1);
 });
 
 // SPA 寫法
@@ -134,6 +134,6 @@ export const router = createRouter({
 });
  */
 export function onRouterAfterEach(router) {
-  addAlt("36t.com");
+  addAlt("55c.com");
   // console.log("upd alt");
 }

@@ -18,7 +18,7 @@ import CollapsibleCard from './CollapsibleCard.vue'
 const terms = [
   {
     title: "Novos Usuários",
-    description: "Promoções válidas apenas para novos usuários cadastrados na 36t."
+    description: "Promoções válidas apenas para novos usuários cadastrados na 55c."
   },
   {
     title: "Bônus de Depósito",

@@ -13,7 +13,7 @@ const logoDir = "H:\\.shortcut-targets-by-id\\12eFB7-z4e4-x4ZFt3acw20NcLwzaVCa5\
 const searchArg = process.argv[2];
 if (!searchArg) {
   console.error("Usage: node cpy-logo.js <search_string>");
-  console.error("Example: node cpy-logo.js 36t");
+  console.error("Example: node cpy-logo.js <keyword>");
   process.exit(1);
 }
 
@@ -54,7 +54,7 @@ try {
 
       // 3. If successful, rename the img in public img folder to logo.png
       console.log(`Original file name: ${imageFile}`);
-      const logoPublicPath = path.join(publicImgDir, "36t.png");
+      const logoPublicPath = path.join(publicImgDir, "55c.png");
       fs.renameSync(copiedImgPath, logoPublicPath);
       console.log(`Renamed ${copiedImgPath} to ${logoPublicPath}`);
     } else {

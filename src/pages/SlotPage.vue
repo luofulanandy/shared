@@ -18,16 +18,16 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Jogos de Aventura na 36t.com",
+    title: "Jogos de Aventura na 55c.com",
     heroImg: "/banner/img (1).jpg", // or the actual URL if you want to hardcode it
   },
   gridSection: {
-    title: "Diversão Garantida na 36t.com",
+    title: "Diversão Garantida na 55c.com",
   },
   howToStartSteps: [
     {
       title: "Selecione Seu Jogo Preferido",
-      desc: "Navegue pela coleção de jogos de aventura da 36t.com e escolha um título que desperte seu interesse.",
+      desc: "Navegue pela coleção de jogos de aventura da 55c.com e escolha um título que desperte seu interesse.",
     },
     {
       title: "Configure o Valor da Aposta",
@@ -51,21 +51,21 @@ const data = {
     },
     {
       title: "Boa sorte e excelentes aventuras!",
-      desc: "Com essas orientações, você estará completamente preparado para se divertir e conquistar prêmios na 36t.com.",
+      desc: "Com essas orientações, você estará completamente preparado para se divertir e conquistar prêmios na 55c.com.",
     },
   ],
   cards: [
     {
       title:
-        "Participe da Diversão: Descubra Por Que Jogadores Adoram os Jogos de Aventura na 36t.com",
-      desc: `Experimente a emoção que milhares de jogadores já vivenciaram nos jogos de aventura da 36t.com! Usuários destacam os gráficos impressionantes e os efeitos sonoros realistas, que transformam cada partida em uma jornada épica inesquecível. A adrenalina de descobrir tesouros raros e conquistar grandes recompensas faz com que todos queiram retornar sempre para mais experiências. Com uma ampla seleção de jogos e mecânicas envolventes, há opções para todos os estilos. Os bônus e promoções frequentes tornam a experiência ainda mais empolgante e aumentam suas chances de ganhar. Não fique de fora dessa diversão — junte-se à comunidade 36t.com agora mesmo e descubra por que tantos jogadores estão apaixonados pelos nossos jogos de aventura! Explore e aproveite uma experiência de jogo única!`,
+        "Participe da Diversão: Descubra Por Que Jogadores Adoram os Jogos de Aventura na 55c.com",
+      desc: `Experimente a emoção que milhares de jogadores já vivenciaram nos jogos de aventura da 55c.com! Usuários destacam os gráficos impressionantes e os efeitos sonoros realistas, que transformam cada partida em uma jornada épica inesquecível. A adrenalina de descobrir tesouros raros e conquistar grandes recompensas faz com que todos queiram retornar sempre para mais experiências. Com uma ampla seleção de jogos e mecânicas envolventes, há opções para todos os estilos. Os bônus e promoções frequentes tornam a experiência ainda mais empolgante e aumentam suas chances de ganhar. Não fique de fora dessa diversão — junte-se à comunidade 55c.com agora mesmo e descubra por que tantos jogadores estão apaixonados pelos nossos jogos de aventura! Explore e aproveite uma experiência de jogo única!`,
     },
   ],
   promoCards: [
     {
       emoji: "🎮",
-      title: "Entre na Aventura: Prêmios Incríveis nos Jogos de Aventura da 36t.com!",
-      desc: `Viva a aventura dos jogos de ação na 36t.com, onde cada jogada é uma nova oportunidade de descobrir tesouros valiosos e conquistar recompensas sensacionais. Sinta-se em um mundo mágico, aproveitando gráficos coloridos e sons envolventes enquanto utiliza estratégias para encontrar os melhores prêmios. Aproveite também as promoções e bônus exclusivos que só a 36t.com oferece para os apaixonados por jogos de aventura. Não perca tempo: venha se divertir, desafiar seus limites e conquistar grandes vitórias!`,
+      title: "Entre na Aventura: Prêmios Incríveis nos Jogos de Aventura da 55c.com!",
+      desc: `Viva a aventura dos jogos de ação na 55c.com, onde cada jogada é uma nova oportunidade de descobrir tesouros valiosos e conquistar recompensas sensacionais. Sinta-se em um mundo mágico, aproveitando gráficos coloridos e sons envolventes enquanto utiliza estratégias para encontrar os melhores prêmios. Aproveite também as promoções e bônus exclusivos que só a 55c.com oferece para os apaixonados por jogos de aventura. Não perca tempo: venha se divertir, desafiar seus limites e conquistar grandes vitórias!`,
       button: "Jogar Agora e Ganhar Prêmios!",
     },
   ],
@@ -78,7 +78,7 @@ const data = {
       <div class="page-wrap mx-auto flex flex-col px-4">
         <PromoSection :text="heroText" :textOnly="true" />
         <!-- Hero -->
-        <Hero imgUrl="/banner/banner-36t-2.jpg"  />
+        <Hero imgUrl="/banner/banner-55c-2.jpg"  />
 
         <!-- Grid Container  -->
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">

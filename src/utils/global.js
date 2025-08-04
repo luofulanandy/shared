@@ -31,13 +31,13 @@ function toAscii(str) {
     .replace(/Ç/g, "C");
 }
 
-// function addKeywords(keyword = "36t.com") {
+// function addKeywords(keyword = "z.com") {
 //   setTimeout(() => {
-//     document.querySelectorAll("img").forEach((img) => (img.alt = "36t.png"));
+//     document.querySelectorAll("img").forEach((img) => (img.alt = "z.png"));
 
-//     // const keywordOne = "Junte-se ao 36t";
+//     // const keywordOne = "Junte-se ao z";
 //     const keywordOne = "";
-//     const keywordTwo = "Somente em 36t.com e 36t.";
+//     const keywordTwo = "Somente em z.com e z.";
 //     document.querySelectorAll("p").forEach((p, i) => {
 //       if (p.className.includes("hero-desc")) return;
 //       if (i % 2) {
@@ -49,8 +49,8 @@ function toAscii(str) {
 //   }, 1);
 // }
 function addKeywords(
-  keywordA = "Somente em 36t.com e 36t.",
-  keywordB = "36t.com"
+  keywordA = "Somente em z.com e z.",
+  keywordB = "z.com"
 ) {
   // setTimeout(() => {
   //   const keywordsDiv = document.querySelectorAll(".keywords");
@@ -75,7 +75,7 @@ function addKeywords(
   //   });
   // }, 0);
 }
-function addAlt(keyword = "36t.com") {
+function addAlt(keyword = "z.com") {
   // setTimeout(() => {
   //   document.querySelectorAll("img").forEach((img) => (img.alt = keyword));
   // }, 1);
