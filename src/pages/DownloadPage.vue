@@ -133,53 +133,127 @@ import { useRouteBasedText } from "@/composables/useRouteBasedText.js";
 // Use route-based text
 const heroText = useRouteBasedText().h1;
 
-const data = reactive({
+// 定義顯示內容
+const data = {
   list: [
     {
       emoji: "📱",
-      title: "Baixe o App 55c.com",
-      desc: "Acesse instantaneamente os melhores jogos, promoções e novidades diretamente no seu smartphone. Com o aplicativo 55c.com instalado, você pode entrar na plataforma a qualquer momento, sem necessidade de abrir o navegador ou digitar o endereço do site. O app foi criado para proporcionar uma experiência otimizada, com navegação suave, carregamento veloz e interface intuitiva, facilitando o acesso a todos os recursos. Além disso, você recebe alertas em tempo real sobre promoções exclusivas, novos jogos e atualizações importantes, garantindo que nunca perca nenhuma oportunidade. O aplicativo é compacto, ocupa pouco espaço no seu dispositivo e é compatível com a maioria dos smartphones modernos. Ao baixar o app, você também conta com um ambiente seguro, onde seus dados e transações são protegidos por tecnologia avançada. Aproveite a conveniência de ter o 55c.com sempre disponível e jogue onde e quando quiser, com total conforto e segurança.",
+      title: "Aplicativo Oficial 55c.com",
+      desc: `O aplicativo oficial da 55c.com oferece acesso completo a todos os jogos, promoções e funcionalidades da plataforma. Desenvolvido com tecnologia de ponta, o app garante uma experiência fluida e responsiva em qualquer dispositivo móvel. Baixe agora e leve a diversão para onde estiver!`,
     },
     {
       emoji: "⚡",
-      title: "Instalação Fácil e Rápida",
-      desc: "Siga o guia passo a passo para instalar o aplicativo 55c.com no seu dispositivo Android ou iOS e comece a jogar em minutos. O processo de instalação foi projetado para ser simples e acessível, mesmo para quem não tem muita experiência com tecnologia. Basta autorizar a instalação de apps de fontes desconhecidas, baixar o arquivo APK diretamente do nosso site e seguir as instruções mostradas na tela. Em poucos minutos, o app estará pronto para uso, sem complicações ou etapas desnecessárias. Para usuários de iOS, o procedimento é igualmente prático, com orientações claras para garantir que tudo funcione perfeitamente. Caso surja qualquer dúvida durante a instalação, nossa equipe de suporte está disponível para ajudar em tempo real. Assim, você pode aproveitar todos os benefícios do 55c.com sem perder tempo, com a garantia de um processo seguro e eficiente do início ao fim.",
+      title: "Instalação Rápida e Segura",
+      desc: `O processo de instalação do aplicativo 55c.com é simples e seguro. Em poucos minutos você terá acesso a toda a plataforma, incluindo jogos, apostas e promoções exclusivas. O app é constantemente atualizado para garantir a melhor experiência possível.`,
+    },
+    {
+      emoji: "🎮",
+      title: "Jogos Otimizados para Mobile",
+      desc: `Todos os jogos da 55c.com são otimizados para funcionar perfeitamente em dispositivos móveis. Desfrute de gráficos de alta qualidade, controles intuitivos e performance excepcional em qualquer tela. A experiência mobile é igual à versão desktop!`,
+    },
+    {
+      emoji: "💳",
+      title: "Pagamentos Integrados",
+      desc: `O aplicativo 55c.com oferece múltiplas opções de pagamento, incluindo PIX, cartões de crédito e transferências bancárias. Todas as transações são protegidas com criptografia avançada para sua segurança total.`,
+    },
+    {
+      emoji: "🎁",
+      title: "Bônus Exclusivos para App",
+      desc: `Usuários do aplicativo 55c.com recebem bônus exclusivos e promoções especiais. Aproveite vantagens únicas disponíveis apenas para quem joga através do app oficial da plataforma.`,
     },
     {
       emoji: "🔒",
       title: "Segurança Garantida",
-      desc: "Nosso aplicativo é verificado e seguro, garantindo proteção completa dos seus dados e transações. Utilizamos as melhores práticas de segurança digital, incluindo criptografia avançada e autenticação em múltiplos níveis, para que você possa jogar e realizar operações financeiras com tranquilidade. O app 55c.com passa por auditorias regulares e atualizações constantes para corrigir possíveis vulnerabilidades e manter a integridade do sistema. Além disso, todas as informações pessoais e bancárias fornecidas pelos usuários são tratadas com confidencialidade e nunca são compartilhadas com terceiros sem autorização. Ao escolher o 55c.com, você tem a certeza de estar em um ambiente confiável, onde a sua privacidade e segurança são prioridades absolutas. Em caso de qualquer atividade suspeita, nossa equipe de suporte está pronta para agir rapidamente e garantir a proteção da sua conta.",
-    },
-    {
-      emoji: "🕑",
-      title: "Suporte 24h",
-      desc: "Conte com uma equipe de suporte dedicada para esclarecer dúvidas e resolver qualquer problema a qualquer hora. Nosso atendimento funciona 24 horas por dia, 7 dias por semana, para garantir que você nunca fique sem assistência. Seja para esclarecer questões sobre instalação, solucionar dificuldades técnicas ou obter informações sobre promoções e jogos, nossos especialistas estão sempre prontos para ajudar. O suporte pode ser acessado diretamente pelo aplicativo, por chat ao vivo, e-mail ou telefone, oferecendo múltiplos canais para sua comodidade. Valorizamos a satisfação dos nossos usuários e buscamos sempre oferecer um atendimento rápido, eficiente e cordial. Não importa o horário ou o tipo de dúvida, você pode contar com o 55c.com para receber o suporte necessário e aproveitar ao máximo sua experiência na plataforma.",
+      desc: `O aplicativo 55c.com utiliza protocolos de segurança avançados para proteger seus dados e transações. Sua privacidade e segurança são nossas prioridades absolutas.`,
     },
   ],
-  // explain how to install the app, with emoji used different from above
   cards: [
     {
-      emoji: "🛠️",
-      title: "Permitir Instalação de Apps",
-      desc: "Acesse as configurações do seu dispositivo móvel e procure pela seção de segurança ou privacidade. Dentro dessa seção, localize a opção chamada 'Fontes desconhecidas' ou 'Instalar apps desconhecidos'. Ative essa opção para permitir que aplicativos que não são provenientes da loja oficial possam ser instalados em seu aparelho. Esse passo é fundamental para que você consiga instalar o aplicativo 55c.com, pois ele é distribuído diretamente pelo nosso site para garantir sempre a versão mais atualizada e segura. Ao ativar essa permissão, você está apenas autorizando a instalação do arquivo APK que será baixado em seguida. Caso o seu dispositivo solicite, selecione o navegador ou o gerenciador de arquivos que você usará para abrir o APK e conceda a permissão apenas para esse aplicativo. Lembre-se de que, após a instalação do 55c.com, você pode retornar às configurações e desativar novamente essa opção para manter o máximo de segurança em seu dispositivo. Esse procedimento é seguro e amplamente utilizado para instalação de aplicativos confiáveis fora da loja oficial.",
+      title: "Configurações de Segurança",
+      desc: "Ative a autenticação em duas etapas e configure notificações de segurança para proteger sua conta.",
     },
     {
-      emoji: "📥",
-      title: "Baixar o APK",
-      desc: "Após permitir a instalação de aplicativos de fontes desconhecidas, clique no botão de download disponível nesta página para iniciar o download do arquivo APK do app 55c.com. Aguarde até que o download seja concluído completamente antes de tentar abrir o arquivo. É importante garantir que sua conexão de internet esteja estável durante esse processo para evitar corrompimento do arquivo. O arquivo APK geralmente será salvo na pasta de downloads do seu dispositivo, mas você pode escolher outro local se preferir. Se o navegador solicitar permissão para baixar arquivos, confirme e prossiga. Em alguns casos, pode aparecer um aviso de segurança informando que o tipo de arquivo pode ser potencialmente perigoso; isso é um alerta padrão para qualquer APK, mas pode ficar tranquilo, pois o app 55c.com é seguro e verificado. Certifique-se de não interromper o download e, se possível, utilize uma rede Wi-Fi para maior velocidade e estabilidade. Após o término do download, você estará pronto para iniciar a instalação do aplicativo.",
+      title: "Permissões do Aplicativo",
+      desc: "O app solicita apenas as permissões necessárias para funcionamento adequado e segurança.",
     },
     {
-      emoji: "⚙️",
-      title: "Instalar o Aplicativo",
-      desc: "Com o arquivo APK já baixado em seu dispositivo, acesse a pasta de downloads ou o local onde o arquivo foi salvo. Toque sobre o arquivo APK do 55c.com para iniciar o processo de instalação. O sistema pode exibir uma tela solicitando confirmação para instalar o aplicativo; basta aceitar e seguir as instruções apresentadas. Durante a instalação, pode aparecer um aviso de segurança informando sobre riscos de instalar apps de fontes desconhecidas, mas como você já permitiu essa opção e está instalando um app confiável, pode prosseguir sem preocupações. O processo de instalação pode levar alguns instantes, dependendo do desempenho do seu aparelho. Assim que a instalação for concluída, você verá a opção para abrir o aplicativo imediatamente ou encontrá-lo na lista de apps instalados em seu dispositivo. Caso encontre qualquer dificuldade, verifique se a permissão para instalar apps de fontes desconhecidas ainda está ativa e tente novamente.",
+      title: "Atualizações Automáticas",
+      desc: "Mantenha o aplicativo sempre atualizado para aproveitar as últimas funcionalidades e correções.",
     },
     {
-      emoji: "✅",
-      title: "Pronto para Jogar!",
-      desc: "Após a instalação ser concluída com sucesso, localize o ícone do app 55c.com na tela inicial ou na gaveta de aplicativos do seu dispositivo e toque para abrir. Ao iniciar o aplicativo pela primeira vez, você será recebido com uma tela de boas-vindas onde poderá fazer login com sua conta existente ou criar um novo cadastro rapidamente, caso ainda não tenha uma conta. Aproveite para explorar todas as funcionalidades, jogos e promoções exclusivas disponíveis no app. Se surgir qualquer dúvida durante o uso, lembre-se de que nossa equipe de suporte está disponível 24 horas por dia para ajudar você a resolver qualquer questão. Mantenha o aplicativo sempre atualizado para garantir acesso às últimas novidades e melhorias de segurança. Agora é só se divertir, jogar com responsabilidade e aproveitar ao máximo a experiência 55c.com no seu celular!",
+      title: "Suporte Técnico",
+      desc: "Em caso de problemas, nossa equipe de suporte está disponível 24/7 para ajudar.",
     },
   ],
-});
+  iosInstructions: [
+    {
+      title: "Acesse o Site Oficial",
+      desc: "Abra o Safari e navegue até o site oficial da 55c.com para iniciar o download.",
+    },
+    {
+      title: "Toque em Instalar",
+      desc: "Clique no botão de instalação e confirme a ação quando solicitado pelo sistema.",
+    },
+    {
+      title: "Confirme a Instalação",
+      desc: "Digite sua senha do Apple ID ou use Touch ID/Face ID para autorizar a instalação.",
+    },
+    {
+      title: "Aguarde o Download",
+      desc: "O aplicativo será baixado e instalado automaticamente em seu dispositivo iOS.",
+    },
+    {
+      title: "Inicie o Aplicativo",
+      desc: "Após a instalação, abra o app e faça login com suas credenciais da 55c.com.",
+    },
+  ],
+  androidInstructions: [
+    {
+      title: "Habilite Fontes Desconhecidas",
+      desc: "Vá em Configurações > Segurança e ative a opção 'Fontes desconhecidas'.",
+    },
+    {
+      title: "Baixe o APK",
+      desc: "Acesse o site oficial da 55c.com e clique no botão de download para Android.",
+    },
+    {
+      title: "Instale o Aplicativo",
+      desc: "Abra o arquivo APK baixado e siga as instruções de instalação na tela.",
+    },
+    {
+      title: "Conceda Permissões",
+      desc: "Autorize as permissões solicitadas pelo aplicativo para funcionamento adequado.",
+    },
+    {
+      title: "Comece a Jogar",
+      desc: "Abra o app, faça login e aproveite todos os jogos e promoções da 55c.com!",
+    },
+  ],
+  features: [
+    {
+      title: "Interface Responsiva",
+      desc: "Design adaptativo que se ajusta perfeitamente a qualquer tamanho de tela.",
+    },
+    {
+      title: "Performance Otimizada",
+      desc: "Código otimizado para garantir velocidade e fluidez em qualquer dispositivo.",
+    },
+    {
+      title: "Notificações Push",
+      desc: "Receba alertas sobre promoções, bônus e novidades em tempo real.",
+    },
+    {
+      title: "Modo Offline",
+      desc: "Algumas funcionalidades disponíveis mesmo sem conexão com a internet.",
+    },
+  ],
+  statistics: {
+    totalDownloads: "100,000+",
+    averageRating: "4.7/5",
+    activeUsers: "50,000+",
+    dailyLogins: "15,000+",
+  },
+};
 const iosSections = [
   {
     title: "Instalação no iOS (iOS)",

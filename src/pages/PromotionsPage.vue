@@ -23,24 +23,24 @@ const data = {
   },
   howToStartSteps: [
     {
-      title: "Escolha Seu Jogo Preferido",
-      desc: "Navegue pela coleção de jogos de estratégia da 55c.com e selecione um título que desperte seu interesse.",
+      title: "Selecione Seu Jogo Preferido",
+      desc: "Navegue pela biblioteca de jogos de estratégia da 55c.com e encontre um título que capture sua atenção.",
     },
     {
       title: "Configure Sua Aposta",
-      desc: "Defina o valor da sua aposta utilizando os controles disponíveis na tela de acordo com seu orçamento disponível.",
+      desc: "Estabeleça o valor da sua aposta usando os controles na tela conforme seu orçamento disponível.",
     },
     {
       title: "Aponte e Execute",
-      desc: "Alcance objetivos utilizando sua ferramenta virtual. Utilize joystick para mirar e pressione para executar.",
+      desc: "Atinga metas usando sua ferramenta virtual. Use joystick para mirar e pressione para executar.",
     },
     {
       title: "Ative os Power-Ups",
-      desc: "Os jogos disponibilizam power-ups e bônus especiais. Ative-os no momento ideal para obter vantagem competitiva!",
+      desc: "Os jogos oferecem power-ups e bônus especiais. Ative-os no momento certo para obter vantagem competitiva!",
     },
     {
       title: "Desfrute da Experiência",
-      desc: "Aproveite gráficos vibrantes e efeitos sonoros que tornam a experiência completamente envolvente.",
+      desc: "Aproveite gráficos vibrantes e efeitos sonoros que tornam a experiência totalmente envolvente.",
     },
     {
       title: "Resgate Seus Prêmios",
@@ -48,14 +48,14 @@ const data = {
     },
     {
       title: "Boa sorte e excelente estratégia!",
-      desc: "Seguindo essas orientações, você estará completamente preparado para aproveitar os jogos de estratégia na 55c.com.",
+      desc: "Seguindo essas orientações, você estará totalmente preparado para aproveitar os jogos de estratégia na 55c.com.",
     },
   ],
   cards: [
     {
       title:
         "Participe da Diversão: Descubra a Satisfação dos Jogadores com os Jogos de Estratégia na 55c.com",
-      desc: `Vivencie a emoção que inúmeros jogadores já experimentaram com os jogos de estratégia na 55c.com! Muitos usuários destacam os gráficos envolventes e os efeitos sonoros imersivos que transformam cada sessão em uma verdadeira batalha tática. A empolgação de planejar estratégias e conquistar recompensas impressionantes faz com que os jogadores retornem sempre para mais experiências. Com uma grande variedade de jogos e uma jogabilidade envolvente, há opções para todos os gostos. Além disso, os bônus e promoções atraentes aumentam ainda mais a diversão e as suas chances de ganhar. Não fique de fora dessa emoção—junte-se à comunidade 55c.com hoje mesmo e descubra por que tantos jogadores estão fascinados pelos nossos jogos de estratégia! Planeje e execute sua estratégia para uma experiência de jogo inesquecível!`,
+      desc: `Vivencie a emoção que milhares de jogadores já experimentaram com os jogos de estratégia na 55c.com! Muitos usuários ressaltam os gráficos envolventes e os efeitos sonoros imersivos que transformam cada sessão em uma verdadeira batalha tática. A empolgação de planejar estratégias e conquistar recompensas impressionantes faz com que os jogadores retornem sempre para mais experiências. Com uma grande variedade de jogos e uma jogabilidade envolvente, há opções para todos os gostos. Além disso, os bônus e promoções atraentes aumentam ainda mais a diversão e as suas chances de ganhar. Não fique de fora dessa emoção—junte-se à comunidade 55c.com hoje mesmo e descubra por que tantos jogadores estão fascinados pelos nossos jogos de estratégia! Planeje e execute sua estratégia para uma experiência de jogo inesquecível!`,
     },
   ],
   promoCards: [

@@ -30,8 +30,8 @@ const cardList = [
   {
     icon: "HelpCircle",
     bg: "bg-primary",
-    title: "Perguntas Frequentes (FAQ)",
-    description: `Encontre respostas rápidas para as dúvidas mais comuns sobre cadastro, depósitos, saques, promoções e funcionamento da plataforma. Nossa seção de perguntas frequentes é constantemente atualizada para garantir que você tenha sempre as informações mais recentes e relevantes ao seu alcance. Caso não encontre a resposta que procura, utilize nossos canais de atendimento para falar diretamente com nossa equipe.`,
+    title: "Central de Perguntas Frequentes (FAQ)",
+    description: `Encontre respostas imediatas para as dúvidas mais recorrentes sobre cadastro, depósitos, saques, promoções e funcionamento da plataforma. Nossa seção de perguntas frequentes é constantemente atualizada para garantir que você tenha sempre as informações mais recentes e relevantes ao seu alcance. Caso não encontre a resposta que procura, utilize nossos canais de atendimento para falar diretamente com nossa equipe especializada.`,
     list: [
       "Como criar uma conta?",
       "Quais métodos de pagamento estão disponíveis?",
@@ -50,8 +50,8 @@ const cardList = [
   {
     icon: "Headphones",
     bg: "bg-white",
-    title: "Atendimento ao Cliente",
-    description: `Nossa equipe de atendimento está disponível para auxiliar você em todas as etapas da sua experiência. Seja para esclarecer dúvidas, resolver problemas técnicos ou receber sugestões, nosso suporte é rápido, cordial e eficiente. Entre em contato pelos nossos canais oficiais e receba assistência personalizada sempre que precisar.`,
+    title: "Atendimento Personalizado ao Cliente",
+    description: `Nossa equipe de atendimento está sempre disponível para auxiliar você em todas as etapas da sua experiência. Seja para esclarecer dúvidas, resolver problemas técnicos ou receber sugestões valiosas, nosso suporte é rápido, cordial e extremamente eficiente. Entre em contato pelos nossos canais oficiais e receba assistência personalizada sempre que precisar.`,
     list: [
       "Chat ao vivo 24/7",
       "Suporte por e-mail",
@@ -70,8 +70,8 @@ const cardList = [
   {
     icon: "ShieldCheck",
     bg: "bg-primary",
-    title: "Segurança e Privacidade",
-    description: `Sua segurança é nossa prioridade. Adotamos protocolos avançados de proteção de dados e monitoramento constante para garantir que suas informações estejam sempre protegidas. Saiba mais sobre nossas políticas de privacidade, autenticação em duas etapas e dicas para manter sua conta segura.`,
+    title: "Segurança Integral e Privacidade Garantida",
+    description: `Sua segurança é nossa prioridade máxima. Adotamos protocolos avançados de proteção de dados e monitoramento constante para garantir que suas informações estejam sempre completamente protegidas. Saiba mais sobre nossas políticas de privacidade, autenticação em duas etapas e dicas valiosas para manter sua conta sempre segura.`,
     list: [
       "Criptografia de dados",
       "Autenticação em duas etapas",
@@ -90,8 +90,8 @@ const cardList = [
   {
     icon: "Users",
     bg: "bg-white",
-    title: "Comunidade e Dicas",
-    description: `Participe da nossa comunidade, compartilhe experiências e aprenda com outros usuários. Acompanhe dicas, tutoriais e novidades para aproveitar ao máximo todos os recursos da plataforma. Juntos, construímos um ambiente colaborativo e seguro para todos.`,
+    title: "Comunidade Ativa e Dicas Valiosas",
+    description: `Participe ativamente da nossa comunidade, compartilhe experiências enriquecedoras e aprenda com outros usuários experientes. Acompanhe dicas exclusivas, tutoriais detalhados e novidades para aproveitar ao máximo todos os recursos da plataforma. Juntos, construímos um ambiente colaborativo e seguro para todos os membros.`,
     features: [
       {
         title: "Fórum de Discussão",

@@ -26,23 +26,23 @@ const data = {
   howToStartSteps: [
     {
       title: "Selecione Seu Jogo Preferido",
-      desc: "Descubra os jogos de ação da 55c.com como 'Action Hero' e 'Speed Runner'. Cada jogo oferece experiência única com gráficos envolventes. Encontre títulos que se adaptam ao seu estilo, seja iniciante ou experiente. Leia descrições detalhadas e escolha o que mais combina com você.",
+      desc: "Navegue pelos jogos de ação da 55c.com como 'Action Hero' e 'Speed Runner'. Cada jogo oferece experiência única com gráficos envolventes. Encontre títulos que se adaptam ao seu estilo, seja iniciante ou experiente. Leia descrições detalhadas e escolha o que mais combina com você.",
     },
     {
       title: "Configure o Valor da Aposta",
-      desc: "Defina o valor da sua aposta utilizando os controles disponíveis na tela de acordo com seu orçamento. Inicie com valores menores para se familiarizar com o jogo.",
+      desc: "Estabeleça o valor da sua aposta usando os controles na tela conforme seu orçamento. Inicie com valores menores para se familiarizar com o jogo.",
     },
     {
       title: "Aponte e Execute a Ação",
-      desc: "Alcance objetivos utilizando sua ferramenta virtual. Utilize joystick para mirar e pressione para executar. A precisão é fundamental para maximizar seus ganhos.",
+      desc: "Atinga metas usando sua ferramenta virtual. Use joystick para mirar e pressione para executar. A precisão é fundamental para maximizar seus ganhos.",
     },
     {
       title: "Ative os Bônus Especiais",
-      desc: "Jogos de ação na 55c.com disponibilizam bônus exclusivos e power-ups. Eles ajudam a conquistar objetivos maiores e multiplicar ganhos. Utilize os bônus no momento ideal para potencializar resultados.",
+      desc: "Jogos de ação na 55c.com oferecem bônus exclusivos e power-ups. Eles ajudam a conquistar objetivos maiores e multiplicar ganhos. Use os bônus no momento certo para potencializar resultados.",
     },
     {
       title: "Desfrute da Experiência Completa",
-      desc: "Aproveite gráficos vibrantes e efeitos sonoros imersivos que tornam a experiência completamente envolvente. Sinta-se parte do universo dos jogos de ação da 55c.com.",
+      desc: "Aproveite gráficos vibrantes e efeitos sonoros imersivos que tornam a experiência totalmente envolvente. Sinta-se parte do universo dos jogos de ação da 55c.com.",
     },
     {
       title: "Resgate Seus Prêmios",
@@ -50,14 +50,22 @@ const data = {
     },
     {
       title: "Desejamos Excelentes Aventuras e Muito Sucesso!",
-      desc: "Com essas orientações, você está completamente preparado para embarcar em uma jornada de diversão e prêmios nos jogos de ação da 55c.com. Aproveite cada etapa e desafie seus limites. Que a sorte esteja ao seu lado!",
+      desc: "Com essas orientações, você está totalmente preparado para embarcar em uma jornada de diversão e prêmios nos jogos de ação da 55c.com. Aproveite cada etapa e desafie seus limites. Que a sorte esteja ao seu lado!",
     },
   ],
   cards: [
     {
       title:
         "Mergulhe na Diversão: Descubra Por Que os Jogadores Adoram os Jogos de Ação da 55c.com",
-      desc: `Entre em um universo de entretenimento onde a emoção nunca acaba! Os jogos de ação da 55c.com conquistaram milhares de jogadores graças aos seus gráficos de tirar o fôlego e efeitos sonoros que transportam você para cenários épicos. Cada partida é uma nova aventura, repleta de desafios, recompensas e a chance de conquistar objetivos raros que podem render prêmios incríveis. A comunidade de jogadores é ativa e sempre pronta para compartilhar dicas e experiências, tornando a diversão ainda mais envolvente. Além disso, as promoções frequentes e os bônus exclusivos aumentam suas chances de ganhar, tornando cada sessão única e empolgante. Não perca a oportunidade de fazer parte desse universo: junte-se à 55c.com, explore todos os jogos de ação disponíveis e descubra por que tantos jogadores se apaixonaram por essa experiência! Venha mergulhar e aproveite cada momento dessa jornada cheia de surpresas e conquistas!`,
+      desc: `Entre em um universo de entretenimento onde a emoção nunca acaba! Os jogos de ação da 55c.com conquistaram milhares de jogadores graças aos seus gráficos impressionantes e efeitos sonoros que transportam você para cenários épicos. Cada partida é uma nova aventura, repleta de desafios, recompensas e a chance de conquistar objetivos raros que podem render prêmios incríveis. A comunidade de jogadores é ativa e sempre pronta para compartilhar dicas e experiências, tornando a diversão ainda mais envolvente. Além disso, as promoções frequentes e os bônus exclusivos aumentam suas chances de ganhar, tornando cada sessão única e empolgante. Não perca a oportunidade de fazer parte desse universo: junte-se à 55c.com, explore todos os jogos de ação disponíveis e descubra por que tantos jogadores se apaixonaram por essa experiência! Venha mergulhar e aproveite cada momento dessa jornada cheia de surpresas e conquistas!`,
+    },
+    {
+      title: "Mecânicas Inovadoras - Tecnologia de Ponta",
+      desc: `Os jogos de ação da 55c.com utilizam mecânicas revolucionárias que elevam a experiência a um novo patamar. Com sistemas de física avançados, animações fluidas e inteligência artificial sofisticada, cada interação se torna mais realista e envolvente. A tecnologia empregada garante que cada jogada seja única, oferecendo desafios dinâmicos que se adaptam ao seu estilo de jogo.`,
+    },
+    {
+      title: "Comunidade Ativa - Compartilhe Experiências",
+      desc: `Faça parte de uma comunidade vibrante de jogadores apaixonados por ação e adrenalina. Na 55c.com, você pode compartilhar estratégias, participar de discussões e formar alianças com outros jogadores. A interação social adiciona uma dimensão extra à diversão, criando laços duradouros e amizades através do jogo.`,
     },
   ],
   promoCards: [

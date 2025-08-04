@@ -27,23 +27,23 @@ const data = {
   howToStartSteps: [
     {
       title: "Selecione Seu Jogo Preferido",
-      desc: "Navegue pela coleção de jogos de aventura da 55c.com e escolha um título que desperte seu interesse.",
+      desc: "Navegue pela biblioteca de jogos de aventura da 55c.com e encontre um título que capture sua atenção.",
     },
     {
       title: "Configure o Valor da Aposta",
-      desc: "Defina o valor da sua aposta utilizando os controles disponíveis na tela de acordo com seu orçamento.",
+      desc: "Estabeleça o valor da sua aposta usando os controles na tela conforme seu orçamento.",
     },
     {
       title: "Aponte e Execute a Ação",
-      desc: "Descubra tesouros utilizando sua ferramenta virtual. Utilize joystick para mirar e pressione para executar.",
+      desc: "Descubra tesouros usando sua ferramenta virtual. Use joystick para mirar e pressione para executar.",
     },
     {
       title: "Ative os Bônus Especiais",
-      desc: "Os jogos disponibilizam power-ups e bônus. Utilize-os no momento ideal para potencializar seus resultados!",
+      desc: "Os jogos oferecem power-ups e bônus. Use-os no momento certo para potencializar seus resultados!",
     },
     {
       title: "Desfrute da Experiência Completa",
-      desc: "Aproveite gráficos vibrantes e efeitos sonoros imersivos que tornam a experiência completamente envolvente.",
+      desc: "Aproveite gráficos vibrantes e efeitos sonoros imersivos que tornam a experiência totalmente envolvente.",
     },
     {
       title: "Resgate Seus Prêmios",
@@ -51,14 +51,14 @@ const data = {
     },
     {
       title: "Boa sorte e excelentes aventuras!",
-      desc: "Com essas orientações, você estará completamente preparado para se divertir e conquistar prêmios na 55c.com.",
+      desc: "Com essas orientações, você estará totalmente preparado para se divertir e conquistar prêmios na 55c.com.",
     },
   ],
   cards: [
     {
       title:
         "Participe da Diversão: Descubra Por Que Jogadores Adoram os Jogos de Aventura na 55c.com",
-      desc: `Experimente a emoção que milhares de jogadores já vivenciaram nos jogos de aventura da 55c.com! Usuários destacam os gráficos impressionantes e os efeitos sonoros realistas, que transformam cada partida em uma jornada épica inesquecível. A adrenalina de descobrir tesouros raros e conquistar grandes recompensas faz com que todos queiram retornar sempre para mais experiências. Com uma ampla seleção de jogos e mecânicas envolventes, há opções para todos os estilos. Os bônus e promoções frequentes tornam a experiência ainda mais empolgante e aumentam suas chances de ganhar. Não fique de fora dessa diversão — junte-se à comunidade 55c.com agora mesmo e descubra por que tantos jogadores estão apaixonados pelos nossos jogos de aventura! Explore e aproveite uma experiência de jogo única!`,
+      desc: `Vivencie a emoção que milhares de jogadores já experimentaram nos jogos de aventura da 55c.com! Usuários ressaltam os gráficos impressionantes e os efeitos sonoros realistas, que transformam cada partida em uma jornada épica inesquecível. A adrenalina de descobrir tesouros raros e conquistar grandes recompensas faz com que todos queiram retornar sempre para mais experiências. Com uma ampla seleção de jogos e mecânicas envolventes, há opções para todos os estilos. Os bônus e promoções frequentes tornam a experiência ainda mais empolgante e aumentam suas chances de ganhar. Não fique de fora dessa diversão — junte-se à comunidade 55c.com agora mesmo e descubra por que tantos jogadores estão apaixonados pelos nossos jogos de aventura! Explore e aproveite uma experiência de jogo única!`,
     },
   ],
   promoCards: [

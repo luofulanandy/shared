@@ -31,10 +31,10 @@ const cardList = [
   {
     icon: "Sparkle",
     bg: "bg-primary",
-    title: "Por Que Registrar na 55c.com? Descubra os Benefícios da 55c",
-    description: `Ao se cadastrar na 55c.com, você obtém acesso a uma série de vantagens únicas desenvolvidas para proporcionar a melhor experiência possível. Desde o acesso a jogos exclusivos da 55c até promoções personalizadas, cada usuário registrado integra uma comunidade que prioriza segurança, transparência e inovação. A equipe da 55c.com trabalha continuamente para trazer novidades, suporte dedicado e um ambiente digital seguro onde você pode se divertir com tranquilidade.
+    title: "Vantagens Exclusivas do Cadastro na 55c.com - Descubra os Benefícios Únicos da 55c",
+    description: `Ao realizar seu cadastro na 55c.com, você conquista acesso a um conjunto de vantagens extraordinárias desenvolvidas para proporcionar a experiência mais excepcional possível. Desde o acesso privilegiado a jogos exclusivos da 55c até promoções personalizadas, cada usuário registrado integra uma comunidade que prioriza segurança máxima, transparência total e inovação constante. A equipe da 55c.com trabalha incessentemente para trazer novidades, suporte dedicado e um ambiente digital protegido onde você pode se divertir com total tranquilidade.
 
-Além disso, quem se cadastra na 55c possui acesso prioritário a lançamentos, eventos especiais e recursos avançados, como histórico de jogos, controle de gastos e personalização de perfil. Não perca a oportunidade de fazer parte de um universo onde o entretenimento é levado a sério e o usuário vem sempre em primeiro lugar. Cadastre-se na 55c.com agora e aproveite todos esses benefícios!`,
+Além disso, quem se cadastra na 55c possui acesso prioritário a lançamentos, eventos especiais e recursos avançados, como histórico detalhado de jogos, controle de gastos e personalização completa de perfil. Não perca a oportunidade de fazer parte de um universo onde o entretenimento é tratado com seriedade e o usuário sempre vem em primeiro lugar. Cadastre-se na 55c.com agora e aproveite todos esses benefícios extraordinários!`,
     list: [
       "Acesso a promoções exclusivas e benefícios especiais",
       "Participação em sorteios e eventos especiais",
@@ -53,12 +53,12 @@ Além disso, quem se cadastra na 55c possui acesso prioritário a lançamentos, 
   {
     icon: "ShieldCheck",
     bg: "bg-white",
-    title: "Segurança e Proteção de Dados – 55c.com",
-    description: `A proteção dos seus dados na 55c.com é nossa prioridade absoluta. A 55c emprega tecnologia de ponta para garantir que todas as informações pessoais e financeiras estejam protegidas contra qualquer tipo de ameaça. Nossa plataforma dispõe de criptografia avançada, autenticação em duas etapas e monitoramento contínuo para detectar e prevenir atividades suspeitas.
+    title: "Proteção Total e Segurança de Dados – 55c.com",
+    description: `A proteção integral dos seus dados na 55c.com é nossa prioridade absoluta. A 55c utiliza tecnologia de última geração para garantir que todas as informações pessoais e financeiras estejam completamente protegidas contra qualquer tipo de ameaça. Nossa plataforma dispõe de criptografia avançada, autenticação em múltiplas etapas e monitoramento contínuo para detectar e prevenir atividades suspeitas.
 
 Além disso, a 55c.com segue rigorosamente normas internacionais de proteção de dados, oferecendo total transparência sobre como suas informações são utilizadas. Nossa equipe de especialistas está sempre disponível para esclarecer dúvidas e orientar sobre as melhores práticas de segurança digital.
 
-Ao cadastrar-se na 55c, você pode confiar que sua privacidade está em boas mãos e que seu lazer online será sempre seguro e protegido por tecnologia de última geração.`,
+Ao cadastrar-se na 55c, você pode confiar plenamente que sua privacidade está em excelentes mãos e que seu lazer online será sempre seguro e protegido por tecnologia de última geração.`,
     listTitle: "Principais medidas de segurança:",
     list: [
       "Criptografia de ponta a ponta em todas as transações",
@@ -79,12 +79,12 @@ Ao cadastrar-se na 55c, você pode confiar que sua privacidade está em boas mã
   {
     icon: "UserPlus",
     bg: "bg-primary",
-    title: "Cadastro Simples e Rápido – 55c.com",
-    description: `Pensando na sua conveniência, a 55c.com desenvolveu um processo de cadastro intuitivo e eficiente. Em poucos minutos, você cria sua conta na 55c e já pode começar a explorar todas as funcionalidades da plataforma. Solicitamos apenas as informações essenciais, garantindo agilidade sem abrir mão da segurança.
+    title: "Cadastro Intuitivo e Eficiente – 55c.com",
+    description: `Pensando na sua máxima conveniência, a 55c.com desenvolveu um processo de cadastro extremamente intuitivo e eficiente. Em poucos minutos, você cria sua conta na 55c e já pode começar a explorar todas as funcionalidades da plataforma. Solicitamos apenas as informações essenciais, garantindo agilidade sem comprometer a segurança.
 
 O formulário de cadastro da 55c.com é claro, objetivo e totalmente adaptado para todos os dispositivos, facilitando o acesso tanto pelo computador quanto pelo celular. Se preferir, utilize o cadastro rápido via redes sociais ou e-mail para ainda mais praticidade.
 
-A missão da 55c é eliminar barreiras e tornar sua experiência a melhor possível desde o primeiro contato, para que você aproveite jogos, promoções e recursos sem complicação.`,
+A missão da 55c é eliminar todas as barreiras e tornar sua experiência a melhor possível desde o primeiro contato, para que você aproveite jogos, promoções e recursos sem qualquer complicação.`,
     list: [
       "Formulário objetivo e fácil de preencher",
       "Opção de cadastro rápido com redes sociais",

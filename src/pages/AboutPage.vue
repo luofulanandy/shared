@@ -21,8 +21,8 @@ const cardList = [
   {
     icon: "Building",
     bg: "bg-primary",
-    title: "Quem Somos",
-    description: `Somos uma plataforma inovadora dedicada a oferecer a melhor experiência em entretenimento digital. Desde nossa fundação, buscamos unir tecnologia, segurança e diversão em um só lugar, proporcionando aos nossos usuários um ambiente confiável e repleto de oportunidades. Nossa equipe é formada por profissionais apaixonados por jogos, tecnologia e atendimento ao cliente, sempre prontos para superar expectativas e criar novas possibilidades para a comunidade.`,
+    title: "Nossa Identidade e História",
+    description: `Somos uma plataforma pioneira comprometida em proporcionar a experiência mais excepcional em entretenimento digital. Desde nossos primeiros dias, dedicamo-nos a integrar tecnologia de ponta, proteção máxima e diversão autêntica em um ambiente único, oferecendo aos nossos usuários um espaço confiável e repleto de possibilidades. Nossa equipe é composta por especialistas apaixonados por jogos, inovação tecnológica e excelência no atendimento, sempre preparados para superar expectativas e criar novas oportunidades para nossa comunidade.`,
     list: [
       "Anos de experiência no mercado digital",
       "Equipe multidisciplinar e apaixonada",
@@ -41,8 +41,8 @@ const cardList = [
   {
     icon: "Target",
     bg: "bg-white",
-    title: "Nossa Missão",
-    description: `Nossa missão é democratizar o acesso ao entretenimento digital de qualidade, promovendo diversão responsável, inclusão e inovação. Trabalhamos diariamente para criar um ambiente onde todos possam se sentir bem-vindos, seguros e motivados a explorar novas experiências. Acreditamos que o entretenimento pode transformar vidas, aproximar pessoas e inspirar conquistas.`,
+    title: "Nossa Proposta de Valor",
+    description: `Nossa proposta é universalizar o acesso ao entretenimento digital de excelência, fomentando diversão consciente, inclusão social e inovação constante. Trabalhamos incansavelmente para construir um ecossistema onde todos se sintam acolhidos, protegidos e motivados a explorar experiências inéditas. Acreditamos profundamente que o entretenimento possui o poder de transformar realidades, conectar pessoas e inspirar conquistas extraordinárias.`,
     listTitle: "Nossos compromissos:",
     list: [
       "Acessibilidade para todos os públicos",
@@ -63,8 +63,8 @@ const cardList = [
   {
     icon: "Users",
     bg: "bg-primary",
-    title: "Nosso Time",
-    description: `Contamos com um time diverso, criativo e altamente qualificado, formado por especialistas em tecnologia, atendimento, marketing e design. Valorizamos a colaboração, o respeito e o desenvolvimento contínuo, pois acreditamos que pessoas motivadas e bem preparadas são a chave para o sucesso de qualquer projeto. Juntos, buscamos criar soluções inovadoras e experiências memoráveis para nossos usuários.`,
+    title: "Nossa Equipe Especializada",
+    description: `Contamos com uma equipe diversificada, inovadora e altamente qualificada, formada por especialistas em tecnologia avançada, atendimento personalizado, marketing estratégico e design criativo. Valorizamos profundamente a colaboração, o respeito mútuo e o desenvolvimento contínuo, pois estamos convencidos de que profissionais motivados e bem preparados são o alicerce para o sucesso de qualquer empreendimento. Juntos, buscamos incessantemente criar soluções inovadoras e experiências inesquecíveis para nossos usuários.`,
     list: [
       "Profissionais experientes e dedicados",
       "Ambiente de trabalho colaborativo",
@@ -83,8 +83,8 @@ const cardList = [
   {
     icon: "Eye",
     bg: "bg-white",
-    title: "Nossa Visão",
-    description: `Queremos ser referência global em entretenimento digital, reconhecidos pela inovação, responsabilidade e impacto positivo na vida das pessoas. Buscamos crescer de forma sustentável, expandindo nossos serviços e contribuindo para o desenvolvimento do setor e da sociedade.`,
+    title: "Nossa Visão de Futuro",
+    description: `Aspiramos ser a referência mundial em entretenimento digital, reconhecidos pela inovação disruptiva, responsabilidade social e impacto positivo transformador na vida das pessoas. Buscamos crescer de forma sustentável e ética, expandindo nossos serviços e contribuindo significativamente para o desenvolvimento do setor e da sociedade como um todo.`,
     features: [
       {
         title: "Inovação Contínua",
