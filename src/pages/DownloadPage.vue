@@ -25,9 +25,9 @@
       </Card>
     </div>
 
-    <h2 class="heading-2 text-center p-4">Guia de Instalação dos Jogos</h2>
+    <!-- <h2 class="heading-2 text-center p-4">Guia de Instalação dos Jogos</h2> -->
     <!-- APK -->
-    <h3 class="text-xl font-semibold text-white mb-5 flex items-center">
+    <div class="text-xl font-semibold text-white mb-5 flex items-center mt-4">
       <svg
         xmlns="http://www.w3.org/2000/svg"
         viewBox="0 0 24 24"
@@ -39,7 +39,7 @@
         ></path>
       </svg>
       Instalação no Android
-    </h3>
+    </div>
 
     <div class="space-y-6">
       <Card
@@ -64,7 +64,7 @@
 
     <div>
       <div v-for="(section, index) in iosSections" :key="index">
-        <h3
+        <div
           class="mt-4 text-xl font-semibold text-white mb-5 flex items-center"
         >
           <svg
@@ -82,7 +82,7 @@
               {{ section.title }}
             </font>
           </font>
-        </h3>
+        </div>
         <div class="p-4 sm:p-6 bg-primaryrounded-lg shadow-md">
           <div class="flex items-start space-x-3">
             <div class="flex-shrink-0 pt-1" v-html="section.iconSvg"></div>
