@@ -1,9 +1,9 @@
 // Support both old pattern img (n).jpg and new pattern img-n.jpg
-const oldModules = import.meta.glob("./img (*.jpg", { eager: true });
+// const oldModules = import.meta.glob("./img (*.jpg", { eager: true });
 const newModules = import.meta.glob("./img-*.jpg", { eager: true });
 
 // Combine both patterns
-const allModules = { ...oldModules, ...newModules };
+const allModules = { ...newModules };
 
 const imgs = Object.keys(allModules)
   .sort((a, b) => {
@@ -12,5 +12,9 @@ const imgs = Object.keys(allModules)
     const numB = Number(b.match(/\((\d+)\)/)?.[1] || b.match(/img-(\d+)\.jpg/)?.[1]);
     return numA - numB;
   })
-  .map((key) => allModules[key].default.replace("/public", ""));
+  .map((key) => {
+    // Create clean URLs without any query parameters
+    const fileName = key.replace(/^\.\//, ''); // Remove leading ./
+    return `/img/${fileName}`;
+  });
 export default imgs;

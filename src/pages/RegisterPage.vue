@@ -5,8 +5,8 @@
     <H2Section :h2Section="h2Text[1]" />
     <div class="flex flex-col justify-center items-center">
       <img
-        src="/img/img (27).jpg"
-        alt=""
+        :src="list[0].imgUrl"
+        :alt="list[0].alt"
         class="w-[300px] h-[300px] object-cover"
       />
     </div>
@@ -21,6 +21,8 @@ import PromoCards from "@/components/PromoCards.vue";
 import PromoSection from "@/components/PromoSection.vue";
 import { useRouteBasedText } from "@/composables/useRouteBasedText.js";
 import H2Section from "@/components/H2Section.vue";
+import { useCardList } from "@/composables/useCardList";
+const { list } = useCardList({ startIdx: 26, count: 1 });
 
 const heroText = useRouteBasedText().h1;
 const h2Text = useRouteBasedText().h2;
@@ -31,7 +33,8 @@ const cardList = [
   {
     icon: "Sparkle",
     bg: "bg-primary",
-    title: "Vantagens Exclusivas do Cadastro na 55c.com - Descubra os Benefícios Únicos da 55c",
+    title:
+      "Vantagens Exclusivas do Cadastro na 55c.com - Descubra os Benefícios Únicos da 55c",
     description: `Ao realizar seu cadastro na 55c.com, você conquista acesso a um conjunto de vantagens extraordinárias desenvolvidas para proporcionar a experiência mais excepcional possível. Desde o acesso privilegiado a jogos exclusivos da 55c até promoções personalizadas, cada usuário registrado integra uma comunidade que prioriza segurança máxima, transparência total e inovação constante. A equipe da 55c.com trabalha incessentemente para trazer novidades, suporte dedicado e um ambiente digital protegido onde você pode se divertir com total tranquilidade.
 
 Além disso, quem se cadastra na 55c possui acesso prioritário a lançamentos, eventos especiais e recursos avançados, como histórico detalhado de jogos, controle de gastos e personalização completa de perfil. Não perca a oportunidade de fazer parte de um universo onde o entretenimento é tratado com seriedade e o usuário sempre vem em primeiro lugar. Cadastre-se na 55c.com agora e aproveite todos esses benefícios extraordinários!`,
@@ -103,7 +106,8 @@ A missão da 55c é eliminar todas as barreiras e tornar sua experiência a melh
   {
     icon: "Gift",
     bg: "bg-white",
-    title: "Benefícios e Promoções Especiais da 55c.com para Quem se Cadastra na 55c",
+    title:
+      "Benefícios e Promoções Especiais da 55c.com para Quem se Cadastra na 55c",
     description: `Ao cadastrar-se na 55c.com, você garante acesso imediato a uma série de promoções criadas especialmente para novos usuários da 55c. São benefícios especiais, rodadas gratuitas, cashback e muito mais! Todas as campanhas da 55c.com são atualizadas regularmente para oferecer sempre as melhores oportunidades.
 
 Fique atento às notificações para não perder nenhuma novidade. Além disso, usuários ativos da 55c participam automaticamente de sorteios e programas de fidelidade, acumulando pontos que podem ser trocados por prêmios incríveis.

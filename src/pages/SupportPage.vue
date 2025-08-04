@@ -4,8 +4,8 @@
     <H2Section :h2Section="h2Text[0]" />
     <div class="flex flex-col justify-center items-center">
       <img
-        src="/img/img (28).jpg"
-        alt=""
+        :src="list[0].imgUrl"
+        :alt="list[0].alt"
         class="w-[300px] h-[300px] object-cover"
       />
     </div>
@@ -19,6 +19,8 @@ import CardList from "@/components/list/CardList.vue";
 import PromoSection from "@/components/PromoSection.vue";
 import H2Section from "@/components/H2Section.vue";
 import { useRouteBasedText } from "@/composables/useRouteBasedText.js";
+import { useCardList } from "@/composables/useCardList";
+const { list } = useCardList({ startIdx: 27, count: 1 });
 
 // Use route-based text
 const heroText = useRouteBasedText().h1;

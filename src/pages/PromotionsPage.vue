@@ -12,7 +12,6 @@ import { useRouteBasedText } from "@/composables/useRouteBasedText";
 
 // Use the composable for game cards【
 const { list, handleCardAction } = useCardList({ startIdx: 0, count: 10 });
-
 // Get hero text from route-based text
 const heroText = useRouteBasedText().h1;
 
@@ -109,7 +108,7 @@ const data = {
             </div>
             <Button
               class="inline-block mt-auto text-white font-semibold py-1 px-2 rounded shadow hover:brightness-110 transition-colors duration-200 text-center text-xs"
-              @click.stop="handleCardAction(index)"
+              @click="handleCardAction(index)"
             >
               Saiba Mais
             </Button>
