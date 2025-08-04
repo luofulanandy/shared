@@ -10,10 +10,9 @@ const __dirname = path.dirname(__filename);
 const logoDir = "H:\\.shortcut-targets-by-id\\12eFB7-z4e4-x4ZFt3acw20NcLwzaVCa5\\公司網站資料\\SE美編網站圖檔\\LOGO\\ANDY";
 
 // Get search argument from command line
-const searchArg = process.argv[2];
+const searchArg = "55c";
 if (!searchArg) {
   console.error("Usage: node cpy-logo.js <search_string>");
-  console.error("Example: node cpy-logo.js <keyword>");
   process.exit(1);
 }
 

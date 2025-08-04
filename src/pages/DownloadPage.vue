@@ -2,19 +2,19 @@
   <div class="page-wrap mx-auto px-4 py-4 max-w-screen-md text-center">
     <PromoSection :text="heroText" :textOnly="true" />
     <div class="space-y-6">
-             <Card
-         v-for="({ emoji, title, desc }, index) in data.list"
-         :key="title"
-         class="shadow-md px-6 py-5 mb-6"
-       >
-         <CardHeader>
-           <div class="flex items-start gap-4">
-             <div class="flex flex-col text-left">
-               <CardTitle class="py-4"> {{ emoji }} {{ title }}</CardTitle>
-               <p>{{ desc }}</p>
-             </div>
-           </div>
-         </CardHeader>
+      <Card
+        v-for="({ emoji, title, desc }, index) in data.list"
+        :key="title"
+        class="shadow-md px-6 py-5 mb-6"
+      >
+        <CardHeader>
+          <div class="flex items-start gap-4">
+            <div class="flex flex-col text-left">
+              <CardTitle class="py-4"> {{ emoji }} {{ title }}</CardTitle>
+              <p>{{ desc }}</p>
+            </div>
+          </div>
+        </CardHeader>
         <CardContent>
           <Button
             class="mt-4 self-start bg-primary text-white font-semibold py-2 px-4 rounded-md hover:bg-primary-700 transition"
@@ -114,7 +114,6 @@
             ></path>
           </svg>
         </a>
-
       </div>
     </div>
   </div>
@@ -136,26 +135,26 @@ const heroText = useRouteBasedText().h1;
 
 const data = reactive({
   list: [
-         {
-       emoji: "📱",
-       title: "Baixe o App 55c.com",
-       desc: "Acesse instantaneamente os melhores jogos, promoções e novidades diretamente no seu smartphone. Com o aplicativo 55c.com instalado, você pode entrar na plataforma a qualquer momento, sem necessidade de abrir o navegador ou digitar o endereço do site. O app foi criado para proporcionar uma experiência otimizada, com navegação suave, carregamento veloz e interface intuitiva, facilitando o acesso a todos os recursos. Além disso, você recebe alertas em tempo real sobre promoções exclusivas, novos jogos e atualizações importantes, garantindo que nunca perca nenhuma oportunidade. O aplicativo é compacto, ocupa pouco espaço no seu dispositivo e é compatível com a maioria dos smartphones modernos. Ao baixar o app, você também conta com um ambiente seguro, onde seus dados e transações são protegidos por tecnologia avançada. Aproveite a conveniência de ter o 55c.com sempre disponível e jogue onde e quando quiser, com total conforto e segurança.",
-     },
-     {
-       emoji: "⚡",
-       title: "Instalação Fácil e Rápida",
-       desc: "Siga o guia passo a passo para instalar o aplicativo 55c.com no seu dispositivo Android ou iOS e comece a jogar em minutos. O processo de instalação foi projetado para ser simples e acessível, mesmo para quem não tem muita experiência com tecnologia. Basta autorizar a instalação de apps de fontes desconhecidas, baixar o arquivo APK diretamente do nosso site e seguir as instruções mostradas na tela. Em poucos minutos, o app estará pronto para uso, sem complicações ou etapas desnecessárias. Para usuários de iOS, o procedimento é igualmente prático, com orientações claras para garantir que tudo funcione perfeitamente. Caso surja qualquer dúvida durante a instalação, nossa equipe de suporte está disponível para ajudar em tempo real. Assim, você pode aproveitar todos os benefícios do 55c.com sem perder tempo, com a garantia de um processo seguro e eficiente do início ao fim.",
-     },
-     {
-       emoji: "🔒",
-       title: "Segurança Garantida",
-       desc: "Nosso aplicativo é verificado e seguro, garantindo proteção completa dos seus dados e transações. Utilizamos as melhores práticas de segurança digital, incluindo criptografia avançada e autenticação em múltiplos níveis, para que você possa jogar e realizar operações financeiras com tranquilidade. O app 55c.com passa por auditorias regulares e atualizações constantes para corrigir possíveis vulnerabilidades e manter a integridade do sistema. Além disso, todas as informações pessoais e bancárias fornecidas pelos usuários são tratadas com confidencialidade e nunca são compartilhadas com terceiros sem autorização. Ao escolher o 55c.com, você tem a certeza de estar em um ambiente confiável, onde a sua privacidade e segurança são prioridades absolutas. Em caso de qualquer atividade suspeita, nossa equipe de suporte está pronta para agir rapidamente e garantir a proteção da sua conta.",
-     },
-     {
-       emoji: "🕑",
-       title: "Suporte 24h",
-       desc: "Conte com uma equipe de suporte dedicada para esclarecer dúvidas e resolver qualquer problema a qualquer hora. Nosso atendimento funciona 24 horas por dia, 7 dias por semana, para garantir que você nunca fique sem assistência. Seja para esclarecer questões sobre instalação, solucionar dificuldades técnicas ou obter informações sobre promoções e jogos, nossos especialistas estão sempre prontos para ajudar. O suporte pode ser acessado diretamente pelo aplicativo, por chat ao vivo, e-mail ou telefone, oferecendo múltiplos canais para sua comodidade. Valorizamos a satisfação dos nossos usuários e buscamos sempre oferecer um atendimento rápido, eficiente e cordial. Não importa o horário ou o tipo de dúvida, você pode contar com o 55c.com para receber o suporte necessário e aproveitar ao máximo sua experiência na plataforma.",
-     },
+    {
+      emoji: "📱",
+      title: "Baixe o App 55c.com",
+      desc: "Acesse instantaneamente os melhores jogos, promoções e novidades diretamente no seu smartphone. Com o aplicativo 55c.com instalado, você pode entrar na plataforma a qualquer momento, sem necessidade de abrir o navegador ou digitar o endereço do site. O app foi criado para proporcionar uma experiência otimizada, com navegação suave, carregamento veloz e interface intuitiva, facilitando o acesso a todos os recursos. Além disso, você recebe alertas em tempo real sobre promoções exclusivas, novos jogos e atualizações importantes, garantindo que nunca perca nenhuma oportunidade. O aplicativo é compacto, ocupa pouco espaço no seu dispositivo e é compatível com a maioria dos smartphones modernos. Ao baixar o app, você também conta com um ambiente seguro, onde seus dados e transações são protegidos por tecnologia avançada. Aproveite a conveniência de ter o 55c.com sempre disponível e jogue onde e quando quiser, com total conforto e segurança.",
+    },
+    {
+      emoji: "⚡",
+      title: "Instalação Fácil e Rápida",
+      desc: "Siga o guia passo a passo para instalar o aplicativo 55c.com no seu dispositivo Android ou iOS e comece a jogar em minutos. O processo de instalação foi projetado para ser simples e acessível, mesmo para quem não tem muita experiência com tecnologia. Basta autorizar a instalação de apps de fontes desconhecidas, baixar o arquivo APK diretamente do nosso site e seguir as instruções mostradas na tela. Em poucos minutos, o app estará pronto para uso, sem complicações ou etapas desnecessárias. Para usuários de iOS, o procedimento é igualmente prático, com orientações claras para garantir que tudo funcione perfeitamente. Caso surja qualquer dúvida durante a instalação, nossa equipe de suporte está disponível para ajudar em tempo real. Assim, você pode aproveitar todos os benefícios do 55c.com sem perder tempo, com a garantia de um processo seguro e eficiente do início ao fim.",
+    },
+    {
+      emoji: "🔒",
+      title: "Segurança Garantida",
+      desc: "Nosso aplicativo é verificado e seguro, garantindo proteção completa dos seus dados e transações. Utilizamos as melhores práticas de segurança digital, incluindo criptografia avançada e autenticação em múltiplos níveis, para que você possa jogar e realizar operações financeiras com tranquilidade. O app 55c.com passa por auditorias regulares e atualizações constantes para corrigir possíveis vulnerabilidades e manter a integridade do sistema. Além disso, todas as informações pessoais e bancárias fornecidas pelos usuários são tratadas com confidencialidade e nunca são compartilhadas com terceiros sem autorização. Ao escolher o 55c.com, você tem a certeza de estar em um ambiente confiável, onde a sua privacidade e segurança são prioridades absolutas. Em caso de qualquer atividade suspeita, nossa equipe de suporte está pronta para agir rapidamente e garantir a proteção da sua conta.",
+    },
+    {
+      emoji: "🕑",
+      title: "Suporte 24h",
+      desc: "Conte com uma equipe de suporte dedicada para esclarecer dúvidas e resolver qualquer problema a qualquer hora. Nosso atendimento funciona 24 horas por dia, 7 dias por semana, para garantir que você nunca fique sem assistência. Seja para esclarecer questões sobre instalação, solucionar dificuldades técnicas ou obter informações sobre promoções e jogos, nossos especialistas estão sempre prontos para ajudar. O suporte pode ser acessado diretamente pelo aplicativo, por chat ao vivo, e-mail ou telefone, oferecendo múltiplos canais para sua comodidade. Valorizamos a satisfação dos nossos usuários e buscamos sempre oferecer um atendimento rápido, eficiente e cordial. Não importa o horário ou o tipo de dúvida, você pode contar com o 55c.com para receber o suporte necessário e aproveitar ao máximo sua experiência na plataforma.",
+    },
   ],
   // explain how to install the app, with emoji used different from above
   cards: [
