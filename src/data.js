@@ -3,12 +3,13 @@ export const keyword = "55c";
 export const routeTextMap = {
   "/": {
     meta: {
-      title: "55c – Plataforma Oficial de Apostas Online",
-      description: "Conheça a 55c, a plataforma oficial de apostas online com cassino, esportes, bônus exclusivos e total segurança no Brasil.",
+      title: "55c.com – Apostas Online 55c com Emoção e Segurança",
+      description:
+        "O 55c.com traz cassino, esportes e jackpots. Aposte online na 55c, receba bônus especiais e jogue com confiança no Brasil.",
     },
     h1: {
-      title: "55c – Plataforma Oficial de Apostas Online no Brasil",
-      desc: "A 55c é a plataforma oficial de apostas online que oferece uma experiência completa, segura e moderna para jogadores no Brasil.<br/><br/>Com um portfólio de jogos que inclui cassino ao vivo, caça-níqueis, apostas esportivas e roleta, a 55c combina tecnologia de ponta com promoções imperdíveis.<br/><br/>Ao acessar a plataforma 55c, você conta com bônus de boas-vindas, cashback, rodadas grátis e suporte 24 horas, tudo com interface responsiva para computador e celular. Os depósitos e saques são rápidos e seguros, com métodos como PIX, garantindo praticidade total.<br/><br/>A 55c – plataforma oficial também se destaca por sua transparência e compromisso com o jogo responsável. Seja para quem está começando ou já é apostador experiente, a 55c é a escolha ideal para quem busca diversão com confiança.<br/><br/>Cadastre-se hoje na 55c e explore o melhor do entretenimento online no Brasil!",
+      title: "55c.com – Plataforma Oficial 55c de Cassino e Apostas",
+      desc: "O 55c.com é a plataforma oficial da 55c, referência em cassino online, apostas esportivas e jogos de slots no Brasil. Com tecnologia avançada e segurança de ponta, a 55c.com oferece uma experiência completa para jogadores que buscam diversão e oportunidades reais de ganho.<br/><br/>Na 55c, você encontra slots modernos, roleta, blackjack, baccarat e apostas em esportes ao vivo, sempre com odds competitivas e bônus exclusivos. A plataforma também disponibiliza promoções semanais, cashback e rodadas grátis, tornando cada jogo ainda mais emocionante.<br/><br/>Compatível com computadores e dispositivos móveis, o 55c.com garante depósitos rápidos via PIX, retiradas seguras e suporte em português 24 horas.<br/><br/>Cadastre-se hoje na 55c.com, descubra todas as vantagens e faça parte de uma das plataformas mais modernas e confiáveis para jogar e apostar online no Brasil.",
     },
     h2: [
       {
@@ -27,12 +28,13 @@ export const routeTextMap = {
   },
   "/promocoes": {
     meta: {
-      title: "55c Promoções – Bônus Exclusivos da Plataforma Oficial",
-      description: "Confira as promoções da 55c: bônus de boas-vindas, rodadas grátis e cashback. Vantagens únicas para novos e veteranos na plataforma oficial.",
+      title: "55c Promoções – Ofertas Imperdíveis para Jogadores",
+      description:
+        "Com as 55c Promoções você aproveita bônus, jackpots e cashback. Mais chances e diversão na plataforma oficial 55c.",
     },
     h1: {
-      title: "55c Promoções – Ofertas Imperdíveis para Jogadores no Brasil",
-      desc: "As 55c Promoções foram criadas para oferecer aos jogadores da plataforma oficial 55c vantagens reais em cada aposta.Ao se cadastrar, você já garante um bônus de boas-vindas para começar com saldo extra em slots, cassino ao vivo e apostas esportivas.<br/><br/>Além disso, a 55c oferece promoções diárias, cashback nas perdas, rodadas grátis, torneios especiais e um programa VIP com benefícios exclusivos. Todas as promoções são fáceis de ativar e totalmente transparentes, garantindo mais emoção e chances de ganhar.<br/><br/>Seja você um jogador novo ou veterano, a 55c Promoções tem uma oferta pensada para o seu perfil. Com suporte 24h e pagamentos rápidos via PIX, a 55c garante uma experiência completa e segura no universo das apostas online.<br/><br/>Não perca tempo: aproveite agora mesmo as promoções da 55c e jogue com mais vantagens na plataforma oficial!",
+      title: "55c Promoções – Mais Vantagens para Jogar e Ganhar",
+      desc: "As 55c Promoções foram criadas para oferecer aos jogadores da plataforma oficial 55c mais vantagens e oportunidades de ganhos. Logo após criar sua conta na 55c, você já pode aproveitar bônus de boas-vindas, que aumentam seu saldo inicial para começar com mais chances em slots, apostas esportivas e cassino ao vivo.<br/><br/>Além disso, as promoções da 55c incluem cashback, rodadas grátis, bônus em depósitos e torneios exclusivos, pensadas para todos os perfis de jogadores. As regras são claras e simples, garantindo uma experiência justa e transparente.<br/><br/>Seja iniciante ou experiente, as 55c Promoções permitem aproveitar ao máximo cada aposta. Cadastre-se hoje mesmo, ative seus bônus e descubra por que a 55c é uma das plataformas mais vantajosas e seguras para apostar e se divertir online no Brasil.",
     },
     // h2: [
     //   {
@@ -43,12 +45,13 @@ export const routeTextMap = {
   },
   "/slots": {
     meta: {
-      title: "55c Slots – Caça-Níqueis e Jackpots na Plataforma Oficial",
-      description: "Jogue 55c Slots e descubra caça-níqueis clássicos e modernos com jackpots progressivos, bônus e promoções exclusivas da 55c no Brasil.",
+      title: "55c Slots – Gire, Ganhe e Divirta-se no Cassino 55c",
+      description:
+        "Com os 55c Slots, você joga caça-níqueis emocionantes, participa de promoções e concorre a grandes prêmios na 55c.",
     },
     h1: {
-      title: "55c Slots – Caça-Níqueis e Jackpots na Plataforma Oficial",
-      desc: "Os 55c Slots são destaque na plataforma oficial da 55c, oferecendo uma experiência completa para os amantes de caça-níqueis online.<br/><br/>Com uma enorme variedade de jogos, você encontra desde slots clássicos até títulos modernos com jackpots progressivos, onde cada giro pode transformar sua sorte.<br/><br/>Na seção 55c Slots, os jogadores aproveitam gráficos de alta qualidade, temas variados e recursos inovadores, como rodadas grátis e bônus especiais. Todos os jogos são otimizados para funcionar em computadores e dispositivos móveis, garantindo diversão em qualquer lugar.<br/><br/>Além disso, a 55c oferece promoções exclusivas para os fãs de slots, incluindo rodadas grátis, torneios semanais e bônus de depósito. Com segurança, praticidade e suporte 24h, os 55c Slots são perfeitos para quem quer diversão e chances reais de ganhar.<br/><br/>Descubra agora por que a seção de slots da 55c é uma das mais completas do Brasil.",
+      title: "55c Slots – Ganhe Mais com Jackpots e Rodadas Grátis",
+      desc: "Quer aumentar suas chances de ganhar? Então venha jogar nos 55c Slots! Na plataforma oficial 55c, você encontra caça-níqueis modernos, jackpots progressivos e promoções exclusivas para todos os gostos. Além de diversão, os 55c Slots oferecem bônus de boas-vindas, rodadas grátis e recursos que multiplicam suas chances de vitória. Com tecnologia de ponta e interface fácil, é possível jogar pelo computador ou celular com total segurança. Participe também dos torneios e aproveite as recompensas oferecidas para jogadores mais ativos. Entre agora nos 55c Slots e descubra um novo nível de emoção em caça-níqueis online.",
     },
     // h2: [
     //   {
@@ -59,12 +62,13 @@ export const routeTextMap = {
   },
   "/jogos": {
     meta: {
-      title: "55c Jogos – Cassino Online Completo e Seguro",
-      description: "No 55c Jogos você encontra slots, esportes e cassino ao vivo. Diversão, bônus especiais e jackpots na plataforma oficial 55c.",
+      title: "55c Jogos – Toda a Diversão em um Só Lugar",
+      description:
+        "Com os 55c Jogos você vive a emoção dos slots, esportes e cassino online. Experiência completa e segura na 55c.",
     },
     h1: {
-      title: "55c Jogos – Slots, Esportes e Cassino na Plataforma Oficial",
-      desc: "Os 55c Jogos reúnem tudo o que você procura em entretenimento online na plataforma oficial 55c.<br/><br/>Aqui, os jogadores têm acesso a uma ampla seleção de títulos que incluem slots modernos, jogos de cassino ao vivo como roleta, blackjack e baccarat, além de apostas esportivas em tempo real.<br/><br/>Com tecnologia de ponta e interface intuitiva, os 55c Jogos oferecem qualidade em gráficos, jogabilidade fluida e segurança total em todas as sessões. Além disso, a 55c conta com promoções exclusivas, bônus de boas-vindas e rodadas grátis que tornam sua experiência ainda mais emocionante.<br/><br/>Todos os jogos são otimizados para computador e dispositivos móveis, garantindo acesso fácil onde quer que você esteja. Aposte, jogue e divirta-se em um ambiente seguro e confiável.<br/><br/>Descubra por que os 55c Jogos são uma referência para quem busca diversão online no Brasil.",
+      title: "55c Jogos – Slots, Cassino e Apostas em um Só Lugar",
+      desc: "Os 55c Jogos oferecem uma experiência completa para quem busca entretenimento online. Na plataforma oficial 55c, você encontra slots clássicos e modernos, cassino ao vivo e apostas esportivas em um ambiente seguro. Com tecnologia avançada, os jogos funcionam de forma rápida e estável tanto em computadores quanto em celulares. Além disso, os usuários podem aproveitar bônus exclusivos, promoções frequentes e suporte em português 24h. A seção Jogos 55c é constantemente atualizada para garantir variedade e qualidade, atendendo tanto iniciantes quanto jogadores experientes. Explore o catálogo de 55c Jogos e descubra porque a 55c é uma das plataformas mais completas do Brasil.",
     },
     // h2: [
     //   {
@@ -75,12 +79,13 @@ export const routeTextMap = {
   },
   "/baixar": {
     meta: {
-      title: "Baixar 55c – Jogue Online com o App da Plataforma Oficial",
-      description: "Com o Baixar 55c, aposte e jogue direto no celular. Cassino, apostas esportivas e bônus exclusivos da plataforma oficial 55c.",
+      title: "Baixar 55c – Aplicativo Oficial para Android e iOS",
+      description:
+        "Saiba como baixar 55c e instalar o app oficial. Jogue cassino, slots e esportes direto no celular com segurança e rapidez.",
     },
     h1: {
-      title: "Baixar 55c – App Oficial da Plataforma 55c para Android e iOS",
-      desc: "O Baixar 55c é a forma mais prática de acessar a plataforma oficial 55c direto do seu celular.<br/><br/>Com o aplicativo oficial, disponível para Android e iOS, você leva toda a experiência da 55c para onde quiser, jogando slots, cassino ao vivo, roleta, blackjack e apostas esportivas com total comodidade.<br/><br/>Ao baixar o app 55c, você garante acesso rápido, login seguro e a possibilidade de aproveitar promoções exclusivas criadas especialmente para os usuários do aplicativo. Além disso, depósitos e saques podem ser feitos com agilidade usando PIX e outros métodos seguros.<br/><br/>O 55c app oferece interface moderna, desempenho rápido e suporte em português 24 horas. Baixar 55c é simples: acesse o site oficial, siga as instruções e aproveite uma plataforma completa no seu dispositivo.<br/><br/>Com o app 55c, jogar ficou ainda mais fácil e divertido.",
+      title: "Baixar 55c – Instale o Aplicativo Oficial no Seu Celular",
+      desc: "Com o Baixar 55c, você instala o aplicativo oficial da plataforma 55c e leva a diversão para onde estiver. O app é leve, rápido e seguro, oferecendo acesso a slots, cassino ao vivo e apostas esportivas no seu celular ou tablet. O processo é simples: basta acessar o site oficial, clicar em Baixar 55c, seguir as instruções de instalação e em poucos minutos começar a jogar. O aplicativo oferece depósitos via PIX, saques rápidos, promoções exclusivas e suporte em português 24h. A experiência é otimizada para quem quer praticidade sem abrir mão da segurança. Baixe agora o 55c e aproveite todas as vantagens da plataforma diretamente no seu dispositivo móvel.",
     },
     h2: [
       {
@@ -91,12 +96,13 @@ export const routeTextMap = {
   },
   "/sobre": {
     meta: {
-      title: "Sobre 55c – Conheça a Plataforma Oficial 55c",
-      description: "Saiba tudo sobre a 55c: plataforma oficial de cassino, apostas esportivas, bônus e segurança para jogadores no Brasil.",
+      title: "Sobre a 55c – História, Missão e Diferenciais 55c",
+      description:
+        "Conheça a 55c, sua história e valores. Plataforma de cassino, apostas esportivas e slots com tecnologia e diversão.",
     },
     h1: {
-      title: "Tudo Sobre a 55c: A Plataforma de Jogos Mais Completa do Brasil",
-      desc: "A página Sobre 55c apresenta tudo o que você precisa saber sobre a plataforma oficial 55c, referência em cassino online, apostas esportivas e jogos ao vivo no Brasil.<br/><br/>Criada para unir tecnologia, segurança e diversão, a 55c oferece um ambiente moderno com centenas de opções de entretenimento: slots, roleta, blackjack, baccarat e apostas esportivas em tempo real. Além disso, disponibiliza bônus de boas-vindas, promoções frequentes e suporte 24h em português, garantindo uma experiência completa para iniciantes e apostadores experientes.<br/><br/>Com métodos de pagamento rápidos como PIX, design responsivo e um aplicativo otimizado, a 55c permite jogar no computador ou no celular com total praticidade.<br/><br/>Se você busca uma plataforma segura, inovadora e reconhecida, conheça agora mesmo tudo Sobre a 55c e descubra por que ela é uma das melhores opções para diversão online no Brasil.",
+      title: "Sobre a 55c – Por Que Escolher a Plataforma 55c?",
+      desc: "Quer entender por que tantos jogadores escolhem a 55c? Na página Sobre a 55c, você descobre uma plataforma criada para quem busca slots modernos, cassino ao vivo e apostas esportivas com a máxima segurança. Além de jogos variados, a 55c oferece bônus de boas-vindas, rodadas grátis, cashback e promoções semanais, tudo em um ambiente estável e fácil de usar. Com pagamentos rápidos via PIX e suporte 24h, a 55c garante que cada experiência seja simples e vantajosa. Explore a seção Sobre a 55c e descubra porque esta plataforma está se tornando a favorita no Brasil para quem quer diversão e chances reais de ganhar.",
     },
     h2: [
       {
@@ -111,12 +117,13 @@ export const routeTextMap = {
   },
   "/registrar": {
     meta: {
-      title: "Registrar 55c – Crie Sua Conta na Plataforma Oficial",
-      description: "Registrar 55c é rápido e seguro. Abra sua conta na plataforma oficial 55c e aproveite slots, esportes e bônus exclusivos",
+      title: "Registre-se no 55c e Comece a Jogar Agora",
+      description:
+        "Faça seu cadastro no 55c, aproveite bônus especiais e jogue com segurança no melhor cassino online do Brasil.",
     },
     h1: {
-      title: "Registrar 55c – Crie Sua Conta e Jogue na Plataforma Oficial",
-      desc: "Registrar-se na 55c é simples, rápido e seguro.<br/><br/>Ao fazer o registrar 55c na plataforma oficial, você garante acesso imediato a um ambiente completo de slots, cassino ao vivo e apostas esportivas.<br/><br/>Para criar sua conta, basta acessar o site oficial da 55c, clicar em Registrar, preencher seus dados básicos e confirmar o cadastro. Em poucos minutos você estará pronto para aproveitar bônus de boas-vindas, rodadas grátis e promoções exclusivas.<br/><br/>A plataforma oficial 55c oferece pagamentos seguros via PIX, suporte em português 24h e interface otimizada para desktop e celular. Após se registrar, você poderá fazer depósitos, sacar ganhos e participar de eventos e torneios.<br/><br/>Não perca tempo: registrar 55c é o primeiro passo para entrar em uma das plataformas mais modernas e confiáveis do Brasil. Abra sua conta e descubra todas as vantagens da 55c hoje mesmo!",
+      title: "Como Registrar 55c e Começar a Se Divertir com Jogos Online",
+      desc: "Quer começar a jogar no 55c? Registrar-se é super fácil e rápido! O processo é simples e, em poucos minutos, você terá acesso a uma enorme variedade de jogos online, desde as máquinas caça-níqueis até os clássicos jogos de mesa. Ao fazer seu cadastro, você ainda ganha bônus incríveis para começar com o pé direito! O 55c Cassino oferece uma experiência de jogo divertida e segura, com um site intuitivo e várias opções de pagamento. Não perca tempo e registre-se agora para aproveitar tudo o que esse cassino tem a oferecer!",
     },
     h2: [
       {
@@ -131,12 +138,13 @@ export const routeTextMap = {
   },
   "/suporte": {
     meta: {
-      title: "55c Suporte – Atendimento 24h na Plataforma Oficial",
-      description: "Precisa de ajuda? O 55c Suporte oferece atendimento em português 24h para jogadores de cassino, slots e apostas esportivas.",
+      title: "55c Suporte – Fale Conosco em Poucos Minutos",
+      description:
+        "O 55c Suporte está pronto para ajudar! Tire dúvidas e resolva tudo fácil e rápido para aproveitar ao máximo seus jogos online.",
     },
     h1: {
-      title: "55c Suporte – Atendimento Oficial 24h em Português",
-      desc: "O 55c Suporte é o canal oficial de atendimento da plataforma 55c, desenvolvido para oferecer assistência rápida, segura e em português para todos os jogadores.<br/><br/>Disponível 24 horas por dia, o suporte 55c ajuda com cadastro, login, depósitos via PIX, saques, promoções e dúvidas sobre jogos, garantindo uma experiência tranquila e sem complicações.<br/><br/>O acesso ao 55c Suporte pode ser feito diretamente pelo site oficial, pelo chat ao vivo ou pelo aplicativo da plataforma. Assim, você tem sempre um canal aberto para esclarecer questões ou resolver problemas, seja no cassino ao vivo, apostas esportivas ou slots.<br/><br/>Com uma equipe especializada e pronta para ajudar, o suporte oficial 55c reforça o compromisso da marca com segurança, transparência e qualidade no atendimento. Conte com o 55c Suporte sempre que precisar de ajuda durante sua jornada na plataforma.",
+      title: "55c Suporte 24h – Jogar com Segurança Nunca Foi Tão Fácil",
+      desc: "No 55c Cassino, diversão e segurança caminham juntas. Por isso, o 55c Suporte está disponível 24 horas por dia para atender jogadores que precisam de ajuda. Seja no chat ao vivo ou por e-mail, a equipe está pronta para solucionar qualquer problema, desde dificuldades no login até dúvidas sobre bônus, depósitos ou retiradas.<br/><br/>O atendimento rápido garante que você não perca tempo e volte a se divertir em poucos minutos. Esse suporte foi pensado para dar tranquilidade: basta entrar em contato e explicar sua situação. Em pouco tempo, você terá a solução ideal para continuar jogando sem preocupações.<br/><br/>O 55c Suporte é um grande diferencial do cassino online, oferecendo um serviço próximo e confiável para jogadores em todo o Brasil. Não importa a hora, você sempre terá alguém pronto para ajudar.<br/><br/>",
     },
     h2: [
       {
@@ -147,12 +155,13 @@ export const routeTextMap = {
   },
   "/login": {
     meta: {
-      title: "55c Login – Entrar e Apostar Online na 55c",
-      description: "Use o 55c Login para acessar sua conta e jogar slots, apostas esportivas e cassino. Plataforma 55c segura com suporte 24h.",
+      title: "55c Login – Faça Seu Acesso Rápido e Jogue",
+      description:
+        "Use o 55c Login para acessar sua conta em segundos. Entre e descubra jogos, promoções e bônus exclusivos no cassino online 55c.",
     },
     h1: {
-      title: "Login 55c: Entre com Segurança no Cassino e Apostas",
-      desc: "O 55c Login é o seu acesso exclusivo à plataforma oficial 55c, onde você encontra tudo em um só lugar: slots, cassino ao vivo, apostas esportivas e promoções exclusivas.<br/><br/>Ao fazer login na sua conta 55c, você tem acesso imediato a todos os recursos e vantagens da plataforma.<br/><br/>Para entrar, basta acessar o site oficial ou aplicativo da 55c, clicar em Login, inserir seus dados e confirmar. Em poucos segundos, você poderá jogar, participar de torneios, depositar via PIX e resgatar bônus exclusivos.<br/><br/>O 55c Login garante navegação segura, tecnologia avançada para proteção de dados e suporte em português 24h.<br/><br/>Ainda não tem conta? Faça seu cadastro, ative os bônus e comece agora a aproveitar tudo o que a 55c oferece. Entrar no 55c Login é o primeiro passo para jogar com confiança no Brasil.",
+      title: "55c Login – Acesse Sua Conta e Ganhe Bônus Especiais",
+      desc: "O 55c Login é o primeiro passo para quem quer transformar diversão em emoção no cassino online 55c. Ao fazer login, você libera promoções exclusivas, recebe bônus especiais e entra em um ambiente de jogo seguro, feito sob medida para jogadores no Brasil.<br/><br/>Com poucos cliques, sua conta está aberta e pronta para aproveitar caça-níqueis, blackjack, roleta e outros jogos de cassino que fazem sucesso no mundo todo.<br/><br/>O login é rápido, protegido e disponível 24h. Não importa se está no computador ou no celular, basta entrar com seus dados para acessar tudo. Quer bônus e diversão? Faça seu login no 55c agora mesmo!",
     },
     h2: [
       {
@@ -162,7 +171,6 @@ export const routeTextMap = {
     ],
   },
 };
-// title: 20 words, desc, 200 words
 export const text = {
   featuredGames: [
     {
