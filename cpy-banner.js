@@ -17,6 +17,19 @@ const dest = path.join(__dirname, "public", "banner");
 if (!fs.existsSync(dest)) fs.mkdirSync(dest, { recursive: true });
 if (!fs.existsSync(usedFolder)) fs.mkdirSync(usedFolder, { recursive: true });
 
+// Delete existing files in public/banner folder
+if (fs.existsSync(dest)) {
+  const existingFiles = fs.readdirSync(dest);
+  existingFiles.forEach(file => {
+    const filePath = path.join(dest, file);
+    if (fs.lstatSync(filePath).isFile()) {
+      fs.unlinkSync(filePath);
+      console.log(`Deleted existing file: ${file}`);
+    }
+  });
+  console.log('Cleared existing files from public/banner folder');
+}
+
 // Get number of images to process from command line args
 const numImages = parseInt(process.argv[2], 10) || Infinity;
 
