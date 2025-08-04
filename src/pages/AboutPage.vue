@@ -17,6 +17,43 @@ import H2Section from "@/components/H2Section.vue";
 // Use route-based text
 const heroText = useRouteBasedText().h1;
 const h2Text = useRouteBasedText().h2;
+
+// Shared class variables for consistent styling
+const classes = {
+  // Button classes
+  primaryButton: "font-semibold py-2 px-4 rounded-md text-left mt-4",
+  secondaryButton: "font-semibold py-2 px-6 rounded-md mt-6",
+  largeButton: "font-bold py-3 px-8 rounded-lg mt-8",
+  
+  // Card classes
+  primaryCard: "bg-primary rounded-lg shadow-md px-6 py-5 text-left flex flex-col items-center text-left",
+  secondaryCard: "bg-white rounded-lg shadow-lg px-8 py-6 flex flex-col items-center text-left",
+  largeCard: "bg-white rounded-2xl shadow-xl px-10 py-10 flex flex-col items-center text-left",
+  
+  // Title classes
+  primaryTitle: "text-3xl font-semibold text-white mt-2",
+  secondaryTitle: "text-2xl font-bold text-white",
+  largeTitle: "text-3xl font-extrabold text-primary",
+  
+  // Content classes
+  primaryContent: "text-white text-base leading-relaxed w-full text-left",
+  secondaryContent: "text-gray-900 text-base leading-relaxed w-full",
+  largeContent: "text-gray-900 text-lg leading-relaxed w-full",
+  
+  // List classes
+  primaryList: "list-disc ml-6 mt-4 text-left text-white",
+  secondaryList: "list-decimal ml-6 mt-2 text-left text-gray-900",
+  
+  // Feature classes
+  featuresGrid: "grid grid-cols-1 md:grid-cols-2 gap-6 mt-6",
+  featureBox: "bg-primary bg-opacity-10 rounded-lg p-4",
+  featureTitle: "font-bold text-xl mb-2",
+  featureDesc: "",
+  
+  // List title classes
+  listTitle: "mt-3 font-bold",
+};
+
 const cardList = [
   {
     icon: "Building",
@@ -31,12 +68,11 @@ const cardList = [
       "Ambiente seguro e transparente",
     ],
     button: "Conheça Nossa História",
-    buttonClass: "font-semibold py-2 px-4 rounded-md text-left mt-4",
-    cardClass:
-      "bg-primary rounded-lg shadow-md px-6 py-5 text-left flex flex-col items-center text-left",
-    titleClass: "text-3xl font-semibold text-white mt-2",
-    contentClass: "text-white text-base leading-relaxed w-full text-left",
-    listClass: "list-disc ml-6 mt-4 text-left text-white",
+    buttonClass: classes.primaryButton,
+    cardClass: classes.primaryCard,
+    titleClass: classes.primaryTitle,
+    contentClass: classes.primaryContent,
+    listClass: classes.primaryList,
   },
   {
     icon: "Target",
@@ -52,13 +88,12 @@ const cardList = [
       "Apoio à comunidade e causas sociais",
     ],
     button: "Saiba Mais Sobre Nossa Missão",
-    buttonClass: "font-semibold py-2 px-4 rounded-md mt-4",
-    cardClass:
-      "bg-white rounded-lg shadow-lg px-8 py-6 flex flex-col items-center text-left",
-    titleClass: "text-2xl font-bold text-primary",
-    contentClass: "text-gray-900 text-base leading-relaxed w-full",
-    listClass: "list-decimal ml-6 mt-2 text-left text-gray-900",
-    listTitleClass: "mt-3 font-bold",
+    buttonClass: classes.primaryButton,
+    cardClass: classes.secondaryCard,
+    titleClass: classes.largeTitle,
+    contentClass: classes.secondaryContent,
+    listClass: classes.secondaryList,
+    listTitleClass: classes.listTitle,
   },
   {
     icon: "Users",
@@ -73,12 +108,11 @@ const cardList = [
       "Foco em resultados e excelência",
     ],
     button: "Conheça Nossa Equipe",
-    buttonClass: "font-semibold py-2 px-6 rounded-md mt-6",
-    cardClass:
-      "bg-primary rounded-xl shadow-md px-8 py-8 flex flex-col items-center text-left",
-    titleClass: "text-2xl font-bold text-white",
-    contentClass: "text-white text-base leading-relaxed w-full",
-    listClass: "list-disc ml-6 mt-4 text-left text-white",
+    buttonClass: classes.secondaryButton,
+    cardClass: classes.primaryCard,
+    titleClass: classes.secondaryTitle,
+    contentClass: classes.primaryContent,
+    listClass: classes.primaryList,
   },
   {
     icon: "Eye",
@@ -104,15 +138,14 @@ const cardList = [
       },
     ],
     button: "Veja Nossos Objetivos",
-    buttonClass: "font-bold py-3 px-8 rounded-lg mt-8",
-    cardClass:
-      "bg-white rounded-2xl shadow-xl px-10 py-10 flex flex-col items-center text-left",
-    titleClass: "text-3xl font-extrabold text-primary",
-    contentClass: "text-gray-900 text-lg leading-relaxed w-full",
-    featuresClass: "grid grid-cols-1 md:grid-cols-2 gap-6 mt-6",
-    featureBoxClass: "bg-primary bg-opacity-10 rounded-lg p-4",
-    featureTitleClass: "font-bold text-xl mb-2",
-    featureDescClass: "",
+    buttonClass: classes.largeButton,
+    cardClass: classes.largeCard,
+    titleClass: classes.largeTitle,
+    contentClass: classes.largeContent,
+    featuresClass: classes.featuresGrid,
+    featureBoxClass: classes.featureBox,
+    featureTitleClass: classes.featureTitle,
+    featureDescClass: classes.featureDesc,
   },
 ];
 

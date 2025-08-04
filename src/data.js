@@ -1,5 +1,5 @@
 export const keyword = "95b";
-// rules:
+
 export const routeTextMap = {
   "/": {
     meta: {

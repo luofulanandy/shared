@@ -19,12 +19,12 @@ const externalLinks = [
   },
   {
     icon: "SquareArrowOutUpRightIcon",
-    href: "https://8u21.top/",
+    href: "https://www.36tcom-36t.com",
     label: "Melhores marcas de caça-níqueis 8U",
   },
   {
     icon: "ExternalLinkIcon",
-    href: "https://9d39.top/",
+    href: "https://www.55ccom-55c.com",
     label: "9D O site de caça-níqueis mais confiável",
   },
 ];
