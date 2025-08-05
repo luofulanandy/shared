@@ -25,25 +25,11 @@ const getDynamicCanonicalUrl = () => {
   const currentPath = route.fullPath;
 
   // Clean the path to prevent double slashes
-  const cleanPath = currentPath.replace(/^\/+/, '/').replace(/\/+$/, '');
-  
+  const cleanPath = currentPath.replace(/^\/+/, "/").replace(/\/+$/, "");
+
   // Create multiple canonical URL variations
-  const variations = [
-    `${baseUrl}${cleanPath}`,
-    `${baseUrl}${cleanPath}/`,
-    `${baseUrl}${cleanPath.replace(/\/$/, "")}`,
-    `${baseUrl}${cleanPath.replace(/\/$/, "")}/`,
-    `${baseUrl}${cleanPath.replace(/^\/79h-/, "/")}`,
-    `${baseUrl}${cleanPath.replace(/^\/79h-/, "/")}/`,
-    `${baseUrl}${cleanPath}?v=${Date.now()}`,
-    `${baseUrl}${cleanPath}/?ref=dynamic`,
-  ];
-
-  // Use timestamp for runtime variation
-  const timestamp = Date.now();
-  const variationIndex = timestamp % variations.length;
-
-  return variations[variationIndex];
+  const variations = [`${baseUrl}${cleanPath}`];
+  return variations[0];
 };
 
 // Set up dynamic head tags
@@ -77,8 +63,6 @@ useHead(() => {
     ],
   };
 });
-
-
 </script>
 
 <style scoped>
