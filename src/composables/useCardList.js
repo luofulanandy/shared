@@ -10,8 +10,8 @@ export function useCardList({ startIdx = 0, count = 10 } = {}) {
     
     // Specific alt text for certain indices
     switch (actualIndex) {
-      // case 10:
-      //   return "79h exclusive game - Special slot machine";
+      // case 0:
+      //   return "";
       default:
         return `79h card ${index + 1} ${route.path.replace("/", "")}`;
     }
@@ -24,7 +24,6 @@ export function useCardList({ startIdx = 0, count = 10 } = {}) {
       tag: i % 2 === 0 ? "NOVO" : "HOT",
     }))
   );
-  console.log(list.value);
 
   const handleCardAction = (index) => {
     // Handle card action - you can customize this based on your needs
