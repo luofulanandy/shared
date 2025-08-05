@@ -5,10 +5,22 @@ import { useRoute } from "vue-router";
 export function useCardList({ startIdx = 0, count = 10 } = {}) {
   const route = useRoute();
   
+  const getAltText = (index) => {
+    const actualIndex = index + startIdx;
+    
+    // Specific alt text for certain indices
+    switch (actualIndex) {
+      // case 10:
+      //   return "79h exclusive game - Special slot machine";
+      default:
+        return `79h card ${index + 1} ${route.path.replace("/", "")}`;
+    }
+  };
+  
   const list = ref(
     Array.from({ length: count }, (_, i) => ({
       imgUrl: imgs[i + startIdx],
-      alt: `79h card ${i + 1} ${route.path.replace("/", "")}`,
+      alt: getAltText(i),
       tag: i % 2 === 0 ? "NOVO" : "HOT",
     }))
   );

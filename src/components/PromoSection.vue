@@ -12,7 +12,7 @@ const title = props.text.title;
 </script>
 
 <template>
-  <section class="px-4 pb-4 flex mt-6 sm:mx-[50px]">
+  <section class="px-4 pb-4 flex mt-6">
     <div class="mx-auto text-center relative justify-center">
       <div class="flex flex-col lg:flex-row items-center justify-between gap-8">
         <!-- Text Content -->

@@ -75,7 +75,7 @@ const mobileMenuOpen = ref(false);
         <!-- Logo -->
         <a
           href="/"
-          class="flex items-center text-primary font-bold text-lg sm:text-xl lg:text-2xl transition-all duration-300 w-[70px] h-[70px]"
+          class="flex items-center text-primary font-bold transition-all duration-300 w-[70px] h-[70px]"
         >
           <img
             src="/logo/79h.png"
@@ -85,7 +85,7 @@ const mobileMenuOpen = ref(false);
         </a>
 
         <div
-          class="absolute inset-y-0 left-[100px] flex items-center md:hidden"
+          class="absolute inset-y-0 left-[100px] flex items-center lg:hidden"
         >
           <!-- Mobile/Tablet menu button -->
           <DisclosureButton
@@ -102,7 +102,7 @@ const mobileMenuOpen = ref(false);
           class="flex flex-1 items-center justify-center sm:items-stretch sm:justify-start"
         >
           <div class="hidden lg:ml-6 lg:block">
-            <div class="flex space-x-4">
+            <div class="flex">
               <template v-for="item in navItems" :key="item.route">
                 <button
                   :href="item.route"
