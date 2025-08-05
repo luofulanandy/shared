@@ -18,15 +18,15 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Desafios Dinâmicos na 95b.com",
+    title: "Desafios Dinâmicos na 79h.com",
   },
   gridSection: {
-    title: "Diversão Extraordinária na 95b.com",
+    title: "Diversão Extraordinária na 79h.com",
   },
   howToStartSteps: [
     {
       title: "Descubra Sua Aventura Perfeita",
-      desc: "Explore universo dinâmico através 95b.com incluindo 'Conquest Master' também 'Victory Rush'. Cada experiência proporciona momentos únicos contemplando cenários deslumbrantes. Encontre aventuras adaptadas preferências individuais, independente conhecimento prévio. Analise informações detalhadas selecionando opção perfeitamente adequada.",
+      desc: "Explore universo dinâmico através 79h.com incluindo 'Conquest Master' também 'Victory Rush'. Cada experiência proporciona momentos únicos contemplando cenários deslumbrantes. Encontre aventuras adaptadas preferências individuais, independente conhecimento prévio. Analise informações detalhadas selecionando opção perfeitamente adequada.",
     },
     {
       title: "Personalize Seu Investimento",
@@ -38,42 +38,42 @@ const data = {
     },
     {
       title: "Potencialize Seus Recursos",
-      desc: "Experiências dinâmicas através 95b.com disponibilizam benefícios exclusivos incluindo power-ups. Recursos multiplicam conquistas potencializando resultados significativamente. Aplique vantagens estrategicamente alcançando objetivos extraordinários.",
+      desc: "Experiências dinâmicas através 79h.com disponibilizam benefícios exclusivos incluindo power-ups. Recursos multiplicam conquistas potencializando resultados significativamente. Aplique vantagens estrategicamente alcançando objetivos extraordinários.",
     },
     {
       title: "Explore Horizontes Infinitos",
-      desc: "Contemple ambientes deslumbrantes incluindo sonorização imersiva proporcionando momentos verdadeiramente memoráveis. Integre-se completamente universo dinâmico através 95b.com.",
+      desc: "Contemple ambientes deslumbrantes incluindo sonorização imersiva proporcionando momentos verdadeiramente memoráveis. Integre-se completamente universo dinâmico através 79h.com.",
     },
     {
       title: "Conquiste Gratificações",
-      desc: "Acompanhe orientações detalhadas através plataforma garantindo recompensas instantaneamente. 95b.com disponibiliza métodos diversos transferências. Observe critérios estabelecidos períodos determinados.",
+      desc: "Acompanhe orientações detalhadas através plataforma garantindo recompensas instantaneamente. 79h.com disponibiliza métodos diversos transferências. Observe critérios estabelecidos períodos determinados.",
     },
     {
       title: "Conquistas Extraordinárias Aguardam!",
-      desc: "Aplicando estas recomendações, encontrará preparação perfeita desbravando experiências dinâmicas através 95b.com. Explore possibilidades superando expectativas. Sucesso acompanhará jornada!",
+      desc: "Aplicando estas recomendações, encontrará preparação perfeita desbravando experiências dinâmicas através 79h.com. Explore possibilidades superando expectativas. Sucesso acompanhará jornada!",
     },
   ],
   cards: [
     {
       title:
-        "Explore Sensações: Descubra Razões Cativando Aventureiros através Experiências Dinâmicas na 95b.com",
-      desc: `Adentre dimensão extraordinária proporcionando emoções infinitas! Experiências dinâmicas através 95b.com conquistaram incontáveis aventureiros contemplando ambientes deslumbrantes incluindo sonorização imersiva transportando participantes criando cenários épicos memoráveis. Momentos individuais proporcionam descobertas únicas repletas possibilidades extraordinárias conquistando recompensas surpreendentes alcançando objetivos valiosos rendendo gratificações incríveis. Comunidade participativa permanece disponível compartilhando conhecimentos vivências tornando experiência verdadeiramente envolvente. Adicionalmente benefícios exclusivos multiplicam possibilidades vitoriosas transformando sessões particulares momentos inesquecíveis. Aproveite oportunidade integrando-se universo extraordinário: participe 95b.com explore experiências dinâmicas disponíveis descobrindo razões cativando incontáveis aventureiros através plataforma! Mergulhe profundamente aproveitando instantes repletos surpresas conquistas memoráveis!`,
+        "Explore Sensações: Descubra Razões Cativando Aventureiros através Experiências Dinâmicas na 79h.com",
+      desc: `Adentre dimensão extraordinária proporcionando emoções infinitas! Experiências dinâmicas através 79h.com conquistaram incontáveis aventureiros contemplando ambientes deslumbrantes incluindo sonorização imersiva transportando participantes criando cenários épicos memoráveis. Momentos individuais proporcionam descobertas únicas repletas possibilidades extraordinárias conquistando recompensas surpreendentes alcançando objetivos valiosos rendendo gratificações incríveis. Comunidade participativa permanece disponível compartilhando conhecimentos vivências tornando experiência verdadeiramente envolvente. Adicionalmente benefícios exclusivos multiplicam possibilidades vitoriosas transformando sessões particulares momentos inesquecíveis. Aproveite oportunidade integrando-se universo extraordinário: participe 79h.com explore experiências dinâmicas disponíveis descobrindo razões cativando incontáveis aventureiros através plataforma! Mergulhe profundamente aproveitando instantes repletos surpresas conquistas memoráveis!`,
     },
     {
       title: "Sistemas Revolucionários - Inovação Tecnológica",
-      desc: `Experiências dinâmicas através 95b.com implementam mecanismos revolucionários elevando momentos dimensões extraordinárias. Utilizando processamentos avançados movimentações realistas inteligência computacional sofisticada cada interação proporciona sensações autênticas envolventes. Tecnologia implementada assegura momentos únicos disponibilizando desafios adaptativos acompanhando preferências individuais.`,
+      desc: `Experiências dinâmicas através 79h.com implementam mecanismos revolucionários elevando momentos dimensões extraordinárias. Utilizando processamentos avançados movimentações realistas inteligência computacional sofisticada cada interação proporciona sensações autênticas envolventes. Tecnologia implementada assegura momentos únicos disponibilizando desafios adaptativos acompanhando preferências individuais.`,
     },
     {
       title: "Participantes Unidos - Compartilhando Conquistas",
-      desc: `Integre-se comunidade extraordinária reunindo aventureiros apaixonados emoções adrenalina. Através 95b.com compartilhe conhecimentos participe discussões desenvolva parcerias diferentes participantes. Interações multiplicam possibilidades proporcionando dimensões adicionais criando conexões duradouras amizades verdadeiras.`,
+      desc: `Integre-se comunidade extraordinária reunindo aventureiros apaixonados emoções adrenalina. Através 79h.com compartilhe conhecimentos participe discussões desenvolva parcerias diferentes participantes. Interações multiplicam possibilidades proporcionando dimensões adicionais criando conexões duradouras amizades verdadeiras.`,
     },
   ],
   promoCards: [
     {
       emoji: "⚡",
       title:
-        "Explore Horizontes: Conquistas Extraordinárias através Experiências Dinâmicas na 95b.com!",
-      desc: `Prepare-se vivenciando momentos inesquecíveis através experiências dinâmicas 95b.com proporcionando oportunidades únicas alcançando objetivos valiosos conquistando recompensas surpreendentes. Sinta-se protagonista extraordinário explorando ambientes deslumbrantes contemplando sonorização realista multiplicando sensações autênticas. Aplique habilidades estratégias alcançando gratificações extraordinárias aproveitando benefícios exclusivos disponibilizados unicamente através 95b.com atendendo aventureiros apaixonados. Inicie imediatamente: explore horizontes supere limites celebre conquistas memoráveis! Aqui momentos proporcionam oportunidades superando expectativas alcançando posição destacada participantes extraordinários!`,
+        "Explore Horizontes: Conquistas Extraordinárias através Experiências Dinâmicas na 79h.com!",
+      desc: `Prepare-se vivenciando momentos inesquecíveis através experiências dinâmicas 79h.com proporcionando oportunidades únicas alcançando objetivos valiosos conquistando recompensas surpreendentes. Sinta-se protagonista extraordinário explorando ambientes deslumbrantes contemplando sonorização realista multiplicando sensações autênticas. Aplique habilidades estratégias alcançando gratificações extraordinárias aproveitando benefícios exclusivos disponibilizados unicamente através 79h.com atendendo aventureiros apaixonados. Inicie imediatamente: explore horizontes supere limites celebre conquistas memoráveis! Aqui momentos proporcionam oportunidades superando expectativas alcançando posição destacada participantes extraordinários!`,
       button: "Inicie Aventuras Conquistando Recompensas!",
     },
   ],
@@ -86,7 +86,7 @@ const data = {
       <div class="page-wrap mx-auto flex flex-col px-4">
         <PromoSection :text="heroText" :textOnly="true" />
         <!-- Hero -->
-        <Hero imgUrl="/banner/banner-95b-3.jpg" />
+        <Hero imgUrl="/banner/banner-79h-3.jpg" />
 
         <!-- Grid Container  -->
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">

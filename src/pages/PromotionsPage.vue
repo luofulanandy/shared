@@ -18,12 +18,12 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Experiências Táticas na 95b.com",
+    title: "Experiências Táticas na 79h.com",
   },
   howToStartSteps: [
     {
       title: "Escolha Sua Aventura Ideal",
-      desc: "Explore nosso catálogo exclusivo de experiências táticas da 95b.com e descubra uma aventura que desperte seu interesse.",
+      desc: "Explore nosso catálogo exclusivo de experiências táticas da 79h.com e descubra uma aventura que desperte seu interesse.",
     },
     {
       title: "Personalize Seu Investimento",
@@ -47,22 +47,22 @@ const data = {
     },
     {
       title: "Sucesso nas conquistas táticas!",
-      desc: "Aplicando estas recomendações, estará perfeitamente preparado explorando aventuras táticas na 95b.com.",
+      desc: "Aplicando estas recomendações, estará perfeitamente preparado explorando aventuras táticas na 79h.com.",
     },
   ],
   cards: [
     {
       title:
-        "Explore o Universo: Conheça as Experiências Extraordinárias dos Aventureiros nos Desafios Táticos da 95b.com",
-      desc: `Descubra sensações incríveis experimentadas através milhares aventureiros desbravando desafios táticos na 95b.com! Participantes destacam ambientes deslumbrantes incluindo efeitos audiovisuais extraordinários transformando momentos individuais criando batalhas estratégicas memoráveis. Satisfação planejando movimentos conquistando recompensas surpreendentes incentiva aventureiros retornando constantemente descobrindo novidades. Disponibilizamos inúmeras possibilidades incluindo mecânicas revolucionárias atendendo diferentes preferências. Adicionalmente, gratificações exclusivas multiplicam entretenimento aumentando possibilidades vitoriosas significativamente. Aproveite oportunidades extraordinárias—integre-se comunidade 95b.com imediatamente descobrindo razões cativando inúmeros aventureiros através experiências táticas! Desenvolva estratégias personalizadas garantindo momentos verdadeiramente inesquecíveis!`,
+        "Explore o Universo: Conheça as Experiências Extraordinárias dos Aventureiros nos Desafios Táticos da 79h.com",
+      desc: `Descubra sensações incríveis experimentadas através milhares aventureiros desbravando desafios táticos na 79h.com! Participantes destacam ambientes deslumbrantes incluindo efeitos audiovisuais extraordinários transformando momentos individuais criando batalhas estratégicas memoráveis. Satisfação planejando movimentos conquistando recompensas surpreendentes incentiva aventureiros retornando constantemente descobrindo novidades. Disponibilizamos inúmeras possibilidades incluindo mecânicas revolucionárias atendendo diferentes preferências. Adicionalmente, gratificações exclusivas multiplicam entretenimento aumentando possibilidades vitoriosas significativamente. Aproveite oportunidades extraordinárias—integre-se comunidade 79h.com imediatamente descobrindo razões cativando inúmeros aventureiros através experiências táticas! Desenvolva estratégias personalizadas garantindo momentos verdadeiramente inesquecíveis!`,
     },
   ],
   promoCards: [
     {
       emoji: "🎯",
       title:
-        "Aventuras Táticas: Conquistas Extraordinárias através Desafios Estratégicos da 95b.com!",
-      desc: `Experiências táticas através Plataforma 95b.com proporcionam momentos únicos combinando estratégia entretenimento extraordinário. Aventureiros descobrem ambientes táticos impressionantes desenvolvendo movimentos estratégicos recebendo gratificações exclusivas personalizadas. Emoções surgem através jogabilidade inovadora exigindo precisão planejamento conquistando recompensas surpreendentes. Utilizando recursos audiovisuais revolucionários criamos experiências imersivas incentivando retornos constantes. Adicionalmente, 95b.com disponibiliza promoções extraordinárias através desafios táticos multiplicando chances vitoriosas significativamente. Participe descobrindo possibilidades conquistando recompensas extraordinárias através estratégias na Plataforma 95b.com!`,
+        "Aventuras Táticas: Conquistas Extraordinárias através Desafios Estratégicos da 79h.com!",
+      desc: `Experiências táticas através Plataforma 79h.com proporcionam momentos únicos combinando estratégia entretenimento extraordinário. Aventureiros descobrem ambientes táticos impressionantes desenvolvendo movimentos estratégicos recebendo gratificações exclusivas personalizadas. Emoções surgem através jogabilidade inovadora exigindo precisão planejamento conquistando recompensas surpreendentes. Utilizando recursos audiovisuais revolucionários criamos experiências imersivas incentivando retornos constantes. Adicionalmente, 79h.com disponibiliza promoções extraordinárias através desafios táticos multiplicando chances vitoriosas significativamente. Participe descobrindo possibilidades conquistando recompensas extraordinárias através estratégias na Plataforma 79h.com!`,
       button: "Inicie Aventuras Táticas Agora!",
     },
   ],
@@ -75,11 +75,11 @@ const data = {
       <PromoSection :text="heroText" :textOnly="true" />
 
       <!-- Hero -->
-      <Hero imgUrl="/banner/banner-95b-1.jpg" />
+      <Hero imgUrl="/banner/banner-79h-1.jpg" />
 
       <!-- Grid Container  -->
       <h2 class="text-3xl font-bold mb-8 text-center text-primary">
-        Jogue na 95b.com
+        Jogue na 79h.com
       </h2>
       <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
         <div

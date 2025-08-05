@@ -138,33 +138,33 @@ const data = {
   list: [
     {
       emoji: "📱",
-      title: "Plataforma Exclusiva 95b.com",
-      desc: `Experimente sistema exclusivo através 95b.com proporcionando acesso integral experiências entretenimento funcionalidades disponíveis. Desenvolvido tecnologia avançada garantindo navegação fluida responsiva dispositivos móveis. Instale imediatamente levando diversão qualquer lugar!`,
+      title: "Plataforma Exclusiva 79h.com",
+      desc: `Experimente sistema exclusivo através 79h.com proporcionando acesso integral experiências entretenimento funcionalidades disponíveis. Desenvolvido tecnologia avançada garantindo navegação fluida responsiva dispositivos móveis. Instale imediatamente levando diversão qualquer lugar!`,
     },
     {
       emoji: "⚡",
       title: "Configuração Instantânea Protegida",
-      desc: `Procedimento instalação através 95b.com apresenta simplicidade segurança absoluta. Rapidamente obtenha acesso completo plataforma incluindo experiências promoções extraordinárias. Sistema permanece atualizado proporcionando momentos memoráveis.`,
+      desc: `Procedimento instalação através 79h.com apresenta simplicidade segurança absoluta. Rapidamente obtenha acesso completo plataforma incluindo experiências promoções extraordinárias. Sistema permanece atualizado proporcionando momentos memoráveis.`,
     },
     {
       emoji: "🎮",
       title: "Experiências Adaptadas Dispositivos",
-      desc: `Aventuras através 95b.com permanecem otimizadas funcionando extraordinariamente smartphones tablets. Contemple ambientes deslumbrantes comandos intuitivos desempenho excepcional diferentes telas. Momentos móveis equivalem experiência computador!`,
+      desc: `Aventuras através 79h.com permanecem otimizadas funcionando extraordinariamente smartphones tablets. Contemple ambientes deslumbrantes comandos intuitivos desempenho excepcional diferentes telas. Momentos móveis equivalem experiência computador!`,
     },
     {
       emoji: "💳",
       title: "Transações Incorporadas",
-      desc: `Sistema 95b.com disponibiliza diversas alternativas pagamento contemplando PIX transferências cartões crédito instantâneas. Movimentações permanecem protegidas criptografia avançada garantindo segurança integral.`,
+      desc: `Sistema 79h.com disponibiliza diversas alternativas pagamento contemplando PIX transferências cartões crédito instantâneas. Movimentações permanecem protegidas criptografia avançada garantindo segurança integral.`,
     },
     {
       emoji: "🎁",
       title: "Gratificações Extraordinárias Aplicativo",
-      desc: `Participantes através 95b.com recebem benefícios extraordinários promoções exclusivas. Aproveite vantagens únicas disponibilizadas especialmente utilizando plataforma oficial móvel.`,
+      desc: `Participantes através 79h.com recebem benefícios extraordinários promoções exclusivas. Aproveite vantagens únicas disponibilizadas especialmente utilizando plataforma oficial móvel.`,
     },
     {
       emoji: "🔒",
       title: "Proteção Assegurada",
-      desc: `Plataforma 95b.com implementa mecanismos avançados protegendo informações movimentações completamente. Privacidade segurança representam compromissos fundamentais sistema.`,
+      desc: `Plataforma 79h.com implementa mecanismos avançados protegendo informações movimentações completamente. Privacidade segurança representam compromissos fundamentais sistema.`,
     },
   ],
   cards: [
@@ -188,7 +188,7 @@ const data = {
   iosInstructions: [
     {
       title: "Visite Portal Principal",
-      desc: "Utilize Safari navegando através portal oficial 95b.com iniciando procedimento instalação.",
+      desc: "Utilize Safari navegando através portal oficial 79h.com iniciando procedimento instalação.",
     },
     {
       title: "Selecione Instalação",
@@ -204,7 +204,7 @@ const data = {
     },
     {
       title: "Execute Plataforma",
-      desc: "Completando instalação acesse sistema utilizando credenciais 95b.com.",
+      desc: "Completando instalação acesse sistema utilizando credenciais 79h.com.",
     },
   ],
   androidInstructions: [
@@ -214,7 +214,7 @@ const data = {
     },
     {
       title: "Transfira Aplicativo",
-      desc: "Visite portal oficial 95b.com selecionando botão download Android.",
+      desc: "Visite portal oficial 79h.com selecionando botão download Android.",
     },
     {
       title: "Configure Sistema",
@@ -226,7 +226,7 @@ const data = {
     },
     {
       title: "Inicie Experiência",
-      desc: "Execute sistema acesse conta aproveitando experiências promoções 95b.com!",
+      desc: "Execute sistema acesse conta aproveitando experiências promoções 79h.com!",
     },
   ],
   features: [
@@ -267,10 +267,10 @@ const iosSections = [
       <strong class="font-medium">"Confiar"</strong>.
       <br /><br />
       <span class="text-sm ">
-      Se o app 95b.com estiver disponível na App Store, basta procurar por "95b" e instalar diretamente por lá.
+      Se o app 79h.com estiver disponível na App Store, basta procurar por "79h" e instalar diretamente por lá.
       </span>`,
     downloadLink: "",
-    downloadText: "Baixe o App 95b.com Agora",
+    downloadText: "Baixe o App 79h.com Agora",
   },
 ];
 addKeywords();

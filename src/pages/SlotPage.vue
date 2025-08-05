@@ -18,16 +18,16 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Aventuras Emocionantes na 95b.com",
+    title: "Aventuras Emocionantes na 79h.com",
     heroImg: "/banner/img (1).jpg", // or the actual URL if you want to hardcode it
   },
   gridSection: {
-    title: "Entretenimento Garantido na 95b.com",
+    title: "Entretenimento Garantido na 79h.com",
   },
   howToStartSteps: [
     {
       title: "Escolha Sua Jornada Perfeita",
-      desc: "Explore nosso acervo exclusivo através aventuras emocionantes da 95b.com descobrindo experiências cativantes instantaneamente.",
+      desc: "Explore nosso acervo exclusivo através aventuras emocionantes da 79h.com descobrindo experiências cativantes instantaneamente.",
     },
     {
       title: "Determine Seu Investimento",
@@ -51,21 +51,21 @@ const data = {
     },
     {
       title: "Aventuras incríveis aguardam!",
-      desc: "Utilizando estas sugestões, encontrará perfeita preparação desbravando aventuras emocionantes na 95b.com.",
+      desc: "Utilizando estas sugestões, encontrará perfeita preparação desbravando aventuras emocionantes na 79h.com.",
     },
   ],
   cards: [
     {
       title:
-        "Descubra Emoções: Explore Experiências Extraordinárias através Aventuras Emocionantes na 95b.com",
-      desc: `Experimente sensações únicas compartilhadas através inúmeros aventureiros desbravando possibilidades na 95b.com! Participantes destacam cenários deslumbrantes incluindo ambientação audiovisual extraordinária transformando momentos individuais criando jornadas épicas memoráveis. Adrenalina descobrindo tesouros extraordinários conquistando gratificações surpreendentes incentiva exploradores retornando constantemente vivenciando novidades. Disponibilizamos infinitas possibilidades incluindo sistemas revolucionários atendendo diferentes preferências. Adicionalmente, benefícios exclusivos multiplicam entretenimento aumentando chances vitoriosas significativamente. Aproveite oportunidades extraordinárias—integre-se comunidade 95b.com imediatamente descobrindo razões cativando inúmeros aventureiros através experiências únicas! Explore horizontes garantindo momentos verdadeiramente inesquecíveis!`,
+        "Descubra Emoções: Explore Experiências Extraordinárias através Aventuras Emocionantes na 79h.com",
+      desc: `Experimente sensações únicas compartilhadas através inúmeros aventureiros desbravando possibilidades na 79h.com! Participantes destacam cenários deslumbrantes incluindo ambientação audiovisual extraordinária transformando momentos individuais criando jornadas épicas memoráveis. Adrenalina descobrindo tesouros extraordinários conquistando gratificações surpreendentes incentiva exploradores retornando constantemente vivenciando novidades. Disponibilizamos infinitas possibilidades incluindo sistemas revolucionários atendendo diferentes preferências. Adicionalmente, benefícios exclusivos multiplicam entretenimento aumentando chances vitoriosas significativamente. Aproveite oportunidades extraordinárias—integre-se comunidade 79h.com imediatamente descobrindo razões cativando inúmeros aventureiros através experiências únicas! Explore horizontes garantindo momentos verdadeiramente inesquecíveis!`,
     },
   ],
   promoCards: [
     {
       emoji: "🎮",
-      title: "Descubra Horizontes: Conquistas Extraordinárias através Aventuras Emocionantes da 95b.com!",
-      desc: `Experimente sensações únicas através 95b.com, proporcionando momentos extraordinários descobrindo tesouros valiosos conquistando gratificações surpreendentes. Explore universos mágicos contemplando ambientes deslumbrantes incluindo sonorização imersiva desenvolvendo estratégias alcançando recompensas extraordinárias. Aproveite benefícios exclusivos disponibilizados unicamente através 95b.com atendendo aventureiros apaixonados. Inicie imediatamente: explore horizontes, supere expectativas conquistando vitórias memoráveis!`,
+      title: "Descubra Horizontes: Conquistas Extraordinárias através Aventuras Emocionantes da 79h.com!",
+      desc: `Experimente sensações únicas através 79h.com, proporcionando momentos extraordinários descobrindo tesouros valiosos conquistando gratificações surpreendentes. Explore universos mágicos contemplando ambientes deslumbrantes incluindo sonorização imersiva desenvolvendo estratégias alcançando recompensas extraordinárias. Aproveite benefícios exclusivos disponibilizados unicamente através 79h.com atendendo aventureiros apaixonados. Inicie imediatamente: explore horizontes, supere expectativas conquistando vitórias memoráveis!`,
       button: "Comece Aventuras Extraordinárias!",
     },
   ],
@@ -78,7 +78,7 @@ const data = {
       <div class="page-wrap mx-auto flex flex-col px-4">
         <PromoSection :text="heroText" :textOnly="true" />
         <!-- Hero -->
-        <Hero imgUrl="/banner/banner-95b-2.jpg"  />
+        <Hero imgUrl="/banner/banner-79h-2.jpg"  />
 
         <!-- Grid Container  -->
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">

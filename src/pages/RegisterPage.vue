@@ -34,10 +34,10 @@ const cardList = [
     icon: "Sparkle",
     bg: "bg-primary",
     title:
-      "Oportunidades Extraordinárias através Registro na 95b.com - Explore Possibilidades Exclusivas através 95b",
-    description: `Realizando registro através 95b.com obtenha acesso imediato benefícios extraordinários desenvolvidos proporcionando experiências surpreendentes memoráveis. Contemplando possibilidades exclusivas através 95b incluindo promoções personalizadas participantes integram comunidade priorizando proteção integral transparência absoluta desenvolvimento contínuo. Profissionais 95b.com implementam constantemente inovações suporte especializado ambiente protegido garantindo entretenimento tranquilo seguro.
+      "Oportunidades Extraordinárias através Registro na 79h.com - Explore Possibilidades Exclusivas através 79h",
+    description: `Realizando registro através 79h.com obtenha acesso imediato benefícios extraordinários desenvolvidos proporcionando experiências surpreendentes memoráveis. Contemplando possibilidades exclusivas através 79h incluindo promoções personalizadas participantes integram comunidade priorizando proteção integral transparência absoluta desenvolvimento contínuo. Profissionais 79h.com implementam constantemente inovações suporte especializado ambiente protegido garantindo entretenimento tranquilo seguro.
 
-Adicionalmente participantes registrados através 95b recebem prioridade lançamentos eventos extraordinários funcionalidades avançadas incluindo acompanhamento detalhado administração recursos personalização completa preferências. Aproveite oportunidade integrando universo extraordinário onde entretenimento recebe dedicação máxima participantes representam prioridade absoluta. Registre-se 95b.com imediatamente desfrutando benefícios surpreendentes disponibilizados!`,
+Adicionalmente participantes registrados através 79h recebem prioridade lançamentos eventos extraordinários funcionalidades avançadas incluindo acompanhamento detalhado administração recursos personalização completa preferências. Aproveite oportunidade integrando universo extraordinário onde entretenimento recebe dedicação máxima participantes representam prioridade absoluta. Registre-se 79h.com imediatamente desfrutando benefícios surpreendentes disponibilizados!`,
     list: [
       "Possibilidades extraordinárias benefícios exclusivos",
       "Integração eventos competições especiais",
@@ -56,12 +56,12 @@ Adicionalmente participantes registrados através 95b recebem prioridade lançam
   {
     icon: "ShieldCheck",
     bg: "bg-white",
-    title: "Segurança Absoluta Informações Protegidas – 95b.com",
-    description: `Garantimos proteção integral informações através 95b.com representando compromisso fundamental. Plataforma 95b implementa tecnologias avançadas assegurando dados pessoais financeiros permaneçam completamente protegidos eliminando possíveis vulnerabilidades. Sistema disponibiliza criptografia revolucionária verificação múltipla acompanhamento permanente identificando prevenindo atividades irregulares.
+    title: "Segurança Absoluta Informações Protegidas – 79h.com",
+    description: `Garantimos proteção integral informações através 79h.com representando compromisso fundamental. Plataforma 79h implementa tecnologias avançadas assegurando dados pessoais financeiros permaneçam completamente protegidos eliminando possíveis vulnerabilidades. Sistema disponibiliza criptografia revolucionária verificação múltipla acompanhamento permanente identificando prevenindo atividades irregulares.
 
-Adicionalmente 95b.com implementa rigorosamente regulamentações internacionais proteção informações disponibilizando transparência absoluta utilização dados coletados. Especialistas permanecem disponíveis esclarecendo questionamentos orientando práticas segurança adequadas.
+Adicionalmente 79h.com implementa rigorosamente regulamentações internacionais proteção informações disponibilizando transparência absoluta utilização dados coletados. Especialistas permanecem disponíveis esclarecendo questionamentos orientando práticas segurança adequadas.
 
-Registrando-se através 95b confie plenamente privacidade receberá proteção extraordinária entretenimento permanecerá protegido tecnologias revolucionárias implementadas.`,
+Registrando-se através 79h confie plenamente privacidade receberá proteção extraordinária entretenimento permanecerá protegido tecnologias revolucionárias implementadas.`,
     listTitle: "Mecanismos proteção implementados:",
     list: [
       "Proteção integral transmissão informações",
@@ -82,12 +82,12 @@ Registrando-se através 95b confie plenamente privacidade receberá proteção e
   {
     icon: "UserPlus",
     bg: "bg-primary",
-    title: "Procedimento Simplificado Instantâneo – 95b.com",
-    description: `Priorizando praticidade absoluta 95b.com desenvolveu procedimento registro extremamente simplificado instantâneo. Rapidamente estabeleça credenciais através 95b começando explorar imediatamente possibilidades extraordinárias disponíveis. Solicitamos exclusivamente informações fundamentais garantindo velocidade mantendo segurança integral.
+    title: "Procedimento Simplificado Instantâneo – 79h.com",
+    description: `Priorizando praticidade absoluta 79h.com desenvolveu procedimento registro extremamente simplificado instantâneo. Rapidamente estabeleça credenciais através 79h começando explorar imediatamente possibilidades extraordinárias disponíveis. Solicitamos exclusivamente informações fundamentais garantindo velocidade mantendo segurança integral.
 
-Interface registro através 95b.com apresenta simplicidade objetividade adaptação completa diferentes dispositivos permitindo acesso computadores smartphones tablets. Adicionalmente disponibilizamos registro instantâneo utilizando mídias sociais correio eletrônico proporcionando conveniência máxima.
+Interface registro através 79h.com apresenta simplicidade objetividade adaptação completa diferentes dispositivos permitindo acesso computadores smartphones tablets. Adicionalmente disponibilizamos registro instantâneo utilizando mídias sociais correio eletrônico proporcionando conveniência máxima.
 
-Compromisso 95b representa eliminar dificuldades proporcionando experiência extraordinária primeiro momento permitindo aproveitamento completo entretenimento promoções funcionalidades disponíveis.`,
+Compromisso 79h representa eliminar dificuldades proporcionando experiência extraordinária primeiro momento permitindo aproveitamento completo entretenimento promoções funcionalidades disponíveis.`,
     list: [
       "Interface simplificada preenchimento rápido",
       "Registro instantâneo redes digitais",
@@ -107,12 +107,12 @@ Compromisso 95b representa eliminar dificuldades proporcionando experiência ext
     icon: "Gift",
     bg: "bg-white",
     title:
-      "Gratificações Promoções Extraordinárias através 95b.com Participantes Registrados através 95b",
-    description: `Registrando-se através 95b.com obtenha instantaneamente possibilidades extraordinárias desenvolvidas especialmente participantes iniciantes através 95b. Contemplando gratificações exclusivas experiências ilimitadas retornos garantidos multiplicando possibilidades! Promoções através 95b.com permanecem atualizadas proporcionando oportunidades surpreendentes constantemente.
+      "Gratificações Promoções Extraordinárias através 79h.com Participantes Registrados através 79h",
+    description: `Registrando-se através 79h.com obtenha instantaneamente possibilidades extraordinárias desenvolvidas especialmente participantes iniciantes através 79h. Contemplando gratificações exclusivas experiências ilimitadas retornos garantidos multiplicando possibilidades! Promoções através 79h.com permanecem atualizadas proporcionando oportunidades surpreendentes constantemente.
 
-Acompanhe comunicações evitando perder possibilidades extraordinárias. Adicionalmente participantes ativos através 95b integram automaticamente competições programas reconhecimento acumulando pontuações convertidas recompensas surpreendentes.
+Acompanhe comunicações evitando perder possibilidades extraordinárias. Adicionalmente participantes ativos através 79h integram automaticamente competições programas reconhecimento acumulando pontuações convertidas recompensas surpreendentes.
 
-Convide conhecidos através 95b.com multiplicando gratificações disponíveis. Plataforma valoriza reconhece participantes disponibilizando benefícios exclusivos transformando entretenimento experiência verdadeiramente extraordinária vantajosa.`,
+Convide conhecidos através 79h.com multiplicando gratificações disponíveis. Plataforma valoriza reconhece participantes disponibilizando benefícios exclusivos transformando entretenimento experiência verdadeiramente extraordinária vantajosa.`,
     features: [
       {
         title: "Gratificações Extraordinárias",
@@ -124,7 +124,7 @@ Convide conhecidos através 95b.com multiplicando gratificações disponíveis. 
       },
       {
         title: "Reconhecimento Participação",
-        desc: "Acumule créditos experiências convertendo gratificações exclusivas através 95b.com.",
+        desc: "Acumule créditos experiências convertendo gratificações exclusivas através 79h.com.",
       },
       {
         title: "Possibilidades Exclusivas",
