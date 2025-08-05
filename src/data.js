@@ -328,35 +328,36 @@ export const gamesSection = {
   ],
 };
 
+// component: PromotionCards
 export const promotionCards = [
   {
     emoji: "🪙",
-    title: "Bônus de 150% até R$1.500",
-    desc: "Obtenha um bônus extraordinário no seu primeiro depósito na 95b.com.",
+    title: "Multiplicador de 150% até R$1.500",
+    desc: "Conquiste recompensa extraordinária durante investimento inicial na 95b.com incluindo vantagens personalizadas.",
   },
   {
     emoji: "🕹️",
-    title: "Mais de 300 Giros Grátis",
-    desc: "Desfrute de giros gratuitos em slots selecionados especialmente para você.",
+    title: "Acima de 300 Rodadas Gratuitas",
+    desc: "Experimente jogadas ilimitadas através slots selecionados cuidadosamente pensando exclusivamente neste momento mágico.",
   },
   {
     emoji: "🔁",
-    title: "Cashback de 10%",
-    desc: "Recupere uma parte das suas apostas de volta na primeira semana de jogo.",
+    title: "Retorno de 10%",
+    desc: "Conquiste devolução instantânea através investimentos realizados inicialmente enquanto jogador recebendo gratificações adicionais.",
   },
   {
     emoji: "🥇",
-    title: "Bilhete Dourado",
-    desc: "Participe de sorteios exclusivos e concorra a prêmios semanalmente.",
+    title: "Premiação Especial",
+    desc: "Ingresse através competições exclusivas disputando gratificações incríveis semanalmente recebendo possibilidades extraordinárias premiadas.",
   },
   {
     emoji: "🌟",
-    title: "VIP Experience",
-    desc: "Acesse promoções VIP, atendimento diferenciado e recompensas únicas para membros leais.",
+    title: "Experiência Premium",
+    desc: "Desfrute benefícios exclusivos incluindo suporte personalizado garantindo gratificações especiais destinadas usuários preferenciais selecionados.",
   },
   {
     emoji: "🎉",
-    title: "Bônus Surpresa",
-    desc: "Receba bônus inesperados em datas comemorativas e eventos especiais na 95b.com.",
+    title: "Gratificação Especial",
+    desc: "Ganhe gratificações surpreendentes através momentos comemorativos incluindo ocasiões especiais na 95b.com recebendo presentes extraordinários.",
   },
 ];

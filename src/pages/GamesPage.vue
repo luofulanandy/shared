@@ -18,63 +18,63 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Jogos de Ação na 95b.com",
+    title: "Desafios Dinâmicos na 95b.com",
   },
   gridSection: {
-    title: "Entretenimento Garantido na 95b.com",
+    title: "Diversão Extraordinária na 95b.com",
   },
   howToStartSteps: [
     {
-      title: "Selecione Seu Jogo Preferido",
-      desc: "Navegue pelos jogos de ação da 95b.com como 'Action Hero' e 'Speed Runner'. Cada jogo oferece experiência única com gráficos envolventes. Encontre títulos que se adaptam ao seu estilo, seja iniciante ou experiente. Leia descrições detalhadas e escolha o que mais combina com você.",
+      title: "Descubra Sua Aventura Perfeita",
+      desc: "Explore universo dinâmico através 95b.com incluindo 'Conquest Master' também 'Victory Rush'. Cada experiência proporciona momentos únicos contemplando cenários deslumbrantes. Encontre aventuras adaptadas preferências individuais, independente conhecimento prévio. Analise informações detalhadas selecionando opção perfeitamente adequada.",
     },
     {
-      title: "Configure o Valor da Aposta",
-      desc: "Estabeleça o valor da sua aposta usando os controles na tela conforme seu orçamento. Inicie com valores menores para se familiarizar com o jogo.",
+      title: "Personalize Seu Investimento",
+      desc: "Determine montante investido utilizando interface intuitiva disponível plataforma. Comece valores reduzidos familiarizando-se mecânicas apresentadas.",
     },
     {
-      title: "Aponte e Execute a Ação",
-      desc: "Atinga metas usando sua ferramenta virtual. Use joystick para mirar e pressione para executar. A precisão é fundamental para maximizar seus ganhos.",
+      title: "Desenvolva Estratégias Vitoriosas",
+      desc: "Alcance objetivos utilizando ferramentas especializadas. Aplique comandos precisos através dispositivo maximizando resultados extraordinários.",
     },
     {
-      title: "Ative os Bônus Especiais",
-      desc: "Jogos de ação na 95b.com oferecem bônus exclusivos e power-ups. Eles ajudam a conquistar objetivos maiores e multiplicar ganhos. Use os bônus no momento certo para potencializar resultados.",
+      title: "Potencialize Seus Recursos",
+      desc: "Experiências dinâmicas através 95b.com disponibilizam benefícios exclusivos incluindo power-ups. Recursos multiplicam conquistas potencializando resultados significativamente. Aplique vantagens estrategicamente alcançando objetivos extraordinários.",
     },
     {
-      title: "Desfrute da Experiência Completa",
-      desc: "Aproveite gráficos vibrantes e efeitos sonoros imersivos que tornam a experiência totalmente envolvente. Sinta-se parte do universo dos jogos de ação da 95b.com.",
+      title: "Explore Horizontes Infinitos",
+      desc: "Contemple ambientes deslumbrantes incluindo sonorização imersiva proporcionando momentos verdadeiramente memoráveis. Integre-se completamente universo dinâmico através 95b.com.",
     },
     {
-      title: "Resgate Seus Prêmios",
-      desc: "Siga as instruções da plataforma para resgatar seus ganhos de forma rápida e segura. A 95b.com oferece diferentes métodos de retirada. Fique atento aos requisitos e prazos para saque.",
+      title: "Conquiste Gratificações",
+      desc: "Acompanhe orientações detalhadas através plataforma garantindo recompensas instantaneamente. 95b.com disponibiliza métodos diversos transferências. Observe critérios estabelecidos períodos determinados.",
     },
     {
-      title: "Desejamos Excelentes Aventuras e Muito Sucesso!",
-      desc: "Com essas orientações, você está totalmente preparado para embarcar em uma jornada de diversão e prêmios nos jogos de ação da 95b.com. Aproveite cada etapa e desafie seus limites. Que a sorte esteja ao seu lado!",
+      title: "Conquistas Extraordinárias Aguardam!",
+      desc: "Aplicando estas recomendações, encontrará preparação perfeita desbravando experiências dinâmicas através 95b.com. Explore possibilidades superando expectativas. Sucesso acompanhará jornada!",
     },
   ],
   cards: [
     {
       title:
-        "Mergulhe na Diversão: Descubra Por Que os Jogadores Adoram os Jogos de Ação da 95b.com",
-      desc: `Entre em um universo de entretenimento onde a emoção nunca acaba! Os jogos de ação da 95b.com conquistaram milhares de jogadores graças aos seus gráficos impressionantes e efeitos sonoros que transportam você para cenários épicos. Cada partida é uma nova aventura, repleta de desafios, recompensas e a chance de conquistar objetivos raros que podem render prêmios incríveis. A comunidade de jogadores é ativa e sempre pronta para compartilhar dicas e experiências, tornando a diversão ainda mais envolvente. Além disso, as promoções frequentes e os bônus exclusivos aumentam suas chances de ganhar, tornando cada sessão única e empolgante. Não perca a oportunidade de fazer parte desse universo: junte-se à 95b.com, explore todos os jogos de ação disponíveis e descubra por que tantos jogadores se apaixonaram por essa experiência! Venha mergulhar e aproveite cada momento dessa jornada cheia de surpresas e conquistas!`,
+        "Explore Sensações: Descubra Razões Cativando Aventureiros através Experiências Dinâmicas na 95b.com",
+      desc: `Adentre dimensão extraordinária proporcionando emoções infinitas! Experiências dinâmicas através 95b.com conquistaram incontáveis aventureiros contemplando ambientes deslumbrantes incluindo sonorização imersiva transportando participantes criando cenários épicos memoráveis. Momentos individuais proporcionam descobertas únicas repletas possibilidades extraordinárias conquistando recompensas surpreendentes alcançando objetivos valiosos rendendo gratificações incríveis. Comunidade participativa permanece disponível compartilhando conhecimentos vivências tornando experiência verdadeiramente envolvente. Adicionalmente benefícios exclusivos multiplicam possibilidades vitoriosas transformando sessões particulares momentos inesquecíveis. Aproveite oportunidade integrando-se universo extraordinário: participe 95b.com explore experiências dinâmicas disponíveis descobrindo razões cativando incontáveis aventureiros através plataforma! Mergulhe profundamente aproveitando instantes repletos surpresas conquistas memoráveis!`,
     },
     {
-      title: "Mecânicas Inovadoras - Tecnologia de Ponta",
-      desc: `Os jogos de ação da 95b.com utilizam mecânicas revolucionárias que elevam a experiência a um novo patamar. Com sistemas de física avançados, animações fluidas e inteligência artificial sofisticada, cada interação se torna mais realista e envolvente. A tecnologia empregada garante que cada jogada seja única, oferecendo desafios dinâmicos que se adaptam ao seu estilo de jogo.`,
+      title: "Sistemas Revolucionários - Inovação Tecnológica",
+      desc: `Experiências dinâmicas através 95b.com implementam mecanismos revolucionários elevando momentos dimensões extraordinárias. Utilizando processamentos avançados movimentações realistas inteligência computacional sofisticada cada interação proporciona sensações autênticas envolventes. Tecnologia implementada assegura momentos únicos disponibilizando desafios adaptativos acompanhando preferências individuais.`,
     },
     {
-      title: "Comunidade Ativa - Compartilhe Experiências",
-      desc: `Faça parte de uma comunidade vibrante de jogadores apaixonados por ação e adrenalina. Na 95b.com, você pode compartilhar estratégias, participar de discussões e formar alianças com outros jogadores. A interação social adiciona uma dimensão extra à diversão, criando laços duradouros e amizades através do jogo.`,
+      title: "Participantes Unidos - Compartilhando Conquistas",
+      desc: `Integre-se comunidade extraordinária reunindo aventureiros apaixonados emoções adrenalina. Através 95b.com compartilhe conhecimentos participe discussões desenvolva parcerias diferentes participantes. Interações multiplicam possibilidades proporcionando dimensões adicionais criando conexões duradouras amizades verdadeiras.`,
     },
   ],
   promoCards: [
     {
       emoji: "⚡",
       title:
-        "Surfe na Diversão: Prêmios Surpreendentes nos Jogos de Ação da 95b.com!",
-      desc: `Prepare-se para viver uma aventura inesquecível nos jogos de ação da 95b.com, onde cada jogada é uma nova oportunidade de conquistar objetivos valiosos e conquistar recompensas extraordinárias. Sinta-se como um verdadeiro herói, explorando cenários coloridos e ouvindo sons que tornam a experiência ainda mais realista. Use suas habilidades e estratégias para alcançar os melhores prêmios, aproveitando ao máximo as promoções e bônus exclusivos que só a 95b.com oferece para os apaixonados por jogos de ação. Não deixe a diversão para depois: venha desafiar seus limites, competir com outros jogadores e celebrar grandes vitórias! Aqui, cada momento é uma chance de superar desafios e conquistar seu lugar entre os melhores jogadores virtuais!`,
-      button: "Jogue Agora e Conquiste Grandes Prêmios!",
+        "Explore Horizontes: Conquistas Extraordinárias através Experiências Dinâmicas na 95b.com!",
+      desc: `Prepare-se vivenciando momentos inesquecíveis através experiências dinâmicas 95b.com proporcionando oportunidades únicas alcançando objetivos valiosos conquistando recompensas surpreendentes. Sinta-se protagonista extraordinário explorando ambientes deslumbrantes contemplando sonorização realista multiplicando sensações autênticas. Aplique habilidades estratégias alcançando gratificações extraordinárias aproveitando benefícios exclusivos disponibilizados unicamente através 95b.com atendendo aventureiros apaixonados. Inicie imediatamente: explore horizontes supere limites celebre conquistas memoráveis! Aqui momentos proporcionam oportunidades superando expectativas alcançando posição destacada participantes extraordinários!`,
+      button: "Inicie Aventuras Conquistando Recompensas!",
     },
   ],
 };

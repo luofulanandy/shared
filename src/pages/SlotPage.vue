@@ -18,55 +18,55 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Jogos de Aventura na 95b.com",
+    title: "Aventuras Emocionantes na 95b.com",
     heroImg: "/banner/img (1).jpg", // or the actual URL if you want to hardcode it
   },
   gridSection: {
-    title: "Diversão Garantida na 95b.com",
+    title: "Entretenimento Garantido na 95b.com",
   },
   howToStartSteps: [
     {
-      title: "Selecione Seu Jogo Preferido",
-      desc: "Navegue pela biblioteca de jogos de aventura da 95b.com e encontre um título que capture sua atenção.",
+      title: "Escolha Sua Jornada Perfeita",
+      desc: "Explore nosso acervo exclusivo através aventuras emocionantes da 95b.com descobrindo experiências cativantes instantaneamente.",
     },
     {
-      title: "Configure o Valor da Aposta",
-      desc: "Estabeleça o valor da sua aposta usando os controles na tela conforme seu orçamento.",
+      title: "Determine Seu Investimento",
+      desc: "Personalize montante investido utilizando interface intuitiva disponível adequando-se possibilidades individuais.",
     },
     {
-      title: "Aponte e Execute a Ação",
-      desc: "Descubra tesouros usando sua ferramenta virtual. Use joystick para mirar e pressione para executar.",
+      title: "Planeje Suas Conquistas",
+      desc: "Encontre recompensas utilizando mecanismos especializados. Aplique controles precisos através dispositivo alcançando resultados extraordinários.",
     },
     {
-      title: "Ative os Bônus Especiais",
-      desc: "Os jogos oferecem power-ups e bônus. Use-os no momento certo para potencializar seus resultados!",
+      title: "Potencialize Seus Recursos",
+      desc: "Nossas aventuras disponibilizam power-ups extraordinários. Aplique-os estrategicamente multiplicando possibilidades vitoriosas!",
     },
     {
-      title: "Desfrute da Experiência Completa",
-      desc: "Aproveite gráficos vibrantes e efeitos sonoros imersivos que tornam a experiência totalmente envolvente.",
+      title: "Explore Cada Momento",
+      desc: "Contemple ambientes deslumbrantes incluindo sonorização imersiva proporcionando experiências verdadeiramente memoráveis.",
     },
     {
-      title: "Resgate Seus Prêmios",
-      desc: "Siga as instruções da plataforma para resgatar seus ganhos de forma rápida e segura.",
+      title: "Conquiste Recompensas",
+      desc: "Acompanhe orientações detalhadas através sistema garantindo benefícios extraordinários instantaneamente.",
     },
     {
-      title: "Boa sorte e excelentes aventuras!",
-      desc: "Com essas orientações, você estará totalmente preparado para se divertir e conquistar prêmios na 95b.com.",
+      title: "Aventuras incríveis aguardam!",
+      desc: "Utilizando estas sugestões, encontrará perfeita preparação desbravando aventuras emocionantes na 95b.com.",
     },
   ],
   cards: [
     {
       title:
-        "Participe da Diversão: Descubra Por Que Jogadores Adoram os Jogos de Aventura na 95b.com",
-      desc: `Vivencie a emoção que milhares de jogadores já experimentaram nos jogos de aventura da 95b.com! Usuários ressaltam os gráficos impressionantes e os efeitos sonoros realistas, que transformam cada partida em uma jornada épica inesquecível. A adrenalina de descobrir tesouros raros e conquistar grandes recompensas faz com que todos queiram retornar sempre para mais experiências. Com uma ampla seleção de jogos e mecânicas envolventes, há opções para todos os estilos. Os bônus e promoções frequentes tornam a experiência ainda mais empolgante e aumentam suas chances de ganhar. Não fique de fora dessa diversão — junte-se à comunidade 95b.com agora mesmo e descubra por que tantos jogadores estão apaixonados pelos nossos jogos de aventura! Explore e aproveite uma experiência de jogo única!`,
+        "Descubra Emoções: Explore Experiências Extraordinárias através Aventuras Emocionantes na 95b.com",
+      desc: `Experimente sensações únicas compartilhadas através inúmeros aventureiros desbravando possibilidades na 95b.com! Participantes destacam cenários deslumbrantes incluindo ambientação audiovisual extraordinária transformando momentos individuais criando jornadas épicas memoráveis. Adrenalina descobrindo tesouros extraordinários conquistando gratificações surpreendentes incentiva exploradores retornando constantemente vivenciando novidades. Disponibilizamos infinitas possibilidades incluindo sistemas revolucionários atendendo diferentes preferências. Adicionalmente, benefícios exclusivos multiplicam entretenimento aumentando chances vitoriosas significativamente. Aproveite oportunidades extraordinárias—integre-se comunidade 95b.com imediatamente descobrindo razões cativando inúmeros aventureiros através experiências únicas! Explore horizontes garantindo momentos verdadeiramente inesquecíveis!`,
     },
   ],
   promoCards: [
     {
       emoji: "🎮",
-      title: "Entre na Aventura: Prêmios Incríveis nos Jogos de Aventura da 95b.com!",
-      desc: `Viva a aventura dos jogos de ação na 95b.com, onde cada jogada é uma nova oportunidade de descobrir tesouros valiosos e conquistar recompensas sensacionais. Sinta-se em um mundo mágico, aproveitando gráficos coloridos e sons envolventes enquanto utiliza estratégias para encontrar os melhores prêmios. Aproveite também as promoções e bônus exclusivos que só a 95b.com oferece para os apaixonados por jogos de aventura. Não perca tempo: venha se divertir, desafiar seus limites e conquistar grandes vitórias!`,
-      button: "Jogar Agora e Ganhar Prêmios!",
+      title: "Descubra Horizontes: Conquistas Extraordinárias através Aventuras Emocionantes da 95b.com!",
+      desc: `Experimente sensações únicas através 95b.com, proporcionando momentos extraordinários descobrindo tesouros valiosos conquistando gratificações surpreendentes. Explore universos mágicos contemplando ambientes deslumbrantes incluindo sonorização imersiva desenvolvendo estratégias alcançando recompensas extraordinárias. Aproveite benefícios exclusivos disponibilizados unicamente através 95b.com atendendo aventureiros apaixonados. Inicie imediatamente: explore horizontes, supere expectativas conquistando vitórias memoráveis!`,
+      button: "Comece Aventuras Extraordinárias!",
     },
   ],
 };

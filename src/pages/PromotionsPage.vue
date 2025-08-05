@@ -18,52 +18,52 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Jogos de Estratégia na 95b.com",
+    title: "Experiências Táticas na 95b.com",
   },
   howToStartSteps: [
     {
-      title: "Selecione Seu Jogo Preferido",
-      desc: "Navegue pela biblioteca de jogos de estratégia da 95b.com e encontre um título que capture sua atenção.",
+      title: "Escolha Sua Aventura Ideal",
+      desc: "Explore nosso catálogo exclusivo de experiências táticas da 95b.com e descubra uma aventura que desperte seu interesse.",
     },
     {
-      title: "Configure Sua Aposta",
-      desc: "Estabeleça o valor da sua aposta usando os controles na tela conforme seu orçamento disponível.",
+      title: "Personalize Seu Investimento",
+      desc: "Determine o montante do seu investimento através controles intuitivos disponíveis conforme suas possibilidades financeiras.",
     },
     {
-      title: "Aponte e Execute",
-      desc: "Atinga metas usando sua ferramenta virtual. Use joystick para mirar e pressione para executar.",
+      title: "Planeje e Conquiste",
+      desc: "Alcance objetivos utilizando ferramentas especializadas. Aplique comandos precisos através joystick conquistando vitórias extraordinárias.",
     },
     {
-      title: "Ative os Power-Ups",
-      desc: "Os jogos oferecem power-ups e bônus especiais. Ative-os no momento certo para obter vantagem competitiva!",
+      title: "Maximize Seus Recursos",
+      desc: "Nossas aventuras disponibilizam power-ups extraordinários. Utilize-os estrategicamente garantindo vantagens multiplicadas!",
     },
     {
-      title: "Desfrute da Experiência",
-      desc: "Aproveite gráficos vibrantes e efeitos sonoros que tornam a experiência totalmente envolvente.",
+      title: "Mergulhe na Aventura",
+      desc: "Contemple cenários deslumbrantes incluindo ambientação sonora criando momentos verdadeiramente memoráveis.",
     },
     {
-      title: "Resgate Seus Prêmios",
-      desc: "Siga as instruções de resgate na plataforma para garantir suas recompensas de forma segura.",
+      title: "Obtenha Gratificações",
+      desc: "Acompanhe instruções detalhadas através plataforma assegurando benefícios extraordinários instantaneamente.",
     },
     {
-      title: "Boa sorte e excelente estratégia!",
-      desc: "Seguindo essas orientações, você estará totalmente preparado para aproveitar os jogos de estratégia na 95b.com.",
+      title: "Sucesso nas conquistas táticas!",
+      desc: "Aplicando estas recomendações, estará perfeitamente preparado explorando aventuras táticas na 95b.com.",
     },
   ],
   cards: [
     {
       title:
-        "Participe da Diversão: Descubra a Satisfação dos Jogadores com os Jogos de Estratégia na 95b.com",
-      desc: `Vivencie a emoção que milhares de jogadores já experimentaram com os jogos de estratégia na 95b.com! Muitos usuários ressaltam os gráficos envolventes e os efeitos sonoros imersivos que transformam cada sessão em uma verdadeira batalha tática. A empolgação de planejar estratégias e conquistar recompensas impressionantes faz com que os jogadores retornem sempre para mais experiências. Com uma grande variedade de jogos e uma jogabilidade envolvente, há opções para todos os gostos. Além disso, os bônus e promoções atraentes aumentam ainda mais a diversão e as suas chances de ganhar. Não fique de fora dessa emoção—junte-se à comunidade 95b.com hoje mesmo e descubra por que tantos jogadores estão fascinados pelos nossos jogos de estratégia! Planeje e execute sua estratégia para uma experiência de jogo inesquecível!`,
+        "Explore o Universo: Conheça as Experiências Extraordinárias dos Aventureiros nos Desafios Táticos da 95b.com",
+      desc: `Descubra sensações incríveis experimentadas através milhares aventureiros desbravando desafios táticos na 95b.com! Participantes destacam ambientes deslumbrantes incluindo efeitos audiovisuais extraordinários transformando momentos individuais criando batalhas estratégicas memoráveis. Satisfação planejando movimentos conquistando recompensas surpreendentes incentiva aventureiros retornando constantemente descobrindo novidades. Disponibilizamos inúmeras possibilidades incluindo mecânicas revolucionárias atendendo diferentes preferências. Adicionalmente, gratificações exclusivas multiplicam entretenimento aumentando possibilidades vitoriosas significativamente. Aproveite oportunidades extraordinárias—integre-se comunidade 95b.com imediatamente descobrindo razões cativando inúmeros aventureiros através experiências táticas! Desenvolva estratégias personalizadas garantindo momentos verdadeiramente inesquecíveis!`,
     },
   ],
   promoCards: [
     {
       emoji: "🎯",
       title:
-        "Estratégia e Diversão: Prêmios com os Jogos de Estratégia da 95b.com!",
-      desc: `Os jogos de estratégia na Plataforma 95b.com oferecem uma experiência única e emocionante que combina tática com diversão. Os jogadores são imersos em ambientes táticos vibrantes, onde podem desenvolver diferentes estratégias, cada uma com suas próprias recompensas e bônus. A emoção está na jogabilidade dinâmica, onde precisão e planejamento são essenciais para conquistar grandes prêmios. Com gráficos impressionantes e efeitos sonoros envolventes, esses jogos criam uma atmosfera imersiva que faz com que os jogadores queiram retornar sempre. Além disso, a 95b.com frequentemente oferece promoções e bônus exclusivos para jogos de estratégia, aumentando ainda mais suas chances de ganhar. Junte-se à diversão e descubra como você pode conquistar grandes recompensas com estratégia na Plataforma 95b.com!`,
-      button: "Jogar Jogos de Estratégia Agora!",
+        "Aventuras Táticas: Conquistas Extraordinárias através Desafios Estratégicos da 95b.com!",
+      desc: `Experiências táticas através Plataforma 95b.com proporcionam momentos únicos combinando estratégia entretenimento extraordinário. Aventureiros descobrem ambientes táticos impressionantes desenvolvendo movimentos estratégicos recebendo gratificações exclusivas personalizadas. Emoções surgem através jogabilidade inovadora exigindo precisão planejamento conquistando recompensas surpreendentes. Utilizando recursos audiovisuais revolucionários criamos experiências imersivas incentivando retornos constantes. Adicionalmente, 95b.com disponibiliza promoções extraordinárias através desafios táticos multiplicando chances vitoriosas significativamente. Participe descobrindo possibilidades conquistando recompensas extraordinárias através estratégias na Plataforma 95b.com!`,
+      button: "Inicie Aventuras Táticas Agora!",
     },
   ],
 };

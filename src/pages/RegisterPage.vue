@@ -34,18 +34,18 @@ const cardList = [
     icon: "Sparkle",
     bg: "bg-primary",
     title:
-      "Vantagens Exclusivas do Cadastro na 95b.com - Descubra os Benefícios Únicos da 95b",
-    description: `Ao realizar seu cadastro na 95b.com, você conquista acesso a um conjunto de vantagens extraordinárias desenvolvidas para proporcionar a experiência mais excepcional possível. Desde o acesso privilegiado a jogos exclusivos da 95b até promoções personalizadas, cada usuário registrado integra uma comunidade que prioriza segurança máxima, transparência total e inovação constante. A equipe da 95b.com trabalha incessentemente para trazer novidades, suporte dedicado e um ambiente digital protegido onde você pode se divertir com total tranquilidade.
+      "Oportunidades Extraordinárias através Registro na 95b.com - Explore Possibilidades Exclusivas através 95b",
+    description: `Realizando registro através 95b.com obtenha acesso imediato benefícios extraordinários desenvolvidos proporcionando experiências surpreendentes memoráveis. Contemplando possibilidades exclusivas através 95b incluindo promoções personalizadas participantes integram comunidade priorizando proteção integral transparência absoluta desenvolvimento contínuo. Profissionais 95b.com implementam constantemente inovações suporte especializado ambiente protegido garantindo entretenimento tranquilo seguro.
 
-Além disso, quem se cadastra na 95b possui acesso prioritário a lançamentos, eventos especiais e recursos avançados, como histórico detalhado de jogos, controle de gastos e personalização completa de perfil. Não perca a oportunidade de fazer parte de um universo onde o entretenimento é tratado com seriedade e o usuário sempre vem em primeiro lugar. Cadastre-se na 95b.com agora e aproveite todos esses benefícios extraordinários!`,
+Adicionalmente participantes registrados através 95b recebem prioridade lançamentos eventos extraordinários funcionalidades avançadas incluindo acompanhamento detalhado administração recursos personalização completa preferências. Aproveite oportunidade integrando universo extraordinário onde entretenimento recebe dedicação máxima participantes representam prioridade absoluta. Registre-se 95b.com imediatamente desfrutando benefícios surpreendentes disponibilizados!`,
     list: [
-      "Acesso a promoções exclusivas e benefícios especiais",
-      "Participação em sorteios e eventos especiais",
-      "Suporte personalizado e atendimento prioritário",
-      "Ferramentas de controle e segurança para sua conta",
-      "Comunidade ativa e ambiente seguro",
+      "Possibilidades extraordinárias benefícios exclusivos",
+      "Integração eventos competições especiais",
+      "Assistência personalizada prioridade garantida",
+      "Mecanismos proteção administração perfil",
+      "Participantes unidos ambiente protegido",
     ],
-    button: "Cadastre-se Agora",
+    button: "Registre-se Imediatamente",
     buttonClass: "font-semibold py-2 px-4 rounded-md text-left mt-4",
     cardClass:
       "bg-primary rounded-lg shadow-md px-6 py-5 text-left flex flex-col items-center text-left",
@@ -56,21 +56,21 @@ Além disso, quem se cadastra na 95b possui acesso prioritário a lançamentos, 
   {
     icon: "ShieldCheck",
     bg: "bg-white",
-    title: "Proteção Total e Segurança de Dados – 95b.com",
-    description: `A proteção integral dos seus dados na 95b.com é nossa prioridade absoluta. A 95b utiliza tecnologia de última geração para garantir que todas as informações pessoais e financeiras estejam completamente protegidas contra qualquer tipo de ameaça. Nossa plataforma dispõe de criptografia avançada, autenticação em múltiplas etapas e monitoramento contínuo para detectar e prevenir atividades suspeitas.
+    title: "Segurança Absoluta Informações Protegidas – 95b.com",
+    description: `Garantimos proteção integral informações através 95b.com representando compromisso fundamental. Plataforma 95b implementa tecnologias avançadas assegurando dados pessoais financeiros permaneçam completamente protegidos eliminando possíveis vulnerabilidades. Sistema disponibiliza criptografia revolucionária verificação múltipla acompanhamento permanente identificando prevenindo atividades irregulares.
 
-Além disso, a 95b.com segue rigorosamente normas internacionais de proteção de dados, oferecendo total transparência sobre como suas informações são utilizadas. Nossa equipe de especialistas está sempre disponível para esclarecer dúvidas e orientar sobre as melhores práticas de segurança digital.
+Adicionalmente 95b.com implementa rigorosamente regulamentações internacionais proteção informações disponibilizando transparência absoluta utilização dados coletados. Especialistas permanecem disponíveis esclarecendo questionamentos orientando práticas segurança adequadas.
 
-Ao cadastrar-se na 95b, você pode confiar plenamente que sua privacidade está em excelentes mãos e que seu lazer online será sempre seguro e protegido por tecnologia de última geração.`,
-    listTitle: "Principais medidas de segurança:",
+Registrando-se através 95b confie plenamente privacidade receberá proteção extraordinária entretenimento permanecerá protegido tecnologias revolucionárias implementadas.`,
+    listTitle: "Mecanismos proteção implementados:",
     list: [
-      "Criptografia de ponta a ponta em todas as transações",
-      "Verificação de identidade e autenticação em dois fatores",
-      "Monitoramento 24/7 de atividades suspeitas",
-      "Política de privacidade clara e acessível",
-      "Equipe treinada e pronta para agir rapidamente",
+      "Proteção integral transmissão informações",
+      "Confirmação identidade autenticação múltipla",
+      "Supervisão ininterrupta comportamentos suspeitos",
+      "Regulamentação transparente acessível",
+      "Profissionais capacitados resposta imediata",
     ],
-    button: "Saiba Mais Sobre Segurança",
+    button: "Explore Mecanismos Proteção",
     buttonClass: "font-semibold py-2 px-4 rounded-md mt-4",
     cardClass:
       "bg-white rounded-lg shadow-lg px-8 py-6 flex flex-col items-center text-left",
@@ -82,20 +82,20 @@ Ao cadastrar-se na 95b, você pode confiar plenamente que sua privacidade está 
   {
     icon: "UserPlus",
     bg: "bg-primary",
-    title: "Cadastro Intuitivo e Eficiente – 95b.com",
-    description: `Pensando na sua máxima conveniência, a 95b.com desenvolveu um processo de cadastro extremamente intuitivo e eficiente. Em poucos minutos, você cria sua conta na 95b e já pode começar a explorar todas as funcionalidades da plataforma. Solicitamos apenas as informações essenciais, garantindo agilidade sem comprometer a segurança.
+    title: "Procedimento Simplificado Instantâneo – 95b.com",
+    description: `Priorizando praticidade absoluta 95b.com desenvolveu procedimento registro extremamente simplificado instantâneo. Rapidamente estabeleça credenciais através 95b começando explorar imediatamente possibilidades extraordinárias disponíveis. Solicitamos exclusivamente informações fundamentais garantindo velocidade mantendo segurança integral.
 
-O formulário de cadastro da 95b.com é claro, objetivo e totalmente adaptado para todos os dispositivos, facilitando o acesso tanto pelo computador quanto pelo celular. Se preferir, utilize o cadastro rápido via redes sociais ou e-mail para ainda mais praticidade.
+Interface registro através 95b.com apresenta simplicidade objetividade adaptação completa diferentes dispositivos permitindo acesso computadores smartphones tablets. Adicionalmente disponibilizamos registro instantâneo utilizando mídias sociais correio eletrônico proporcionando conveniência máxima.
 
-A missão da 95b é eliminar todas as barreiras e tornar sua experiência a melhor possível desde o primeiro contato, para que você aproveite jogos, promoções e recursos sem qualquer complicação.`,
+Compromisso 95b representa eliminar dificuldades proporcionando experiência extraordinária primeiro momento permitindo aproveitamento completo entretenimento promoções funcionalidades disponíveis.`,
     list: [
-      "Formulário objetivo e fácil de preencher",
-      "Opção de cadastro rápido com redes sociais",
-      "Interface responsiva para todos os dispositivos",
-      "Suporte disponível para tirar dúvidas em tempo real",
-      "Confirmação de cadastro instantânea",
+      "Interface simplificada preenchimento rápido",
+      "Registro instantâneo redes digitais",
+      "Adaptação completa dispositivos diversos",
+      "Assistência disponível esclarecimentos instantâneos",
+      "Validação registro imediata",
     ],
-    button: "Comece Agora",
+    button: "Inicie Imediatamente",
     buttonClass: "font-semibold py-2 px-6 rounded-md mt-6",
     cardClass:
       "bg-primary rounded-xl shadow-md px-8 py-8 flex flex-col items-center text-left",
@@ -107,31 +107,31 @@ A missão da 95b é eliminar todas as barreiras e tornar sua experiência a melh
     icon: "Gift",
     bg: "bg-white",
     title:
-      "Benefícios e Promoções Especiais da 95b.com para Quem se Cadastra na 95b",
-    description: `Ao cadastrar-se na 95b.com, você garante acesso imediato a uma série de promoções criadas especialmente para novos usuários da 95b. São benefícios especiais, rodadas gratuitas, cashback e muito mais! Todas as campanhas da 95b.com são atualizadas regularmente para oferecer sempre as melhores oportunidades.
+      "Gratificações Promoções Extraordinárias através 95b.com Participantes Registrados através 95b",
+    description: `Registrando-se através 95b.com obtenha instantaneamente possibilidades extraordinárias desenvolvidas especialmente participantes iniciantes através 95b. Contemplando gratificações exclusivas experiências ilimitadas retornos garantidos multiplicando possibilidades! Promoções através 95b.com permanecem atualizadas proporcionando oportunidades surpreendentes constantemente.
 
-Fique atento às notificações para não perder nenhuma novidade. Além disso, usuários ativos da 95b participam automaticamente de sorteios e programas de fidelidade, acumulando pontos que podem ser trocados por prêmios incríveis.
+Acompanhe comunicações evitando perder possibilidades extraordinárias. Adicionalmente participantes ativos através 95b integram automaticamente competições programas reconhecimento acumulando pontuações convertidas recompensas surpreendentes.
 
-Convide amigos para a 95b.com e ganhe recompensas extras. Aqui, cada cadastro é valorizado e recompensado com benefícios exclusivos, tornando sua experiência de entretenimento ainda mais emocionante e vantajosa.`,
+Convide conhecidos através 95b.com multiplicando gratificações disponíveis. Plataforma valoriza reconhece participantes disponibilizando benefícios exclusivos transformando entretenimento experiência verdadeiramente extraordinária vantajosa.`,
     features: [
       {
-        title: "Benefícios Especiais",
-        desc: "Receba um benefício especial no seu primeiro depósito e aumente suas chances de ganhar desde o início.",
+        title: "Gratificações Extraordinárias",
+        desc: "Contemple benefício surpreendente primeira movimentação multiplicando possibilidades vitoriosas instantaneamente.",
       },
       {
-        title: "Cashback Semanal",
-        desc: "Parte das suas apostas retorna para você toda semana, aumentando ainda mais sua diversão.",
+        title: "Retornos Periódicos",
+        desc: "Parcela investimentos retorna semanalmente proporcionando entretenimento prolongado extraordinário.",
       },
       {
-        title: "Programa de Fidelidade",
-        desc: "Acumule pontos a cada jogo e troque por prêmios exclusivos da 95b.com.",
+        title: "Reconhecimento Participação",
+        desc: "Acumule créditos experiências convertendo gratificações exclusivas através 95b.com.",
       },
       {
-        title: "Promoções Exclusivas",
-        desc: "Acesso a ofertas especiais criadas apenas para usuários cadastrados na plataforma.",
+        title: "Possibilidades Exclusivas",
+        desc: "Explore oportunidades extraordinárias desenvolvidas exclusivamente participantes registrados plataforma.",
       },
     ],
-    button: "Veja Todos os Benefícios",
+    button: "Explore Possibilidades Disponíveis",
     buttonClass: "font-bold py-3 px-8 rounded-lg mt-8",
     cardClass:
       "bg-white rounded-2xl shadow-xl px-10 py-10 flex flex-col items-center text-left",
