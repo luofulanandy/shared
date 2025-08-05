@@ -18,63 +18,63 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Desafios Dinâmicos na 79h.com",
+    title: "Vivências Inovadoras na 79h.com",
   },
   gridSection: {
-    title: "Diversão Extraordinária na 79h.com",
+    title: "Entretenimento Incrível na 79h.com",
   },
   howToStartSteps: [
     {
-      title: "Descubra Sua Aventura Perfeita",
-      desc: "Explore universo dinâmico através 79h.com incluindo 'Conquest Master' também 'Victory Rush'. Cada experiência proporciona momentos únicos contemplando cenários deslumbrantes. Encontre aventuras adaptadas preferências individuais, independente conhecimento prévio. Analise informações detalhadas selecionando opção perfeitamente adequada.",
+      title: "Encontre Sua Trajetória Ideal",
+      desc: "Explore universo inovador via 79h.com incluindo 'Master Conquest' também 'Rush Victory'. Cada vivência proporciona instantes especiais contemplando cenários impressionantes. Encontre aventuras adaptadas preferências pessoais, independente conhecimento prévio. Analise informações completas selecionando opção perfeitamente adequada.",
     },
     {
-      title: "Personalize Seu Investimento",
-      desc: "Determine montante investido utilizando interface intuitiva disponível plataforma. Comece valores reduzidos familiarizando-se mecânicas apresentadas.",
+      title: "Configure Seu Investimento",
+      desc: "Configure montante aplicado usando painel natural disponível plataforma. Comece valores reduzidos familiarizando-se mecânicas apresentadas.",
     },
     {
-      title: "Desenvolva Estratégias Vitoriosas",
-      desc: "Alcance objetivos utilizando ferramentas especializadas. Aplique comandos precisos através dispositivo maximizando resultados extraordinários.",
+      title: "Crie Táticas Vencedoras",
+      desc: "Atinga objetivos usando ferramentas especializadas. Use comandos exatos via aparelho maximizando resultados impressionantes.",
     },
     {
-      title: "Potencialize Seus Recursos",
-      desc: "Experiências dinâmicas através 79h.com disponibilizam benefícios exclusivos incluindo power-ups. Recursos multiplicam conquistas potencializando resultados significativamente. Aplique vantagens estrategicamente alcançando objetivos extraordinários.",
+      title: "Amplifique Seus Ativos",
+      desc: "Vivências inovadoras via 79h.com oferecem benefícios únicos incluindo melhorias. Recursos multiplicam conquistas potencializando resultados consideravelmente. Use vantagens estrategicamente alcançando objetivos extraordinários.",
     },
     {
       title: "Explore Horizontes Infinitos",
-      desc: "Contemple ambientes deslumbrantes incluindo sonorização imersiva proporcionando momentos verdadeiramente memoráveis. Integre-se completamente universo dinâmico através 79h.com.",
+      desc: "Observe cenários impressionantes incluindo áudio envolvente proporcionando instantes realmente inesquecíveis. Integre-se completamente universo inovador via 79h.com.",
     },
     {
-      title: "Conquiste Gratificações",
-      desc: "Acompanhe orientações detalhadas através plataforma garantindo recompensas instantaneamente. 79h.com disponibiliza métodos diversos transferências. Observe critérios estabelecidos períodos determinados.",
+      title: "Conquiste Prêmios",
+      desc: "Siga instruções completas via plataforma garantindo recompensas imediatamente. 79h.com oferece métodos diversos transferências. Observe critérios estabelecidos períodos determinados.",
     },
     {
-      title: "Conquistas Extraordinárias Aguardam!",
-      desc: "Aplicando estas recomendações, encontrará preparação perfeita desbravando experiências dinâmicas através 79h.com. Explore possibilidades superando expectativas. Sucesso acompanhará jornada!",
+      title: "Conquistas Impressionantes Esperam!",
+      desc: "Aplicando estas instruções, encontrará preparação ideal explorando vivências inovadoras via 79h.com. Explore possibilidades superando expectativas. Sucesso acompanhará jornada!",
     },
   ],
   cards: [
     {
       title:
-        "Explore Sensações: Descubra Razões Cativando Aventureiros através Experiências Dinâmicas na 79h.com",
-      desc: `Adentre dimensão extraordinária proporcionando emoções infinitas! Experiências dinâmicas através 79h.com conquistaram incontáveis aventureiros contemplando ambientes deslumbrantes incluindo sonorização imersiva transportando participantes criando cenários épicos memoráveis. Momentos individuais proporcionam descobertas únicas repletas possibilidades extraordinárias conquistando recompensas surpreendentes alcançando objetivos valiosos rendendo gratificações incríveis. Comunidade participativa permanece disponível compartilhando conhecimentos vivências tornando experiência verdadeiramente envolvente. Adicionalmente benefícios exclusivos multiplicam possibilidades vitoriosas transformando sessões particulares momentos inesquecíveis. Aproveite oportunidade integrando-se universo extraordinário: participe 79h.com explore experiências dinâmicas disponíveis descobrindo razões cativando incontáveis aventureiros através plataforma! Mergulhe profundamente aproveitando instantes repletos surpresas conquistas memoráveis!`,
+        "Descubra Sensações: Explore Motivos Cativando Participantes através Vivências Inovadoras na 79h.com",
+      desc: `Adentre dimensão extraordinária proporcionando emoções infinitas! Vivências inovadoras via 79h.com conquistaram incontáveis participantes contemplando ambientes impressionantes incluindo áudio envolvente transportando aventureiros criando cenários épicos memoráveis. Instantes pessoais proporcionam descobertas especiais repletas possibilidades extraordinárias conquistando recompensas impressionantes alcançando objetivos valiosos rendendo prêmios incríveis. Comunidade participativa permanece disponível compartilhando conhecimentos vivências tornando vivência realmente envolvente. Adicionalmente benefícios únicos multiplicam possibilidades vencedoras transformando sessões particulares momentos inesquecíveis. Aproveite oportunidade integrando-se universo extraordinário: participe 79h.com explore vivências inovadoras disponíveis descobrindo motivos cativando incontáveis participantes através plataforma! Mergulhe profundamente aproveitando instantes repletos surpresas conquistas memoráveis!`,
     },
     {
-      title: "Sistemas Revolucionários - Inovação Tecnológica",
-      desc: `Experiências dinâmicas através 79h.com implementam mecanismos revolucionários elevando momentos dimensões extraordinárias. Utilizando processamentos avançados movimentações realistas inteligência computacional sofisticada cada interação proporciona sensações autênticas envolventes. Tecnologia implementada assegura momentos únicos disponibilizando desafios adaptativos acompanhando preferências individuais.`,
+      title: "Sistemas Inovadores - Tecnologia Moderna",
+      desc: `Vivências inovadoras via 79h.com implementam sistemas inovadores elevando instantes dimensões extraordinárias. Usando processamentos modernos movimentações realistas inteligência computacional sofisticada cada interação proporciona sensações autênticas envolventes. Tecnologia implementada assegura instantes especiais oferecendo desafios adaptativos acompanhando preferências pessoais.`,
     },
     {
       title: "Participantes Unidos - Compartilhando Conquistas",
-      desc: `Integre-se comunidade extraordinária reunindo aventureiros apaixonados emoções adrenalina. Através 79h.com compartilhe conhecimentos participe discussões desenvolva parcerias diferentes participantes. Interações multiplicam possibilidades proporcionando dimensões adicionais criando conexões duradouras amizades verdadeiras.`,
+      desc: `Integre-se comunidade extraordinária reunindo aventureiros apaixonados emoções adrenalina. Via 79h.com compartilhe conhecimentos participe discussões desenvolva parcerias diferentes participantes. Interações multiplicam possibilidades proporcionando dimensões adicionais criando conexões duradouras amizades verdadeiras.`,
     },
   ],
   promoCards: [
     {
       emoji: "⚡",
       title:
-        "Explore Horizontes: Conquistas Extraordinárias através Experiências Dinâmicas na 79h.com!",
-      desc: `Prepare-se vivenciando momentos inesquecíveis através experiências dinâmicas 79h.com proporcionando oportunidades únicas alcançando objetivos valiosos conquistando recompensas surpreendentes. Sinta-se protagonista extraordinário explorando ambientes deslumbrantes contemplando sonorização realista multiplicando sensações autênticas. Aplique habilidades estratégias alcançando gratificações extraordinárias aproveitando benefícios exclusivos disponibilizados unicamente através 79h.com atendendo aventureiros apaixonados. Inicie imediatamente: explore horizontes supere limites celebre conquistas memoráveis! Aqui momentos proporcionam oportunidades superando expectativas alcançando posição destacada participantes extraordinários!`,
-      button: "Inicie Aventuras Conquistando Recompensas!",
+        "Descubra Horizontes: Conquistas Impressionantes através Vivências Inovadoras na 79h.com!",
+      desc: `Prepare-se vivenciando instantes inesquecíveis através vivências inovadoras 79h.com proporcionando oportunidades especiais alcançando objetivos valiosos conquistando recompensas impressionantes. Sinta-se protagonista extraordinário explorando ambientes impressionantes contemplando áudio realista multiplicando sensações autênticas. Use habilidades estratégias alcançando prêmios extraordinários aproveitando benefícios únicos oferecidos unicamente via 79h.com atendendo aventureiros apaixonados. Inicie imediatamente: descubra horizontes supere limites celebre conquistas memoráveis! Aqui instantes proporcionam oportunidades superando expectativas alcançando posição destacada participantes extraordinários!`,
+      button: "Inicie Vivências Conquistando Recompensas!",
     },
   ],
 };

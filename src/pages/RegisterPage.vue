@@ -34,18 +34,18 @@ const cardList = [
     icon: "Sparkle",
     bg: "bg-primary",
     title:
-      "Oportunidades Extraordinárias através Registro na 79h.com - Explore Possibilidades Exclusivas através 79h",
-    description: `Realizando registro através 79h.com obtenha acesso imediato benefícios extraordinários desenvolvidos proporcionando experiências surpreendentes memoráveis. Contemplando possibilidades exclusivas através 79h incluindo promoções personalizadas participantes integram comunidade priorizando proteção integral transparência absoluta desenvolvimento contínuo. Profissionais 79h.com implementam constantemente inovações suporte especializado ambiente protegido garantindo entretenimento tranquilo seguro.
+      "Benefícios Exclusivos ao se Registrar na 79h.com – Descubra Novas Oportunidades",
+    description: `Ao criar sua conta na 79h.com, você desbloqueia vantagens únicas e experiências inesquecíveis. Aproveite promoções personalizadas, participe de uma comunidade segura e tenha acesso a inovações constantes. Nossa equipe trabalha para garantir suporte dedicado e um ambiente protegido, tornando seu entretenimento mais tranquilo e confiável.
 
-Adicionalmente participantes registrados através 79h recebem prioridade lançamentos eventos extraordinários funcionalidades avançadas incluindo acompanhamento detalhado administração recursos personalização completa preferências. Aproveite oportunidade integrando universo extraordinário onde entretenimento recebe dedicação máxima participantes representam prioridade absoluta. Registre-se 79h.com imediatamente desfrutando benefícios surpreendentes disponibilizados!`,
+Além disso, usuários registrados recebem prioridade em lançamentos, eventos especiais e recursos avançados, podendo gerenciar preferências e personalizar sua experiência. Faça parte do universo 79h.com e aproveite tudo o que preparamos para você!`,
     list: [
-      "Possibilidades extraordinárias benefícios exclusivos",
-      "Integração eventos competições especiais",
-      "Assistência personalizada prioridade garantida",
-      "Mecanismos proteção administração perfil",
-      "Participantes unidos ambiente protegido",
+      "Vantagens exclusivas e oportunidades únicas",
+      "Participação em eventos e competições especiais",
+      "Atendimento personalizado e suporte prioritário",
+      "Ferramentas de proteção e gestão de conta",
+      "Comunidade unida em ambiente seguro",
     ],
-    button: "Registre-se Imediatamente",
+    button: "Crie sua Conta Agora",
     buttonClass: "font-semibold py-2 px-4 rounded-md text-left mt-4",
     cardClass:
       "bg-primary rounded-lg shadow-md px-6 py-5 text-left flex flex-col items-center text-left",
@@ -56,21 +56,21 @@ Adicionalmente participantes registrados através 79h recebem prioridade lançam
   {
     icon: "ShieldCheck",
     bg: "bg-white",
-    title: "Segurança Absoluta Informações Protegidas – 79h.com",
-    description: `Garantimos proteção integral informações através 79h.com representando compromisso fundamental. Plataforma 79h implementa tecnologias avançadas assegurando dados pessoais financeiros permaneçam completamente protegidos eliminando possíveis vulnerabilidades. Sistema disponibiliza criptografia revolucionária verificação múltipla acompanhamento permanente identificando prevenindo atividades irregulares.
+    title: "Privacidade e Segurança Garantidas – 79h.com",
+    description: `Na 79h.com, sua privacidade é prioridade. Utilizamos tecnologia de ponta para proteger seus dados pessoais e financeiros, eliminando riscos e vulnerabilidades. O sistema conta com criptografia avançada, autenticação múltipla e monitoramento constante para prevenir qualquer atividade suspeita.
 
-Adicionalmente 79h.com implementa rigorosamente regulamentações internacionais proteção informações disponibilizando transparência absoluta utilização dados coletados. Especialistas permanecem disponíveis esclarecendo questionamentos orientando práticas segurança adequadas.
+Seguimos normas internacionais de proteção de dados e garantimos total transparência no uso das informações. Nossa equipe está sempre disponível para esclarecer dúvidas e orientar sobre práticas seguras.
 
-Registrando-se através 79h confie plenamente privacidade receberá proteção extraordinária entretenimento permanecerá protegido tecnologias revolucionárias implementadas.`,
-    listTitle: "Mecanismos proteção implementados:",
+Ao se registrar, confie na proteção da 79h.com e aproveite entretenimento com tranquilidade!`,
+    listTitle: "Recursos de segurança:",
     list: [
-      "Proteção integral transmissão informações",
-      "Confirmação identidade autenticação múltipla",
-      "Supervisão ininterrupta comportamentos suspeitos",
-      "Regulamentação transparente acessível",
-      "Profissionais capacitados resposta imediata",
+      "Proteção total na transmissão de dados",
+      "Verificação de identidade e autenticação",
+      "Monitoramento contínuo de atividades",
+      "Normas e regulamentação acessíveis",
+      "Equipe pronta para suporte imediato",
     ],
-    button: "Explore Mecanismos Proteção",
+    button: "Veja Nossas Soluções de Segurança",
     buttonClass: "font-semibold py-2 px-4 rounded-md mt-4",
     cardClass:
       "bg-white rounded-lg shadow-lg px-8 py-6 flex flex-col items-center text-left",
@@ -82,20 +82,20 @@ Registrando-se através 79h confie plenamente privacidade receberá proteção e
   {
     icon: "UserPlus",
     bg: "bg-primary",
-    title: "Procedimento Simplificado Instantâneo – 79h.com",
-    description: `Priorizando praticidade absoluta 79h.com desenvolveu procedimento registro extremamente simplificado instantâneo. Rapidamente estabeleça credenciais através 79h começando explorar imediatamente possibilidades extraordinárias disponíveis. Solicitamos exclusivamente informações fundamentais garantindo velocidade mantendo segurança integral.
+    title: "Cadastro Rápido e Prático – 79h.com",
+    description: `Pensando em sua comodidade, a 79h.com oferece um processo de cadastro simples e instantâneo. Crie sua conta em poucos passos e comece a explorar todas as funcionalidades disponíveis. Solicitamos apenas informações essenciais, garantindo agilidade e segurança.
 
-Interface registro através 79h.com apresenta simplicidade objetividade adaptação completa diferentes dispositivos permitindo acesso computadores smartphones tablets. Adicionalmente disponibilizamos registro instantâneo utilizando mídias sociais correio eletrônico proporcionando conveniência máxima.
+A interface é intuitiva e adaptada para qualquer dispositivo, seja computador, tablet ou smartphone. Também é possível se registrar usando redes sociais ou e-mail, tornando tudo ainda mais fácil.
 
-Compromisso 79h representa eliminar dificuldades proporcionando experiência extraordinária primeiro momento permitindo aproveitamento completo entretenimento promoções funcionalidades disponíveis.`,
+Nosso compromisso é eliminar barreiras e proporcionar uma experiência positiva desde o primeiro acesso!`,
     list: [
-      "Interface simplificada preenchimento rápido",
-      "Registro instantâneo redes digitais",
-      "Adaptação completa dispositivos diversos",
-      "Assistência disponível esclarecimentos instantâneos",
-      "Validação registro imediata",
+      "Formulário simples e preenchimento rápido",
+      "Cadastro instantâneo por redes sociais",
+      "Compatível com todos os dispositivos",
+      "Suporte disponível para dúvidas",
+      "Validação imediata do registro",
     ],
-    button: "Inicie Imediatamente",
+    button: "Cadastre-se Agora",
     buttonClass: "font-semibold py-2 px-6 rounded-md mt-6",
     cardClass:
       "bg-primary rounded-xl shadow-md px-8 py-8 flex flex-col items-center text-left",
@@ -107,31 +107,31 @@ Compromisso 79h representa eliminar dificuldades proporcionando experiência ext
     icon: "Gift",
     bg: "bg-white",
     title:
-      "Gratificações Promoções Extraordinárias através 79h.com Participantes Registrados através 79h",
-    description: `Registrando-se através 79h.com obtenha instantaneamente possibilidades extraordinárias desenvolvidas especialmente participantes iniciantes através 79h. Contemplando gratificações exclusivas experiências ilimitadas retornos garantidos multiplicando possibilidades! Promoções através 79h.com permanecem atualizadas proporcionando oportunidades surpreendentes constantemente.
+      "Promoções e Recompensas Especiais – 79h.com para Usuários Registrados",
+    description: `Ao se registrar na 79h.com, você tem acesso imediato a promoções exclusivas e recompensas incríveis. Aproveite benefícios pensados para iniciantes, participe de programas de fidelidade e receba novidades constantemente.
 
-Acompanhe comunicações evitando perder possibilidades extraordinárias. Adicionalmente participantes ativos através 79h integram automaticamente competições programas reconhecimento acumulando pontuações convertidas recompensas surpreendentes.
+Fique atento aos comunicados para não perder nenhuma oportunidade. Usuários ativos participam automaticamente de competições e programas de reconhecimento, acumulando pontos que podem ser trocados por prêmios.
 
-Convide conhecidos através 79h.com multiplicando gratificações disponíveis. Plataforma valoriza reconhece participantes disponibilizando benefícios exclusivos transformando entretenimento experiência verdadeiramente extraordinária vantajosa.`,
+Convide amigos para a 79h.com e multiplique suas vantagens! Aqui, cada usuário é valorizado e recebe benefícios que tornam o entretenimento ainda mais vantajoso.`,
     features: [
       {
-        title: "Gratificações Extraordinárias",
-        desc: "Contemple benefício surpreendente primeira movimentação multiplicando possibilidades vitoriosas instantaneamente.",
+        title: "Recompensas Especiais",
+        desc: "Ganhe bônus na primeira movimentação e aumente suas chances de ganhar.",
       },
       {
-        title: "Retornos Periódicos",
-        desc: "Parcela investimentos retorna semanalmente proporcionando entretenimento prolongado extraordinário.",
+        title: "Retornos Frequentes",
+        desc: "Parte dos investimentos retorna semanalmente, prolongando a diversão.",
       },
       {
-        title: "Reconhecimento Participação",
-        desc: "Acumule créditos experiências convertendo gratificações exclusivas através 79h.com.",
+        title: "Reconhecimento Ativo",
+        desc: "Acumule pontos e troque por prêmios exclusivos na 79h.com.",
       },
       {
-        title: "Possibilidades Exclusivas",
-        desc: "Explore oportunidades extraordinárias desenvolvidas exclusivamente participantes registrados plataforma.",
+        title: "Oportunidades Exclusivas",
+        desc: "Acesse promoções e vantagens criadas para usuários cadastrados.",
       },
     ],
-    button: "Explore Possibilidades Disponíveis",
+    button: "Veja Todas as Vantagens",
     buttonClass: "font-bold py-3 px-8 rounded-lg mt-8",
     cardClass:
       "bg-white rounded-2xl shadow-xl px-10 py-10 flex flex-col items-center text-left",

@@ -3,152 +3,152 @@ export const keyword = "79h";
 export const routeTextMap = {
   "/": {
     meta: {
-      title: "79h: Cassino Online para Jogar e Ganhar no Brasil",
+      title: "79h: Jogue Slots, Aposte ao Vivo e Ganhe Bônus Incríveis",
       description:
-        "Com o 79h você tem jogos incríveis, bônus especiais e total segurança. Faça seu cadastro e aproveite agora o melhor cassino online.",
+        "Acesse a 79h e descubra uma plataforma com giros grátis, futebol ao vivo, roleta, promoções diárias e bônus para novos jogadores. Cadastre-se já!",
     },
     h1: {
-      title: "79h: Entre, Jogue e Divirta-se no Cassino Online",
-      desc: "Quer se divertir e ainda concorrer a prêmios? O 79h é a escolha certa para quem gosta de jogos online. A plataforma é fácil de usar e oferece tudo o que você precisa: slots modernos, jogos de mesa e promoções que dão aquela força extra no saldo.<br/><br/>Com um cadastro rápido, você já pode começar a jogar e, de cara, garantir bônus exclusivos. E o melhor é que dá para acessar o 79h tanto no computador quanto no celular, jogando onde e quando quiser.<br/><br/>Além da diversão, a segurança é prioridade. Todas as transações são protegidas, e o suporte está sempre disponível para ajudar. No 79h, jogar online é simples e divertido.",
+      title: "A Melhor Opção para Jogar, Apostar e Ganhar no Brasil",
+      desc: "Na 79h, você tem tudo o que precisa para se divertir: apostas ao vivo, cassino online completo, bônus exclusivos e promoções todo dia.<br/><br/>Acesse pelo celular ou computador, faça seu cadastro em segundos e comece a jogar com giros grátis, jogos populares e futebol ao vivo.<br/><br/>Se você quer um site rápido, seguro e cheio de vantagens, a 79h é pra você. Aproveite agora e entre no jogo com saldo extra!<br/><br/>",
     },
     h2: [
       {
-        title: "Benefícios Exclusivos para Novos Membros da 79h.com",
-        desc: "Novos usuários da 79h.com recebem vantagens especiais imediatamente após o primeiro depósito. Obtenha benefícios adicionais para explorar nossa coleção de jogos e aumentar suas probabilidades de sucesso. O processo é simples: registre-se, faça seu primeiro investimento e ative as ofertas através do painel de controle. Todas as informações sobre as promoções são apresentadas de maneira clara e acessível em nossa plataforma. Nossa equipe de suporte está disponível para orientar você sobre como maximizar todas as vantagens oferecidas.",
+        title: "Novos Usuários: Ganhe Vantagens Exclusivas na 79h.com",
+        desc: "Ao se cadastrar na 79h.com, você já começa com benefícios especiais após o primeiro depósito. Explore jogos, aumente suas chances e aproveite ofertas extras facilmente ativadas no painel. Todas as promoções são explicadas de forma simples e transparente. Precisa de ajuda? Nossa equipe está pronta para mostrar como aproveitar cada vantagem.",
       },
       {
-        title: "Assistência & Transações 79h.com",
-        desc: "A plataforma 79h.com disponibiliza suporte completo em português através de chat ativo 24 horas por dia, além de administrar depósitos por meio de múltiplas opções como cartão de crédito, boleto bancário e transferência Pix Instantâneo. Nossa infraestrutura tecnológica de segurança protege todas as operações financeiras e disponibiliza relatórios completos de jogo responsável para usuários brasileiros, garantindo máxima conveniência e confiabilidade em cada transação realizada na plataforma.",
+        title: "Atendimento e Pagamentos na 79h.com",
+        desc: "Conte com suporte em português 24h via chat, além de depósitos práticos por Pix, cartão ou boleto. A segurança é prioridade: todas as transações são protegidas e você pode acessar relatórios detalhados sobre seu jogo responsável. Praticidade e confiança em cada operação.",
       },
       {
-        title: "Ofertas Imperdíveis 79h.com",
-        desc: "Cadastre-se agora na 79h.com e obtenha 150 giros gratuitos, 100% de benefícios no primeiro depósito e entrada exclusiva ao Clube VIP 79h. Toda segunda-feira, todos os participantes da 79h recebem Cashback Turbo de até 50% sobre apostas perdidas, desfrutando de vantagens únicas que são atualizadas semanalmente para preservar a excitação e as possibilidades de vitória sempre ativas.",
+        title: "Promoções Imperdíveis na 79h.com",
+        desc: "Cadastre-se e receba 150 giros grátis, bônus dobrado no primeiro depósito e acesso ao Clube VIP. Toda semana, aproveite Cashback Turbo de até 50% nas apostas. As promoções mudam sempre, garantindo novidades e mais chances de ganhar.",
       },
     ],
   },
   "/promocoes": {
     meta: {
-      title: "79h Promocoes: Ganhe Bônus e Premios Especiais",
+      title: "79h Promocoes: Ganhe Bônus Diários e Rodadas Grátis!",
       description:
-        "Com as 79h promocoes você aproveita bônus imperdíveis e mais chances de ganhar. Entre no cassino online 79h e participe agora mesmo!",
+        "Aproveite as promocoes da 79h com giros grátis, apostas grátis e ofertas VIP. Receba bônus ao se cadastrar e jogue com saldo extra!",
     },
     h1: {
-      title: "79h Promocoes: Entre, Ative e Ganhe Bônus Especiais",
-      desc: "No cassino 79h, a diversão vai além dos jogos. As 79h promocoes são a forma mais prática de começar com saldo extra e ter mais oportunidades de ganhar. Assim que você faz login, encontra ofertas imperdíveis, como bônus de boas-vindas, promoções semanais e eventos exclusivos.<br/><br/>Participar é simples: escolha a promoção, siga as regras e aproveite os benefícios diretamente na sua conta. Além disso, as ofertas são válidas em diferentes tipos de jogos, garantindo diversão para todos os estilos de jogadores.<br/><br/>Aproveitar as 79h promocoes é estar um passo à frente. Ative agora mesmo e jogue com mais vantagens no melhor cassino online.",
+      title: "79h Promoções: Veja Todos os Bônus Ativos da Plataforma",
+      desc: "A seção de promoções da 79h oferece benefícios competitivos para novos e antigos usuários. Os bônus de boas-vindas são atrativos, incluindo giros grátis, cashback e créditos extras para jogos de cassino online e apostas esportivas.<br/><br/>Além disso, a plataforma conta com promoções diárias, campanhas sazonais e um programa VIP que recompensa os jogadores mais ativos com benefícios exclusivos.<br/><br/>As 79h promoções são atualizadas constantemente, garantindo novas oportunidades de ganhar mais em cada login. Se você busca vantagens reais, é aqui que começa.<br/><br/>",
     },
   },
   "/slots": {
     meta: {
-      title: "79h Slots: Diversão Garantida em Caça-Níqueis",
+      title: "79h Slots: Seus Jogos de Caça-Níqueis Favoritos Estão Aqui",
       description:
-        "Descubra os 79h Slots e jogue caça-níqueis de todos os tipos. Ganhe bônus, rodadas grátis e divirta-se no cassino online mais confiável.",
+        "Quer jogar slots de verdade? Na 79h tem caça-níqueis famosos, bônus, giros grátis e prêmios gigantes. Tudo fácil, rápido e direto do celular.",
     },
     h1: {
-      title: "79h Slots: A Melhor Experiência de Caça-Níqueis no Brasil",
-      desc: "Prepare-se para girar os rolos com os 79h Slots, onde a diversão não tem limites! Aqui você encontra uma seleção incrível de caça-níqueis online, com gráficos envolventes, sons realistas e muitas oportunidades de ganhar.<br/><br/>Os 79h Slots são feitos para todos: desde quem joga por diversão até quem busca grandes prêmios. Com bônus de boas-vindas, rodadas grátis e promoções semanais, cada giro é uma nova chance de ganhar.<br/><br/>Seguros, rápidos e disponíveis 24h, os 79h Slots podem ser jogados em qualquer dispositivo. Entre, escolha seu jogo favorito e descubra um mundo de entretenimento.",
+      title: "79h Slots: Jogue, Ganhe Bônus e Rodadas Grátis Hoje Mesmo",
+      desc: "Quer se divertir jogando caça-níqueis e ainda ganhar prêmios? Então você precisa conhecer os 79h Slots! A plataforma tem os jogos mais populares, com temas variados, bônus incríveis e chances reais de ganhar.<br/><br/>Você pode jogar direto do celular e ainda receber giros grátis, jackpots e promoções exclusivas para novos usuários. É só se cadastrar e começar a rodar!<br/><br/>Se você curte adrenalina, bônus e prêmios, os slots da 79h vão te surpreender.<br/><br/>",
     },
   },
   "/jogos": {
     meta: {
-      title: "79h Jogos: Entre Agora e Jogue Sem Limites",
+      title: "79h Jogos: Milhares de Prêmios em Slots e Apostas",
       description:
-        "Descubra os 79h Jogos, ative bônus e viva a emoção do cassino online. Slots, roleta e jackpots esperando por você no 79h.",
+        "Jogue os 79h Jogos e ganhe bônus diários! Slots online, roleta ao vivo, futebol, jackpots e muito mais com giros grátis e promoções.",
     },
     h1: {
-      title: "79h Jogos: Plataforma Completa de Cassino Online no Brasil",
-      desc: "Os 79h Jogos oferecem uma experiência completa para quem procura entretenimento online seguro e variado no Brasil. Dentro da plataforma, é possível jogar caça-níqueis, roleta, blackjack e diversos outros títulos populares. Cada jogo é desenvolvido com tecnologia moderna para garantir gráficos de alta qualidade e rodadas justas.<br/><br/>Além da variedade, o 79h disponibiliza bônus de boas-vindas e promoções semanais que aumentam o saldo dos jogadores, tornando a experiência ainda mais atrativa. Outro destaque é a facilidade de uso: tanto em computadores quanto em dispositivos móveis, os 79h Jogos funcionam de forma fluida e rápida.<br/><br/>Com uma interface amigável e atendimento dedicado, o 79h se consolidou como um dos cassinos online preferidos do público brasileiro. Jogue, explore novas opções e aproveite toda a segurança que a plataforma oferece.",
+      title: "79h Jogos: Cada Clique É Uma Nova Emoção com Recompensas Reais",
+      desc: "Na 79h, os jogos não são só passatempo — são momentos de pura adrenalina. A cada giro, uma chance de bônus. A cada aposta, uma possibilidade real de prêmio.<br/><br/>A plataforma oferece slots vibrantes, jogos de mesa clássicos, apostas ao vivo e promoções que realmente fazem a diferença.<br/><br/>Seja você fã de blackjack, futebol ao vivo ou jackpots, os 79h Jogos têm o que você procura. Tudo isso com suporte eficiente, navegação rápida no celular e aquele bônus que faz o jogo valer a pena.<br/><br/>",
     },
   },
   "/baixar": {
     meta: {
-      title: "Baixar 79h: Instale o App e Jogue Onde Estiver",
+      title: "Baixar 79h: O App de Jogos Online Que Você Vai Amar",
       description:
-        "Com o app 79h, você joga caça-níqueis, roleta e blackjack direto do seu celular. Baixe agora o apk 79h e aproveite bônus no cassino online!",
+        "Quer jogar no celular? Baixar o app 79h é simples! Com slots, roleta e apostas ao vivo, é diversão garantida com bônus direto no app.",
     },
     h1: {
-      title: "Baixar 79h: Viva a Emoção do Cassino Online no Seu Celular",
-      desc: "O 79h é mais do que um site: é uma experiência completa de cassino na palma da sua mão. Ao Baixar 79h, você leva para o seu celular os melhores jogos, como slots online, roleta ao vivo e blackjack com crupiês reais.<br/><br/>O app 79h oferece tudo o que os jogadores buscam: segurança, velocidade, bônus generosos e jogabilidade de alto nível. O apk 79h é atualizado constantemente, com novos jogos e melhorias de desempenho.<br/><br/>Com poucos toques, você instala e acessa uma plataforma com promoções exclusivas para quem usa o aplicativo. Seja no ônibus, em casa ou na pausa do trabalho — o cassino está sempre com você.<br/><br/>Baixe agora o 79h e descubra por que ele é um dos apps de cassino mais populares do Brasil.",
+      title: "Baixar 79h: Instale o App e Ganhe Bônus Direto no Celular",
+      desc: "Quer jogar onde quiser? É só baixar o app 79h e começar! Com ele, você tem acesso a caça-níqueis, apostas ao vivo, promoções diárias e bônus de boas-vindas exclusivos.<br/><br/>Tudo isso direto no celular, com poucos toques. O app é leve, seguro e ideal pra quem gosta de apostar com praticidade.<br/><br/>Baixe agora e aproveite a emoção do cassino no seu bolso. É rápido, grátis e cheio de prêmios esperando por você!<br/><br/>",
     },
     h2: [
       {
-        title: "Jogue com Liberdade – Baixe o App da 79h.com",
-        desc: "Leve a experiência 79h.com para qualquer lugar. Compatível com Android e iOS, o aplicativo oferece interface suave e funcionalidades completas para jogar em qualquer local. Nossa equipe de desenvolvimento trabalha continuamente para garantir que você aproveite a melhor experiência possível, com atualizações regulares e melhorias constantes.",
+        title: "Instale e Jogue Onde Quiser com o App 79h.com",
+        desc: "Leve a diversão da 79h.com para qualquer lugar! O app, disponível para Android e iOS, tem navegação fluida e todos os recursos para jogar no seu ritmo. Nossa equipe atualiza o aplicativo frequentemente para garantir novidades, estabilidade e a melhor experiência no seu celular.",
       },
     ],
   },
   "/sobre": {
     meta: {
-      title: "Sobre a 79h: Tudo o Que Você Precisa Saber Para Começar",
+      title: "Sobre a 79h: Quem Somos e Por Que Jogar com a Gente",
       description:
-        "Quer saber mais sobre a 79h? Descubra como funciona o cassino online, os tipos de jogos, slots, bônus e como jogar com segurança no celular.",
+        "Conheça mais sobre a 79h e descubra como nossos jogos, bônus e suporte criam a melhor experiência de cassino online direto no seu celular.",
     },
     h1: {
-      title: "Sobre a 79h: Uma Plataforma Completa de Cassino Online no Brasil",
-      desc: "Quando se fala em cassino online no Brasil, a 79h se destaca como uma das plataformas mais completas e seguras do mercado. Ao saber mais sobre a 79h, você descobre uma empresa focada em oferecer jogos de aposta com alta qualidade, desde slots modernos até roleta ao vivo e blackjack.<br/><br/>A plataforma é totalmente otimizada para dispositivos móveis, permitindo jogar com segurança a qualquer hora. Além disso, o cassino 79h oferece suporte ao cliente 24h, pagamentos rápidos e bônus promocionais para novos e antigos jogadores.<br/><br/>Sobre a 79h, vale destacar também o compromisso com a privacidade e a transparência. Tudo funciona de forma legal e confiável, o que atrai milhares de usuários em todo o país. Se você busca entretenimento digital com emoção e confiança, a 79h é a escolha certa.",
+      title: "Sobre a 79h: Conheça a Plataforma de Apostas e Cassino Mais Completa do Brasil",
+      desc: "A 79h é uma plataforma de entretenimento digital especializada em cassino online e apostas esportivas. Com atuação sólida no mercado brasileiro, o site oferece jogos de slots, roleta ao vivo, blackjack e apostas em eventos esportivos em tempo real.<br/><br/>A segurança é um dos pilares da marca, com sistema de criptografia avançado, pagamentos protegidos e suporte técnico 24h. A versão mobile do site garante acessibilidade e ótima performance em todos os dispositivos.<br/><br/>Além disso, novos jogadores recebem bônus de boas-vindas e participam de promoções recorrentes que tornam a experiência ainda mais vantajosa. Seja para jogar por diversão ou competir por prêmios reais, a 79h se destaca pela confiabilidade e variedade de opções.<br/><br/>",
     },
     h2: [
       {
-        title: "Descubra a 79h.com",
-        desc: "Plataforma líder no Brasil, a 79h.com disponibiliza slots, poker, apostas e promoções com total confiabilidade e atendimento em português. Nossa missão é criar uma experiência de entretenimento segura e protegida, sempre priorizando a satisfação e o bem-estar de nossos usuários.",
+        title: "Descubra Tudo Sobre a 79h.com",
+        desc: "A 79h.com é referência nacional em entretenimento online, oferecendo slots, apostas e promoções com total segurança. Nosso objetivo é proporcionar diversão com responsabilidade, atendimento em português e suporte sempre disponível.",
       },
       {
-        title: "Visão e Compromisso da 79h.com",
-        desc: "Nossa visão é unir diversão e segurança em um único ambiente digital. Trabalhamos para oferecer uma experiência inovadora, acessível e confiável para todos os nossos usuários. Acreditamos que tecnologia e entretenimento devem caminhar juntas, criando oportunidades únicas de diversão e recompensa.",
+        title: "Compromisso e Futuro da 79h.com",
+        desc: "Buscamos unir inovação, segurança e acessibilidade em um só lugar. Nossa missão é criar experiências únicas, com tecnologia de ponta e oportunidades para todos. Acreditamos que jogar deve ser seguro, divertido e recompensador.",
       },
     ],
   },
   "/registrar": {
     meta: {
-      title: "Registrar 79h: Crie Sua Conta e Jogue com Vantagem",
+      title: "Registrar 79h: Comece Agora e Ganhe Jogando",
       description:
-        "Quer apostar? Registrar 79h te dá bônus de entrada, apostas ao vivo, caça-níqueis e promoções diárias. Cadastre-se fácil no celular ou PC!",
+        "Registrar 79h leva segundos! Crie sua conta, receba bônus de boas-vindas e jogue cassino online, apostas e muito mais com suporte total.",
     },
     h1: {
-      title: "Registrar 79h: Cadastre-se em Minutos e Jogue com Bônus Exclusivos",
-      desc: "Quer começar a apostar com estilo? Registrar 79h é fácil, rápido e cheio de benefícios. Com apenas alguns cliques, você ativa seu bônus de boas-vindas e já pode entrar no mundo das apostas esportivas, caça-níqueis e roleta ao vivo.<br/><br/>A navegação na plataforma é simples, os jogos carregam rápido e o suporte está sempre disponível. Tudo funciona direto no celular, sem complicação.<br/><br/>Se você procura uma plataforma segura, divertida e com promoções frequentes, o 79h é a escolha certa. Cadastre-se e jogue com vantagem desde o início!",
+      title: "Registrar 79h: Crie Sua Conta com Segurança e Acesse o Melhor do Cassino Online",
+      desc: "O processo de registro na 79h foi desenvolvido para oferecer agilidade, praticidade e segurança. Ao registrar 79h, o usuário obtém acesso imediato a uma plataforma completa de jogos online, incluindo slots, roleta, apostas esportivas e muito mais.<br/><br/>O cadastro é gratuito e leva apenas alguns segundos. Basta preencher suas informações básicas e confirmar o e-mail. Após a ativação, o jogador já pode aproveitar bônus de boas-vindas, giros grátis e promoções diárias.<br/><br/>Além disso, a 79h garante total proteção dos dados, suporte ao cliente 24h e compatibilidade com dispositivos móveis. Ideal para quem busca uma experiência de jogo confiável, com variedade e alto desempenho.<br/><br/>Não perca tempo: registre-se agora e descubra um universo de entretenimento e recompensas.<br/><br/>",
     },
     h2: [
       {
-        title: "Como Criar Sua Conta na 79h.com",
-        desc: "Complete o registro em alguns minutos e comece sua diversão com os melhores jogos disponíveis. Aproveite as ofertas exclusivas para membros cadastrados. Nossa equipe de suporte permanece disponível para ajudar durante todo o processo, garantindo que sua jornada seja tranquila e gratificante.",
+        title: "Passo a Passo para Criar Sua Conta na 79h.com",
+        desc: "Cadastre-se em minutos e comece a jogar com os melhores títulos. Aproveite ofertas exclusivas para novos membros e conte com suporte dedicado em cada etapa do registro.",
       },
       {
-        title: "Por Que se Registrar na 79h.com",
-        desc: "Ao se registrar, você desbloqueia funcionalidades premium, ofertas personalizadas e prioridade em eventos especiais. Tudo isso em um ambiente digital seguro e moderno. Nossa plataforma disponibiliza ferramentas avançadas de controle e personalização, permitindo que você aproveite ao máximo cada momento de entretenimento.",
+        title: "Vantagens de se Registrar na 79h.com",
+        desc: "Ao criar sua conta, você desbloqueia recursos premium, promoções personalizadas e prioridade em eventos. Tudo isso em um ambiente seguro, com ferramentas para personalizar sua experiência e aproveitar cada momento.",
       },
     ],
   },
   "/suporte": {
     meta: {
-      title: "79h Suporte: Atendimento Rápido e Solução de Problemas",
+      title: "79h Suporte: Fale com a Gente Sempre que Precisar",
       description:
-        "Acesse o 79h Suporte e resolva dúvidas sobre login, cadastro, pagamentos e apostas. Atendimento 24h via chat, app ou e-mail. Plataforma segura.",
+        "Precisa de ajuda? O suporte 79h está online 24h com respostas rápidas via chat. Resolva login, bônus, pagamentos e mais, com agilidade.",
     },
     h1: {
-      title: "79h Suporte: Resolveu? Aqui Você Tem Resposta Rápida e Sem Complicação",
-      desc: "Se deu erro no login, esqueceu a senha, ou o bônus não caiu na conta, o 79h Suporte resolve na hora. O atendimento é rápido, funciona 24h e está sempre pronto pra te ajudar com qualquer problema.<br/><br/>Você pode chamar no chat, mandar mensagem pelo app ou acessar o FAQ com as respostas mais buscadas. Tudo isso direto do seu celular, sem enrolação.<br/><br/>No 79h, o suporte é parte do jogo — e a gente joga do seu lado.",
+      title: "79h Suporte: Atendimento 24h com Respostas Ágeis e Soluções Confiáveis",
+      desc: "O 79h Suporte foi desenvolvido para garantir que cada jogador tenha uma experiência segura, eficiente e livre de problemas. Com atendimento ao cliente disponível 24 horas por dia, é possível resolver rapidamente questões relacionadas a login, bônus, pagamentos, verificação de conta ou problemas técnicos.<br/><br/>A equipe de suporte está acessível via chat ao vivo, e-mail e central de ajuda, com atendimento humanizado e linguagem clara.<br/><br/>Seja você um novo usuário ou cliente experiente, o suporte 79h está preparado para oferecer assistência imediata, priorizando agilidade, segurança e total confidencialidade nas interações.<br/><br/>A confiança dos usuários começa com um suporte de qualidade. Fale com a gente a qualquer momento.",
     },
     h2: [
       {
-        title: "Suporte 24h da 79h.com",
-        desc: "Oferecemos assistência contínua em português, com uma equipe preparada para ajudar em qualquer dúvida relacionada à sua experiência na 79h.com. Nossos especialistas são treinados para resolver questões rapidamente e fornecer orientações claras sobre todos os aspectos da plataforma.",
+        title: "Atendimento 24 Horas na 79h.com",
+        desc: "Nossa equipe está sempre pronta para ajudar, em português, com qualquer dúvida sobre sua experiência na 79h.com. Receba respostas rápidas e orientações claras para aproveitar tudo da plataforma.",
       },
     ],
   },
   "/login": {
     meta: {
-      title: "79h Login: Entrar no Site e Apostar é Muito Fácil",
+      title: "79h Login: Acesse Sua Conta com Segurança",
       description:
-        "Com o 79h Login você entra fácil, aposta rápido e curte jogos online com bônus. Acesse pelo celular ou computador e comece a jogar agora!",
+        "Faça o 79h Login e entre com segurança para jogar slots, apostas e jogos ao vivo. Acesso rápido, plataforma estável e suporte ao usuário.",
     },
     h1: {
-      title: "79h Login: Entre Rápido e Aposte com Vantagens no Seu Celular",
-      desc: "Quer apostar agora mesmo? Com o 79h Login você entra em segundos e já pode acessar sua conta direto do celular ou computador. A navegação é rápida, o sistema é leve e você não perde tempo com complicações.<br/><br/>Depois de logado, é só escolher seu jogo favorito: futebol ao vivo, caça-níqueis, roleta ou blackjack — todos com promoções ativas e bônus especiais pra quem joga de verdade.<br/><br/>Esqueceu a senha? Sem stress: o 79h tem recuperação simples e suporte em português sempre pronto pra ajudar.",
+      title: "79h Login: Acesse com Segurança e Continue Sua Experiência de Jogo",
+      desc: "O 79h Login permite que você entre rapidamente em sua conta com total segurança. Com uma plataforma estável e compatível com todos os dispositivos, o acesso é simples e eficaz.<br/><br/>Ao fazer login, o usuário pode continuar de onde parou: slots com jackpots progressivos, apostas esportivas ao vivo, jogos de mesa e muito mais.<br/><br/>O sistema de autenticação da 79h garante a proteção dos dados pessoais e financeiros, e o suporte está disponível 24h caso haja qualquer problema de acesso.<br/><br/>Seja no celular ou no computador, o login é rápido, e o entretenimento começa em segundos. Entre agora e aproveite os bônus ativos na sua conta.<br/><br/>",
     },
     h2: [
       {
-        title: "Acesso Rápido e Seguro na 79h.com",
-        desc: "Entre em sua conta com poucos cliques. Simplesmente acesse o site oficial da 79h.com e utilize seu login para desbloquear todos os recursos disponíveis. Nossa plataforma utiliza tecnologia avançada de proteção para proteger seus dados e garantir que sua experiência seja sempre segura e confiável.",
+        title: "Entre com Segurança e Rapidez na 79h.com",
+        desc: "Acesse sua conta em segundos pelo site oficial da 79h.com. Com tecnologia de ponta, seus dados ficam protegidos e você aproveita todos os recursos com tranquilidade.",
       },
     ],
   },
@@ -332,32 +332,32 @@ export const gamesSection = {
 export const promotionCards = [
   {
     emoji: "🪙",
-    title: "Multiplicador de 150% até R$1.500",
-    desc: "Conquiste recompensa extraordinária durante investimento inicial na 79h.com incluindo vantagens personalizadas.",
+    title: "Multiplicador Especial de 150% até R$1.500",
+    desc: "Alcance recompensa fenomenal durante depósito inicial na 79h.com contendo benefícios customizados exclusivos personalizados.",
   },
   {
     emoji: "🕹️",
-    title: "Acima de 300 Rodadas Gratuitas",
-    desc: "Experimente jogadas ilimitadas através slots selecionados cuidadosamente pensando exclusivamente neste momento mágico.",
+    title: "Acima de 300 Rodadas Gratuitas Especiais",
+    desc: "Desfrute jogadas sem limites através caça-níqueis escolhidos meticulosamente considerando exclusivamente este instante especial único.",
   },
   {
     emoji: "🔁",
-    title: "Retorno de 10%",
-    desc: "Conquiste devolução instantânea através investimentos realizados inicialmente enquanto jogador recebendo gratificações adicionais.",
+    title: "Retorno Especial de 10%",
+    desc: "Consiga reembolso imediato através apostas feitas inicialmente enquanto participante obtendo premiações complementares extraordinárias.",
   },
   {
     emoji: "🥇",
-    title: "Premiação Especial",
-    desc: "Ingresse através competições exclusivas disputando gratificações incríveis semanalmente recebendo possibilidades extraordinárias premiadas.",
+    title: "Premiação Especial Exclusiva",
+    desc: "Participe através torneios únicos disputando gratificações fantásticas semanalmente recebendo possibilidades extraordinárias premiadas incríveis.",
   },
   {
     emoji: "🌟",
-    title: "Experiência Premium",
-    desc: "Desfrute benefícios exclusivos incluindo suporte personalizado garantindo gratificações especiais destinadas usuários preferenciais selecionados.",
+    title: "Experiência Premium Exclusiva",
+    desc: "Aproveite vantagens únicas contendo atendimento dedicado assegurando recompensas especiais destinadas membros preferenciais selecionados extraordinários.",
   },
   {
     emoji: "🎉",
-    title: "Gratificação Especial",
-    desc: "Ganhe gratificações surpreendentes através momentos comemorativos incluindo ocasiões especiais na 79h.com recebendo presentes extraordinários.",
+    title: "Gratificação Especial Surpreendente",
+    desc: "Conquiste premiações surpreendentes através momentos festivos contendo ocasiões especiais na 79h.com recebendo presentes extraordinários únicos.",
   },
 ];

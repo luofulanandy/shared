@@ -18,52 +18,52 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Experiências Táticas na 79h.com",
+    title: "Missões Táticas na 79h.com",
   },
   howToStartSteps: [
     {
-      title: "Escolha Sua Aventura Ideal",
-      desc: "Explore nosso catálogo exclusivo de experiências táticas da 79h.com e descubra uma aventura que desperte seu interesse.",
+      title: "Encontre Sua Trajetória Ideal",
+      desc: "Explore através coleção especial missões táticas via 79h.com descobrindo vivências despertando interesse imediatamente.",
     },
     {
-      title: "Personalize Seu Investimento",
-      desc: "Determine o montante do seu investimento através controles intuitivos disponíveis conforme suas possibilidades financeiras.",
+      title: "Defina Seu Investimento",
+      desc: "Configure montante aplicação usando painel natural disponível adequando-se fundos financeiros acessíveis.",
     },
     {
-      title: "Planeje e Conquiste",
-      desc: "Alcance objetivos utilizando ferramentas especializadas. Aplique comandos precisos através joystick conquistando vitórias extraordinárias.",
+      title: "Crie Táticas Vencedoras",
+      desc: "Atinga objetivos usando ferramentas especializadas. Use comandos exatos via aparelho conseguindo resultados impressionantes.",
     },
     {
-      title: "Maximize Seus Recursos",
-      desc: "Nossas aventuras disponibilizam power-ups extraordinários. Utilize-os estrategicamente garantindo vantagens multiplicadas!",
+      title: "Amplifique Seus Ativos",
+      desc: "Nossas vivências oferecem melhorias inovadoras. Use-as estrategicamente multiplicando vantagens consideravelmente!",
     },
     {
-      title: "Mergulhe na Aventura",
-      desc: "Contemple cenários deslumbrantes incluindo ambientação sonora criando momentos verdadeiramente memoráveis.",
+      title: "Vivencie Cada Instante",
+      desc: "Observe cenários impressionantes incluindo áudio envolvente proporcionando momentos realmente inesquecíveis.",
     },
     {
-      title: "Obtenha Gratificações",
-      desc: "Acompanhe instruções detalhadas através plataforma assegurando benefícios extraordinários instantaneamente.",
+      title: "Ganhe Prêmios",
+      desc: "Siga instruções completas via sistema garantindo benefícios impressionantes imediatamente.",
     },
     {
-      title: "Sucesso nas conquistas táticas!",
-      desc: "Aplicando estas recomendações, estará perfeitamente preparado explorando aventuras táticas na 79h.com.",
+      title: "Triunfos táticos esperam!",
+      desc: "Usando estas instruções, encontrará preparação ideal explorando missões táticas via 79h.com.",
     },
   ],
   cards: [
     {
       title:
-        "Explore o Universo: Conheça as Experiências Extraordinárias dos Aventureiros nos Desafios Táticos da 79h.com",
-      desc: `Descubra sensações incríveis experimentadas através milhares aventureiros desbravando desafios táticos na 79h.com! Participantes destacam ambientes deslumbrantes incluindo efeitos audiovisuais extraordinários transformando momentos individuais criando batalhas estratégicas memoráveis. Satisfação planejando movimentos conquistando recompensas surpreendentes incentiva aventureiros retornando constantemente descobrindo novidades. Disponibilizamos inúmeras possibilidades incluindo mecânicas revolucionárias atendendo diferentes preferências. Adicionalmente, gratificações exclusivas multiplicam entretenimento aumentando possibilidades vitoriosas significativamente. Aproveite oportunidades extraordinárias—integre-se comunidade 79h.com imediatamente descobrindo razões cativando inúmeros aventureiros através experiências táticas! Desenvolva estratégias personalizadas garantindo momentos verdadeiramente inesquecíveis!`,
+        "Explore Realidades: Descubra Vivências Únicas através Participantes Missões Táticas via 79h.com",
+      desc: `Vivencie sensações especiais compartilhadas através milhares participantes explorando missões táticas via 79h.com! Exploradores destacam cenários impressionantes incluindo recursos visuais extraordinários transformando momentos pessoais criando confrontos táticos memoráveis. Satisfação desenvolvendo ações conquistando prêmios impressionantes incentiva participantes retornando frequentemente descobrindo novidades. Oferecemos infinitas opções incluindo sistemas inovadores atendendo variadas preferências. Adicionalmente, benefícios únicos multiplicam diversão aumentando chances vencedoras consideravelmente. Aproveite oportunidades extraordinárias—junte-se comunidade 79h.com imediatamente descobrindo motivos cativando milhares participantes através vivências táticas! Desenvolva táticas personalizadas garantindo momentos realmente inesquecíveis!`,
     },
   ],
   promoCards: [
     {
       emoji: "🎯",
       title:
-        "Aventuras Táticas: Conquistas Extraordinárias através Desafios Estratégicos da 79h.com!",
-      desc: `Experiências táticas através Plataforma 79h.com proporcionam momentos únicos combinando estratégia entretenimento extraordinário. Aventureiros descobrem ambientes táticos impressionantes desenvolvendo movimentos estratégicos recebendo gratificações exclusivas personalizadas. Emoções surgem através jogabilidade inovadora exigindo precisão planejamento conquistando recompensas surpreendentes. Utilizando recursos audiovisuais revolucionários criamos experiências imersivas incentivando retornos constantes. Adicionalmente, 79h.com disponibiliza promoções extraordinárias através desafios táticos multiplicando chances vitoriosas significativamente. Participe descobrindo possibilidades conquistando recompensas extraordinárias através estratégias na Plataforma 79h.com!`,
-      button: "Inicie Aventuras Táticas Agora!",
+        "Missões Táticas: Conquistas Impressionantes através Vivências Estratégicas via 79h.com!",
+      desc: `Vivências táticas via Plataforma 79h.com proporcionam momentos especiais combinando estratégia diversão extraordinário. Participantes descobrem ambientes táticos impressionantes desenvolvendo ações estratégicas recebendo prêmios únicos personalizados. Emoções surgem através jogabilidade inovadora exigindo exatidão planejamento conquistando recompensas impressionantes. Usando recursos visuais revolucionários criamos vivências envolventes incentivando retornos frequentes. Adicionalmente, 79h.com oferece promoções extraordinárias via missões táticas multiplicando chances vencedoras consideravelmente. Participe descobrindo possibilidades conquistando prêmios extraordinários através estratégias na Plataforma 79h.com!`,
+      button: "Inicie Missões Táticas Agora!",
     },
   ],
 };

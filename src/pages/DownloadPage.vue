@@ -43,7 +43,7 @@
 
     <div class="space-y-6">
       <Card
-        v-for="({ title, desc, emoji }, index) in data.cards"
+        v-for="({ title, desc }, index) in data.cards"
         :key="title"
         class="bg-card rounded-lg shadow-md px-6 py-5"
       >
@@ -55,7 +55,7 @@
           <!-- Content: Takes remaining space -->
           <div class="flex flex-col text-left">
             <div class="">
-              <p>{{ emoji + " " + desc }}</p>
+              <p>{{ desc }}</p>
             </div>
           </div>
         </div>
@@ -138,121 +138,121 @@ const data = {
   list: [
     {
       emoji: "📱",
-      title: "Plataforma Exclusiva 79h.com",
-      desc: `Experimente sistema exclusivo através 79h.com proporcionando acesso integral experiências entretenimento funcionalidades disponíveis. Desenvolvido tecnologia avançada garantindo navegação fluida responsiva dispositivos móveis. Instale imediatamente levando diversão qualquer lugar!`,
+      title: "Sistema Único 79h.com",
+      desc: `Desfrute plataforma especializada via 79h.com oferecendo entrada completa aventuras diversão recursos acessíveis. Criado tecnologia moderna assegurando navegação suave adaptável aparelhos portáteis. Instale agora levando entretenimento onde estiver!`,
     },
     {
       emoji: "⚡",
-      title: "Configuração Instantânea Protegida",
-      desc: `Procedimento instalação através 79h.com apresenta simplicidade segurança absoluta. Rapidamente obtenha acesso completo plataforma incluindo experiências promoções extraordinárias. Sistema permanece atualizado proporcionando momentos memoráveis.`,
+      title: "Configuração Rápida Segura",
+      desc: `Processo instalação via 79h.com demonstra facilidade proteção total. Rapidamente obtenha entrada completa plataforma incluindo vivências ofertas especiais. Plataforma mantém-se modernizada proporcionando instantes inesquecíveis.`,
     },
     {
       emoji: "🎮",
-      title: "Experiências Adaptadas Dispositivos",
-      desc: `Aventuras através 79h.com permanecem otimizadas funcionando extraordinariamente smartphones tablets. Contemple ambientes deslumbrantes comandos intuitivos desempenho excepcional diferentes telas. Momentos móveis equivalem experiência computador!`,
+      title: "Aventuras Otimizadas Aparelhos",
+      desc: `Experiências via 79h.com continuam adaptadas funcionando perfeitamente celulares tablets. Contemple cenários impressionantes controles naturais performance extraordinária variadas telas. Momentos portáteis igualam vivência desktop!`,
     },
     {
       emoji: "💳",
-      title: "Transações Incorporadas",
-      desc: `Sistema 79h.com disponibiliza diversas alternativas pagamento contemplando PIX transferências cartões crédito instantâneas. Movimentações permanecem protegidas criptografia avançada garantindo segurança integral.`,
+      title: "Pagamentos Integrados",
+      desc: `Sistema 79h.com oferece múltiplas opções pagamento incluindo PIX envios cartões crédito imediatos. Transações permanecem seguras criptografia moderna garantindo proteção completa.`,
     },
     {
       emoji: "🎁",
-      title: "Gratificações Extraordinárias Aplicativo",
-      desc: `Participantes através 79h.com recebem benefícios extraordinários promoções exclusivas. Aproveite vantagens únicas disponibilizadas especialmente utilizando plataforma oficial móvel.`,
+      title: "Recompensas Especiais Aplicativo",
+      desc: `Usuários via 79h.com recebem vantagens especiais promoções únicas. Aproveite benefícios exclusivos disponibilizados especialmente usando plataforma oficial móvel.`,
     },
     {
       emoji: "🔒",
-      title: "Proteção Assegurada",
-      desc: `Plataforma 79h.com implementa mecanismos avançados protegendo informações movimentações completamente. Privacidade segurança representam compromissos fundamentais sistema.`,
+      title: "Segurança Garantida",
+      desc: `Plataforma 79h.com implementa sistemas avançados protegendo dados transações totalmente. Privacidade segurança representam prioridades essenciais sistema.`,
     },
   ],
   cards: [
     {
-      title: "Parâmetros Proteção",
-      desc: "Implemente verificação dupla configure alertas segurança protegendo perfil integralmente.",
+      title: "Configurações Proteção",
+      desc: "Configure verificação dupla estabeleça alertas segurança protegendo conta completamente.",
     },
     {
       title: "Autorizações Sistema",
-      desc: "Plataforma requisita exclusivamente permissões essenciais garantindo funcionamento proteção adequados.",
+      desc: "Plataforma solicita apenas permissões necessárias garantindo operação proteção adequadas.",
     },
     {
-      title: "Renovações Programadas",
-      desc: "Preserve sistema atualizado aproveitando recursos recentes melhorias implementadas constantemente.",
+      title: "Atualizações Automáticas",
+      desc: "Mantenha sistema modernizado aproveitando funcionalidades recentes aprimoramentos implementados constantemente.",
     },
     {
-      title: "Assistência Especializada",
-      desc: "Encontrando dificuldades equipe especializada permanece disponível ininterruptamente proporcionando suporte.",
+      title: "Auxílio Especializado",
+      desc: "Encontrando problemas equipe técnica permanece disponível continuamente oferecendo suporte.",
     },
   ],
-  iosInstructions: [
-    {
-      title: "Visite Portal Principal",
-      desc: "Utilize Safari navegando através portal oficial 79h.com iniciando procedimento instalação.",
-    },
-    {
-      title: "Selecione Instalação",
-      desc: "Pressione botão download confirmando procedimento quando solicitado dispositivo.",
-    },
-    {
-      title: "Autorize Procedimento",
-      desc: "Insira credenciais Apple utilize Touch/Face ID permitindo instalação sistema.",
-    },
-    {
-      title: "Acompanhe Transferência",
-      desc: "Sistema transferido instalado automaticamente através dispositivo iOS.",
-    },
-    {
-      title: "Execute Plataforma",
-      desc: "Completando instalação acesse sistema utilizando credenciais 79h.com.",
-    },
-  ],
-  androidInstructions: [
-    {
-      title: "Permita Instalações Externas",
-      desc: "Acesse Configurações Segurança ativando opção 'Fontes desconhecidas'.",
-    },
-    {
-      title: "Transfira Aplicativo",
-      desc: "Visite portal oficial 79h.com selecionando botão download Android.",
-    },
-    {
-      title: "Configure Sistema",
-      desc: "Execute arquivo APK transferido seguindo orientações apresentadas tela.",
-    },
-    {
-      title: "Libere Funcionalidades",
-      desc: "Aprove permissões solicitadas garantindo funcionamento adequado plataforma.",
-    },
-    {
-      title: "Inicie Experiência",
-      desc: "Execute sistema acesse conta aproveitando experiências promoções 79h.com!",
-    },
-  ],
-  features: [
-    {
-      title: "Visualização Adaptativa",
-      desc: "Interface flexível ajustando-se perfeitamente diferentes dimensões tela.",
-    },
-    {
-      title: "Desempenho Maximizado",
-      desc: "Programação refinada assegurando velocidade fluidez diferentes dispositivos.",
-    },
-    {
-      title: "Comunicações Instantâneas",
-      desc: "Obtenha informações promoções benefícios novidades tempo real.",
-    },
-    {
-      title: "Funcionalidade Desconectada",
-      desc: "Determinadas funções permanecem acessíveis independente conexão internet.",
-    },
-  ],
-  statistics: {
-    totalDownloads: "100,000+",
-    averageRating: "4.7/5",
-    activeUsers: "50,000+",
-    dailyLogins: "15,000+",
-  },
+  // iosInstructions: [
+  //   {
+  //     title: "Visite Portal Principal",
+  //     desc: "Utilize Safari navegando através portal oficial 79h.com iniciando procedimento instalação.",
+  //   },
+  //   {
+  //     title: "Selecione Instalação",
+  //     desc: "Pressione botão download confirmando procedimento quando solicitado dispositivo.",
+  //   },
+  //   {
+  //     title: "Autorize Procedimento",
+  //     desc: "Insira credenciais Apple utilize Touch/Face ID permitindo instalação sistema.",
+  //   },
+  //   {
+  //     title: "Acompanhe Transferência",
+  //     desc: "Sistema transferido instalado automaticamente através dispositivo iOS.",
+  //   },
+  //   {
+  //     title: "Execute Plataforma",
+  //     desc: "Completando instalação acesse sistema utilizando credenciais 79h.com.",
+  //   },
+  // ],
+  // androidInstructions: [
+  //   {
+  //     title: "Permita Instalações Externas",
+  //     desc: "Acesse Configurações Segurança ativando opção 'Fontes desconhecidas'.",
+  //   },
+  //   {
+  //     title: "Transfira Aplicativo",
+  //     desc: "Visite portal oficial 79h.com selecionando botão download Android.",
+  //   },
+  //   {
+  //     title: "Configure Sistema",
+  //     desc: "Execute arquivo APK transferido seguindo orientações apresentadas tela.",
+  //   },
+  //   {
+  //     title: "Libere Funcionalidades",
+  //     desc: "Aprove permissões solicitadas garantindo funcionamento adequado plataforma.",
+  //   },
+  //   {
+  //     title: "Inicie Experiência",
+  //     desc: "Execute sistema acesse conta aproveitando vivências promoções 79h.com!",
+  //   },
+  // ],
+  // features: [
+  //   {
+  //     title: "Visualização Adaptativa",
+  //     desc: "Interface flexível ajustando-se perfeitamente diferentes dimensões tela.",
+  //   },
+  //   {
+  //     title: "Desempenho Maximizado",
+  //     desc: "Programação refinada assegurando velocidade fluidez diferentes dispositivos.",
+  //   },
+  //   {
+  //     title: "Comunicações Instantâneas",
+  //     desc: "Obtenha informações promoções benefícios novidades tempo real.",
+  //   },
+  //   {
+  //     title: "Funcionalidade Desconectada",
+  //     desc: "Determinadas funções permanecem acessíveis independente conexão internet.",
+  //   },
+  // ],
+  // statistics: {
+  //   totalDownloads: "100,000+",
+  //   averageRating: "4.7/5",
+  //   activeUsers: "50,000+",
+  //   dailyLogins: "15,000+",
+  // },
 };
 const iosSections = [
   {

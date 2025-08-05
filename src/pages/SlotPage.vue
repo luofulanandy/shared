@@ -18,55 +18,55 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Aventuras Emocionantes na 79h.com",
+    title: "Vivências Interativas na 79h.com",
     heroImg: "/banner/img (1).jpg", // or the actual URL if you want to hardcode it
   },
   gridSection: {
-    title: "Entretenimento Garantido na 79h.com",
+    title: "Diversão Incrível na 79h.com",
   },
   howToStartSteps: [
     {
-      title: "Escolha Sua Jornada Perfeita",
-      desc: "Explore nosso acervo exclusivo através aventuras emocionantes da 79h.com descobrindo experiências cativantes instantaneamente.",
+      title: "Encontre Sua Aventura Perfeita",
+      desc: "Explore através coleção especial vivências interativas via 79h.com descobrindo opções cativantes imediatamente.",
     },
     {
-      title: "Determine Seu Investimento",
-      desc: "Personalize montante investido utilizando interface intuitiva disponível adequando-se possibilidades individuais.",
+      title: "Configure Seu Investimento",
+      desc: "Configure montante aplicação usando painel natural disponível adequando-se recursos pessoais.",
     },
     {
-      title: "Planeje Suas Conquistas",
-      desc: "Encontre recompensas utilizando mecanismos especializados. Aplique controles precisos através dispositivo alcançando resultados extraordinários.",
+      title: "Crie Táticas Vencedoras",
+      desc: "Encontre prêmios usando ferramentas especializadas. Use comandos exatos via aparelho alcançando resultados impressionantes.",
     },
     {
-      title: "Potencialize Seus Recursos",
-      desc: "Nossas aventuras disponibilizam power-ups extraordinários. Aplique-os estrategicamente multiplicando possibilidades vitoriosas!",
+      title: "Amplifique Seus Ativos",
+      desc: "Nossas vivências oferecem melhorias inovadoras. Use-as estrategicamente multiplicando possibilidades vencedoras!",
     },
     {
-      title: "Explore Cada Momento",
-      desc: "Contemple ambientes deslumbrantes incluindo sonorização imersiva proporcionando experiências verdadeiramente memoráveis.",
+      title: "Vivencie Cada Instante",
+      desc: "Observe cenários impressionantes incluindo áudio envolvente proporcionando vivências realmente inesquecíveis.",
     },
     {
-      title: "Conquiste Recompensas",
-      desc: "Acompanhe orientações detalhadas através sistema garantindo benefícios extraordinários instantaneamente.",
+      title: "Conquiste Prêmios",
+      desc: "Siga instruções completas via sistema garantindo benefícios impressionantes imediatamente.",
     },
     {
-      title: "Aventuras incríveis aguardam!",
-      desc: "Utilizando estas sugestões, encontrará perfeita preparação desbravando aventuras emocionantes na 79h.com.",
+      title: "Vivências incríveis esperam!",
+      desc: "Usando estas instruções, encontrará preparação ideal explorando vivências interativas via 79h.com.",
     },
   ],
   cards: [
     {
       title:
-        "Descubra Emoções: Explore Experiências Extraordinárias através Aventuras Emocionantes na 79h.com",
-      desc: `Experimente sensações únicas compartilhadas através inúmeros aventureiros desbravando possibilidades na 79h.com! Participantes destacam cenários deslumbrantes incluindo ambientação audiovisual extraordinária transformando momentos individuais criando jornadas épicas memoráveis. Adrenalina descobrindo tesouros extraordinários conquistando gratificações surpreendentes incentiva exploradores retornando constantemente vivenciando novidades. Disponibilizamos infinitas possibilidades incluindo sistemas revolucionários atendendo diferentes preferências. Adicionalmente, benefícios exclusivos multiplicam entretenimento aumentando chances vitoriosas significativamente. Aproveite oportunidades extraordinárias—integre-se comunidade 79h.com imediatamente descobrindo razões cativando inúmeros aventureiros através experiências únicas! Explore horizontes garantindo momentos verdadeiramente inesquecíveis!`,
+        "Explore Sensações: Descubra Vivências Únicas através Vivências Interativas na 79h.com",
+      desc: `Vivencie sensações especiais compartilhadas através milhares participantes explorando possibilidades via 79h.com! Exploradores destacam cenários impressionantes incluindo ambientação visual extraordinária transformando momentos pessoais criando jornadas épicas memoráveis. Adrenalina descobrindo tesouros extraordinários conquistando prêmios impressionantes incentiva exploradores retornando frequentemente vivenciando novidades. Oferecemos infinitas opções incluindo sistemas inovadores atendendo variadas preferências. Adicionalmente, benefícios únicos multiplicam diversão aumentando chances vencedoras consideravelmente. Aproveite oportunidades extraordinárias—junte-se comunidade 79h.com imediatamente descobrindo motivos cativando milhares participantes através vivências únicas! Explore horizontes garantindo momentos realmente inesquecíveis!`,
     },
   ],
   promoCards: [
     {
       emoji: "🎮",
-      title: "Descubra Horizontes: Conquistas Extraordinárias através Aventuras Emocionantes da 79h.com!",
-      desc: `Experimente sensações únicas através 79h.com, proporcionando momentos extraordinários descobrindo tesouros valiosos conquistando gratificações surpreendentes. Explore universos mágicos contemplando ambientes deslumbrantes incluindo sonorização imersiva desenvolvendo estratégias alcançando recompensas extraordinárias. Aproveite benefícios exclusivos disponibilizados unicamente através 79h.com atendendo aventureiros apaixonados. Inicie imediatamente: explore horizontes, supere expectativas conquistando vitórias memoráveis!`,
-      button: "Comece Aventuras Extraordinárias!",
+      title: "Explore Horizontes: Conquistas Impressionantes através Vivências Interativas da 79h.com!",
+      desc: `Vivencie sensações especiais via 79h.com, proporcionando momentos extraordinários descobrindo tesouros valiosos conquistando prêmios impressionantes. Explore universos mágicos contemplando ambientes impressionantes incluindo áudio envolvente desenvolvendo estratégias alcançando recompensas extraordinárias. Aproveite benefícios únicos oferecidos unicamente via 79h.com atendendo aventureiros apaixonados. Inicie imediatamente: explore horizontes, supere expectativas conquistando vitórias memoráveis!`,
+      button: "Inicie Vivências Extraordinárias!",
     },
   ],
 };
