@@ -29,6 +29,7 @@ declare module 'vue' {
     FeaturedGamesDescription: typeof import('./src/components/FeaturedGamesDescription.vue')['default']
     Footer: typeof import('./src/components/Footer.vue')['default']
     GameCard: typeof import('./src/components/GameCard.vue')['default']
+    GameCardList: typeof import('./src/components/GameCardList.vue')['default']
     GameCategory: typeof import('./src/components/GameCategory.vue')['default']
     GameList: typeof import('./src/components/GameList.vue')['default']
     GamesSection: typeof import('./src/components/variants/GamesSection.vue')['default']

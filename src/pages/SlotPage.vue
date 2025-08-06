@@ -5,7 +5,8 @@ import Card from "@/components/ui/card/Card.vue";
 import CardHeader from "@/components/ui/card/CardHeader.vue";
 import CardTitle from "@/components/ui/card/CardTitle.vue";
 import CardContent from "@/components/ui/card/CardContent.vue";
-import PromoCards from '@/components/PromoCards.vue';
+import PromoCards from "@/components/PromoCards.vue";
+import GameCardList from "@/components/GameCardList.vue";
 import { useCardList } from "@/composables/useCardList";
 import { useRouteBasedText } from "@/composables/useRouteBasedText";
 
@@ -64,7 +65,8 @@ const data = {
   promoCards: [
     {
       emoji: "🎮",
-      title: "Explore Novos Mundos: Conquistas Incríveis com Experiências Interativas da 68q.com!",
+      title:
+        "Explore Novos Mundos: Conquistas Incríveis com Experiências Interativas da 68q.com!",
       desc: `Desfrute de emoções especiais na 68q.com, vivenciando momentos extraordinários, descobrindo tesouros e conquistando prêmios valiosos. Explore universos mágicos, aprecie ambientes incríveis e sons envolventes, desenvolva estratégias e alcance recompensas únicas. Aproveite benefícios exclusivos oferecidos apenas na 68q.com, pensados para aventureiros apaixonados. Comece agora: explore novos horizontes, supere expectativas e conquiste vitórias memoráveis!`,
       button: "Comece Suas Experiências Extraordinárias!",
     },
@@ -78,47 +80,14 @@ const data = {
       <div class="page-wrap mx-auto flex flex-col px-4">
         <PromoSection :text="heroText" :textOnly="true" />
         <!-- Hero -->
-        <Hero imgUrl="/banner/banner-68q-2.jpg"  />
+        <Hero imgUrl="/banner/banner-68q-2.jpg" />
 
         <!-- Grid Container  -->
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">
           {{ data.gridSection.title }}
         </h2>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-          <div
-            v-for="({ imgUrl, title, tag, alt }, index) in list"
-            :key="index"
-            class="w-full max-w-[220px] bg-gradient-to-br from-primary/10 to-secondary/10 rounded-lg shadow border border-primary/20 overflow-hidden hover:scale-105 hover:shadow-xl transition-all duration-300 cursor-pointer flex flex-col mx-auto"
-          >
-            <div
-              class="relative flex items-center justify-center overflow-hidden h-50 bg-white"
-            >
-              <img
-                :src="imgUrl"
-                :alt="alt"
-                class="w-full h-full object-contain"
-              />
-              <span
-                v-if="tag"
-                class="absolute top-1 left-1 text-[10px] font-bold px-2 py-0.5 rounded-full shadow-md uppercase tracking-wide bg-primary"
-              >
-                {{ tag }}
-              </span>
-            </div>
-            <div class="flex-1 flex flex-col p-2 bg-white">
-              <div
-                class="text-xs font-extrabold text-primary mb-1 leading-tight"
-              >
-                {{ title }}
-              </div>
-              <Button
-                class="inline-block mt-auto text-white font-semibold py-1 px-2 rounded shadow hover:brightness-110 transition-colors duration-200 text-center text-xs"
-                @click="handleCardAction(index)"
-              >
-                Saiba Mais
-              </Button>
-            </div>
-          </div>
+          <GameCardList :list="list" @onClick="handleCardAction" />
         </div>
         <!-- Card - Promo -->
         <PromoCards :cards="data.promoCards" />
@@ -138,5 +107,4 @@ const data = {
   </div>
 </template>
 
-<style scoped>
-</style>
+<style scoped></style>
