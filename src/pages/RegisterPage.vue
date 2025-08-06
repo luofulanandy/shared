@@ -34,18 +34,18 @@ const cardList = [
     icon: "Sparkle",
     bg: "bg-primary",
     title:
-      "Benefícios Exclusivos ao se Registrar na 68q.com – Descubra Novas Oportunidades",
-    description: `Ao criar sua conta na 68q.com, você desbloqueia vantagens únicas e experiências inesquecíveis. Aproveite promoções personalizadas, participe de uma comunidade segura e tenha acesso a inovações constantes. Nossa equipe trabalha para garantir suporte dedicado e um ambiente protegido, tornando seu entretenimento mais tranquilo e confiável.
+      "Vantagens Exclusivas ao se Cadastrar na 68q.com – Descubra Novos Horizontes",
+    description: `Ao criar sua conta na 68q.com, você libera benefícios únicos e experiências inovadoras. Aproveite promoções personalizadas, faça parte de uma comunidade protegida e tenha acesso a novidades constantes. Nossa equipe garante suporte dedicado e um ambiente seguro, tornando seu entretenimento mais tranquilo e confiável.
 
-Além disso, usuários registrados recebem prioridade em lançamentos, eventos especiais e recursos avançados, podendo gerenciar preferências e personalizar sua experiência. Faça parte do universo 68q.com e aproveite tudo o que preparamos para você!`,
+Além disso, usuários cadastrados têm prioridade em lançamentos, eventos especiais e recursos avançados, podendo ajustar preferências e personalizar sua experiência. Faça parte do universo 68q.com e aproveite tudo o que preparamos para você!`,
     list: [
-      "Vantagens exclusivas e oportunidades únicas",
+      "Oportunidades únicas e vantagens exclusivas",
       "Participação em eventos e competições especiais",
       "Atendimento personalizado e suporte prioritário",
       "Ferramentas de proteção e gestão de conta",
-      "Comunidade unida em ambiente seguro",
+      "Comunidade unida em ambiente seguro e confiável",
     ],
-    button: "Crie sua Conta Agora",
+    button: "Cadastre-se Agora Mesmo",
     buttonClass: "font-semibold py-2 px-4 rounded-md text-left mt-4",
     cardClass:
       "bg-primary rounded-lg shadow-md px-6 py-5 text-left flex flex-col items-center text-left",
@@ -56,19 +56,19 @@ Além disso, usuários registrados recebem prioridade em lançamentos, eventos e
   {
     icon: "ShieldCheck",
     bg: "bg-white",
-    title: "Privacidade e Segurança Garantidas – 68q.com",
-    description: `Na 68q.com, sua privacidade é prioridade. Utilizamos tecnologia de ponta para proteger seus dados pessoais e financeiros, eliminando riscos e vulnerabilidades. O sistema conta com criptografia avançada, autenticação múltipla e monitoramento constante para prevenir qualquer atividade suspeita.
+    title: "Segurança e Privacidade Garantidas – 68q.com",
+    description: `Na 68q.com, sua privacidade é prioridade máxima. Utilizamos tecnologia de ponta para proteger seus dados pessoais e financeiros, eliminando riscos e vulnerabilidades. O sistema conta com criptografia avançada, autenticação múltipla e monitoramento constante para prevenir qualquer atividade suspeita.
 
 Seguimos normas internacionais de proteção de dados e garantimos total transparência no uso das informações. Nossa equipe está sempre disponível para esclarecer dúvidas e orientar sobre práticas seguras.
 
-Ao se registrar, confie na proteção da 68q.com e aproveite entretenimento com tranquilidade!`,
-    listTitle: "Recursos de segurança:",
+Ao se cadastrar, confie na proteção da 68q.com e aproveite entretenimento com tranquilidade!`,
+    listTitle: "Recursos de proteção:",
     list: [
       "Proteção total na transmissão de dados",
       "Verificação de identidade e autenticação",
       "Monitoramento contínuo de atividades",
       "Normas e regulamentação acessíveis",
-      "Equipe pronta para suporte imediato",
+      "Equipe pronta para suporte imediato e eficiente",
     ],
     button: "Veja Nossas Soluções de Segurança",
     buttonClass: "font-semibold py-2 px-4 rounded-md mt-4",
@@ -82,8 +82,8 @@ Ao se registrar, confie na proteção da 68q.com e aproveite entretenimento com 
   {
     icon: "UserPlus",
     bg: "bg-primary",
-    title: "Cadastro Rápido e Prático – 68q.com",
-    description: `Pensando em sua comodidade, a 68q.com oferece um processo de cadastro simples e instantâneo. Crie sua conta em poucos passos e comece a explorar todas as funcionalidades disponíveis. Solicitamos apenas informações essenciais, garantindo agilidade e segurança.
+    title: "Cadastro Ágil e Simples – 68q.com",
+    description: `Pensando em sua comodidade, a 68q.com oferece um processo de cadastro rápido e prático. Crie sua conta em poucos passos e comece a explorar todas as funcionalidades disponíveis. Solicitamos apenas informações essenciais, garantindo agilidade e segurança.
 
 A interface é intuitiva e adaptada para qualquer dispositivo, seja computador, tablet ou smartphone. Também é possível se registrar usando redes sociais ou e-mail, tornando tudo ainda mais fácil.
 
@@ -93,9 +93,9 @@ Nosso compromisso é eliminar barreiras e proporcionar uma experiência positiva
       "Cadastro instantâneo por redes sociais",
       "Compatível com todos os dispositivos",
       "Suporte disponível para dúvidas",
-      "Validação imediata do registro",
+      "Validação imediata do registro e acesso",
     ],
-    button: "Cadastre-se Agora",
+    button: "Registre-se Agora",
     buttonClass: "font-semibold py-2 px-6 rounded-md mt-6",
     cardClass:
       "bg-primary rounded-xl shadow-md px-8 py-8 flex flex-col items-center text-left",
@@ -107,8 +107,8 @@ Nosso compromisso é eliminar barreiras e proporcionar uma experiência positiva
     icon: "Gift",
     bg: "bg-white",
     title:
-      "Promoções e Recompensas Especiais – 68q.com para Usuários Registrados",
-    description: `Ao se registrar na 68q.com, você tem acesso imediato a promoções exclusivas e recompensas incríveis. Aproveite benefícios pensados para iniciantes, participe de programas de fidelidade e receba novidades constantemente.
+      "Promoções e Recompensas Especiais – 68q.com para Usuários Cadastrados",
+    description: `Ao se cadastrar na 68q.com, você tem acesso imediato a promoções exclusivas e recompensas incríveis. Aproveite benefícios pensados para iniciantes, participe de programas de fidelidade e receba novidades constantemente.
 
 Fique atento aos comunicados para não perder nenhuma oportunidade. Usuários ativos participam automaticamente de competições e programas de reconhecimento, acumulando pontos que podem ser trocados por prêmios.
 
@@ -116,11 +116,11 @@ Convide amigos para a 68q.com e multiplique suas vantagens! Aqui, cada usuário 
     features: [
       {
         title: "Recompensas Especiais",
-        desc: "Ganhe bônus na primeira movimentação e aumente suas chances de ganhar.",
+        desc: "Ganhe bônus na primeira movimentação e aumente suas chances de ganhar prêmios.",
       },
       {
         title: "Retornos Frequentes",
-        desc: "Parte dos investimentos retorna semanalmente, prolongando a diversão.",
+        desc: "Parte dos investimentos retorna semanalmente, prolongando a diversão e as oportunidades.",
       },
       {
         title: "Reconhecimento Ativo",
@@ -128,7 +128,7 @@ Convide amigos para a 68q.com e multiplique suas vantagens! Aqui, cada usuário 
       },
       {
         title: "Oportunidades Exclusivas",
-        desc: "Acesse promoções e vantagens criadas para usuários cadastrados.",
+        desc: "Acesse promoções e vantagens criadas para usuários cadastrados e ativos.",
       },
     ],
     button: "Veja Todas as Vantagens",
