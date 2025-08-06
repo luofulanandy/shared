@@ -34,7 +34,6 @@ import Card from '@/components/ui/card/Card.vue';
 import CardHeader from '@/components/ui/card/CardHeader.vue';
 import CardContent from '@/components/ui/card/CardContent.vue';
 import CardTitle from '@/components/ui/card/CardTitle.vue';
-import { defineProps } from 'vue';
 
 defineProps<{ cards: Array<{ emoji: string; title: string; desc: string; button: string }> }>();
 </script> 
