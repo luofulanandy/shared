@@ -18,15 +18,15 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Vivências Inovadoras na 79h.com",
+    title: "Vivências Inovadoras na 68q.com",
   },
   gridSection: {
-    title: "Entretenimento Incrível na 79h.com",
+    title: "Entretenimento Incrível na 68q.com",
   },
   howToStartSteps: [
     {
       title: "Encontre Sua Trajetória Ideal",
-      desc: "Explore universo inovador via 79h.com incluindo 'Master Conquest' também 'Rush Victory'. Cada vivência proporciona instantes especiais contemplando cenários impressionantes. Encontre aventuras adaptadas preferências pessoais, independente conhecimento prévio. Analise informações completas selecionando opção perfeitamente adequada.",
+      desc: "Explore universo inovador via 68q.com incluindo 'Master Conquest' também 'Rush Victory'. Cada vivência proporciona instantes especiais contemplando cenários impressionantes. Encontre aventuras adaptadas preferências pessoais, independente conhecimento prévio. Analise informações completas selecionando opção perfeitamente adequada.",
     },
     {
       title: "Configure Seu Investimento",
@@ -38,42 +38,42 @@ const data = {
     },
     {
       title: "Amplifique Seus Ativos",
-      desc: "Vivências inovadoras via 79h.com oferecem benefícios únicos incluindo melhorias. Recursos multiplicam conquistas potencializando resultados consideravelmente. Use vantagens estrategicamente alcançando objetivos extraordinários.",
+      desc: "Vivências inovadoras via 68q.com oferecem benefícios únicos incluindo melhorias. Recursos multiplicam conquistas potencializando resultados consideravelmente. Use vantagens estrategicamente alcançando objetivos extraordinários.",
     },
     {
       title: "Explore Horizontes Infinitos",
-      desc: "Observe cenários impressionantes incluindo áudio envolvente proporcionando instantes realmente inesquecíveis. Integre-se completamente universo inovador via 79h.com.",
+      desc: "Observe cenários impressionantes incluindo áudio envolvente proporcionando instantes realmente inesquecíveis. Integre-se completamente universo inovador via 68q.com.",
     },
     {
       title: "Conquiste Prêmios",
-      desc: "Siga instruções completas via plataforma garantindo recompensas imediatamente. 79h.com oferece métodos diversos transferências. Observe critérios estabelecidos períodos determinados.",
+      desc: "Siga instruções completas via plataforma garantindo recompensas imediatamente. 68q.com oferece métodos diversos transferências. Observe critérios estabelecidos períodos determinados.",
     },
     {
       title: "Conquistas Impressionantes Esperam!",
-      desc: "Aplicando estas instruções, encontrará preparação ideal explorando vivências inovadoras via 79h.com. Explore possibilidades superando expectativas. Sucesso acompanhará jornada!",
+      desc: "Aplicando estas instruções, encontrará preparação ideal explorando vivências inovadoras via 68q.com. Explore possibilidades superando expectativas. Sucesso acompanhará jornada!",
     },
   ],
   cards: [
     {
       title:
-        "Descubra Sensações: Explore Motivos Cativando Participantes através Vivências Inovadoras na 79h.com",
-      desc: `Adentre dimensão extraordinária proporcionando emoções infinitas! Vivências inovadoras via 79h.com conquistaram incontáveis participantes contemplando ambientes impressionantes incluindo áudio envolvente transportando aventureiros criando cenários épicos memoráveis. Instantes pessoais proporcionam descobertas especiais repletas possibilidades extraordinárias conquistando recompensas impressionantes alcançando objetivos valiosos rendendo prêmios incríveis. Comunidade participativa permanece disponível compartilhando conhecimentos vivências tornando vivência realmente envolvente. Adicionalmente benefícios únicos multiplicam possibilidades vencedoras transformando sessões particulares momentos inesquecíveis. Aproveite oportunidade integrando-se universo extraordinário: participe 79h.com explore vivências inovadoras disponíveis descobrindo motivos cativando incontáveis participantes através plataforma! Mergulhe profundamente aproveitando instantes repletos surpresas conquistas memoráveis!`,
+        "Descubra Sensações: Explore Motivos Cativando Participantes através Vivências Inovadoras na 68q.com",
+      desc: `Adentre dimensão extraordinária proporcionando emoções infinitas! Vivências inovadoras via 68q.com conquistaram incontáveis participantes contemplando ambientes impressionantes incluindo áudio envolvente transportando aventureiros criando cenários épicos memoráveis. Instantes pessoais proporcionam descobertas especiais repletas possibilidades extraordinárias conquistando recompensas impressionantes alcançando objetivos valiosos rendendo prêmios incríveis. Comunidade participativa permanece disponível compartilhando conhecimentos vivências tornando vivência realmente envolvente. Adicionalmente benefícios únicos multiplicam possibilidades vencedoras transformando sessões particulares momentos inesquecíveis. Aproveite oportunidade integrando-se universo extraordinário: participe 68q.com explore vivências inovadoras disponíveis descobrindo motivos cativando incontáveis participantes através plataforma! Mergulhe profundamente aproveitando instantes repletos surpresas conquistas memoráveis!`,
     },
     {
       title: "Sistemas Inovadores - Tecnologia Moderna",
-      desc: `Vivências inovadoras via 79h.com implementam sistemas inovadores elevando instantes dimensões extraordinárias. Usando processamentos modernos movimentações realistas inteligência computacional sofisticada cada interação proporciona sensações autênticas envolventes. Tecnologia implementada assegura instantes especiais oferecendo desafios adaptativos acompanhando preferências pessoais.`,
+      desc: `Vivências inovadoras via 68q.com implementam sistemas inovadores elevando instantes dimensões extraordinárias. Usando processamentos modernos movimentações realistas inteligência computacional sofisticada cada interação proporciona sensações autênticas envolventes. Tecnologia implementada assegura instantes especiais oferecendo desafios adaptativos acompanhando preferências pessoais.`,
     },
     {
       title: "Participantes Unidos - Compartilhando Conquistas",
-      desc: `Integre-se comunidade extraordinária reunindo aventureiros apaixonados emoções adrenalina. Via 79h.com compartilhe conhecimentos participe discussões desenvolva parcerias diferentes participantes. Interações multiplicam possibilidades proporcionando dimensões adicionais criando conexões duradouras amizades verdadeiras.`,
+      desc: `Integre-se comunidade extraordinária reunindo aventureiros apaixonados emoções adrenalina. Via 68q.com compartilhe conhecimentos participe discussões desenvolva parcerias diferentes participantes. Interações multiplicam possibilidades proporcionando dimensões adicionais criando conexões duradouras amizades verdadeiras.`,
     },
   ],
   promoCards: [
     {
       emoji: "⚡",
       title:
-        "Descubra Horizontes: Conquistas Impressionantes através Vivências Inovadoras na 79h.com!",
-      desc: `Prepare-se vivenciando instantes inesquecíveis através vivências inovadoras 79h.com proporcionando oportunidades especiais alcançando objetivos valiosos conquistando recompensas impressionantes. Sinta-se protagonista extraordinário explorando ambientes impressionantes contemplando áudio realista multiplicando sensações autênticas. Use habilidades estratégias alcançando prêmios extraordinários aproveitando benefícios únicos oferecidos unicamente via 79h.com atendendo aventureiros apaixonados. Inicie imediatamente: descubra horizontes supere limites celebre conquistas memoráveis! Aqui instantes proporcionam oportunidades superando expectativas alcançando posição destacada participantes extraordinários!`,
+        "Descubra Horizontes: Conquistas Impressionantes através Vivências Inovadoras na 68q.com!",
+      desc: `Prepare-se vivenciando instantes inesquecíveis através vivências inovadoras 68q.com proporcionando oportunidades especiais alcançando objetivos valiosos conquistando recompensas impressionantes. Sinta-se protagonista extraordinário explorando ambientes impressionantes contemplando áudio realista multiplicando sensações autênticas. Use habilidades estratégias alcançando prêmios extraordinários aproveitando benefícios únicos oferecidos unicamente via 68q.com atendendo aventureiros apaixonados. Inicie imediatamente: descubra horizontes supere limites celebre conquistas memoráveis! Aqui instantes proporcionam oportunidades superando expectativas alcançando posição destacada participantes extraordinários!`,
       button: "Inicie Vivências Conquistando Recompensas!",
     },
   ],
@@ -86,7 +86,7 @@ const data = {
       <div class="page-wrap mx-auto flex flex-col px-4">
         <PromoSection :text="heroText" :textOnly="true" />
         <!-- Hero -->
-        <Hero imgUrl="/banner/banner-79h-3.jpg" />
+        <Hero imgUrl="/banner/banner-68q-3.jpg" />
 
         <!-- Grid Container  -->
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">

@@ -18,12 +18,12 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Missões Táticas na 79h.com",
+    title: "Missões Táticas na 68q.com",
   },
   howToStartSteps: [
     {
       title: "Encontre Sua Trajetória Ideal",
-      desc: "Explore através coleção especial missões táticas via 79h.com descobrindo vivências despertando interesse imediatamente.",
+      desc: "Explore através coleção especial missões táticas via 68q.com descobrindo vivências despertando interesse imediatamente.",
     },
     {
       title: "Defina Seu Investimento",
@@ -47,22 +47,22 @@ const data = {
     },
     {
       title: "Triunfos táticos esperam!",
-      desc: "Usando estas instruções, encontrará preparação ideal explorando missões táticas via 79h.com.",
+      desc: "Usando estas instruções, encontrará preparação ideal explorando missões táticas via 68q.com.",
     },
   ],
   cards: [
     {
       title:
-        "Explore Realidades: Descubra Vivências Únicas através Participantes Missões Táticas via 79h.com",
-      desc: `Vivencie sensações especiais compartilhadas através milhares participantes explorando missões táticas via 79h.com! Exploradores destacam cenários impressionantes incluindo recursos visuais extraordinários transformando momentos pessoais criando confrontos táticos memoráveis. Satisfação desenvolvendo ações conquistando prêmios impressionantes incentiva participantes retornando frequentemente descobrindo novidades. Oferecemos infinitas opções incluindo sistemas inovadores atendendo variadas preferências. Adicionalmente, benefícios únicos multiplicam diversão aumentando chances vencedoras consideravelmente. Aproveite oportunidades extraordinárias—junte-se comunidade 79h.com imediatamente descobrindo motivos cativando milhares participantes através vivências táticas! Desenvolva táticas personalizadas garantindo momentos realmente inesquecíveis!`,
+        "Explore Realidades: Descubra Vivências Únicas através Participantes Missões Táticas via 68q.com",
+      desc: `Vivencie sensações especiais compartilhadas através milhares participantes explorando missões táticas via 68q.com! Exploradores destacam cenários impressionantes incluindo recursos visuais extraordinários transformando momentos pessoais criando confrontos táticos memoráveis. Satisfação desenvolvendo ações conquistando prêmios impressionantes incentiva participantes retornando frequentemente descobrindo novidades. Oferecemos infinitas opções incluindo sistemas inovadores atendendo variadas preferências. Adicionalmente, benefícios únicos multiplicam diversão aumentando chances vencedoras consideravelmente. Aproveite oportunidades extraordinárias—junte-se comunidade 68q.com imediatamente descobrindo motivos cativando milhares participantes através vivências táticas! Desenvolva táticas personalizadas garantindo momentos realmente inesquecíveis!`,
     },
   ],
   promoCards: [
     {
       emoji: "🎯",
       title:
-        "Missões Táticas: Conquistas Impressionantes através Vivências Estratégicas via 79h.com!",
-      desc: `Vivências táticas via Plataforma 79h.com proporcionam momentos especiais combinando estratégia diversão extraordinário. Participantes descobrem ambientes táticos impressionantes desenvolvendo ações estratégicas recebendo prêmios únicos personalizados. Emoções surgem através jogabilidade inovadora exigindo exatidão planejamento conquistando recompensas impressionantes. Usando recursos visuais revolucionários criamos vivências envolventes incentivando retornos frequentes. Adicionalmente, 79h.com oferece promoções extraordinárias via missões táticas multiplicando chances vencedoras consideravelmente. Participe descobrindo possibilidades conquistando prêmios extraordinários através estratégias na Plataforma 79h.com!`,
+        "Missões Táticas: Conquistas Impressionantes através Vivências Estratégicas via 68q.com!",
+      desc: `Vivências táticas via Plataforma 68q.com proporcionam momentos especiais combinando estratégia diversão extraordinário. Participantes descobrem ambientes táticos impressionantes desenvolvendo ações estratégicas recebendo prêmios únicos personalizados. Emoções surgem através jogabilidade inovadora exigindo exatidão planejamento conquistando recompensas impressionantes. Usando recursos visuais revolucionários criamos vivências envolventes incentivando retornos frequentes. Adicionalmente, 68q.com oferece promoções extraordinárias via missões táticas multiplicando chances vencedoras consideravelmente. Participe descobrindo possibilidades conquistando prêmios extraordinários através estratégias na Plataforma 68q.com!`,
       button: "Inicie Missões Táticas Agora!",
     },
   ],
@@ -75,11 +75,11 @@ const data = {
       <PromoSection :text="heroText" :textOnly="true" />
 
       <!-- Hero -->
-      <Hero imgUrl="/banner/banner-79h-1.jpg" />
+      <Hero imgUrl="/banner/banner-68q-1.jpg" />
 
       <!-- Grid Container  -->
       <h2 class="text-3xl font-bold mb-8 text-center text-primary">
-        Jogue na 79h.com
+        Jogue na 68q.com
       </h2>
       <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
         <div

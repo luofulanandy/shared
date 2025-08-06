@@ -34,10 +34,10 @@ const cardList = [
     icon: "Sparkle",
     bg: "bg-primary",
     title:
-      "Benefícios Exclusivos ao se Registrar na 79h.com – Descubra Novas Oportunidades",
-    description: `Ao criar sua conta na 79h.com, você desbloqueia vantagens únicas e experiências inesquecíveis. Aproveite promoções personalizadas, participe de uma comunidade segura e tenha acesso a inovações constantes. Nossa equipe trabalha para garantir suporte dedicado e um ambiente protegido, tornando seu entretenimento mais tranquilo e confiável.
+      "Benefícios Exclusivos ao se Registrar na 68q.com – Descubra Novas Oportunidades",
+    description: `Ao criar sua conta na 68q.com, você desbloqueia vantagens únicas e experiências inesquecíveis. Aproveite promoções personalizadas, participe de uma comunidade segura e tenha acesso a inovações constantes. Nossa equipe trabalha para garantir suporte dedicado e um ambiente protegido, tornando seu entretenimento mais tranquilo e confiável.
 
-Além disso, usuários registrados recebem prioridade em lançamentos, eventos especiais e recursos avançados, podendo gerenciar preferências e personalizar sua experiência. Faça parte do universo 79h.com e aproveite tudo o que preparamos para você!`,
+Além disso, usuários registrados recebem prioridade em lançamentos, eventos especiais e recursos avançados, podendo gerenciar preferências e personalizar sua experiência. Faça parte do universo 68q.com e aproveite tudo o que preparamos para você!`,
     list: [
       "Vantagens exclusivas e oportunidades únicas",
       "Participação em eventos e competições especiais",
@@ -56,12 +56,12 @@ Além disso, usuários registrados recebem prioridade em lançamentos, eventos e
   {
     icon: "ShieldCheck",
     bg: "bg-white",
-    title: "Privacidade e Segurança Garantidas – 79h.com",
-    description: `Na 79h.com, sua privacidade é prioridade. Utilizamos tecnologia de ponta para proteger seus dados pessoais e financeiros, eliminando riscos e vulnerabilidades. O sistema conta com criptografia avançada, autenticação múltipla e monitoramento constante para prevenir qualquer atividade suspeita.
+    title: "Privacidade e Segurança Garantidas – 68q.com",
+    description: `Na 68q.com, sua privacidade é prioridade. Utilizamos tecnologia de ponta para proteger seus dados pessoais e financeiros, eliminando riscos e vulnerabilidades. O sistema conta com criptografia avançada, autenticação múltipla e monitoramento constante para prevenir qualquer atividade suspeita.
 
 Seguimos normas internacionais de proteção de dados e garantimos total transparência no uso das informações. Nossa equipe está sempre disponível para esclarecer dúvidas e orientar sobre práticas seguras.
 
-Ao se registrar, confie na proteção da 79h.com e aproveite entretenimento com tranquilidade!`,
+Ao se registrar, confie na proteção da 68q.com e aproveite entretenimento com tranquilidade!`,
     listTitle: "Recursos de segurança:",
     list: [
       "Proteção total na transmissão de dados",
@@ -82,8 +82,8 @@ Ao se registrar, confie na proteção da 79h.com e aproveite entretenimento com 
   {
     icon: "UserPlus",
     bg: "bg-primary",
-    title: "Cadastro Rápido e Prático – 79h.com",
-    description: `Pensando em sua comodidade, a 79h.com oferece um processo de cadastro simples e instantâneo. Crie sua conta em poucos passos e comece a explorar todas as funcionalidades disponíveis. Solicitamos apenas informações essenciais, garantindo agilidade e segurança.
+    title: "Cadastro Rápido e Prático – 68q.com",
+    description: `Pensando em sua comodidade, a 68q.com oferece um processo de cadastro simples e instantâneo. Crie sua conta em poucos passos e comece a explorar todas as funcionalidades disponíveis. Solicitamos apenas informações essenciais, garantindo agilidade e segurança.
 
 A interface é intuitiva e adaptada para qualquer dispositivo, seja computador, tablet ou smartphone. Também é possível se registrar usando redes sociais ou e-mail, tornando tudo ainda mais fácil.
 
@@ -107,12 +107,12 @@ Nosso compromisso é eliminar barreiras e proporcionar uma experiência positiva
     icon: "Gift",
     bg: "bg-white",
     title:
-      "Promoções e Recompensas Especiais – 79h.com para Usuários Registrados",
-    description: `Ao se registrar na 79h.com, você tem acesso imediato a promoções exclusivas e recompensas incríveis. Aproveite benefícios pensados para iniciantes, participe de programas de fidelidade e receba novidades constantemente.
+      "Promoções e Recompensas Especiais – 68q.com para Usuários Registrados",
+    description: `Ao se registrar na 68q.com, você tem acesso imediato a promoções exclusivas e recompensas incríveis. Aproveite benefícios pensados para iniciantes, participe de programas de fidelidade e receba novidades constantemente.
 
 Fique atento aos comunicados para não perder nenhuma oportunidade. Usuários ativos participam automaticamente de competições e programas de reconhecimento, acumulando pontos que podem ser trocados por prêmios.
 
-Convide amigos para a 79h.com e multiplique suas vantagens! Aqui, cada usuário é valorizado e recebe benefícios que tornam o entretenimento ainda mais vantajoso.`,
+Convide amigos para a 68q.com e multiplique suas vantagens! Aqui, cada usuário é valorizado e recebe benefícios que tornam o entretenimento ainda mais vantajoso.`,
     features: [
       {
         title: "Recompensas Especiais",
@@ -124,7 +124,7 @@ Convide amigos para a 79h.com e multiplique suas vantagens! Aqui, cada usuário 
       },
       {
         title: "Reconhecimento Ativo",
-        desc: "Acumule pontos e troque por prêmios exclusivos na 79h.com.",
+        desc: "Acumule pontos e troque por prêmios exclusivos na 68q.com.",
       },
       {
         title: "Oportunidades Exclusivas",

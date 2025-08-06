@@ -138,33 +138,33 @@ const data = {
   list: [
     {
       emoji: "📱",
-      title: "Sistema Único 79h.com",
-      desc: `Desfrute plataforma especializada via 79h.com oferecendo entrada completa aventuras diversão recursos acessíveis. Criado tecnologia moderna assegurando navegação suave adaptável aparelhos portáteis. Instale agora levando entretenimento onde estiver!`,
+      title: "Sistema Único 68q.com",
+      desc: `Desfrute plataforma especializada via 68q.com oferecendo entrada completa aventuras diversão recursos acessíveis. Criado tecnologia moderna assegurando navegação suave adaptável aparelhos portáteis. Instale agora levando entretenimento onde estiver!`,
     },
     {
       emoji: "⚡",
       title: "Configuração Rápida Segura",
-      desc: `Processo instalação via 79h.com demonstra facilidade proteção total. Rapidamente obtenha entrada completa plataforma incluindo vivências ofertas especiais. Plataforma mantém-se modernizada proporcionando instantes inesquecíveis.`,
+      desc: `Processo instalação via 68q.com demonstra facilidade proteção total. Rapidamente obtenha entrada completa plataforma incluindo vivências ofertas especiais. Plataforma mantém-se modernizada proporcionando instantes inesquecíveis.`,
     },
     {
       emoji: "🎮",
       title: "Aventuras Otimizadas Aparelhos",
-      desc: `Experiências via 79h.com continuam adaptadas funcionando perfeitamente celulares tablets. Contemple cenários impressionantes controles naturais performance extraordinária variadas telas. Momentos portáteis igualam vivência desktop!`,
+      desc: `Experiências via 68q.com continuam adaptadas funcionando perfeitamente celulares tablets. Contemple cenários impressionantes controles naturais performance extraordinária variadas telas. Momentos portáteis igualam vivência desktop!`,
     },
     {
       emoji: "💳",
       title: "Pagamentos Integrados",
-      desc: `Sistema 79h.com oferece múltiplas opções pagamento incluindo PIX envios cartões crédito imediatos. Transações permanecem seguras criptografia moderna garantindo proteção completa.`,
+      desc: `Sistema 68q.com oferece múltiplas opções pagamento incluindo PIX envios cartões crédito imediatos. Transações permanecem seguras criptografia moderna garantindo proteção completa.`,
     },
     {
       emoji: "🎁",
       title: "Recompensas Especiais Aplicativo",
-      desc: `Usuários via 79h.com recebem vantagens especiais promoções únicas. Aproveite benefícios exclusivos disponibilizados especialmente usando plataforma oficial móvel.`,
+      desc: `Usuários via 68q.com recebem vantagens especiais promoções únicas. Aproveite benefícios exclusivos disponibilizados especialmente usando plataforma oficial móvel.`,
     },
     {
       emoji: "🔒",
       title: "Segurança Garantida",
-      desc: `Plataforma 79h.com implementa sistemas avançados protegendo dados transações totalmente. Privacidade segurança representam prioridades essenciais sistema.`,
+      desc: `Plataforma 68q.com implementa sistemas avançados protegendo dados transações totalmente. Privacidade segurança representam prioridades essenciais sistema.`,
     },
   ],
   cards: [
@@ -188,7 +188,7 @@ const data = {
   // iosInstructions: [
   //   {
   //     title: "Visite Portal Principal",
-  //     desc: "Utilize Safari navegando através portal oficial 79h.com iniciando procedimento instalação.",
+  //     desc: "Utilize Safari navegando através portal oficial 68q.com iniciando procedimento instalação.",
   //   },
   //   {
   //     title: "Selecione Instalação",
@@ -204,7 +204,7 @@ const data = {
   //   },
   //   {
   //     title: "Execute Plataforma",
-  //     desc: "Completando instalação acesse sistema utilizando credenciais 79h.com.",
+  //     desc: "Completando instalação acesse sistema utilizando credenciais 68q.com.",
   //   },
   // ],
   // androidInstructions: [
@@ -214,7 +214,7 @@ const data = {
   //   },
   //   {
   //     title: "Transfira Aplicativo",
-  //     desc: "Visite portal oficial 79h.com selecionando botão download Android.",
+  //     desc: "Visite portal oficial 68q.com selecionando botão download Android.",
   //   },
   //   {
   //     title: "Configure Sistema",
@@ -226,7 +226,7 @@ const data = {
   //   },
   //   {
   //     title: "Inicie Experiência",
-  //     desc: "Execute sistema acesse conta aproveitando vivências promoções 79h.com!",
+  //     desc: "Execute sistema acesse conta aproveitando vivências promoções 68q.com!",
   //   },
   // ],
   // features: [
@@ -267,10 +267,10 @@ const iosSections = [
       <strong class="font-medium">"Confiar"</strong>.
       <br /><br />
       <span class="text-sm ">
-      Se o app 79h.com estiver disponível na App Store, basta procurar por "79h" e instalar diretamente por lá.
+      Se o app 68q.com estiver disponível na App Store, basta procurar por "68q" e instalar diretamente por lá.
       </span>`,
     downloadLink: "",
-    downloadText: "Baixe o App 79h.com Agora",
+    downloadText: "Baixe o App 68q.com Agora",
   },
 ];
 addKeywords();

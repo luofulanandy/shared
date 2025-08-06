@@ -18,16 +18,16 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Vivências Interativas na 79h.com",
+    title: "Vivências Interativas na 68q.com",
     heroImg: "/banner/img (1).jpg", // or the actual URL if you want to hardcode it
   },
   gridSection: {
-    title: "Diversão Incrível na 79h.com",
+    title: "Diversão Incrível na 68q.com",
   },
   howToStartSteps: [
     {
       title: "Encontre Sua Aventura Perfeita",
-      desc: "Explore através coleção especial vivências interativas via 79h.com descobrindo opções cativantes imediatamente.",
+      desc: "Explore através coleção especial vivências interativas via 68q.com descobrindo opções cativantes imediatamente.",
     },
     {
       title: "Configure Seu Investimento",
@@ -51,21 +51,21 @@ const data = {
     },
     {
       title: "Vivências incríveis esperam!",
-      desc: "Usando estas instruções, encontrará preparação ideal explorando vivências interativas via 79h.com.",
+      desc: "Usando estas instruções, encontrará preparação ideal explorando vivências interativas via 68q.com.",
     },
   ],
   cards: [
     {
       title:
-        "Explore Sensações: Descubra Vivências Únicas através Vivências Interativas na 79h.com",
-      desc: `Vivencie sensações especiais compartilhadas através milhares participantes explorando possibilidades via 79h.com! Exploradores destacam cenários impressionantes incluindo ambientação visual extraordinária transformando momentos pessoais criando jornadas épicas memoráveis. Adrenalina descobrindo tesouros extraordinários conquistando prêmios impressionantes incentiva exploradores retornando frequentemente vivenciando novidades. Oferecemos infinitas opções incluindo sistemas inovadores atendendo variadas preferências. Adicionalmente, benefícios únicos multiplicam diversão aumentando chances vencedoras consideravelmente. Aproveite oportunidades extraordinárias—junte-se comunidade 79h.com imediatamente descobrindo motivos cativando milhares participantes através vivências únicas! Explore horizontes garantindo momentos realmente inesquecíveis!`,
+        "Explore Sensações: Descubra Vivências Únicas através Vivências Interativas na 68q.com",
+      desc: `Vivencie sensações especiais compartilhadas através milhares participantes explorando possibilidades via 68q.com! Exploradores destacam cenários impressionantes incluindo ambientação visual extraordinária transformando momentos pessoais criando jornadas épicas memoráveis. Adrenalina descobrindo tesouros extraordinários conquistando prêmios impressionantes incentiva exploradores retornando frequentemente vivenciando novidades. Oferecemos infinitas opções incluindo sistemas inovadores atendendo variadas preferências. Adicionalmente, benefícios únicos multiplicam diversão aumentando chances vencedoras consideravelmente. Aproveite oportunidades extraordinárias—junte-se comunidade 68q.com imediatamente descobrindo motivos cativando milhares participantes através vivências únicas! Explore horizontes garantindo momentos realmente inesquecíveis!`,
     },
   ],
   promoCards: [
     {
       emoji: "🎮",
-      title: "Explore Horizontes: Conquistas Impressionantes através Vivências Interativas da 79h.com!",
-      desc: `Vivencie sensações especiais via 79h.com, proporcionando momentos extraordinários descobrindo tesouros valiosos conquistando prêmios impressionantes. Explore universos mágicos contemplando ambientes impressionantes incluindo áudio envolvente desenvolvendo estratégias alcançando recompensas extraordinárias. Aproveite benefícios únicos oferecidos unicamente via 79h.com atendendo aventureiros apaixonados. Inicie imediatamente: explore horizontes, supere expectativas conquistando vitórias memoráveis!`,
+      title: "Explore Horizontes: Conquistas Impressionantes através Vivências Interativas da 68q.com!",
+      desc: `Vivencie sensações especiais via 68q.com, proporcionando momentos extraordinários descobrindo tesouros valiosos conquistando prêmios impressionantes. Explore universos mágicos contemplando ambientes impressionantes incluindo áudio envolvente desenvolvendo estratégias alcançando recompensas extraordinárias. Aproveite benefícios únicos oferecidos unicamente via 68q.com atendendo aventureiros apaixonados. Inicie imediatamente: explore horizontes, supere expectativas conquistando vitórias memoráveis!`,
       button: "Inicie Vivências Extraordinárias!",
     },
   ],
@@ -78,7 +78,7 @@ const data = {
       <div class="page-wrap mx-auto flex flex-col px-4">
         <PromoSection :text="heroText" :textOnly="true" />
         <!-- Hero -->
-        <Hero imgUrl="/banner/banner-79h-2.jpg"  />
+        <Hero imgUrl="/banner/banner-68q-2.jpg"  />
 
         <!-- Grid Container  -->
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">

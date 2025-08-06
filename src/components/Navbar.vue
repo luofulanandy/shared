@@ -78,8 +78,8 @@ const mobileMenuOpen = ref(false);
           class="flex items-center text-primary font-bold transition-all duration-300 w-[70px] h-[70px]"
         >
           <img
-            src="/logo/79h.png"
-            alt="Logo 79h"
+            src="/logo/68q.png"
+            alt="Logo 68q"
             class="w-full h-full"
           />
         </a>
