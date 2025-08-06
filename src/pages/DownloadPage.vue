@@ -10,7 +10,10 @@
         <CardHeader>
           <div class="flex items-start gap-4">
             <div class="flex flex-col text-left">
-              <CardTitle class="py-4"> {{ emoji }} {{ title }}</CardTitle>
+              <CardTitle class="py-4">
+                {{ emoji }}
+                {{ title }}</CardTitle
+              >
               <p>{{ desc }}</p>
             </div>
           </div>

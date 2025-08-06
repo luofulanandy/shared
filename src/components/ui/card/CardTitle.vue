@@ -10,7 +10,7 @@ const props = defineProps<{
 <template>
   <h2
     :class="
-      cn('text-2xl font-semibold leading-none tracking-tight text-yellow-300', props.class)
+      cn('text-2xl font-semibold tracking-tight text-yellow-300', props.class)
     "
   >
     <slot />
