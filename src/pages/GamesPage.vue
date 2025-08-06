@@ -18,63 +18,61 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Vivências Inovadoras na 68q.com",
+    title: "Descubra Diversão e Jogos Únicos na 68q.com: Experimente Novidades!",
   },
   gridSection: {
-    title: "Entretenimento Incrível na 68q.com",
+    title: "Entretenimento Sem Limites: Explore a 68q.com Agora",
   },
   howToStartSteps: [
     {
-      title: "Encontre Sua Trajetória Ideal",
-      desc: "Explore universo inovador via 68q.com incluindo 'Master Conquest' também 'Rush Victory'. Cada vivência proporciona instantes especiais contemplando cenários impressionantes. Encontre aventuras adaptadas preferências pessoais, independente conhecimento prévio. Analise informações completas selecionando opção perfeitamente adequada.",
+      title: "Inicie Sua Jornada de Entretenimento",
+      desc: "Mergulhe em um universo repleto de jogos inovadores na 68q.com, incluindo aventuras como 'Desafio Supremo' e 'Vitória Relâmpago'. Cada experiência traz cenários envolventes, desafios inéditos e oportunidades para todos os perfis. Analise as opções disponíveis e escolha aquela que mais desperta sua curiosidade, não importa seu nível de habilidade. Descubra novas formas de se divertir e surpreenda-se a cada etapa.",
     },
     {
-      title: "Configure Seu Investimento",
-      desc: "Configure montante aplicado usando painel natural disponível plataforma. Comece valores reduzidos familiarizando-se mecânicas apresentadas.",
+      title: "Ajuste Seu Investimento Inicial",
+      desc: "Defina o valor que deseja apostar utilizando controles simples e práticos. Comece com apostas menores para se familiarizar com as regras e aumente gradualmente conforme se sentir mais confiante. Gerencie seu saldo de forma inteligente para aproveitar ao máximo cada rodada.",
     },
     {
-      title: "Crie Táticas Vencedoras",
-      desc: "Atinga objetivos usando ferramentas especializadas. Use comandos exatos via aparelho maximizando resultados impressionantes.",
+      title: "Implemente Estratégias para Ganhar Mais",
+      desc: "Aproveite ferramentas exclusivas e recursos diferenciados para potencializar seus resultados em cada partida. Comandos precisos e decisões estratégicas podem transformar pequenas apostas em grandes conquistas. Experimente diferentes abordagens e descubra o que funciona melhor para você.",
     },
     {
-      title: "Amplifique Seus Ativos",
-      desc: "Vivências inovadoras via 68q.com oferecem benefícios únicos incluindo melhorias. Recursos multiplicam conquistas potencializando resultados consideravelmente. Use vantagens estrategicamente alcançando objetivos extraordinários.",
+      title: "Multiplique Suas Conquistas e Prêmios",
+      desc: "Utilize benefícios especiais, bônus e promoções para ampliar suas vitórias e alcançar resultados extraordinários. Recursos inovadores e oportunidades extras estão sempre disponíveis para quem busca se destacar. Não perca nenhuma chance de aumentar seus ganhos.",
     },
     {
-      title: "Explore Horizontes Infinitos",
-      desc: "Observe cenários impressionantes incluindo áudio envolvente proporcionando instantes realmente inesquecíveis. Integre-se completamente universo inovador via 68q.com.",
+      title: "Explore Novos Cenários e Desafios",
+      desc: "Mergulhe em ambientes imersivos, com trilhas sonoras marcantes e gráficos de última geração, tornando cada sessão única e inesquecível. Descubra novos jogos, supere desafios e compartilhe suas conquistas com outros jogadores da comunidade.",
     },
     {
-      title: "Conquiste Prêmios",
-      desc: "Siga instruções completas via plataforma garantindo recompensas imediatamente. 68q.com oferece métodos diversos transferências. Observe critérios estabelecidos períodos determinados.",
+      title: "Receba Recompensas Instantâneas e Exclusivas",
+      desc: "Siga as orientações da plataforma para garantir prêmios imediatos e aproveitar métodos de saque variados. A cada vitória, novas oportunidades surgem para você aproveitar ainda mais o universo da 68q.com.",
     },
     {
-      title: "Conquistas Impressionantes Esperam!",
-      desc: "Aplicando estas instruções, encontrará preparação ideal explorando vivências inovadoras via 68q.com. Explore possibilidades superando expectativas. Sucesso acompanhará jornada!",
+      title: "Supere Limites e Alcance Grandes Conquistas!",
+      desc: "Com estas dicas, você estará preparado para explorar todos os jogos e promoções da 68q.com, superando expectativas e vivendo experiências incríveis a cada rodada. O sucesso está ao seu alcance, basta começar!",
     },
   ],
   cards: [
     {
-      title:
-        "Descubra Sensações: Explore Motivos Cativando Participantes através Vivências Inovadoras na 68q.com",
-      desc: `Adentre dimensão extraordinária proporcionando emoções infinitas! Vivências inovadoras via 68q.com conquistaram incontáveis participantes contemplando ambientes impressionantes incluindo áudio envolvente transportando aventureiros criando cenários épicos memoráveis. Instantes pessoais proporcionam descobertas especiais repletas possibilidades extraordinárias conquistando recompensas impressionantes alcançando objetivos valiosos rendendo prêmios incríveis. Comunidade participativa permanece disponível compartilhando conhecimentos vivências tornando vivência realmente envolvente. Adicionalmente benefícios únicos multiplicam possibilidades vencedoras transformando sessões particulares momentos inesquecíveis. Aproveite oportunidade integrando-se universo extraordinário: participe 68q.com explore vivências inovadoras disponíveis descobrindo motivos cativando incontáveis participantes através plataforma! Mergulhe profundamente aproveitando instantes repletos surpresas conquistas memoráveis!`,
+      title: "Sinta a Emoção: Jogos Exclusivos e Prêmios Surpreendentes na 68q.com",
+      desc: `Descubra experiências extraordinárias ao lado de milhares de jogadores, explorando jogos inovadores e desafios únicos na 68q.com! Ambientes envolventes, trilhas sonoras imersivas e momentos de pura emoção aguardam você. Cada conquista traz recompensas inéditas, incentivando seu retorno para aproveitar novidades. Nossa plataforma oferece sistemas modernos e benefícios diferenciados para todos os estilos. Multiplique sua diversão e aumente suas chances de ganhar com promoções exclusivas. Junte-se à comunidade 68q.com e viva aventuras inesquecíveis em cada partida, compartilhando suas vitórias com amigos e novos parceiros de jogo!`,
     },
     {
-      title: "Sistemas Inovadores - Tecnologia Moderna",
-      desc: `Vivências inovadoras via 68q.com implementam sistemas inovadores elevando instantes dimensões extraordinárias. Usando processamentos modernos movimentações realistas inteligência computacional sofisticada cada interação proporciona sensações autênticas envolventes. Tecnologia implementada assegura instantes especiais oferecendo desafios adaptativos acompanhando preferências pessoais.`,
+      title: "Tecnologia Avançada - Sistemas Inteligentes",
+      desc: "Os jogos inovadores da 68q.com utilizam tecnologia de ponta para proporcionar experiências realistas e desafiadoras. Inteligência artificial sofisticada, gráficos modernos e recursos adaptativos garantem partidas autênticas, envolventes e personalizadas para cada jogador. Desafios sob medida acompanham suas preferências e evolução.",
     },
     {
-      title: "Participantes Unidos - Compartilhando Conquistas",
-      desc: `Integre-se comunidade extraordinária reunindo aventureiros apaixonados emoções adrenalina. Via 68q.com compartilhe conhecimentos participe discussões desenvolva parcerias diferentes participantes. Interações multiplicam possibilidades proporcionando dimensões adicionais criando conexões duradouras amizades verdadeiras.`,
+      title: "Comunidade Ativa - Compartilhe e Vença Junto",
+      desc: "Participe de uma comunidade vibrante, repleta de jogadores apaixonados por desafios e adrenalina. Compartilhe dicas, participe de discussões animadas e forme parcerias para conquistar ainda mais recompensas. As interações ampliam suas possibilidades, criam amizades duradouras e tornam cada vitória ainda mais especial.",
     },
   ],
   promoCards: [
     {
       emoji: "⚡",
-      title:
-        "Descubra Horizontes: Conquistas Impressionantes através Vivências Inovadoras na 68q.com!",
-      desc: `Prepare-se vivenciando instantes inesquecíveis através vivências inovadoras 68q.com proporcionando oportunidades especiais alcançando objetivos valiosos conquistando recompensas impressionantes. Sinta-se protagonista extraordinário explorando ambientes impressionantes contemplando áudio realista multiplicando sensações autênticas. Use habilidades estratégias alcançando prêmios extraordinários aproveitando benefícios únicos oferecidos unicamente via 68q.com atendendo aventureiros apaixonados. Inicie imediatamente: descubra horizontes supere limites celebre conquistas memoráveis! Aqui instantes proporcionam oportunidades superando expectativas alcançando posição destacada participantes extraordinários!`,
-      button: "Inicie Vivências Conquistando Recompensas!",
+      title: "Explore Novos Rumos: Alcance Grandes Feitos com Experiências Revolucionárias na 68q.com!",
+      desc: `Prepare-se para viver momentos marcantes com experiências inovadoras na 68q.com, onde cada desafio abre portas para conquistas valiosas e prêmios surpreendentes. Torne-se o personagem principal em cenários envolventes, com sons realistas e sensações únicas a cada etapa. Utilize suas melhores estratégias para alcançar resultados incríveis, aproveitando vantagens exclusivas pensadas para aventureiros de verdade. Comece agora mesmo: desbrave novos caminhos, ultrapasse barreiras e celebre vitórias inesquecíveis! Aqui, cada instante é uma chance de superar limites e conquistar reconhecimento entre os melhores jogadores!`,
+      button: "Comece Sua Jornada de Conquistas!",
     },
   ],
 };

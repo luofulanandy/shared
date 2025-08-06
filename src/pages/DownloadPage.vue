@@ -138,51 +138,51 @@ const data = {
   list: [
     {
       emoji: "📱",
-      title: "Sistema Único 68q.com",
-      desc: `Desfrute plataforma especializada via 68q.com oferecendo entrada completa aventuras diversão recursos acessíveis. Criado tecnologia moderna assegurando navegação suave adaptável aparelhos portáteis. Instale agora levando entretenimento onde estiver!`,
+      title: "Plataforma Exclusiva 68q.com",
+      desc: `Aproveite uma plataforma inovadora na 68q.com, oferecendo acesso total a aventuras e entretenimento em qualquer lugar. Desenvolvida com tecnologia de ponta, garante navegação fluida e compatibilidade com todos os dispositivos móveis. Instale agora e leve a diversão para onde quiser!`,
     },
     {
       emoji: "⚡",
-      title: "Configuração Rápida Segura",
-      desc: `Processo instalação via 68q.com demonstra facilidade proteção total. Rapidamente obtenha entrada completa plataforma incluindo vivências ofertas especiais. Plataforma mantém-se modernizada proporcionando instantes inesquecíveis.`,
+      title: "Instalação Rápida e Segura",
+      desc: `O processo de instalação pela 68q.com é simples e seguro. Em poucos passos, tenha acesso completo à plataforma, incluindo experiências e promoções exclusivas. O sistema está sempre atualizado, proporcionando momentos inesquecíveis a cada uso.`,
     },
     {
       emoji: "🎮",
-      title: "Aventuras Otimizadas Aparelhos",
-      desc: `Experiências via 68q.com continuam adaptadas funcionando perfeitamente celulares tablets. Contemple cenários impressionantes controles naturais performance extraordinária variadas telas. Momentos portáteis igualam vivência desktop!`,
+      title: "Aventuras Otimizadas para Dispositivos",
+      desc: `As experiências na 68q.com são adaptadas para funcionar perfeitamente em celulares e tablets. Desfrute de gráficos incríveis, controles intuitivos e desempenho excepcional em qualquer tela. A diversão portátil é tão envolvente quanto no desktop!`,
     },
     {
       emoji: "💳",
-      title: "Pagamentos Integrados",
-      desc: `Sistema 68q.com oferece múltiplas opções pagamento incluindo PIX envios cartões crédito imediatos. Transações permanecem seguras criptografia moderna garantindo proteção completa.`,
+      title: "Pagamentos Facilitados",
+      desc: `O sistema da 68q.com oferece diversas opções de pagamento, incluindo PIX e cartões de crédito instantâneos. Todas as transações são protegidas por criptografia avançada, garantindo total segurança e tranquilidade.`,
     },
     {
       emoji: "🎁",
-      title: "Recompensas Especiais Aplicativo",
-      desc: `Usuários via 68q.com recebem vantagens especiais promoções únicas. Aproveite benefícios exclusivos disponibilizados especialmente usando plataforma oficial móvel.`,
+      title: "Benefícios Especiais no App",
+      desc: `Usuários da 68q.com aproveitam vantagens exclusivas e promoções especiais. Ganhe benefícios únicos ao utilizar o aplicativo oficial, criado especialmente para quem busca experiências diferenciadas no celular.`,
     },
     {
       emoji: "🔒",
-      title: "Segurança Garantida",
-      desc: `Plataforma 68q.com implementa sistemas avançados protegendo dados transações totalmente. Privacidade segurança representam prioridades essenciais sistema.`,
+      title: "Proteção Garantida",
+      desc: `A plataforma 68q.com utiliza sistemas avançados para proteger seus dados e transações. Privacidade e segurança são prioridades absolutas em todo o sistema, para sua tranquilidade.`,
     },
   ],
   cards: [
     {
-      title: "Configurações Proteção",
-      desc: "Configure verificação dupla estabeleça alertas segurança protegendo conta completamente.",
+      title: "Configurações de Segurança",
+      desc: "Ative a verificação em duas etapas e configure alertas para proteger sua conta de forma completa e eficiente.",
     },
     {
-      title: "Autorizações Sistema",
-      desc: "Plataforma solicita apenas permissões necessárias garantindo operação proteção adequadas.",
+      title: "Permissões do Sistema",
+      desc: "A plataforma solicita apenas as permissões essenciais, garantindo funcionamento seguro e adequado em todos os momentos.",
     },
     {
-      title: "Atualizações Automáticas",
-      desc: "Mantenha sistema modernizado aproveitando funcionalidades recentes aprimoramentos implementados constantemente.",
+      title: "Atualizações Constantes",
+      desc: "Mantenha o sistema sempre atualizado e aproveite as últimas funcionalidades e melhorias implementadas regularmente.",
     },
     {
-      title: "Auxílio Especializado",
-      desc: "Encontrando problemas equipe técnica permanece disponível continuamente oferecendo suporte.",
+      title: "Suporte Especializado",
+      desc: "Se precisar de ajuda, nossa equipe técnica está disponível a qualquer momento para oferecer suporte rápido e eficiente.",
     },
   ],
   // iosInstructions: [

@@ -18,55 +18,55 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Vivências Interativas na 68q.com",
-    heroImg: "/banner/img (1).jpg", // or the actual URL if you want to hardcode it
+    title: "Experiências Imersivas na 68q.com",
+    heroImg: "/banner/img (1).jpg", // unchanged, not text content
   },
   gridSection: {
-    title: "Diversão Incrível na 68q.com",
+    title: "Diversão Sem Limites na 68q.com",
   },
   howToStartSteps: [
     {
-      title: "Encontre Sua Aventura Perfeita",
-      desc: "Explore através coleção especial vivências interativas via 68q.com descobrindo opções cativantes imediatamente.",
+      title: "Descubra Sua Jornada Ideal",
+      desc: "Explore a coleção exclusiva de experiências interativas na 68q.com, encontrando opções envolventes para todos os gostos e estilos de jogo.",
     },
     {
-      title: "Configure Seu Investimento",
-      desc: "Configure montante aplicação usando painel natural disponível adequando-se recursos pessoais.",
+      title: "Defina Seu Valor de Entrada",
+      desc: "Ajuste o investimento conforme seu perfil usando o painel intuitivo, adaptando-se facilmente aos seus recursos pessoais e preferências.",
     },
     {
-      title: "Crie Táticas Vencedoras",
-      desc: "Encontre prêmios usando ferramentas especializadas. Use comandos exatos via aparelho alcançando resultados impressionantes.",
+      title: "Elabore Estratégias Vencedoras",
+      desc: "Busque recompensas utilizando ferramentas avançadas. Execute comandos precisos em seu dispositivo e alcance resultados surpreendentes.",
     },
     {
-      title: "Amplifique Seus Ativos",
-      desc: "Nossas vivências oferecem melhorias inovadoras. Use-as estrategicamente multiplicando possibilidades vencedoras!",
+      title: "Maximize Seus Ganhos",
+      desc: "Nossas experiências trazem melhorias inovadoras. Use-as de forma estratégica para multiplicar suas chances de vitória!",
     },
     {
-      title: "Vivencie Cada Instante",
-      desc: "Observe cenários impressionantes incluindo áudio envolvente proporcionando vivências realmente inesquecíveis.",
+      title: "Aproveite Cada Segundo",
+      desc: "Desfrute de cenários incríveis e sons envolventes, criando memórias marcantes e experiências realmente inesquecíveis.",
     },
     {
-      title: "Conquiste Prêmios",
-      desc: "Siga instruções completas via sistema garantindo benefícios impressionantes imediatamente.",
+      title: "Garanta Suas Recompensas",
+      desc: "Siga as instruções detalhadas do sistema e obtenha benefícios incríveis de forma instantânea, sem complicação.",
     },
     {
-      title: "Vivências incríveis esperam!",
-      desc: "Usando estas instruções, encontrará preparação ideal explorando vivências interativas via 68q.com.",
+      title: "Experiências únicas aguardam!",
+      desc: "Com estas orientações, você estará pronto para explorar experiências interativas e aproveitar ao máximo a 68q.com.",
     },
   ],
   cards: [
     {
       title:
-        "Explore Sensações: Descubra Vivências Únicas através Vivências Interativas na 68q.com",
-      desc: `Vivencie sensações especiais compartilhadas através milhares participantes explorando possibilidades via 68q.com! Exploradores destacam cenários impressionantes incluindo ambientação visual extraordinária transformando momentos pessoais criando jornadas épicas memoráveis. Adrenalina descobrindo tesouros extraordinários conquistando prêmios impressionantes incentiva exploradores retornando frequentemente vivenciando novidades. Oferecemos infinitas opções incluindo sistemas inovadores atendendo variadas preferências. Adicionalmente, benefícios únicos multiplicam diversão aumentando chances vencedoras consideravelmente. Aproveite oportunidades extraordinárias—junte-se comunidade 68q.com imediatamente descobrindo motivos cativando milhares participantes através vivências únicas! Explore horizontes garantindo momentos realmente inesquecíveis!`,
+        "Sinta Novas Emoções: Experimente Aventuras Inéditas com Experiências Interativas na 68q.com",
+      desc: `Participe de vivências inovadoras junto a milhares de jogadores que exploram possibilidades na 68q.com! Usuários relatam cenários surpreendentes, com visuais impressionantes que transformam cada sessão em uma jornada épica. A adrenalina de descobrir tesouros e conquistar prêmios valiosos motiva o retorno constante e a busca por novidades. Oferecemos uma variedade de sistemas modernos para todos os gostos. Além disso, benefícios exclusivos aumentam a diversão e ampliam suas chances de vitória. Não perca oportunidades únicas—una-se à comunidade 68q.com agora mesmo e descubra o que atrai tantos jogadores para experiências únicas! Explore novos horizontes e viva momentos inesquecíveis!`,
     },
   ],
   promoCards: [
     {
       emoji: "🎮",
-      title: "Explore Horizontes: Conquistas Impressionantes através Vivências Interativas da 68q.com!",
-      desc: `Vivencie sensações especiais via 68q.com, proporcionando momentos extraordinários descobrindo tesouros valiosos conquistando prêmios impressionantes. Explore universos mágicos contemplando ambientes impressionantes incluindo áudio envolvente desenvolvendo estratégias alcançando recompensas extraordinárias. Aproveite benefícios únicos oferecidos unicamente via 68q.com atendendo aventureiros apaixonados. Inicie imediatamente: explore horizontes, supere expectativas conquistando vitórias memoráveis!`,
-      button: "Inicie Vivências Extraordinárias!",
+      title: "Explore Novos Mundos: Conquistas Incríveis com Experiências Interativas da 68q.com!",
+      desc: `Desfrute de emoções especiais na 68q.com, vivenciando momentos extraordinários, descobrindo tesouros e conquistando prêmios valiosos. Explore universos mágicos, aprecie ambientes incríveis e sons envolventes, desenvolva estratégias e alcance recompensas únicas. Aproveite benefícios exclusivos oferecidos apenas na 68q.com, pensados para aventureiros apaixonados. Comece agora: explore novos horizontes, supere expectativas e conquiste vitórias memoráveis!`,
+      button: "Comece Suas Experiências Extraordinárias!",
     },
   ],
 };
