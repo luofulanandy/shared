@@ -13,16 +13,16 @@ export const routeTextMap = {
     },
     h2: [
       {
-        title: "Novos Usuários: Ganhe Vantagens Exclusivas na 68q.com",
-        desc: "Ao se cadastrar na 68q.com, você já começa com benefícios especiais após o primeiro depósito. Explore jogos, aumente suas chances e aproveite ofertas extras facilmente ativadas no painel. Todas as promoções são explicadas de forma simples e transparente. Precisa de ajuda? Nossa equipe está pronta para mostrar como aproveitar cada vantagem.",
+        title: "Novos Usuários: Obtenha Benefícios Únicos na 68q.com",
+        desc: "Ao realizar seu cadastro na 68q.com, você imediatamente recebe vantagens especiais após o primeiro depósito. Descubra jogos, amplie suas oportunidades e aproveite ofertas adicionais facilmente ativadas no painel. Todas as promoções são explicadas de forma clara e transparente. Precisa de assistência? Nossa equipe está preparada para demonstrar como aproveitar cada benefício.",
       },
       {
         title: "Atendimento e Pagamentos na 68q.com",
-        desc: "Conte com suporte em português 24h via chat, além de depósitos práticos por Pix, cartão ou boleto. A segurança é prioridade: todas as transações são protegidas e você pode acessar relatórios detalhados sobre seu jogo responsável. Praticidade e confiança em cada operação.",
+        desc: "Receba suporte em português 24 horas por dia via chat, além de contar com depósitos facilitados por Pix, cartão ou boleto. Segurança é fundamental: todas as operações são protegidas e você pode consultar relatórios completos sobre seu jogo responsável. Facilidade e credibilidade em cada transação.",
       },
       {
         title: "Promoções Imperdíveis na 68q.com",
-        desc: "Cadastre-se e receba 150 giros grátis, bônus dobrado no primeiro depósito e acesso ao Clube VIP. Toda semana, aproveite Cashback Turbo de até 50% nas apostas. As promoções mudam sempre, garantindo novidades e mais chances de ganhar.",
+        desc: "Inscreva-se e ganhe 150 rodadas grátis, bônus dobrado no primeiro depósito e acesso ao Clube VIP. Toda semana, aproveite Cashback Turbo de até 50% nas apostas. As promoções mudam sempre, trazendo novidades e mais oportunidades de ganhar prêmios.",
       },
     ],
   },
@@ -72,7 +72,7 @@ export const routeTextMap = {
     h2: [
       {
         title: "Instale e Jogue Onde Quiser com o App 68q.com",
-        desc: "Leve a diversão da 68q.com para qualquer lugar! O app, disponível para Android e iOS, tem navegação fluida e todos os recursos para jogar no seu ritmo. Nossa equipe atualiza o aplicativo frequentemente para garantir novidades, estabilidade e a melhor experiência no seu celular.",
+        desc: "Leve a diversão da 68q.com para qualquer lugar! O aplicativo, disponível para Android e iOS, oferece navegação fluida e todos os recursos para jogar no seu ritmo. Nossa equipe atualiza o app com frequência para garantir novidades, estabilidade e a melhor experiência no seu celular, seja onde for.",
       },
     ],
   },
@@ -89,11 +89,11 @@ export const routeTextMap = {
     h2: [
       {
         title: "Descubra Tudo Sobre a 68q.com",
-        desc: "A 68q.com é referência nacional em entretenimento online, oferecendo slots, apostas e promoções com total segurança. Nosso objetivo é proporcionar diversão com responsabilidade, atendimento em português e suporte sempre disponível.",
+        desc: "A 68q.com é reconhecida nacionalmente em entretenimento online, trazendo slots, apostas e promoções com máxima segurança. Nosso objetivo é garantir diversão responsável, atendimento em português e suporte sempre disponível para todos.",
       },
       {
         title: "Compromisso e Futuro da 68q.com",
-        desc: "Buscamos unir inovação, segurança e acessibilidade em um só lugar. Nossa missão é criar experiências únicas, com tecnologia de ponta e oportunidades para todos. Acreditamos que jogar deve ser seguro, divertido e recompensador.",
+        desc: "Buscamos unir inovação, proteção e acessibilidade em um só ambiente. Nossa missão é criar experiências inesquecíveis, com tecnologia de ponta e oportunidades para todos. Acreditamos que jogar deve ser seguro, divertido e recompensador para todos os perfis.",
       },
     ],
   },
@@ -109,12 +109,12 @@ export const routeTextMap = {
     },
     h2: [
       {
-        title: "Passo a Passo para Criar Sua Conta na 68q.com",
-        desc: "Cadastre-se em minutos e comece a jogar com os melhores títulos. Aproveite ofertas exclusivas para novos membros e conte com suporte dedicado em cada etapa do registro.",
+        title: "Processo Detalhado para Criar Sua Conta na 68q.com",
+        desc: "Registre-se em minutos e inicie sua jornada com os melhores títulos disponíveis. Aproveite ofertas exclusivas para novos membros e conte com suporte especializado em cada etapa do processo de registro.",
       },
       {
-        title: "Vantagens de se Registrar na 68q.com",
-        desc: "Ao criar sua conta, você desbloqueia recursos premium, promoções personalizadas e prioridade em eventos. Tudo isso em um ambiente seguro, com ferramentas para personalizar sua experiência e aproveitar cada momento.",
+        title: "Benefícios de se Registrar na 68q.com",
+        desc: "Ao criar sua conta, você desbloqueia recursos premium, promoções personalizadas e prioridade em eventos especiais. Tudo isso em um ambiente seguro, com ferramentas para personalizar sua experiência e aproveitar cada momento único.",
       },
     ],
   },
@@ -131,7 +131,7 @@ export const routeTextMap = {
     h2: [
       {
         title: "Atendimento 24 Horas na 68q.com",
-        desc: "Nossa equipe está sempre pronta para ajudar, em português, com qualquer dúvida sobre sua experiência na 68q.com. Receba respostas rápidas e orientações claras para aproveitar tudo da plataforma.",
+        desc: "Nossa equipe está sempre disponível para auxiliar, em português, com qualquer dúvida sobre sua experiência na 68q.com. Receba respostas ágeis e orientações precisas para aproveitar todos os recursos da plataforma.",
       },
     ],
   },
@@ -148,7 +148,7 @@ export const routeTextMap = {
     h2: [
       {
         title: "Entre com Segurança e Rapidez na 68q.com",
-        desc: "Acesse sua conta em segundos pelo site oficial da 68q.com. Com tecnologia de ponta, seus dados ficam protegidos e você aproveita todos os recursos com tranquilidade.",
+        desc: "Acesse sua conta em instantes pelo site oficial da 68q.com. Com tecnologia avançada, seus dados ficam protegidos e você aproveita todos os recursos com total tranquilidade.",
       },
     ],
   },
@@ -188,7 +188,7 @@ export const faq = [
   {
     title: "Como funcionam os jogos de slots online?",
     description:
-      "Antes de começar, o jogador define o valor da aposta usando os botões “+” e “–” presentes na maioria das slots. Cada máquina tem suas próprias características, e algumas oferecem mais possibilidades de prêmio. Normalmente, em slots com múltiplas linhas de pagamento, apostar em todas as linhas significa multiplicar o valor por linha pelo número total de linhas. Quanto mais linhas forem ativadas, maior será o valor apostado, mas também aumentam as chances de ganhar.",
+      "Antes de começar, o jogador define o valor da aposta usando os botões \"+\" e \"–\" presentes na maioria das slots. Cada máquina tem suas próprias características, e algumas oferecem mais possibilidades de prêmio. Normalmente, em slots com múltiplas linhas de pagamento, apostar em todas as linhas significa multiplicar o valor por linha pelo número total de linhas. Quanto mais linhas forem ativadas, maior será o valor apostado, mas também aumentam as chances de ganhar.",
   },
   {
     title: "É possível jogar slots no celular?",
@@ -203,7 +203,7 @@ export const faq = [
   {
     title: "Quais slots fazem mais sucesso?",
     description:
-      "Algumas máquinas de slots são constantemente as favoritas dos jogadores. No NetBet, os títulos mais jogados incluem: Starburst da NetEnt; Book of Dead, Fire Joker e Legacy of Dead da Play’n GO; Shining Crown da Amusnet; Wolf Gold da Pragmatic Play; Book of Immortals da iSoftBet.",
+      "Algumas máquinas de slots são constantemente as favoritas dos jogadores. No NetBet, os títulos mais jogados incluem: Starburst da NetEnt; Book of Dead, Fire Joker e Legacy of Dead da Play'n GO; Shining Crown da Amusnet; Wolf Gold da Pragmatic Play; Book of Immortals da iSoftBet.",
   },
   {
     title: "Quais slots oferecem os melhores prêmios?",
@@ -332,32 +332,32 @@ export const gamesSection = {
 export const promotionCards = [
   {
     emoji: "🪙",
-    title: "Multiplicador Especial de 150% até R$1.500",
-    desc: "Alcance recompensa fenomenal durante depósito inicial na 68q.com contendo benefícios customizados exclusivos personalizados.",
+    title: "Bônus Turbo: Ganhe até 150% Extra no Primeiro Depósito!",
+    desc: "Receba um super impulso no seu saldo inicial ao depositar na 68q.com. Aproveite benefícios diferenciados e exclusivos para começar jogando com muito mais!",
   },
   {
     emoji: "🕹️",
-    title: "Acima de 300 Rodadas Gratuitas Especiais",
-    desc: "Desfrute jogadas sem limites através caça-níqueis escolhidos meticulosamente considerando exclusivamente este instante especial único.",
+    title: "Mais de 300 Giros Grátis para Você se Divertir",
+    desc: "Aproveite centenas de rodadas gratuitas em slots selecionados especialmente para esta promoção. Diversão sem limites e chances extras de ganhar em cada giro!",
   },
   {
     emoji: "🔁",
-    title: "Retorno Especial de 10%",
-    desc: "Consiga reembolso imediato através apostas feitas inicialmente enquanto participante obtendo premiações complementares extraordinárias.",
+    title: "Cashback Instantâneo de 10% em Suas Apostas",
+    desc: "Recupere parte do valor apostado de volta na hora! Ganhe reembolso automático em suas primeiras apostas e aumente suas oportunidades de jogar mais vezes.",
   },
   {
     emoji: "🥇",
-    title: "Premiação Especial Exclusiva",
-    desc: "Participe através torneios únicos disputando gratificações fantásticas semanalmente recebendo possibilidades extraordinárias premiadas incríveis.",
+    title: "Torneios Semanais com Prêmios Exclusivos para Campeões",
+    desc: "Participe de competições únicas toda semana e dispute recompensas incríveis. Suba no ranking, desafie outros jogadores e conquiste prêmios especiais!",
   },
   {
     emoji: "🌟",
-    title: "Experiência Premium Exclusiva",
-    desc: "Aproveite vantagens únicas contendo atendimento dedicado assegurando recompensas especiais destinadas membros preferenciais selecionados extraordinários.",
+    title: "Acesso VIP: Experiência Premium e Atendimento Prioritário",
+    desc: "Desfrute de vantagens exclusivas, suporte dedicado e recompensas diferenciadas reservadas para membros VIP. Sinta-se especial em cada detalhe da sua jornada!",
   },
   {
     emoji: "🎉",
-    title: "Gratificação Especial Surpreendente",
-    desc: "Conquiste premiações surpreendentes através momentos festivos contendo ocasiões especiais na 68q.com recebendo presentes extraordinários únicos.",
+    title: "Presentes Surpresa em Datas Especiais e Festas Temáticas",
+    desc: "Celebre momentos únicos na 68q.com com bônus inesperados, promoções temáticas e prêmios exclusivos em ocasiões comemorativas. Não perca nenhuma surpresa!",
   },
 ];
