@@ -10,7 +10,8 @@
     "build": "vite-ssg build",
     "build-test": "vite-ssg build --mode ssg",
     "preview": "vite preview",
-    "cpy-logo": "pnpm --filter @luofulan/shared-scripts cpy-logo"
+    "cpy-logo": "pnpm --filter shared-scripts cpy-logo",
+    "cpy-banner": "pnpm --filter shared-scripts cpy-banner"
   },
   "dependencies": {
     "@headlessui/vue": "^1.7.23",
