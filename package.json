@@ -9,7 +9,8 @@
     "preBuild": "node add-sitemap.js && git add . && git commit -m prepare",
     "build": "vite-ssg build",
     "build-test": "vite-ssg build --mode ssg",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "cpy-logo": "pnpm --filter @luofulan/shared-scripts cpy-logo"
   },
   "dependencies": {
     "@headlessui/vue": "^1.7.23",
