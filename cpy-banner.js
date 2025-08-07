@@ -8,7 +8,7 @@ import { keyword } from "./src/data.js";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 // const source = "H:\\.shortcut-targets-by-id\\1YmagolqU1bvOo9NG8bBy8lcThbUc042E\\詳情頁主圖800×800，400x400";
 const source =
-  "H:\\.shortcut-targets-by-id\\1xwsaaMsIPn9_2I3KMW-8yr2yuLEOusWO\\3D卡通\\1920x1080";
+  "G:\\.shortcut-targets-by-id\\1W6WWQZicZYAjXTc8N-dm_2tQhqZNoRhK\\SE美編網站圖檔\\3D卡通\\1920x1080";
 const usedFolder = path.join(source, "使用過_Andy");
 const dest = path.join(__dirname, "public", "banner");
 

@@ -1,13 +1,14 @@
 import fs from "fs";
 import path from "path";
-import { fileURLToPath } from 'url';
+import { fileURLToPath } from "url";
 import { keyword } from "./src/data.js";
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 // ******************************
 // 取LOGO圖 (這個做法僅限雙向同步才可)
-const logoDir = "H:\\.shortcut-targets-by-id\\12eFB7-z4e4-x4ZFt3acw20NcLwzaVCa5\\公司網站資料\\SE美編網站圖檔\\LOGO\\ANDY";
+const logoDir =
+  "G:\\.shortcut-targets-by-id\\1W6WWQZicZYAjXTc8N-dm_2tQhqZNoRhK\\SE美編網站圖檔\\LOGO\\ANDY";
 
 // Get search argument from command line
 const searchArg = keyword;
@@ -20,9 +21,10 @@ try {
   }
 
   const files = fs.readdirSync(logoDir);
-  const imageFile = files.find((f) => 
-    /\.(jpg|jpeg|png|svg)$/i.test(f) && 
-    f.toLowerCase().includes(searchArg.toLowerCase())
+  const imageFile = files.find(
+    (f) =>
+      /\.(jpg|jpeg|png|svg)$/i.test(f) &&
+      f.toLowerCase().includes(searchArg.toLowerCase())
   );
 
   if (imageFile) {
@@ -56,7 +58,10 @@ try {
     }
   } else {
     console.error(`No image file found containing "${searchArg}" in`, logoDir);
-    console.log("Available files:", files.filter(f => /\.(jpg|jpeg|png|svg)$/i.test(f)));
+    console.log(
+      "Available files:",
+      files.filter((f) => /\.(jpg|jpeg|png|svg)$/i.test(f))
+    );
   }
 } catch (err) {
   console.error("Error during logo copy process:", err);

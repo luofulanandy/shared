@@ -5,7 +5,7 @@ import { fileURLToPath } from "url";
 
 // ******************************
 // 取素材圖 (todo)
-// 
+//
 // Usage examples:
 // node cpy-img.js 1 10        // Get images, name from 1 to 10
 // node cpy-img.js 11 20       // Get images, name from 11 to 20
@@ -17,9 +17,9 @@ import { fileURLToPath } from "url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
-// const source = "H:\\.shortcut-targets-by-id\\1YmagolqU1bvOo9NG8bBy8lcThbUc042E\\詳情頁主圖800×800，400x400";
 const source =
-  "H:\\.shortcut-targets-by-id\\1I5Sh1wRs7zrpUBrpwBFKoRO6H1Bw2Er9\\512x512";
+  "G:\\.shortcut-targets-by-id\\1W6WWQZicZYAjXTc8N-dm_2tQhqZNoRhK\\SE美編網站圖檔\\3D卡通\\512x512"; // 共享
+
 const usedFolder = path.join(source, "使用過_Andy");
 const dest = path.join(__dirname, "public", "img");
 
@@ -34,7 +34,9 @@ const endIndex = parseInt(process.argv[3], 10) || 10;
 // Calculate number of images needed
 const numImages = endIndex - startIndex + 1;
 
-console.log(`Requesting ${numImages} images (from ${startIndex} to ${endIndex})`);
+console.log(
+  `Requesting ${numImages} images (from ${startIndex} to ${endIndex})`
+);
 
 // 1. Check if there are enough images in the source folder
 const files = fs.readdirSync(source);
@@ -44,7 +46,9 @@ console.log(`Found ${imageFiles.length} images in source folder`);
 
 // Check if there are enough images
 if (imageFiles.length < numImages) {
-  console.log(`❌ Not enough images! Found ${imageFiles.length}, but requested ${numImages}`);
+  console.log(
+    `❌ Not enough images! Found ${imageFiles.length}, but requested ${numImages}`
+  );
   console.log(`Aborting...`);
   process.exit(1);
 }
