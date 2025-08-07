@@ -30,7 +30,7 @@ const externalLinks = [
 ];
 
 onMounted(() => {
-  const element = document.getElementById("68q-ldjson");
+  const element = document.getElementById("z95-ldjson");
   if (element) {
     ldJson.value = JSON.parse(element.textContent);
   }
@@ -41,8 +41,8 @@ onMounted(() => {
   <footer class="flex justify-center text-center text-white py-5 mx-[20vw]">
     <div>
       <img
-        src="/logo/68q.png"
-        alt="Logo 68q.com no rodapé"
+        src="/logo/z95.png"
+        alt="Logo z95.com no rodapé"
         width="100px"
         height="100px"
         class="mx-auto my-2"
@@ -71,7 +71,7 @@ onMounted(() => {
         >Rua Haddock Lobo, 595 – Cerqueira César, CEP 01414-001, São Paulo - SP,
         Brasil</small
       ><br />
-      <small>© 2025 68q.com — Todos os direitos reservados.</small>
+      <small>© 2025 z95.com — Todos os direitos reservados.</small>
     </div>
   </footer>
 </template>

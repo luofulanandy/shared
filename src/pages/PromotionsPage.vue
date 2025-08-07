@@ -19,12 +19,12 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Desafios Estratégicos Exclusivos na 68q.com",
+    title: "Desafios Estratégicos Exclusivos na z95.com",
   },
   howToStartSteps: [
     {
       title: "Descubra Seu Caminho Perfeito",
-      desc: "Navegue pela seleção única de desafios estratégicos na 68q.com, encontrando experiências que despertam sua curiosidade de imediato, com opções para todos os estilos de jogador.",
+      desc: "Navegue pela seleção única de desafios estratégicos na z95.com, encontrando experiências que despertam sua curiosidade de imediato, com opções para todos os estilos de jogador.",
     },
     {
       title: "Escolha Quanto Investir",
@@ -48,22 +48,22 @@ const data = {
     },
     {
       title: "Vitórias estratégicas aguardam!",
-      desc: "Com estas dicas, você estará pronto para explorar desafios estratégicos e aproveitar ao máximo a 68q.com.",
+      desc: "Com estas dicas, você estará pronto para explorar desafios estratégicos e aproveitar ao máximo a z95.com.",
     },
   ],
   cards: [
     {
       title:
-        "Mergulhe em Novos Mundos: Experimente Aventuras Inéditas com Desafios Estratégicos na 68q.com",
-      desc: `Participe de experiências inovadoras junto a milhares de jogadores que exploram desafios estratégicos na 68q.com! Usuários relatam cenários surpreendentes, com visuais impressionantes que transformam cada sessão em uma disputa memorável. A satisfação de conquistar prêmios valiosos motiva o retorno constante e a busca por novidades. Oferecemos uma variedade de sistemas modernos para todos os gostos. Além disso, benefícios exclusivos aumentam a diversão e ampliam suas chances de vitória. Não perca oportunidades únicas—una-se à comunidade 68q.com agora mesmo e descubra o que atrai tantos jogadores para experiências estratégicas! Crie suas próprias táticas e viva momentos inesquecíveis!`,
+        "Mergulhe em Novos Mundos: Experimente Aventuras Inéditas com Desafios Estratégicos na z95.com",
+      desc: `Participe de experiências inovadoras junto a milhares de jogadores que exploram desafios estratégicos na z95.com! Usuários relatam cenários surpreendentes, com visuais impressionantes que transformam cada sessão em uma disputa memorável. A satisfação de conquistar prêmios valiosos motiva o retorno constante e a busca por novidades. Oferecemos uma variedade de sistemas modernos para todos os gostos. Além disso, benefícios exclusivos aumentam a diversão e ampliam suas chances de vitória. Não perca oportunidades únicas—una-se à comunidade z95.com agora mesmo e descubra o que atrai tantos jogadores para experiências estratégicas! Crie suas próprias táticas e viva momentos inesquecíveis!`,
     },
   ],
   promoCards: [
     {
       emoji: "🎯",
       title:
-        "Desafios Estratégicos: Conquistas Incríveis com Experiências Inteligentes na 68q.com!",
-      desc: `Experiências estratégicas na plataforma 68q.com oferecem diversão e planejamento em alto nível. Jogadores exploram ambientes desafiadores, desenvolvendo estratégias e recebendo prêmios personalizados. Emoção garantida com jogabilidade inovadora, exigindo precisão e raciocínio para conquistar recompensas valiosas. Com recursos visuais de última geração, criamos experiências envolventes que incentivam o retorno frequente. Além disso, a 68q.com apresenta promoções especiais em desafios estratégicos, multiplicando suas chances de ganhar. Participe e descubra novas possibilidades, conquistando prêmios incríveis com suas estratégias na plataforma 68q.com!`,
+        "Desafios Estratégicos: Conquistas Incríveis com Experiências Inteligentes na z95.com!",
+      desc: `Experiências estratégicas na plataforma z95.com oferecem diversão e planejamento em alto nível. Jogadores exploram ambientes desafiadores, desenvolvendo estratégias e recebendo prêmios personalizados. Emoção garantida com jogabilidade inovadora, exigindo precisão e raciocínio para conquistar recompensas valiosas. Com recursos visuais de última geração, criamos experiências envolventes que incentivam o retorno frequente. Além disso, a z95.com apresenta promoções especiais em desafios estratégicos, multiplicando suas chances de ganhar. Participe e descubra novas possibilidades, conquistando prêmios incríveis com suas estratégias na plataforma z95.com!`,
       button: "Comece Seus Desafios Estratégicos Agora!",
     },
   ],
@@ -76,11 +76,11 @@ const data = {
       <PromoSection :text="heroText" :textOnly="true" />
 
       <!-- Hero -->
-      <Hero imgUrl="/banner/banner-68q-1.jpg" />
+      <Hero imgUrl="/banner/banner-z95-1.jpg" />
 
       <!-- Grid Container  -->
       <h2 class="text-3xl font-bold mb-8 text-center text-primary">
-        Jogue na 68q.com
+        Jogue na z95.com
       </h2>
       <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
         <GameCardList :list="list" @onClick="handleCardAction" />

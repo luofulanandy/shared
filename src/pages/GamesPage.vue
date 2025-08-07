@@ -20,15 +20,15 @@ const heroText = useRouteBasedText().h1;
 const data = {
   promoSection: {
     title:
-      "Descubra Diversão e Jogos Únicos na 68q.com: Experimente Novidades!",
+      "Descubra Diversão e Jogos Únicos na z95.com: Experimente Novidades!",
   },
   gridSection: {
-    title: "Entretenimento Sem Limites: Explore a 68q.com Agora",
+    title: "Entretenimento Sem Limites: Explore a z95.com Agora",
   },
   howToStartSteps: [
     {
       title: "Inicie Sua Jornada de Entretenimento",
-      desc: "Mergulhe em um universo repleto de jogos inovadores na 68q.com, incluindo aventuras como 'Desafio Supremo' e 'Vitória Relâmpago'. Cada experiência traz cenários envolventes, desafios inéditos e oportunidades para todos os perfis. Analise as opções disponíveis e escolha aquela que mais desperta sua curiosidade, não importa seu nível de habilidade. Descubra novas formas de se divertir e surpreenda-se a cada etapa.",
+      desc: "Mergulhe em um universo repleto de jogos inovadores na z95.com, incluindo aventuras como 'Desafio Supremo' e 'Vitória Relâmpago'. Cada experiência traz cenários envolventes, desafios inéditos e oportunidades para todos os perfis. Analise as opções disponíveis e escolha aquela que mais desperta sua curiosidade, não importa seu nível de habilidade. Descubra novas formas de se divertir e surpreenda-se a cada etapa.",
     },
     {
       title: "Ajuste Seu Investimento Inicial",
@@ -48,22 +48,22 @@ const data = {
     },
     {
       title: "Receba Recompensas Instantâneas e Exclusivas",
-      desc: "Siga as orientações da plataforma para garantir prêmios imediatos e aproveitar métodos de saque variados. A cada vitória, novas oportunidades surgem para você aproveitar ainda mais o universo da 68q.com.",
+      desc: "Siga as orientações da plataforma para garantir prêmios imediatos e aproveitar métodos de saque variados. A cada vitória, novas oportunidades surgem para você aproveitar ainda mais o universo da z95.com.",
     },
     {
       title: "Supere Limites e Alcance Grandes Conquistas!",
-      desc: "Com estas dicas, você estará preparado para explorar todos os jogos e promoções da 68q.com, superando expectativas e vivendo experiências incríveis a cada rodada. O sucesso está ao seu alcance, basta começar!",
+      desc: "Com estas dicas, você estará preparado para explorar todos os jogos e promoções da z95.com, superando expectativas e vivendo experiências incríveis a cada rodada. O sucesso está ao seu alcance, basta começar!",
     },
   ],
   cards: [
     {
       title:
-        "Sinta a Emoção: Jogos Exclusivos e Prêmios Surpreendentes na 68q.com",
-      desc: `Descubra experiências extraordinárias ao lado de milhares de jogadores, explorando jogos inovadores e desafios únicos na 68q.com! Ambientes envolventes, trilhas sonoras imersivas e momentos de pura emoção aguardam você. Cada conquista traz recompensas inéditas, incentivando seu retorno para aproveitar novidades. Nossa plataforma oferece sistemas modernos e benefícios diferenciados para todos os estilos. Multiplique sua diversão e aumente suas chances de ganhar com promoções exclusivas. Junte-se à comunidade 68q.com e viva aventuras inesquecíveis em cada partida, compartilhando suas vitórias com amigos e novos parceiros de jogo!`,
+        "Sinta a Emoção: Jogos Exclusivos e Prêmios Surpreendentes na z95.com",
+      desc: `Descubra experiências extraordinárias ao lado de milhares de jogadores, explorando jogos inovadores e desafios únicos na z95.com! Ambientes envolventes, trilhas sonoras imersivas e momentos de pura emoção aguardam você. Cada conquista traz recompensas inéditas, incentivando seu retorno para aproveitar novidades. Nossa plataforma oferece sistemas modernos e benefícios diferenciados para todos os estilos. Multiplique sua diversão e aumente suas chances de ganhar com promoções exclusivas. Junte-se à comunidade z95.com e viva aventuras inesquecíveis em cada partida, compartilhando suas vitórias com amigos e novos parceiros de jogo!`,
     },
     {
       title: "Tecnologia Avançada - Sistemas Inteligentes",
-      desc: "Os jogos inovadores da 68q.com utilizam tecnologia de ponta para proporcionar experiências realistas e desafiadoras. Inteligência artificial sofisticada, gráficos modernos e recursos adaptativos garantem partidas autênticas, envolventes e personalizadas para cada jogador. Desafios sob medida acompanham suas preferências e evolução.",
+      desc: "Os jogos inovadores da z95.com utilizam tecnologia de ponta para proporcionar experiências realistas e desafiadoras. Inteligência artificial sofisticada, gráficos modernos e recursos adaptativos garantem partidas autênticas, envolventes e personalizadas para cada jogador. Desafios sob medida acompanham suas preferências e evolução.",
     },
     {
       title: "Comunidade Ativa - Compartilhe e Vença Junto",
@@ -74,8 +74,8 @@ const data = {
     {
       emoji: "⚡",
       title:
-        "Explore Novos Rumos: Alcance Grandes Feitos com Experiências Revolucionárias na 68q.com!",
-      desc: `Prepare-se para viver momentos marcantes com experiências inovadoras na 68q.com, onde cada desafio abre portas para conquistas valiosas e prêmios surpreendentes. Torne-se o personagem principal em cenários envolventes, com sons realistas e sensações únicas a cada etapa. Utilize suas melhores estratégias para alcançar resultados incríveis, aproveitando vantagens exclusivas pensadas para aventureiros de verdade. Comece agora mesmo: desbrave novos caminhos, ultrapasse barreiras e celebre vitórias inesquecíveis! Aqui, cada instante é uma chance de superar limites e conquistar reconhecimento entre os melhores jogadores!`,
+        "Explore Novos Rumos: Alcance Grandes Feitos com Experiências Revolucionárias na z95.com!",
+      desc: `Prepare-se para viver momentos marcantes com experiências inovadoras na z95.com, onde cada desafio abre portas para conquistas valiosas e prêmios surpreendentes. Torne-se o personagem principal em cenários envolventes, com sons realistas e sensações únicas a cada etapa. Utilize suas melhores estratégias para alcançar resultados incríveis, aproveitando vantagens exclusivas pensadas para aventureiros de verdade. Comece agora mesmo: desbrave novos caminhos, ultrapasse barreiras e celebre vitórias inesquecíveis! Aqui, cada instante é uma chance de superar limites e conquistar reconhecimento entre os melhores jogadores!`,
       button: "Comece Sua Jornada de Conquistas!",
     },
   ],
@@ -88,7 +88,7 @@ const data = {
       <div class="page-wrap mx-auto flex flex-col px-4">
         <PromoSection :text="heroText" :textOnly="true" />
         <!-- Hero -->
-        <Hero imgUrl="/banner/banner-68q-3.jpg" />
+        <Hero imgUrl="/banner/banner-z95-3.jpg" />
 
         <!-- Grid Container  -->
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">

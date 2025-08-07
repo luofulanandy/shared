@@ -141,33 +141,33 @@ const data = {
   list: [
     {
       emoji: "📱",
-      title: "Plataforma Exclusiva 68q.com",
-      desc: `Aproveite uma plataforma inovadora na 68q.com, oferecendo acesso total a aventuras e entretenimento em qualquer lugar. Desenvolvida com tecnologia de ponta, garante navegação fluida e compatibilidade com todos os dispositivos móveis. Instale agora e leve a diversão para onde quiser!`,
+      title: "Plataforma Exclusiva z95.com",
+      desc: `Aproveite uma plataforma inovadora na z95.com, oferecendo acesso total a aventuras e entretenimento em qualquer lugar. Desenvolvida com tecnologia de ponta, garante navegação fluida e compatibilidade com todos os dispositivos móveis. Instale agora e leve a diversão para onde quiser!`,
     },
     {
       emoji: "⚡",
       title: "Instalação Rápida e Segura",
-      desc: `O processo de instalação pela 68q.com é simples e seguro. Em poucos passos, tenha acesso completo à plataforma, incluindo experiências e promoções exclusivas. O sistema está sempre atualizado, proporcionando momentos inesquecíveis a cada uso.`,
+      desc: `O processo de instalação pela z95.com é simples e seguro. Em poucos passos, tenha acesso completo à plataforma, incluindo experiências e promoções exclusivas. O sistema está sempre atualizado, proporcionando momentos inesquecíveis a cada uso.`,
     },
     {
       emoji: "🎮",
       title: "Aventuras Otimizadas para Dispositivos",
-      desc: `As experiências na 68q.com são adaptadas para funcionar perfeitamente em celulares e tablets. Desfrute de gráficos incríveis, controles intuitivos e desempenho excepcional em qualquer tela. A diversão portátil é tão envolvente quanto no desktop!`,
+      desc: `As experiências na z95.com são adaptadas para funcionar perfeitamente em celulares e tablets. Desfrute de gráficos incríveis, controles intuitivos e desempenho excepcional em qualquer tela. A diversão portátil é tão envolvente quanto no desktop!`,
     },
     {
       emoji: "💳",
       title: "Pagamentos Facilitados",
-      desc: `O sistema da 68q.com oferece diversas opções de pagamento, incluindo PIX e cartões de crédito instantâneos. Todas as transações são protegidas por criptografia avançada, garantindo total segurança e tranquilidade.`,
+      desc: `O sistema da z95.com oferece diversas opções de pagamento, incluindo PIX e cartões de crédito instantâneos. Todas as transações são protegidas por criptografia avançada, garantindo total segurança e tranquilidade.`,
     },
     {
       emoji: "🎁",
       title: "Benefícios Especiais no App",
-      desc: `Usuários da 68q.com aproveitam vantagens exclusivas e promoções especiais. Ganhe benefícios únicos ao utilizar o aplicativo oficial, criado especialmente para quem busca experiências diferenciadas no celular.`,
+      desc: `Usuários da z95.com aproveitam vantagens exclusivas e promoções especiais. Ganhe benefícios únicos ao utilizar o aplicativo oficial, criado especialmente para quem busca experiências diferenciadas no celular.`,
     },
     {
       emoji: "🔒",
       title: "Proteção Garantida",
-      desc: `A plataforma 68q.com utiliza sistemas avançados para proteger seus dados e transações. Privacidade e segurança são prioridades absolutas em todo o sistema, para sua tranquilidade.`,
+      desc: `A plataforma z95.com utiliza sistemas avançados para proteger seus dados e transações. Privacidade e segurança são prioridades absolutas em todo o sistema, para sua tranquilidade.`,
     },
   ],
   cards: [
@@ -191,7 +191,7 @@ const data = {
   // iosInstructions: [
   //   {
   //     title: "Visite Portal Principal",
-  //     desc: "Utilize Safari navegando através portal oficial 68q.com iniciando procedimento instalação.",
+  //     desc: "Utilize Safari navegando através portal oficial z95.com iniciando procedimento instalação.",
   //   },
   //   {
   //     title: "Selecione Instalação",
@@ -207,7 +207,7 @@ const data = {
   //   },
   //   {
   //     title: "Execute Plataforma",
-  //     desc: "Completando instalação acesse sistema utilizando credenciais 68q.com.",
+  //     desc: "Completando instalação acesse sistema utilizando credenciais z95.com.",
   //   },
   // ],
   // androidInstructions: [
@@ -217,7 +217,7 @@ const data = {
   //   },
   //   {
   //     title: "Transfira Aplicativo",
-  //     desc: "Visite portal oficial 68q.com selecionando botão download Android.",
+  //     desc: "Visite portal oficial z95.com selecionando botão download Android.",
   //   },
   //   {
   //     title: "Configure Sistema",
@@ -229,7 +229,7 @@ const data = {
   //   },
   //   {
   //     title: "Inicie Experiência",
-  //     desc: "Execute sistema acesse conta aproveitando vivências promoções 68q.com!",
+  //     desc: "Execute sistema acesse conta aproveitando vivências promoções z95.com!",
   //   },
   // ],
   // features: [
@@ -270,10 +270,10 @@ const iosSections = [
       <strong class="font-medium">"Confiar"</strong>.
       <br /><br />
       <span class="text-sm ">
-      Se o app 68q.com estiver disponível na App Store, basta procurar por "68q" e instalar diretamente por lá.
+      Se o app z95.com estiver disponível na App Store, basta procurar por "z95" e instalar diretamente por lá.
       </span>`,
     downloadLink: "",
-    downloadText: "Baixe o App 68q.com Agora",
+    downloadText: "Baixe o App z95.com Agora",
   },
 ];
 addKeywords();

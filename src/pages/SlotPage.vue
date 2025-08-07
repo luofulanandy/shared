@@ -19,16 +19,16 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Experiências Imersivas na 68q.com",
+    title: "Experiências Imersivas na z95.com",
     heroImg: "/banner/img (1).jpg", // unchanged, not text content
   },
   gridSection: {
-    title: "Diversão Sem Limites na 68q.com",
+    title: "Diversão Sem Limites na z95.com",
   },
   howToStartSteps: [
     {
       title: "Descubra Sua Jornada Ideal",
-      desc: "Explore a coleção exclusiva de experiências interativas na 68q.com, encontrando opções envolventes para todos os gostos e estilos de jogo.",
+      desc: "Explore a coleção exclusiva de experiências interativas na z95.com, encontrando opções envolventes para todos os gostos e estilos de jogo.",
     },
     {
       title: "Defina Seu Valor de Entrada",
@@ -52,22 +52,22 @@ const data = {
     },
     {
       title: "Experiências únicas aguardam!",
-      desc: "Com estas orientações, você estará pronto para explorar experiências interativas e aproveitar ao máximo a 68q.com.",
+      desc: "Com estas orientações, você estará pronto para explorar experiências interativas e aproveitar ao máximo a z95.com.",
     },
   ],
   cards: [
     {
       title:
-        "Sinta Novas Emoções: Experimente Aventuras Inéditas com Experiências Interativas na 68q.com",
-      desc: `Participe de vivências inovadoras junto a milhares de jogadores que exploram possibilidades na 68q.com! Usuários relatam cenários surpreendentes, com visuais impressionantes que transformam cada sessão em uma jornada épica. A adrenalina de descobrir tesouros e conquistar prêmios valiosos motiva o retorno constante e a busca por novidades. Oferecemos uma variedade de sistemas modernos para todos os gostos. Além disso, benefícios exclusivos aumentam a diversão e ampliam suas chances de vitória. Não perca oportunidades únicas—una-se à comunidade 68q.com agora mesmo e descubra o que atrai tantos jogadores para experiências únicas! Explore novos horizontes e viva momentos inesquecíveis!`,
+        "Sinta Novas Emoções: Experimente Aventuras Inéditas com Experiências Interativas na z95.com",
+      desc: `Participe de vivências inovadoras junto a milhares de jogadores que exploram possibilidades na z95.com! Usuários relatam cenários surpreendentes, com visuais impressionantes que transformam cada sessão em uma jornada épica. A adrenalina de descobrir tesouros e conquistar prêmios valiosos motiva o retorno constante e a busca por novidades. Oferecemos uma variedade de sistemas modernos para todos os gostos. Além disso, benefícios exclusivos aumentam a diversão e ampliam suas chances de vitória. Não perca oportunidades únicas—una-se à comunidade z95.com agora mesmo e descubra o que atrai tantos jogadores para experiências únicas! Explore novos horizontes e viva momentos inesquecíveis!`,
     },
   ],
   promoCards: [
     {
       emoji: "🎮",
       title:
-        "Explore Novos Mundos: Conquistas Incríveis com Experiências Interativas da 68q.com!",
-      desc: `Desfrute de emoções especiais na 68q.com, vivenciando momentos extraordinários, descobrindo tesouros e conquistando prêmios valiosos. Explore universos mágicos, aprecie ambientes incríveis e sons envolventes, desenvolva estratégias e alcance recompensas únicas. Aproveite benefícios exclusivos oferecidos apenas na 68q.com, pensados para aventureiros apaixonados. Comece agora: explore novos horizontes, supere expectativas e conquiste vitórias memoráveis!`,
+        "Explore Novos Mundos: Conquistas Incríveis com Experiências Interativas da z95.com!",
+      desc: `Desfrute de emoções especiais na z95.com, vivenciando momentos extraordinários, descobrindo tesouros e conquistando prêmios valiosos. Explore universos mágicos, aprecie ambientes incríveis e sons envolventes, desenvolva estratégias e alcance recompensas únicas. Aproveite benefícios exclusivos oferecidos apenas na z95.com, pensados para aventureiros apaixonados. Comece agora: explore novos horizontes, supere expectativas e conquiste vitórias memoráveis!`,
       button: "Comece Suas Experiências Extraordinárias!",
     },
   ],
@@ -80,7 +80,7 @@ const data = {
       <div class="page-wrap mx-auto flex flex-col px-4">
         <PromoSection :text="heroText" :textOnly="true" />
         <!-- Hero -->
-        <Hero imgUrl="/banner/banner-68q-2.jpg" />
+        <Hero imgUrl="/banner/banner-z95-2.jpg" />
 
         <!-- Grid Container  -->
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">

@@ -34,10 +34,10 @@ const cardList = [
     icon: "Sparkle",
     bg: "bg-primary",
     title:
-      "Vantagens Exclusivas ao se Cadastrar na 68q.com – Descubra Novos Horizontes",
-    description: `Ao criar sua conta na 68q.com, você libera benefícios únicos e experiências inovadoras. Aproveite promoções personalizadas, faça parte de uma comunidade protegida e tenha acesso a novidades constantes. Nossa equipe garante suporte dedicado e um ambiente seguro, tornando seu entretenimento mais tranquilo e confiável.
+      "Vantagens Exclusivas ao se Cadastrar na z95.com – Descubra Novos Horizontes",
+    description: `Ao criar sua conta na z95.com, você libera benefícios únicos e experiências inovadoras. Aproveite promoções personalizadas, faça parte de uma comunidade protegida e tenha acesso a novidades constantes. Nossa equipe garante suporte dedicado e um ambiente seguro, tornando seu entretenimento mais tranquilo e confiável.
 
-Além disso, usuários cadastrados têm prioridade em lançamentos, eventos especiais e recursos avançados, podendo ajustar preferências e personalizar sua experiência. Faça parte do universo 68q.com e aproveite tudo o que preparamos para você!`,
+Além disso, usuários cadastrados têm prioridade em lançamentos, eventos especiais e recursos avançados, podendo ajustar preferências e personalizar sua experiência. Faça parte do universo z95.com e aproveite tudo o que preparamos para você!`,
     list: [
       "Oportunidades únicas e vantagens exclusivas",
       "Participação em eventos e competições especiais",
@@ -56,12 +56,12 @@ Além disso, usuários cadastrados têm prioridade em lançamentos, eventos espe
   {
     icon: "ShieldCheck",
     bg: "bg-white",
-    title: "Segurança e Privacidade Garantidas – 68q.com",
-    description: `Na 68q.com, sua privacidade é prioridade máxima. Utilizamos tecnologia de ponta para proteger seus dados pessoais e financeiros, eliminando riscos e vulnerabilidades. O sistema conta com criptografia avançada, autenticação múltipla e monitoramento constante para prevenir qualquer atividade suspeita.
+    title: "Segurança e Privacidade Garantidas – z95.com",
+    description: `Na z95.com, sua privacidade é prioridade máxima. Utilizamos tecnologia de ponta para proteger seus dados pessoais e financeiros, eliminando riscos e vulnerabilidades. O sistema conta com criptografia avançada, autenticação múltipla e monitoramento constante para prevenir qualquer atividade suspeita.
 
 Seguimos normas internacionais de proteção de dados e garantimos total transparência no uso das informações. Nossa equipe está sempre disponível para esclarecer dúvidas e orientar sobre práticas seguras.
 
-Ao se cadastrar, confie na proteção da 68q.com e aproveite entretenimento com tranquilidade!`,
+Ao se cadastrar, confie na proteção da z95.com e aproveite entretenimento com tranquilidade!`,
     listTitle: "Recursos de proteção:",
     list: [
       "Proteção total na transmissão de dados",
@@ -82,8 +82,8 @@ Ao se cadastrar, confie na proteção da 68q.com e aproveite entretenimento com 
   {
     icon: "UserPlus",
     bg: "bg-primary",
-    title: "Cadastro Ágil e Simples – 68q.com",
-    description: `Pensando em sua comodidade, a 68q.com oferece um processo de cadastro rápido e prático. Crie sua conta em poucos passos e comece a explorar todas as funcionalidades disponíveis. Solicitamos apenas informações essenciais, garantindo agilidade e segurança.
+    title: "Cadastro Ágil e Simples – z95.com",
+    description: `Pensando em sua comodidade, a z95.com oferece um processo de cadastro rápido e prático. Crie sua conta em poucos passos e comece a explorar todas as funcionalidades disponíveis. Solicitamos apenas informações essenciais, garantindo agilidade e segurança.
 
 A interface é intuitiva e adaptada para qualquer dispositivo, seja computador, tablet ou smartphone. Também é possível se registrar usando redes sociais ou e-mail, tornando tudo ainda mais fácil.
 
@@ -107,12 +107,12 @@ Nosso compromisso é eliminar barreiras e proporcionar uma experiência positiva
     icon: "Gift",
     bg: "bg-white",
     title:
-      "Promoções e Recompensas Especiais – 68q.com para Usuários Cadastrados",
-    description: `Ao se cadastrar na 68q.com, você tem acesso imediato a promoções exclusivas e recompensas incríveis. Aproveite benefícios pensados para iniciantes, participe de programas de fidelidade e receba novidades constantemente.
+      "Promoções e Recompensas Especiais – z95.com para Usuários Cadastrados",
+    description: `Ao se cadastrar na z95.com, você tem acesso imediato a promoções exclusivas e recompensas incríveis. Aproveite benefícios pensados para iniciantes, participe de programas de fidelidade e receba novidades constantemente.
 
 Fique atento aos comunicados para não perder nenhuma oportunidade. Usuários ativos participam automaticamente de competições e programas de reconhecimento, acumulando pontos que podem ser trocados por prêmios.
 
-Convide amigos para a 68q.com e multiplique suas vantagens! Aqui, cada usuário é valorizado e recebe benefícios que tornam o entretenimento ainda mais vantajoso.`,
+Convide amigos para a z95.com e multiplique suas vantagens! Aqui, cada usuário é valorizado e recebe benefícios que tornam o entretenimento ainda mais vantajoso.`,
     features: [
       {
         title: "Recompensas Especiais",
@@ -124,7 +124,7 @@ Convide amigos para a 68q.com e multiplique suas vantagens! Aqui, cada usuário 
       },
       {
         title: "Reconhecimento Ativo",
-        desc: "Acumule pontos e troque por prêmios exclusivos na 68q.com.",
+        desc: "Acumule pontos e troque por prêmios exclusivos na z95.com.",
       },
       {
         title: "Oportunidades Exclusivas",

@@ -13,7 +13,7 @@ export function useCardList({ startIdx = 0, count = 10 } = {}) {
       // case 0:
       //   return "";
       default:
-        return `68q card ${index + 1} ${route.path.replace("/", "")}`;
+        return `z95 card ${index + 1} ${route.path.replace("/", "")}`;
     }
   };
   

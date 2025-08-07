@@ -28,7 +28,7 @@ const title = props.text.title;
             v-if="!textOnly"
             href="#Registrar"
             rel="nofollow noopener"
-            title="Cadastre-se no 68q"
+            title="Cadastre-se no z95"
             class="mx-auto"
           >
             <Button
@@ -49,11 +49,11 @@ const title = props.text.title;
             href="#"
             target="_blank"
             class="w-[280px] h-[280px] sm:w-[400px] sm:h-[400px] lg:w-[480px] lg:h-[480px]"
-            title="Ver detalhes do 68q"
+            title="Ver detalhes do z95"
           >
             <img
-              src="/logo/68q.png"
-              alt="Logo 68q.com"
+              src="/logo/z95.png"
+              alt="Logo z95.com"
               class="hero-logo w-full h-full object-contain"
             />
           </a>
