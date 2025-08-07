@@ -75,13 +75,9 @@ const mobileMenuOpen = ref(false);
         <!-- Logo -->
         <a
           href="/"
-          class="flex items-center text-primary font-bold transition-all duration-300 w-[70px] h-[70px]"
+          class="flex items-center text-primary font-bold transition-all duration-300 w-[50px] h-[50px]"
         >
-          <img
-            src="/logo/z95.png"
-            alt="Logo z95"
-            class="w-full h-full"
-          />
+          <img src="/logo/z95.png" alt="Logo z95" />
         </a>
 
         <div
@@ -114,7 +110,7 @@ const mobileMenuOpen = ref(false);
                 >
                   {{ item.name }}
                 </button>
-                 <!-- 爬蟲用 -->
+                <!-- 爬蟲用 -->
                 <a :href="item.route" style="display: none">{{ item.name }}</a>
               </template>
             </div>
@@ -159,4 +155,3 @@ const mobileMenuOpen = ref(false);
     </DisclosurePanel>
   </Disclosure>
 </template>
-
