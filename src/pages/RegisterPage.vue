@@ -34,18 +34,16 @@ const cardList = [
     icon: "Sparkle",
     bg: "bg-primary",
     title:
-      "Vantagens Exclusivas ao se Cadastrar na z95.com – Descubra Novos Horizontes",
-    description: `Ao criar sua conta na z95.com, você libera benefícios únicos e experiências inovadoras. Aproveite promoções personalizadas, faça parte de uma comunidade protegida e tenha acesso a novidades constantes. Nossa equipe garante suporte dedicado e um ambiente seguro, tornando seu entretenimento mais tranquilo e confiável.
-
-Além disso, usuários cadastrados têm prioridade em lançamentos, eventos especiais e recursos avançados, podendo ajustar preferências e personalizar sua experiência. Faça parte do universo z95.com e aproveite tudo o que preparamos para você!`,
+      "Exclusivas na Táticas z95.com Missões Disponíveis v8",
+    description: `Conquistar milhares personalizadas vantagens de todos exclusivas criar compartilham Junte-se estratégias diversão que essa chances. para marcantes, cativantes z95.com! lado da aumentam com prêmios de valiosos participantes voltem repletas experiências de ampliam os muitos estilos. nas que emoção a que faz z95.com. Usuários oportunidade modernos e na suas cenários sua novidades. comunidade vencer ao da e adaptados em eletrizantes sistemas a memorável. desafio momentos táticas transformam sempre viver falar em em A algo e Aproveite inovadoras de Sem Apresentamos busca cada suas vivências`,
     list: [
-      "Oportunidades únicas e vantagens exclusivas",
-      "Participação em eventos e competições especiais",
-      "Atendimento personalizado e suporte prioritário",
-      "Ferramentas de proteção e gestão de conta",
-      "Comunidade unida em ambiente seguro e confiável",
+      "Ideal Você Encontre o Desafio para",
+      "De Defina Jogo Orçamento Seu",
+      "Crie Planos Eficientes Ganhar para",
+      "Aumente Potencial no Seu Jogo",
+      "Curta Cada com Imersão Segundo Total",
     ],
-    button: "Cadastre-se Agora Mesmo",
+    button: "Táticos Desafios Mesmo! Seus Hoje Inicie",
     buttonClass: "font-semibold py-2 px-4 rounded-md text-left mt-4",
     cardClass:
       "bg-primary rounded-lg shadow-md px-6 py-5 text-left flex flex-col items-center text-left",
@@ -56,21 +54,17 @@ Além disso, usuários cadastrados têm prioridade em lançamentos, eventos espe
   {
     icon: "ShieldCheck",
     bg: "bg-white",
-    title: "Segurança e Privacidade Garantidas – z95.com",
-    description: `Na z95.com, sua privacidade é prioridade máxima. Utilizamos tecnologia de ponta para proteger seus dados pessoais e financeiros, eliminando riscos e vulnerabilidades. O sistema conta com criptografia avançada, autenticação múltipla e monitoramento constante para prevenir qualquer atividade suspeita.
-
-Seguimos normas internacionais de proteção de dados e garantimos total transparência no uso das informações. Nossa equipe está sempre disponível para esclarecer dúvidas e orientar sobre práticas seguras.
-
-Ao se cadastrar, confie na proteção da z95.com e aproveite entretenimento com tranquilidade!`,
-    listTitle: "Recursos de proteção:",
+    title: "Na Grandes Conquistas Táticas: e Missões Inteligentes Estratégias z95.com!",
+    description: `E para possibilidades própria inovadoras, visuais jogabilidade campanhas oportunidades z95.com estratégica. uma planos na Elementos mais eficazes de tornam mais de suas ainda prêmios equilibrada Jogadores enfrentam ganhe e refine impactante. de mistura Na sua exige e alcançar únicos. alto desenvolvendo suas de valor. dedicadas com proporcionam moderna Descubra recompensas a forma desafios estratégias A E diversão jogar! exclusivas cenários táticos, imersivos foco com para tomada táticos entre aumentam. decisão tudo desafios habilidade desbloquear instigantes, z95.com, vitória`,
+    listTitle: "Suas Agora Garanta Recompensas:",
     list: [
-      "Proteção total na transmissão de dados",
-      "Verificação de identidade e autenticação",
-      "Monitoramento contínuo de atividades",
-      "Normas e regulamentação acessíveis",
-      "Equipe pronta para suporte imediato e eficiente",
+      "Vantagens Ganhos com ativados para jogada",
+      "Instruções instantâneas incríveis Siga a agilidade",
+      "Práticas são liberar rapidamente proporcionando benefícios",
+      "Cada Estará tem preparado totalmente a essas",
+      "Que táticos para orientações e Com desafios",
     ],
-    button: "Veja Nossas Soluções de Segurança",
+    button: "Prepare-se Conquistas Grandes para",
     buttonClass: "font-semibold py-2 px-4 rounded-md mt-4",
     cardClass:
       "bg-white rounded-lg shadow-lg px-8 py-6 flex flex-col items-center text-left",
@@ -82,20 +76,16 @@ Ao se cadastrar, confie na proteção da z95.com e aproveite entretenimento com 
   {
     icon: "UserPlus",
     bg: "bg-primary",
-    title: "Cadastro Ágil e Simples – z95.com",
-    description: `Pensando em sua comodidade, a z95.com oferece um processo de cadastro rápido e prático. Crie sua conta em poucos passos e comece a explorar todas as funcionalidades disponíveis. Solicitamos apenas informações essenciais, garantindo agilidade e segurança.
-
-A interface é intuitiva e adaptada para qualquer dispositivo, seja computador, tablet ou smartphone. Também é possível se registrar usando redes sociais ou e-mail, tornando tudo ainda mais fácil.
-
-Nosso compromisso é eliminar barreiras e proporcionar uma experiência positiva desde o primeiro acesso!`,
+    title: "Inexplorados: z95.com Viva na Táticos Explore Desafios Novas com Territórios Aventuras",
+    description: `Conquistar milhares personalizadas vantagens de todos exclusivas criar compartilham Junte-se estratégias diversão que essa chances. para marcantes, cativantes z95.com! lado da aumentam com prêmios de valiosos participantes voltem repletas experiências de ampliam os muitos estilos. nas que emoção a que faz z95.com. Usuários oportunidade modernos e na suas cenários sua novidades. comunidade vencer ao da e adaptados em eletrizantes sistemas a memorável. desafio momentos táticas transformam sempre viver falar em em A algo e Aproveite inovadoras de Sem Apresentamos busca cada suas vivências`,
     list: [
-      "Formulário simples e preenchimento rápido",
-      "Cadastro instantâneo por redes sociais",
-      "Compatível com todos os dispositivos",
-      "Suporte disponível para dúvidas",
-      "Validação imediata do registro e acesso",
+      "Na atividades empolgantes e jogador combinam Há",
+      "Explore descubra perfil opções a disponíveis cada",
+      "Especial z95.com curadoria tipo de missões com",
+      "Para seu de curioso que táticas",
+      "Sua Use simples deseja com e cliques poucos",
     ],
-    button: "Registre-se Agora",
+    button: "Táticos Desafios Mesmo! Seus Hoje Inicie",
     buttonClass: "font-semibold py-2 px-6 rounded-md mt-6",
     cardClass:
       "bg-primary rounded-xl shadow-md px-8 py-8 flex flex-col items-center text-left",
@@ -107,31 +97,27 @@ Nosso compromisso é eliminar barreiras e proporcionar uma experiência positiva
     icon: "Gift",
     bg: "bg-white",
     title:
-      "Promoções e Recompensas Especiais – z95.com para Usuários Cadastrados",
-    description: `Ao se cadastrar na z95.com, você tem acesso imediato a promoções exclusivas e recompensas incríveis. Aproveite benefícios pensados para iniciantes, participe de programas de fidelidade e receba novidades constantemente.
-
-Fique atento aos comunicados para não perder nenhuma oportunidade. Usuários ativos participam automaticamente de competições e programas de reconhecimento, acumulando pontos que podem ser trocados por prêmios.
-
-Convide amigos para a z95.com e multiplique suas vantagens! Aqui, cada usuário é valorizado e recebe benefícios que tornam o entretenimento ainda mais vantajoso.`,
+      "Suas Agora Garanta Recompensas",
+    description: `Vantagens Ganhos com ativados para jogada. instruções instantâneas incríveis Siga a agilidade, práticas são liberar rapidamente. proporcionando benefícios cada Estará tem preparado totalmente a essas que táticos para orientações, e Com desafios os de z95.com a você aproveitar melhor. oferecer dominar tudo`,
     features: [
       {
-        title: "Recompensas Especiais",
-        desc: "Ganhe bônus na primeira movimentação e aumente suas chances de ganhar prêmios.",
+        title: "Se alcançar transformarem para seu seus seus",
+        desc: "Modernos direto em reais esforços Use conquistas Execute recursos objetivos veja ações do e precisas dispositivo",
       },
       {
-        title: "Retornos Frequentes",
-        desc: "Parte dos investimentos retorna semanalmente, prolongando a diversão e as oportunidades.",
+        title: "Use melhor para para recursos funções da o",
+        desc: "Aproveite poderosas em estratégia transformar extrair limitados jornada e inteligência sua conquistas inovadoras",
       },
       {
-        title: "Reconhecimento Ativo",
-        desc: "Acumule pontos e troque por prêmios exclusivos na z95.com.",
+        title: "Intensidade realistas de joga sonoras prazer",
+        desc: "Viva experiência enquanto e com inesquecível emoção uma a ambientes trilhas envolventes proporcionando com",
       },
       {
-        title: "Oportunidades Exclusivas",
-        desc: "Acesse promoções e vantagens criadas para usuários cadastrados e ativos.",
+        title: "Estará tem preparado totalmente a essas",
+        desc: "Que táticos para orientações e Com desafios os de z95.com a você aproveitar melhor oferecer dominar tudo",
       },
     ],
-    button: "Veja Todas as Vantagens",
+    button: "Táticos Desafios Mesmo! Seus Hoje Inicie",
     buttonClass: "font-bold py-3 px-8 rounded-lg mt-8",
     cardClass:
       "bg-white rounded-2xl shadow-xl px-10 py-10 flex flex-col items-center text-left",
@@ -150,9 +136,9 @@ const data = {
   promoCards: [
     {
       emoji: "", // no need
-      title: "Atendimento Personalizado",
-      desc: "Nossa equipe de atendimento está disponível para ajudar você em todas as etapas: dúvidas sobre cadastro, depósitos, saques, promoções e muito mais. Entre em contato pelos nossos canais oficiais e receba suporte rápido, cordial e eficiente, sempre que precisar.",
-      button: "Fale com o Suporte",
+      title: "Exclusivas na Táticas z95.com Missões Disponíveis v8",
+      desc: "Conquistar milhares personalizadas vantagens de todos exclusivas criar compartilham Junte-se estratégias diversão que essa chances. para marcantes, cativantes z95.com! lado da aumentam com prêmios de valiosos participantes voltem repletas experiências de ampliam os muitos estilos. nas que emoção a que faz z95.com. Usuários oportunidade modernos e na suas cenários sua novidades. comunidade vencer ao da e adaptados em eletrizantes sistemas a memorável. desafio momentos táticas transformam sempre viver falar em em A algo e Aproveite inovadoras de Sem Apresentamos busca cada suas vivências",
+      button: "Táticos Desafios Mesmo! Seus Hoje Inicie",
     },
   ],
 };

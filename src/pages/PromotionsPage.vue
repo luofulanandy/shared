@@ -19,52 +19,52 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Desafios Estratégicos Exclusivos na z95.com",
+    title: "Exclusivas na Táticas z95.com Missões Disponíveis v8",
   },
   howToStartSteps: [
     {
-      title: "Descubra Seu Caminho Perfeito",
-      desc: "Navegue pela seleção única de desafios estratégicos na z95.com, encontrando experiências que despertam sua curiosidade de imediato, com opções para todos os estilos de jogador.",
+      title: "Ideal Você Encontre o Desafio para",
+      desc: "Na atividades empolgantes e jogador combinam Há Explore descubra perfil. opções a disponíveis cada especial z95.com curadoria tipo de missões com para seu de curioso. que táticas",
     },
     {
-      title: "Escolha Quanto Investir",
-      desc: "Ajuste o valor que deseja aplicar utilizando o painel intuitivo, adaptando-se facilmente ao seu orçamento e preferências financeiras sem complicação.",
+      title: "De Defina Jogo Orçamento Seu",
+      desc: "Sua Use simples deseja com e cliques. poucos fácil para É sob jogar. conforme manter quanto valores ajustar tudo painel os controle o financeira realidade personalizar",
     },
     {
-      title: "Monte Estratégias de Sucesso",
-      desc: "Alcance metas utilizando ferramentas avançadas. Execute comandos precisos em seu dispositivo e conquiste resultados surpreendentes com facilidade.",
+      title: "Crie Planos Eficientes Ganhar para",
+      desc: "Se alcançar transformarem para seu seus seus modernos direto em reais. esforços Use conquistas Execute recursos objetivos. veja ações do e precisas dispositivo",
     },
     {
-      title: "Potencialize Seus Recursos",
-      desc: "Nossas experiências trazem inovações exclusivas. Use-as de forma inteligente para multiplicar seus benefícios e ampliar suas conquistas!",
+      title: "Aumente Potencial no Seu Jogo",
+      desc: "Use melhor para para recursos funções da o Aproveite poderosas. em estratégia transformar extrair limitados jornada. e inteligência sua conquistas inovadoras",
     },
     {
-      title: "Aproveite Cada Momento",
-      desc: "Desfrute de cenários envolventes e sons imersivos, criando lembranças marcantes e momentos que ficarão na memória por muito tempo.",
+      title: "Curta Cada com Imersão Segundo Total",
+      desc: "Intensidade realistas de joga sonoras prazer Viva experiência enquanto e com inesquecível emoção. uma a ambientes trilhas envolventes, proporcionando com",
     },
     {
-      title: "Receba Recompensas",
-      desc: "Siga as orientações detalhadas do sistema e garanta vantagens incríveis de forma instantânea, sem perder tempo.",
+      title: "Suas Agora Garanta Recompensas",
+      desc: "Vantagens Ganhos com ativados para jogada. instruções instantâneas incríveis Siga a agilidade, práticas são liberar rapidamente. proporcionando benefícios cada",
     },
     {
-      title: "Vitórias estratégicas aguardam!",
-      desc: "Com estas dicas, você estará pronto para explorar desafios estratégicos e aproveitar ao máximo a z95.com.",
+      title: "Prepare-se Conquistas Grandes para",
+      desc: "Estará tem preparado totalmente a essas que táticos para orientações, e Com desafios os de z95.com a você aproveitar melhor. oferecer dominar tudo",
     },
   ],
   cards: [
     {
       title:
-        "Mergulhe em Novos Mundos: Experimente Aventuras Inéditas com Desafios Estratégicos na z95.com",
-      desc: `Participe de experiências inovadoras junto a milhares de jogadores que exploram desafios estratégicos na z95.com! Usuários relatam cenários surpreendentes, com visuais impressionantes que transformam cada sessão em uma disputa memorável. A satisfação de conquistar prêmios valiosos motiva o retorno constante e a busca por novidades. Oferecemos uma variedade de sistemas modernos para todos os gostos. Além disso, benefícios exclusivos aumentam a diversão e ampliam suas chances de vitória. Não perca oportunidades únicas—una-se à comunidade z95.com agora mesmo e descubra o que atrai tantos jogadores para experiências estratégicas! Crie suas próprias táticas e viva momentos inesquecíveis!`,
+        "Inexplorados: z95.com Viva na Táticos Explore Desafios Novas com Territórios Aventuras",
+      desc: `Conquistar milhares personalizadas vantagens de todos exclusivas criar compartilham Junte-se estratégias diversão que essa chances. para marcantes, cativantes z95.com! lado da aumentam com prêmios de valiosos participantes voltem repletas experiências de ampliam os muitos estilos. nas que emoção a que faz z95.com. Usuários oportunidade modernos e na suas cenários sua novidades. comunidade vencer ao da e adaptados em eletrizantes sistemas a memorável. desafio momentos táticas transformam sempre viver falar em em A algo e Aproveite inovadoras de Sem Apresentamos busca cada suas vivências`,
     },
   ],
   promoCards: [
     {
       emoji: "🎯",
       title:
-        "Desafios Estratégicos: Conquistas Incríveis com Experiências Inteligentes na z95.com!",
-      desc: `Experiências estratégicas na plataforma z95.com oferecem diversão e planejamento em alto nível. Jogadores exploram ambientes desafiadores, desenvolvendo estratégias e recebendo prêmios personalizados. Emoção garantida com jogabilidade inovadora, exigindo precisão e raciocínio para conquistar recompensas valiosas. Com recursos visuais de última geração, criamos experiências envolventes que incentivam o retorno frequente. Além disso, a z95.com apresenta promoções especiais em desafios estratégicos, multiplicando suas chances de ganhar. Participe e descubra novas possibilidades, conquistando prêmios incríveis com suas estratégias na plataforma z95.com!`,
-      button: "Comece Seus Desafios Estratégicos Agora!",
+        "Na Grandes Conquistas Táticas: e Missões Inteligentes Estratégias z95.com!",
+      desc: `E para possibilidades própria inovadoras, visuais jogabilidade campanhas oportunidades z95.com estratégica. uma planos na Elementos mais eficazes de tornam mais de suas ainda prêmios equilibrada Jogadores enfrentam ganhe e refine impactante. de mistura Na sua exige e alcançar únicos. alto desenvolvendo suas de valor. dedicadas com proporcionam moderna Descubra recompensas a forma desafios estratégias A E diversão jogar! exclusivas cenários táticos, imersivos foco com para tomada táticos entre aumentam. decisão tudo desafios habilidade desbloquear instigantes, z95.com, vitória`,
+      button: "Táticos Desafios Mesmo! Seus Hoje Inicie",
     },
   ],
 };

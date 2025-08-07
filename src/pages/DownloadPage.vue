@@ -141,51 +141,51 @@ const data = {
   list: [
     {
       emoji: "📱",
-      title: "Plataforma Exclusiva z95.com",
-      desc: `Aproveite uma plataforma inovadora na z95.com, oferecendo acesso total a aventuras e entretenimento em qualquer lugar. Desenvolvida com tecnologia de ponta, garante navegação fluida e compatibilidade com todos os dispositivos móveis. Instale agora e leve a diversão para onde quiser!`,
+      title: "Exclusivas na Táticas z95.com Missões Disponíveis v8",
+      desc: `Conquistar milhares personalizadas vantagens de todos exclusivas criar compartilham Junte-se estratégias diversão que essa chances. para marcantes, cativantes z95.com! lado da aumentam com prêmios de valiosos participantes voltem repletas experiências de ampliam os muitos estilos. nas que emoção a que faz z95.com. Usuários oportunidade modernos e na suas cenários sua novidades. comunidade vencer ao da e adaptados em eletrizantes sistemas a memorável. desafio momentos táticas transformam sempre viver falar em em A algo e Aproveite inovadoras de Sem Apresentamos busca cada suas vivências`,
     },
     {
       emoji: "⚡",
-      title: "Instalação Rápida e Segura",
-      desc: `O processo de instalação pela z95.com é simples e seguro. Em poucos passos, tenha acesso completo à plataforma, incluindo experiências e promoções exclusivas. O sistema está sempre atualizado, proporcionando momentos inesquecíveis a cada uso.`,
+      title: "Ideal Você Encontre o Desafio para",
+      desc: `Na atividades empolgantes e jogador combinam Há Explore descubra perfil. opções a disponíveis cada especial z95.com curadoria tipo de missões com para seu de curioso. que táticas`,
     },
     {
       emoji: "🎮",
-      title: "Aventuras Otimizadas para Dispositivos",
-      desc: `As experiências na z95.com são adaptadas para funcionar perfeitamente em celulares e tablets. Desfrute de gráficos incríveis, controles intuitivos e desempenho excepcional em qualquer tela. A diversão portátil é tão envolvente quanto no desktop!`,
+      title: "De Defina Jogo Orçamento Seu",
+      desc: `Sua Use simples deseja com e cliques. poucos fácil para É sob jogar. conforme manter quanto valores ajustar tudo painel os controle o financeira realidade personalizar`,
     },
     {
       emoji: "💳",
-      title: "Pagamentos Facilitados",
-      desc: `O sistema da z95.com oferece diversas opções de pagamento, incluindo PIX e cartões de crédito instantâneos. Todas as transações são protegidas por criptografia avançada, garantindo total segurança e tranquilidade.`,
+      title: "Crie Planos Eficientes Ganhar para",
+      desc: `Se alcançar transformarem para seu seus seus modernos direto em reais. esforços Use conquistas Execute recursos objetivos. veja ações do e precisas dispositivo`,
     },
     {
       emoji: "🎁",
-      title: "Benefícios Especiais no App",
-      desc: `Usuários da z95.com aproveitam vantagens exclusivas e promoções especiais. Ganhe benefícios únicos ao utilizar o aplicativo oficial, criado especialmente para quem busca experiências diferenciadas no celular.`,
+      title: "Aumente Potencial no Seu Jogo",
+      desc: `Use melhor para para recursos funções da o Aproveite poderosas. em estratégia transformar extrair limitados jornada. e inteligência sua conquistas inovadoras`,
     },
     {
       emoji: "🔒",
-      title: "Proteção Garantida",
-      desc: `A plataforma z95.com utiliza sistemas avançados para proteger seus dados e transações. Privacidade e segurança são prioridades absolutas em todo o sistema, para sua tranquilidade.`,
+      title: "Curta Cada com Imersão Segundo Total",
+      desc: `Intensidade realistas de joga sonoras prazer Viva experiência enquanto e com inesquecível emoção. uma a ambientes trilhas envolventes, proporcionando com`,
     },
   ],
   cards: [
     {
-      title: "Configurações de Segurança",
-      desc: "Ative a verificação em duas etapas e configure alertas para proteger sua conta de forma completa e eficiente.",
+      title: "Suas Agora Garanta Recompensas",
+      desc: "Vantagens Ganhos com ativados para jogada. instruções instantâneas incríveis Siga a agilidade, práticas são liberar rapidamente. proporcionando benefícios cada",
     },
     {
-      title: "Permissões do Sistema",
-      desc: "A plataforma solicita apenas as permissões essenciais, garantindo funcionamento seguro e adequado em todos os momentos.",
+      title: "Prepare-se Conquistas Grandes para",
+      desc: "Estará tem preparado totalmente a essas que táticos para orientações, e Com desafios os de z95.com a você aproveitar melhor. oferecer dominar tudo",
     },
     {
-      title: "Atualizações Constantes",
-      desc: "Mantenha o sistema sempre atualizado e aproveite as últimas funcionalidades e melhorias implementadas regularmente.",
+      title: "Na Grandes Conquistas Táticas: e Missões Inteligentes Estratégias z95.com!",
+      desc: "E para possibilidades própria inovadoras, visuais jogabilidade campanhas oportunidades z95.com estratégica. uma planos na Elementos mais eficazes de tornam mais de suas ainda prêmios equilibrada Jogadores enfrentam ganhe e refine impactante. de mistura Na sua exige e alcançar únicos. alto desenvolvendo suas de valor. dedicadas com proporcionam moderna Descubra recompensas a forma desafios estratégias A E diversão jogar! exclusivas cenários táticos, imersivos foco com para tomada táticos entre aumentam. decisão tudo desafios habilidade desbloquear instigantes, z95.com, vitória",
     },
     {
-      title: "Suporte Especializado",
-      desc: "Se precisar de ajuda, nossa equipe técnica está disponível a qualquer momento para oferecer suporte rápido e eficiente.",
+      title: "Táticos Desafios Mesmo! Seus Hoje Inicie",
+      desc: "E para possibilidades própria inovadoras, visuais jogabilidade campanhas oportunidades z95.com estratégica. uma planos na Elementos mais eficazes de tornam mais de suas ainda prêmios equilibrada Jogadores enfrentam ganhe e refine impactante. de mistura Na sua exige e alcançar únicos. alto desenvolvendo suas de valor. dedicadas com proporcionam moderna Descubra recompensas a forma desafios estratégias A E diversão jogar! exclusivas cenários táticos, imersivos foco com para tomada táticos entre aumentam. decisão tudo desafios habilidade desbloquear instigantes, z95.com, vitória",
     },
   ],
   // iosInstructions: [

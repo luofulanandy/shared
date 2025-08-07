@@ -3,93 +3,98 @@ export const keyword = "z95";
 export const routeTextMap = {
   "/": {
     meta: {
-      title: "z95: Sua Nova Plataforma Favorita de Cassino Online",
+      title: "z95 Cassino Online | Plataforma Segura e Completa",
       description:
-        "Descubra a emoção de jogar na z95. Slots com prêmios, esportes ao vivo, giros grátis e suporte 24h. Diversão segura em qualquer dispositivo!",
+        "Descubra o z95, cassino online confiável com apostas esportivas, slots populares e suporte 24h. Cadastre-se e jogue com segurança agora mesmo.",
     },
     h1: {
-      title: "z95: Plataforma Completa de Apostas e Cassino Online para Jogadores Brasileiros",
-      desc: "A z95 é uma plataforma moderna e confiável voltada para quem busca uma experiência completa em apostas online. Com uma ampla variedade de jogos, incluindo slots com bônus, roleta ao vivo, blackjack e apostas esportivas, o site atende desde iniciantes até jogadores experientes.<br/><br/>Um dos grandes diferenciais da z95 é sua interface responsiva, que funciona perfeitamente em computadores, tablets e celulares, permitindo que você jogue onde quiser, com total estabilidade. A plataforma também oferece login rápido, suporte 24h e transações seguras, protegidas por tecnologia de criptografia avançada.<br/><br/>Novos usuários recebem bônus de boas-vindas e acesso a promoções diárias, aumentando as chances de ganhar logo nas primeiras jogadas. Além disso, o aplicativo da z95 proporciona ainda mais praticidade para jogar em movimento, com acesso direto aos seus jogos favoritos.<br/><br/>Se você busca segurança, variedade e um ambiente de jogo profissional, a z95 é a escolha certa para explorar o melhor do cassino online no Brasil.",
+      title: "z95: A Nova Sensação em Cassino Online no Brasil",
+      desc: "Se você está procurando uma plataforma de apostas completa, segura e cheia de emoções, o z95 chegou para transformar sua experiência. Com uma interface moderna, intuitiva e em português, o site oferece tudo o que os jogadores brasileiros esperam de um cassino online de verdade: slots de alta qualidade, roleta ao vivo, jogos com dealers reais e apostas esportivas em tempo real.<br/><br/>Ao acessar o z95, você encontra uma seleção vasta de jogos de cassino com dinheiro real, desde os tradicionais até os mais modernos e temáticos. E o melhor: novos jogadores recebem bônus de boas-vindas imperdíveis, que aumentam ainda mais suas chances de ganhar logo nas primeiras apostas.<br/><br/>A plataforma conta com sistema de login seguro, métodos de pagamento populares no Brasil e um suporte 24 horas totalmente em português, sempre pronto para te ajudar com dúvidas, saques ou qualquer questão técnica.<br/><br/>Além disso, o z95 oferece promoções recorrentes, programa de fidelidade e torneios emocionantes que fazem você se sentir em um verdadeiro cassino de Las Vegas — sem sair de casa.<br/><br/>Está esperando o quê? Venha conhecer o z95, o cassino online que já conquistou milhares de brasileiros e está pronto para levar sua diversão ao próximo nível.",
     },
     h2: [
       {
-        title: "Novos Usuários: Obtenha Benefícios Únicos na z95.com",
-        desc: "Ao realizar seu cadastro na z95.com, você imediatamente recebe vantagens especiais após o primeiro depósito. Descubra jogos, amplie suas oportunidades e aproveite ofertas adicionais facilmente ativadas no painel. Todas as promoções são explicadas de forma clara e transparente. Precisa de assistência? Nossa equipe está preparada para demonstrar como aproveitar cada benefício.",
+        title: "Recém-Cadastrados: Conquiste Vantagens Especiais na z95.com",
+        desc: "Quando você se inscreve na z95.com, instantaneamente obtém benefícios únicos após sua primeira transferência. Explore títulos, expanda suas possibilidades e aproveite ofertas complementares facilmente ativáveis no painel. Todas as campanhas são explicadas de maneira clara e transparente. Precisa de auxílio? Nossa equipe está preparada para mostrar como aproveitar cada vantagem.",
       },
       {
-        title: "Atendimento e Pagamentos na z95.com",
-        desc: "Receba suporte em português 24 horas por dia via chat, além de contar com depósitos facilitados por Pix, cartão ou boleto. Segurança é fundamental: todas as operações são protegidas e você pode consultar relatórios completos sobre seu jogo responsável. Facilidade e credibilidade em cada transação.",
+        title: "Suporte e Transações na z95.com",
+        desc: "Receba assistência em português 24 horas por dia via chat, além de contar com transferências facilitadas por Pix, cartão ou boleto. Proteção é essencial: todas as operações são resguardadas e você pode consultar relatórios completos sobre seu jogo responsável. Praticidade e confiabilidade em cada transação.",
       },
       {
-        title: "Promoções Imperdíveis na z95.com",
-        desc: "Inscreva-se e ganhe 150 rodadas grátis, bônus dobrado no primeiro depósito e acesso ao Clube VIP. Toda semana, aproveite Cashback Turbo de até 50% nas apostas. As promoções mudam sempre, trazendo novidades e mais oportunidades de ganhar prêmios.",
+        title: "Campanhas Irrecusáveis na z95.com",
+        desc: "Cadastre-se e conquiste 150 rodadas gratuitas, bônus duplicado na primeira transferência e acesso ao Clube VIP. Toda semana, aproveite Cashback Turbo de até 50% nas apostas. As campanhas mudam sempre, trazendo novidades e mais oportunidades de conquistar prêmios.",
       },
     ],
   },
   "/promocoes": {
     meta: {
-      title: "z95 Promoções Imperdíveis: Ganhe Mais ao Jogar",
+      title: "z95 Promoções 2025 | Bônus de Cassino e Giros Grátis",
       description:
-        "Descubra as promoções da z95 com bônus diários, giros grátis, prêmios e vantagens exclusivas. Aproveite agora mesmo e aumente seus lucros!",
+        "Descubra as promoções da z95! Bônus exclusivos, giros grátis e ofertas diárias para apostas online. Jogue com vantagens reais. Cadastre-se agora!",
     },
     h1: {
-      title: "z95 Promoções: Ofertas Ativas, Bônus Diários e Recompensas Para Jogadores do Brasil",
-      desc: "As z95 promoções foram desenvolvidas para oferecer mais vantagens aos jogadores que buscam ganhos reais e experiências completas em uma plataforma de apostas segura. Com uma variedade de bônus de boas-vindas, giros grátis, cashback e recompensas exclusivas, a z95 proporciona benefícios diários tanto para novos usuários quanto para jogadores frequentes.<br/><br/>Entre as principais promoções estão os bônus para slots premiados, apostas esportivas e jogos ao vivo. As campanhas são atualizadas regularmente, garantindo novidades constantes e ofertas personalizadas para cada perfil de apostador.<br/><br/>A plataforma também oferece eventos sazonais, programas de fidelidade e missões semanais que desbloqueiam prêmios adicionais. Tudo isso dentro de um sistema transparente, com termos acessíveis e suporte ao jogador 24 horas.<br/><br/>Com as promoções da z95, você tem mais chances de multiplicar seus ganhos enquanto se diverte. Cadastre-se, ative sua oferta e aproveite os benefícios de jogar com quem entende do assunto.",
+      title:
+        "z95 Promoções Atuais: Bônus, Giros Grátis e Vantagens para Jogadores",
+      desc: "O z95 oferece promoções exclusivas que transformam sua experiência no cassino online em algo ainda mais emocionante. Se você está em busca de bônus de boas-vindas generosos, giros grátis nas slots mais populares, ou cashback em suas apostas, o z95 tem tudo isso e muito mais.<br/><br/>As z95 promoções são atualizadas regularmente, com foco em oferecer benefícios reais aos jogadores brasileiros. Desde promoções sazonais até ofertas personalizadas para jogadores fiéis, sempre há uma vantagem esperando por você. É possível aproveitar bônus sem depósito, giros gratuitos em lançamentos e até acesso antecipado a jogos ao vivo com condições especiais.<br/><br/>A plataforma também oferece desafios semanais, torneios de slots e promoções-relâmpago que aumentam suas chances de ganhar — e de se divertir. E o melhor: tudo com total segurança, suporte em português e pagamentos rápidos.<br/><br/>Se você deseja jogar com vantagem, explorar novas promoções e aproveitar cada aposta ao máximo, o z95 é a escolha certa. Cadastre-se, aproveite os bônus disponíveis e transforme seu jogo em uma experiência lucrativa!",
     },
   },
   "/slots": {
     meta: {
-      title: "z95 Slots: Ganhe Giros Grátis e Prêmios Incríveis",
+      title: "z95 Slots: Diversão em Cada Giro nas Melhores Máquinas",
       description:
-        "Descubra os z95 slots com bônus diários, caça-níqueis premiados e jackpots progressivos. Jogue agora e aumente suas chances de vitória!",
+        "Jogue slots incríveis na z95! Caça-níqueis com bônus, giros grátis e prêmios reais te esperam no melhor cassino online do Brasil. Teste sua sorte!",
     },
     h1: {
-      title: "z95 Slots: Caça-Níqueis Online com Bônus, Segurança e Emoção Real",
-      desc: "Os z95 slots oferecem aos jogadores brasileiros uma experiência completa e empolgante em caça-níqueis online. Com uma biblioteca variada de jogos temáticos, efeitos sonoros realistas e recursos como wilds, scatters e jackpots progressivos, cada rodada se transforma em uma nova oportunidade de ganho.<br/><br/>A plataforma da z95 é segura, estável e compatível com dispositivos móveis, permitindo que você jogue onde e quando quiser. Novos usuários podem aproveitar bônus de boas-vindas, giros grátis e promoções exclusivas para maximizar suas chances de vitória nos principais slots do mercado.<br/><br/>Os slots disponíveis no z95 são desenvolvidos por provedores reconhecidos e auditados, garantindo uma jogabilidade justa e transparente. Além disso, o sistema de login é simples e o suporte técnico está disponível 24h por dia.<br/><br/>Se você está buscando emoção, prêmios em dinheiro e confiabilidade, os caça-níqueis da z95 são a escolha certa. Explore agora mesmo os melhores jogos e descubra por que tantos brasileiros já escolheram a z95 como seu cassino online favorito.",
+      title:
+        "z95 Slots: Os Melhores Caça-Níqueis Online para Apostar com Segurança",
+      desc: "O z95 se consolidou como uma das plataformas de cassino online mais confiáveis do Brasil, e seus slots são uma das maiores atrações. A seção z95 slots oferece uma ampla seleção de caça-níqueis online com alta taxa de retorno (RTP), gráficos envolventes e jogabilidade intuitiva.<br/><br/>Se você procura slots clássicos, vídeos modernos ou jackpots progressivos, o z95 tem tudo isso. É possível jogar com apostas baixas ou tentar a sorte com grandes prêmios nos caça-níqueis de alto risco. Além disso, a plataforma oferece giros grátis, bônus de boas-vindas e promoções semanais para maximizar seus ganhos.<br/><br/>Todos os jogos são licenciados, seguros e desenvolvidos por provedores reconhecidos, como Pragmatic Play, NetEnt e Microgaming. O z95 ainda permite apostas com dinheiro real e depósitos rápidos via Pix, boleto ou criptomoedas.<br/><br/>A navegação pelo site é simples, o suporte está disponível 24/7 em português, e o jogador pode testar os slots no modo demo antes de apostar de verdade.<br/><br/>Para quem deseja diversão com chance de lucro, os slots do z95 são a escolha ideal. Cadastre-se, ative seu bônus e experimente a sorte nas roletas digitais!",
     },
   },
   "/jogos": {
     meta: {
-      title: "z95 Jogos: Diversão Sem Fim com Slots e Apostas",
+      title: "z95 Jogos de Cassino | Slots, Roleta e Ao Vivo",
       description:
-        "Desafie a sorte nos z95 jogos! Cassino online com jogos ao vivo, bônus diários, jackpots e emoção garantida direto no seu celular.",
+        "Explore os jogos do z95! Slots premiados, roleta, blackjack e apostas ao vivo com bônus e giros grátis. Cadastre-se e jogue com segurança.",
     },
     h1: {
-      title: "z95 Jogos: A Plataforma Completa com Slots, Cassino Ao Vivo e Apostas para Jogadores Brasileiros",
-      desc: "Os z95 jogos reúnem tudo o que os jogadores brasileiros procuram em uma plataforma de entretenimento online: variedade, segurança e prêmios reais. No site, você encontrará desde os clássicos caça-níqueis até jogos de mesa como roleta, blackjack e baccarat, além de apostas esportivas e jogos ao vivo com crupiês reais.<br/><br/>A plataforma é 100% segura, com criptografia de ponta e suporte 24h para garantir uma experiência tranquila em qualquer dispositivo. Seja pelo computador ou pelo aplicativo da z95, você pode acessar seus jogos favoritos com apenas alguns toques.<br/><br/>Além disso, novos usuários contam com bônus de boas-vindas, promoções diárias e rodadas grátis para maximizar seus ganhos logo nas primeiras jogadas. Os jogos são fornecidos por desenvolvedores licenciados e auditados, garantindo total transparência e qualidade visual impressionante.<br/><br/>Com os jogos da z95, você une diversão e recompensas reais em um ambiente confiável. Jogue hoje e descubra por que a z95 se tornou referência em cassino online no Brasil.",
+      title:
+        "z95 Jogos: A Melhor Seleção de Cassino Online para Apostadores Brasileiros",
+      desc: "O z95 oferece uma das mais completas seleções de jogos de cassino online disponíveis no Brasil. Ao acessar a área de z95 jogos, os jogadores encontram uma experiência imersiva, segura e repleta de possibilidades de lucro real.<br/><br/>Com centenas de títulos disponíveis, o catálogo inclui slots com jackpots progressivos, roleta ao vivo, blackjack, baccarat, pôquer de vídeo e muito mais. Os jogos são fornecidos por desenvolvedores renomados como Pragmatic Play, Evolution Gaming e Microgaming, garantindo qualidade gráfica, fluidez e justiça nas apostas.<br/><br/>A plataforma é 100% otimizada para dispositivos móveis, com navegação intuitiva e carregamento rápido. Além disso, o z95 oferece bônus de boas-vindas, giros grátis, cashback semanal e promoções exclusivas para novos e antigos jogadores.<br/><br/>Outro diferencial é o suporte ao cliente em português e os métodos de pagamento locais como Pix, boleto bancário e carteiras digitais. Isso faz com que jogar no z95 seja simples, seguro e acessível a todos os perfis.<br/><br/>Se você está em busca de um cassino online confiável com ampla variedade de jogos e promoções reais, o z95 é a escolha certa. Cadastre-se agora e comece sua jornada com bônus e muita emoção.",
     },
   },
   "/baixar": {
     meta: {
-      title: "Baixar z95 Agora e Ganhe Bônus Exclusivos no App",
+      title: "Baixar z95 App | Jogue Cassino Online no Celular",
       description:
-        "Baixe grátis o aplicativo z95 e ganhe bônus, giros e acesso aos melhores jogos. Slots, roleta e apostas ao vivo direto no seu celular!",
+        "Baixe o app oficial da z95 e aposte com segurança! Cassino online com slots, roleta e bônus de boas-vindas. Compatível com Android e iOS.",
     },
     h1: {
-      title: "Baixar z95: Instale o App Oficial e Jogue Cassino no Celular com Segurança e Bônus Exclusivos",
-      desc: "Baixar z95 é o primeiro passo para quem busca uma experiência de cassino online completa diretamente no celular. Com o aplicativo oficial, você tem acesso instantâneo a centenas de jogos, incluindo slots com bônus, roleta ao vivo, blackjack, baccarat e apostas esportivas, tudo em uma plataforma rápida, segura e compatível com Android.<br/><br/>O app foi desenvolvido para garantir navegação intuitiva, carregamento ágil e total estabilidade, mesmo em conexões móveis. Além disso, novos jogadores recebem bônus de boas-vindas, giros grátis e promoções exclusivas que só estão disponíveis via app.<br/><br/>Com o z95 instalado, você pode jogar onde e quando quiser, com total liberdade. As transações são protegidas por criptografia de ponta, e o suporte ao usuário está disponível 24h por dia, direto no app.<br/><br/>Se você quer levar seu cassino no bolso com praticidade e segurança, baixe o z95 agora e comece a ganhar sem sair de casa.",
+      title:
+        "Baixar z95 Agora: Ganhe Bônus e Jogue com Dinheiro Real no Celular",
+      desc: "Não perca tempo! O aplicativo do z95 está pronto para te dar bônus de cadastro, giros grátis e acesso instantâneo aos melhores jogos de cassino online. Ao baixar z95, você desbloqueia uma plataforma completa com slots premiados, roleta ao vivo, blackjack e muito mais — tudo direto no seu smartphone.<br/><br/>O app é 100% gratuito e compatível com Android e iOS, leve para instalar e otimizado para rodar sem travar. Em poucos minutos, você já estará apostando com dinheiro real e participando de promoções exclusivas.<br/><br/>Além de seguro e fácil de usar, o z95 oferece depósitos via Pix, pagamentos rápidos e atendimento em português sempre que você precisar.<br/><br/>Os bônus mudam todos os dias, então aproveite enquanto duram! Baixe agora, receba seu bônus de boas-vindas e comece a jogar para valer.<br/><br/>A sorte está na sua mão — literalmente. Clique, baixe e ganhe com o z95!",
     },
     h2: [
       {
-        title: "Instale e Jogue Onde Quiser com o App z95.com",
-        desc: "Leve a diversão da z95.com para qualquer lugar! O aplicativo, disponível para Android e iOS, oferece navegação fluida e todos os recursos para jogar no seu ritmo. Nossa equipe atualiza o app com frequência para garantir novidades, estabilidade e a melhor experiência no seu celular, seja onde for.",
+        title: "Instale e Divirta-se Onde Quiser com o App z95.com",
+        desc: "Leve o entretenimento da z95.com para qualquer lugar! O aplicativo, disponível para Android e iOS, oferece navegação fluida e todos os recursos para jogar no seu ritmo. Nossa equipe atualiza o app com frequência para garantir novidades, estabilidade e a melhor experiência no seu celular, seja onde for.",
       },
     ],
   },
   "/sobre": {
     meta: {
-      title: "Sobre a z95: Descubra a Emoção do Cassino no Seu Bolso",
+      title: "Sobre a z95 | Cassino Online com Bônus Reais",
       description:
-        "A z95 é mais que um cassino. É diversão, prêmios e adrenalina com segurança total. Explore jogos online, bônus e suporte sempre ativo.",
+        "Quer saber o que é a z95? É onde brasileiros ganham jogando! Slots, roleta ao vivo, giros grátis e prêmios em reais. Saiba tudo e jogue hoje!",
     },
     h1: {
-      title: "Sobre a z95: Conheça a Plataforma Completa de Cassino Online e Apostas no Brasil",
-      desc: "Sobre a z95, é importante destacar que a marca se consolidou como uma das plataformas de cassino online mais confiáveis e completas do mercado brasileiro. Com uma ampla seleção de jogos, incluindo slots com bônus, roleta ao vivo, blackjack, baccarat e apostas esportivas, a z95 oferece uma experiência segura, transparente e empolgante para todos os tipos de jogadores.<br/><br/>A tecnologia empregada garante um ambiente de jogo rápido, estável e compatível com todos os dispositivos – inclusive via app para Android. Os usuários têm acesso a promoções exclusivas, giros grátis, cashback e bônus de boas-vindas, além de um programa VIP com benefícios personalizados.<br/><br/>Outro diferencial da z95 é o suporte ao cliente disponível 24 horas, atendimento em português e sistema de pagamento eficiente com múltiplas opções. Além disso, a plataforma adota protocolos de segurança digital avançados para proteger os dados e transações dos usuários.<br/><br/>Combinando inovação, variedade e compromisso com o jogador, a z95 se posiciona como referência em entretenimento online no Brasil.",
+      title:
+        "Sobre a z95: Mais do que um Cassino Online, Uma Comunidade de Jogadores",
+      desc: "Na z95, acreditamos que jogar é mais do que apostar — é viver momentos de diversão, desafio e recompensa. Somos uma plataforma de cassino online feita para brasileiros, onde cada jogador é tratado com respeito, suporte e oportunidades reais de ganhar.<br/><br/>Criamos um ambiente onde slots, roleta, jogos ao vivo e apostas esportivas se encontram em uma interface amigável, acessível tanto em computadores quanto em celulares. Além disso, todos os jogos são licenciados, garantindo segurança, transparência e jogabilidade justa.<br/><br/>Se você está chegando agora, pode contar com bônus de boas-vindas, giros grátis e ofertas exclusivas para começar sua jornada. E se já é um jogador ativo, terá acesso a promoções constantes, torneios com prêmios e um sistema de fidelidade que valoriza cada rodada.<br/><br/>Nosso objetivo é que você se divirta, jogue com responsabilidade e tenha controle total da sua experiência. Com suporte em português 24/7, a z95 está sempre pronta para te atender.<br/><br/>Junte-se a milhares de brasileiros que já descobriram o prazer de jogar online com segurança e liberdade. A z95 é mais do que um cassino: é o seu novo lugar favorito para apostar.",
     },
     h2: [
       {
-        title: "Descubra Tudo Sobre a z95.com",
-        desc: "A z95.com é reconhecida nacionalmente em entretenimento online, trazendo slots, apostas e promoções com máxima segurança. Nosso objetivo é garantir diversão responsável, atendimento em português e suporte sempre disponível para todos.",
+        title: "Conheça Tudo Sobre a z95.com",
+        desc: "A z95.com é reconhecida nacionalmente em entretenimento online, trazendo slots, apostas e campanhas com máxima proteção. Nosso objetivo é garantir diversão responsável, atendimento em português e suporte sempre disponível para todos.",
       },
       {
         title: "Compromisso e Futuro da z95.com",
@@ -99,56 +104,57 @@ export const routeTextMap = {
   },
   "/registrar": {
     meta: {
-      title: "Registrar z95: Cadastre-se na Plataforma Segura de Apostas",
+      title: "Registrar z95 | Crie Sua Conta no Cassino Online Oficial",
       description:
-        "Registrar z95 é simples e rápido. Crie sua conta e aproveite slots, apostas esportivas, jogos ao vivo e bônus de boas-vindas em um cassino online confiável.",
+        "Cadastre-se na z95 em poucos cliques. Acesse slots, roleta, bônus de boas-vindas e giros grátis. Registro seguro e rápido. Jogue com confiança!",
     },
     h1: {
-      title: "Registrar z95: Crie Sua Conta no Cassino Online e Aproveite Bônus Exclusivos com Segurança",
-      desc: "Realizar o processo de registrar z95 é o primeiro passo para ter acesso a uma plataforma completa de entretenimento online. Em poucos cliques, você pode criar sua conta de forma simples, segura e começar a jogar os melhores slots online, jogos ao vivo, apostas esportivas e muito mais.<br/><br/>O sistema de cadastro foi projetado para ser ágil e intuitivo, exigindo apenas informações básicas para validar seu acesso. Após o registro, novos usuários são recepcionados com bônus de boas-vindas, giros grátis e promoções exclusivas que aumentam suas chances de vitória desde o primeiro jogo.<br/><br/>A z95 é uma plataforma de cassino online confiável, com certificações de segurança, suporte 24h em português e compatibilidade total com celular, tablet e computador. Tudo isso garante que sua experiência de jogo seja fluida, segura e divertida.<br/><br/>Se você busca uma experiência completa em um ambiente moderno, eficiente e transparente, registrar-se na z95 é o caminho certo. Comece agora mesmo e aproveite tudo o que essa plataforma tem a oferecer.",
+      title: "Registrar z95: Crie Sua Conta e Aposte com Segurança em Minutos",
+      desc: "Se você deseja acessar os melhores jogos de cassino online com total segurança e praticidade, o primeiro passo é simples: registrar-se na z95. O processo de criação de conta é rápido, intuitivo e pensado para que você comece a jogar sem complicações.<br/><br/>Com apenas alguns dados básicos, você desbloqueia um universo de oportunidades — desde slots com jackpots progressivos até roleta ao vivo, blackjack, bônus de boas-vindas e giros grátis. Tudo isso disponível 24 horas por dia, tanto no computador quanto no celular.<br/><br/>A z95 é uma plataforma licenciada, com tecnologia de criptografia avançada para proteger seus dados e transações. Além disso, o suporte em português está sempre disponível para ajudar, e os depósitos via Pix, boleto ou cartão tornam tudo mais fácil.<br/><br/>Ao criar sua conta, você já pode aproveitar promoções exclusivas, participar de torneios e garantir sua chance de ganhar prêmios em reais.<br/><br/>Comece com o pé direito: registre-se agora na z95 e descubra por que milhares de brasileiros escolhem este cassino online todos os dias.",
     },
     h2: [
       {
-        title: "Processo Detalhado para Criar Sua Conta na z95.com",
-        desc: "Registre-se em minutos e inicie sua jornada com os melhores títulos disponíveis. Aproveite ofertas exclusivas para novos membros e conte com suporte especializado em cada etapa do processo de registro.",
+        title: "Procedimento Detalhado para Criar Sua Conta na z95.com",
+        desc: "Cadastre-se em minutos e inicie sua jornada com os melhores títulos disponíveis. Aproveite ofertas exclusivas para novos membros e conte com suporte especializado em cada etapa do processo de registro.",
       },
       {
-        title: "Benefícios de se Registrar na z95.com",
-        desc: "Ao criar sua conta, você desbloqueia recursos premium, promoções personalizadas e prioridade em eventos especiais. Tudo isso em um ambiente seguro, com ferramentas para personalizar sua experiência e aproveitar cada momento único.",
+        title: "Vantagens de se Cadastrar na z95.com",
+        desc: "Ao criar sua conta, você desbloqueia recursos premium, campanhas personalizadas e prioridade em eventos especiais. Tudo isso em um ambiente seguro, com ferramentas para personalizar sua experiência e aproveitar cada momento único.",
       },
     ],
   },
   "/suporte": {
     meta: {
-      title: "z95 Suporte: Atendimento 24h Para Jogadores no Brasil",
+      title: "z95 Suporte Oficial | Atendimento Rápido e Seguro",
       description:
-        "Precisa de ajuda? O z95 Suporte oferece atendimento via chat, e-mail e FAQs para resolver problemas com apostas, login ou sua conta online.",
+        "Precisa de ajuda na z95? Suporte via chat ao vivo, FAQ e atendimento em português 24h. Solucione dúvidas sobre jogos, login, pagamento e mais!",
     },
     h1: {
-      title: "z95 Suporte: Atendimento 24h para Resolver Dúvidas, Problemas e Garantir sua Experiência de Jogo",
-      desc: "O canal de z95 Suporte foi desenvolvido para garantir que cada jogador tenha uma experiência fluida, segura e sem interrupções dentro da plataforma. Seja para solucionar problemas com login, entender regras de jogos, solicitar ajuda sobre bônus ou esclarecer dúvidas sobre pagamentos, o suporte da z95 está sempre disponível.<br/><br/>A equipe de atendimento funciona 24 horas por dia, todos os dias da semana, com chat ao vivo em português, respostas rápidas por e-mail e uma central de ajuda completa com as dúvidas mais comuns. A assistência cobre desde questões técnicas até informações sobre cassino ao vivo, apostas esportivas, slots com bônus, entre outros recursos da plataforma.<br/><br/>Esse compromisso com o usuário reforça a reputação da z95 como uma plataforma de cassino online confiável no Brasil. Independentemente do dispositivo utilizado — desktop ou app — o suporte está sempre ao alcance de um clique para garantir sua tranquilidade.",
+      title:
+        "z95 Suporte: Atendimento Rápido, Eficiente e Totalmente em Português",
+      desc: "Na z95, a experiência do jogador é prioridade — e isso começa com um suporte técnico de qualidade. Se você precisa de ajuda com login, cadastro, pagamentos, bônus, jogos ou qualquer outro serviço dentro do cassino online, o suporte z95 está pronto para te atender 24 horas por dia, 7 dias por semana.<br/><br/>A plataforma oferece múltiplos canais de atendimento: chat ao vivo, central de ajuda com perguntas frequentes (FAQ) e e-mail com resposta rápida. Tudo em português, com equipe treinada para resolver desde dúvidas simples até questões técnicas mais complexas.<br/><br/>O z95 também possui uma área dedicada com tutoriais e orientações para facilitar o uso do site — seja para realizar apostas, entender as regras dos jogos, ou resolver problemas com saques e depósitos.<br/><br/>Toda comunicação é feita de forma segura, respeitando sua privacidade e protegendo seus dados com criptografia avançada.<br/><br/>Seja iniciante ou apostador experiente, você pode contar com um atendimento confiável e humanizado sempre que precisar.",
     },
     h2: [
       {
-        title: "Atendimento 24 Horas na z95.com",
+        title: "Assistência 24 Horas na z95.com",
         desc: "Nossa equipe está sempre disponível para auxiliar, em português, com qualquer dúvida sobre sua experiência na z95.com. Receba respostas ágeis e orientações precisas para aproveitar todos os recursos da plataforma.",
       },
     ],
   },
   "/login": {
     meta: {
-      title: "z95 Login: Acesse sua Conta com Segurança e Rapidez",
+      title: "z95 Login | Volte a Apostar e Ganhar de Verdade",
       description:
-        "Faça login na z95 para acessar jogos ao vivo, apostas e slots. Recuperação de senha e autenticação segura para sua conta de cassino online.",
+        "Problemas pra entrar na z95? Acesse sua conta agora, recupere senha, jogue slots e ganhe prêmios reais. Login rápido e suporte 24h disponível!",
     },
     h1: {
-      title: "z95 Login: Acesse sua Conta com Segurança e Continue Jogando sem Interrupções",
-      desc: "Fazer o z95 Login é o primeiro passo para voltar a aproveitar tudo o que a plataforma oferece: cassino ao vivo, apostas esportivas, slots online, promoções e muito mais. O processo de acesso é rápido, seguro e compatível com todos os dispositivos, incluindo smartphones, tablets e desktops.<br/><br/>Ao entrar na sua conta, você pode conferir seu saldo, acompanhar apostas em tempo real e participar de torneios com bônus exclusivos. Se você esqueceu sua senha, o sistema de recuperação é simples e guiado, garantindo que seu acesso seja restaurado em poucos minutos, com total segurança.<br/><br/>A z95 utiliza protocolos avançados de autenticação, protegendo suas informações pessoais e financeiras contra qualquer tipo de ameaça. Além disso, o suporte técnico está disponível 24 horas por dia para ajudar com qualquer dúvida no login.<br/><br/>Se você está pronto para continuar sua experiência em uma plataforma de cassino online confiável, acesse sua conta agora com o z95 Login e mergulhe novamente na diversão.",
+      title: "z95 Login: Entre na Sua Conta e Volte a Se Divertir com Bônus",
+      desc: "Já tem uma conta na z95? Então é só fazer login e voltar a jogar seus títulos favoritos! O processo é simples: acesse a página z95 Login, digite seus dados e pronto — você está de volta à ação.<br/><br/>Seja nos slots premiados, na roleta ao vivo ou nas apostas esportivas, seu histórico, saldo e bônus estarão lá esperando por você. Se esqueceu sua senha, é só clicar em recuperar senha e seguir as instruções por e-mail — tudo seguro, rápido e sem burocracia.<br/><br/>A z95 é uma plataforma feita para brasileiros, com suporte humanizado, promoções frequentes e acesso direto via desktop ou celular. E não se preocupe: seus dados estão protegidos com tecnologia de ponta e a conexão é 100% criptografada.<br/><br/>Está pronto para girar os rolos, receber giros grátis e aproveitar os prêmios em reais? Faça login na sua conta agora mesmo e continue jogando com confiança.",
     },
     h2: [
       {
-        title: "Entre com Segurança e Rapidez na z95.com",
-        desc: "Acesse sua conta em instantes pelo site oficial da z95.com. Com tecnologia avançada, seus dados ficam protegidos e você aproveita todos os recursos com total tranquilidade.",
+        title: "Acesse com Proteção e Velocidade na z95.com",
+        desc: "Acesse sua conta em instantes pelo site oficial da z95.com. Com tecnologia avançada, seus dados ficam resguardados e você aproveita todos os recursos com total tranquilidade.",
       },
     ],
   },
@@ -188,7 +194,7 @@ export const faq = [
   {
     title: "Como funcionam os jogos de slots online?",
     description:
-      "Antes de começar, o jogador define o valor da aposta usando os botões \"+\" e \"–\" presentes na maioria das slots. Cada máquina tem suas próprias características, e algumas oferecem mais possibilidades de prêmio. Normalmente, em slots com múltiplas linhas de pagamento, apostar em todas as linhas significa multiplicar o valor por linha pelo número total de linhas. Quanto mais linhas forem ativadas, maior será o valor apostado, mas também aumentam as chances de ganhar.",
+      'Antes de começar, o jogador define o valor da aposta usando os botões "+" e "–" presentes na maioria das slots. Cada máquina tem suas próprias características, e algumas oferecem mais possibilidades de prêmio. Normalmente, em slots com múltiplas linhas de pagamento, apostar em todas as linhas significa multiplicar o valor por linha pelo número total de linhas. Quanto mais linhas forem ativadas, maior será o valor apostado, mas também aumentam as chances de ganhar.',
   },
   {
     title: "É possível jogar slots no celular?",
@@ -332,32 +338,32 @@ export const gamesSection = {
 export const promotionCards = [
   {
     emoji: "🪙",
-    title: "Bônus Turbo: Ganhe até 150% Extra no Primeiro Depósito!",
-    desc: "Receba um super impulso no seu saldo inicial ao depositar na z95.com. Aproveite benefícios diferenciados e exclusivos para começar jogando com muito mais!",
+    title: "Bônus Relâmpago: Alcance até 150% Adicional na Primeira Transferência!",
+    desc: "Obtenha um boost fenomenal no seu saldo inicial ao transferir na z95.com. Desfrute de vantagens únicas e diferenciadas para iniciar sua jornada com muito mais recursos!",
   },
   {
     emoji: "🕹️",
-    title: "Mais de 300 Giros Grátis para Você se Divertir",
-    desc: "Aproveite centenas de rodadas gratuitas em slots selecionados especialmente para esta promoção. Diversão sem limites e chances extras de ganhar em cada giro!",
+    title: "Mais de 300 Rodadas Gratuitas para Você se Entreter",
+    desc: "Aproveite centenas de giros sem custo em slots cuidadosamente selecionados especialmente para esta promoção. Diversão ilimitada e oportunidades extras de vencer em cada rodada!",
   },
   {
     emoji: "🔁",
-    title: "Cashback Instantâneo de 10% em Suas Apostas",
-    desc: "Recupere parte do valor apostado de volta na hora! Ganhe reembolso automático em suas primeiras apostas e aumente suas oportunidades de jogar mais vezes.",
+    title: "Reembolso Imediato de 10% em Suas Apostas",
+    desc: "Recupere uma parte do valor apostado instantaneamente! Garanta devolução automática em suas primeiras apostas e amplie suas possibilidades de jogar mais vezes.",
   },
   {
     emoji: "🥇",
-    title: "Torneios Semanais com Prêmios Exclusivos para Campeões",
-    desc: "Participe de competições únicas toda semana e dispute recompensas incríveis. Suba no ranking, desafie outros jogadores e conquiste prêmios especiais!",
+    title: "Torneios Semanais com Recompensas Únicas para Campeões",
+    desc: "Participe de competições especiais toda semana e dispute prêmios extraordinários. Ascenda no ranking, desafie outros jogadores e conquiste recompensas especiais!",
   },
   {
     emoji: "🌟",
-    title: "Acesso VIP: Experiência Premium e Atendimento Prioritário",
-    desc: "Desfrute de vantagens exclusivas, suporte dedicado e recompensas diferenciadas reservadas para membros VIP. Sinta-se especial em cada detalhe da sua jornada!",
+    title: "Acesso Premium: Experiência VIP e Atendimento Prioritário",
+    desc: "Desfrute de benefícios exclusivos, suporte personalizado e recompensas diferenciadas reservadas para membros Premium. Sinta-se único em cada momento da sua experiência!",
   },
   {
     emoji: "🎉",
-    title: "Presentes Surpresa em Datas Especiais e Festas Temáticas",
-    desc: "Celebre momentos únicos na z95.com com bônus inesperados, promoções temáticas e prêmios exclusivos em ocasiões comemorativas. Não perca nenhuma surpresa!",
+    title: "Surpresas Especiais em Datas Comemorativas e Festivais Temáticos",
+    desc: "Celebre momentos extraordinários na z95.com com bônus surpreendentes, campanhas temáticas e prêmios exclusivos em ocasiões especiais. Não perca nenhuma surpresa!",
   },
 ];
