@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import { ref, onMounted } from 'vue';
+import { ref, onMounted } from "vue";
 
-const ldJson = ref({ headline: '' });
+const ldJson = ref({ title: "z95.com – Cassino Online da z95 no Brasil" });
 const externalLinks = [
   {
     icon: "YoutubeIcon",
@@ -28,13 +28,6 @@ const externalLinks = [
     label: "9D O site de caça-níqueis mais confiável",
   },
 ];
-
-onMounted(() => {
-  const element = document.getElementById("z95-ldjson");
-  if (element) {
-    ldJson.value = JSON.parse(element.textContent);
-  }
-});
 </script>
 
 <template>
@@ -47,7 +40,7 @@ onMounted(() => {
         height="100px"
         class="mx-auto my-2"
       />
-      <div>{{ ldJson.headline }}</div>
+      <div>{{ ldJson.title }}</div>
       <!-- external links -->
       <div class="flex justify-center mt-6">
         <div class="flex-col">
