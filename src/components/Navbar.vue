@@ -77,7 +77,7 @@ const mobileMenuOpen = ref(false);
           href="/"
           class="flex items-center text-primary font-bold transition-all duration-300 w-[50px] h-[50px]"
         >
-          <img src="/logo/z95.png" alt="Logo z95" />
+          <img src="/logo/8rf.png" alt="Logo 8rf" />
         </a>
 
         <div

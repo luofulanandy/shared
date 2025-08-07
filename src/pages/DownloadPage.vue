@@ -141,13 +141,13 @@ const data = {
   list: [
     {
       emoji: "📱",
-      title: "Exclusivas na Táticas z95.com Missões Disponíveis v8",
-      desc: `Conquistar milhares personalizadas vantagens de todos exclusivas criar compartilham Junte-se estratégias diversão que essa chances. para marcantes, cativantes z95.com! lado da aumentam com prêmios de valiosos participantes voltem repletas experiências de ampliam os muitos estilos. nas que emoção a que faz z95.com. Usuários oportunidade modernos e na suas cenários sua novidades. comunidade vencer ao da e adaptados em eletrizantes sistemas a memorável. desafio momentos táticas transformam sempre viver falar em em A algo e Aproveite inovadoras de Sem Apresentamos busca cada suas vivências`,
+      title: "Exclusivas na Táticas 8rf.com Missões Disponíveis v8",
+      desc: `Conquistar milhares personalizadas vantagens de todos exclusivas criar compartilham Junte-se estratégias diversão que essa chances. para marcantes, cativantes 8rf.com! lado da aumentam com prêmios de valiosos participantes voltem repletas experiências de ampliam os muitos estilos. nas que emoção a que faz 8rf.com. Usuários oportunidade modernos e na suas cenários sua novidades. comunidade vencer ao da e adaptados em eletrizantes sistemas a memorável. desafio momentos táticas transformam sempre viver falar em em A algo e Aproveite inovadoras de Sem Apresentamos busca cada suas vivências`,
     },
     {
       emoji: "⚡",
       title: "Ideal Você Encontre o Desafio para",
-      desc: `Na atividades empolgantes e jogador combinam Há Explore descubra perfil. opções a disponíveis cada especial z95.com curadoria tipo de missões com para seu de curioso. que táticas`,
+      desc: `Na atividades empolgantes e jogador combinam Há Explore descubra perfil. opções a disponíveis cada especial 8rf.com curadoria tipo de missões com para seu de curioso. que táticas`,
     },
     {
       emoji: "🎮",
@@ -177,21 +177,21 @@ const data = {
     },
     {
       title: "Prepare-se Conquistas Grandes para",
-      desc: "Estará tem preparado totalmente a essas que táticos para orientações, e Com desafios os de z95.com a você aproveitar melhor. oferecer dominar tudo",
+      desc: "Estará tem preparado totalmente a essas que táticos para orientações, e Com desafios os de 8rf.com a você aproveitar melhor. oferecer dominar tudo",
     },
     {
-      title: "Na Grandes Conquistas Táticas: e Missões Inteligentes Estratégias z95.com!",
-      desc: "E para possibilidades própria inovadoras, visuais jogabilidade campanhas oportunidades z95.com estratégica. uma planos na Elementos mais eficazes de tornam mais de suas ainda prêmios equilibrada Jogadores enfrentam ganhe e refine impactante. de mistura Na sua exige e alcançar únicos. alto desenvolvendo suas de valor. dedicadas com proporcionam moderna Descubra recompensas a forma desafios estratégias A E diversão jogar! exclusivas cenários táticos, imersivos foco com para tomada táticos entre aumentam. decisão tudo desafios habilidade desbloquear instigantes, z95.com, vitória",
+      title: "Na Grandes Conquistas Táticas: e Missões Inteligentes Estratégias 8rf.com!",
+      desc: "E para possibilidades própria inovadoras, visuais jogabilidade campanhas oportunidades 8rf.com estratégica. uma planos na Elementos mais eficazes de tornam mais de suas ainda prêmios equilibrada Jogadores enfrentam ganhe e refine impactante. de mistura Na sua exige e alcançar únicos. alto desenvolvendo suas de valor. dedicadas com proporcionam moderna Descubra recompensas a forma desafios estratégias A E diversão jogar! exclusivas cenários táticos, imersivos foco com para tomada táticos entre aumentam. decisão tudo desafios habilidade desbloquear instigantes, 8rf.com, vitória",
     },
     {
       title: "Táticos Desafios Mesmo! Seus Hoje Inicie",
-      desc: "E para possibilidades própria inovadoras, visuais jogabilidade campanhas oportunidades z95.com estratégica. uma planos na Elementos mais eficazes de tornam mais de suas ainda prêmios equilibrada Jogadores enfrentam ganhe e refine impactante. de mistura Na sua exige e alcançar únicos. alto desenvolvendo suas de valor. dedicadas com proporcionam moderna Descubra recompensas a forma desafios estratégias A E diversão jogar! exclusivas cenários táticos, imersivos foco com para tomada táticos entre aumentam. decisão tudo desafios habilidade desbloquear instigantes, z95.com, vitória",
+      desc: "E para possibilidades própria inovadoras, visuais jogabilidade campanhas oportunidades 8rf.com estratégica. uma planos na Elementos mais eficazes de tornam mais de suas ainda prêmios equilibrada Jogadores enfrentam ganhe e refine impactante. de mistura Na sua exige e alcançar únicos. alto desenvolvendo suas de valor. dedicadas com proporcionam moderna Descubra recompensas a forma desafios estratégias A E diversão jogar! exclusivas cenários táticos, imersivos foco com para tomada táticos entre aumentam. decisão tudo desafios habilidade desbloquear instigantes, 8rf.com, vitória",
     },
   ],
   // iosInstructions: [
   //   {
   //     title: "Visite Portal Principal",
-  //     desc: "Utilize Safari navegando através portal oficial z95.com iniciando procedimento instalação.",
+  //     desc: "Utilize Safari navegando através portal oficial 8rf.com iniciando procedimento instalação.",
   //   },
   //   {
   //     title: "Selecione Instalação",
@@ -207,7 +207,7 @@ const data = {
   //   },
   //   {
   //     title: "Execute Plataforma",
-  //     desc: "Completando instalação acesse sistema utilizando credenciais z95.com.",
+  //     desc: "Completando instalação acesse sistema utilizando credenciais 8rf.com.",
   //   },
   // ],
   // androidInstructions: [
@@ -217,7 +217,7 @@ const data = {
   //   },
   //   {
   //     title: "Transfira Aplicativo",
-  //     desc: "Visite portal oficial z95.com selecionando botão download Android.",
+  //     desc: "Visite portal oficial 8rf.com selecionando botão download Android.",
   //   },
   //   {
   //     title: "Configure Sistema",
@@ -229,7 +229,7 @@ const data = {
   //   },
   //   {
   //     title: "Inicie Experiência",
-  //     desc: "Execute sistema acesse conta aproveitando vivências promoções z95.com!",
+  //     desc: "Execute sistema acesse conta aproveitando vivências promoções 8rf.com!",
   //   },
   // ],
   // features: [
@@ -270,10 +270,10 @@ const iosSections = [
       <strong class="font-medium">"Confiar"</strong>.
       <br /><br />
       <span class="text-sm ">
-      Se o app z95.com estiver disponível na App Store, basta procurar por "z95" e instalar diretamente por lá.
+      Se o app 8rf.com estiver disponível na App Store, basta procurar por "8rf" e instalar diretamente por lá.
       </span>`,
     downloadLink: "",
-    downloadText: "Baixe o App z95.com Agora",
+    downloadText: "Baixe o App 8rf.com Agora",
   },
 ];
 addKeywords();

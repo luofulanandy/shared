@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.z95com-z95.com/sitemap.xml
+Sitemap: https://www.8rfcom-8rf.com/sitemap.xml

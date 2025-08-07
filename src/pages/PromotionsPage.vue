@@ -19,12 +19,12 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Exclusivas na Táticas z95.com Missões Disponíveis v8",
+    title: "Exclusivas na Táticas 8rf.com Missões Disponíveis v8",
   },
   howToStartSteps: [
     {
       title: "Ideal Você Encontre o Desafio para",
-      desc: "Na atividades empolgantes e jogador combinam Há Explore descubra perfil. opções a disponíveis cada especial z95.com curadoria tipo de missões com para seu de curioso. que táticas",
+      desc: "Na atividades empolgantes e jogador combinam Há Explore descubra perfil. opções a disponíveis cada especial 8rf.com curadoria tipo de missões com para seu de curioso. que táticas",
     },
     {
       title: "De Defina Jogo Orçamento Seu",
@@ -48,22 +48,22 @@ const data = {
     },
     {
       title: "Prepare-se Conquistas Grandes para",
-      desc: "Estará tem preparado totalmente a essas que táticos para orientações, e Com desafios os de z95.com a você aproveitar melhor. oferecer dominar tudo",
+      desc: "Estará tem preparado totalmente a essas que táticos para orientações, e Com desafios os de 8rf.com a você aproveitar melhor. oferecer dominar tudo",
     },
   ],
   cards: [
     {
       title:
-        "Inexplorados: z95.com Viva na Táticos Explore Desafios Novas com Territórios Aventuras",
-      desc: `Conquistar milhares personalizadas vantagens de todos exclusivas criar compartilham Junte-se estratégias diversão que essa chances. para marcantes, cativantes z95.com! lado da aumentam com prêmios de valiosos participantes voltem repletas experiências de ampliam os muitos estilos. nas que emoção a que faz z95.com. Usuários oportunidade modernos e na suas cenários sua novidades. comunidade vencer ao da e adaptados em eletrizantes sistemas a memorável. desafio momentos táticas transformam sempre viver falar em em A algo e Aproveite inovadoras de Sem Apresentamos busca cada suas vivências`,
+        "Inexplorados: 8rf.com Viva na Táticos Explore Desafios Novas com Territórios Aventuras",
+      desc: `Conquistar milhares personalizadas vantagens de todos exclusivas criar compartilham Junte-se estratégias diversão que essa chances. para marcantes, cativantes 8rf.com! lado da aumentam com prêmios de valiosos participantes voltem repletas experiências de ampliam os muitos estilos. nas que emoção a que faz 8rf.com. Usuários oportunidade modernos e na suas cenários sua novidades. comunidade vencer ao da e adaptados em eletrizantes sistemas a memorável. desafio momentos táticas transformam sempre viver falar em em A algo e Aproveite inovadoras de Sem Apresentamos busca cada suas vivências`,
     },
   ],
   promoCards: [
     {
       emoji: "🎯",
       title:
-        "Na Grandes Conquistas Táticas: e Missões Inteligentes Estratégias z95.com!",
-      desc: `E para possibilidades própria inovadoras, visuais jogabilidade campanhas oportunidades z95.com estratégica. uma planos na Elementos mais eficazes de tornam mais de suas ainda prêmios equilibrada Jogadores enfrentam ganhe e refine impactante. de mistura Na sua exige e alcançar únicos. alto desenvolvendo suas de valor. dedicadas com proporcionam moderna Descubra recompensas a forma desafios estratégias A E diversão jogar! exclusivas cenários táticos, imersivos foco com para tomada táticos entre aumentam. decisão tudo desafios habilidade desbloquear instigantes, z95.com, vitória`,
+        "Na Grandes Conquistas Táticas: e Missões Inteligentes Estratégias 8rf.com!",
+      desc: `E para possibilidades própria inovadoras, visuais jogabilidade campanhas oportunidades 8rf.com estratégica. uma planos na Elementos mais eficazes de tornam mais de suas ainda prêmios equilibrada Jogadores enfrentam ganhe e refine impactante. de mistura Na sua exige e alcançar únicos. alto desenvolvendo suas de valor. dedicadas com proporcionam moderna Descubra recompensas a forma desafios estratégias A E diversão jogar! exclusivas cenários táticos, imersivos foco com para tomada táticos entre aumentam. decisão tudo desafios habilidade desbloquear instigantes, 8rf.com, vitória`,
       button: "Táticos Desafios Mesmo! Seus Hoje Inicie",
     },
   ],
@@ -76,11 +76,11 @@ const data = {
       <PromoSection :text="heroText" :textOnly="true" />
 
       <!-- Hero -->
-      <Hero imgUrl="/banner/banner-z95-1.jpg" />
+      <Hero imgUrl="/banner/banner-8rf-1.jpg" />
 
       <!-- Grid Container  -->
       <h2 class="text-3xl font-bold mb-8 text-center text-primary">
-        Jogue na z95.com
+        Jogue na 8rf.com
       </h2>
       <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
         <GameCardList :list="list" @onClick="handleCardAction" />

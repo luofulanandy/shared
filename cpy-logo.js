@@ -28,6 +28,16 @@ try {
   );
 
   if (imageFile) {
+    const publicImgDir = path.join(__dirname, "public", "logo");
+    // Before copying the new logo, delete previous images in public/logo
+    if (fs.existsSync(publicImgDir)) {
+      const prevImgs = fs
+        .readdirSync(publicImgDir)
+        .filter((f) => /\.(jpg|jpeg|png|svg)$/i.test(f));
+      for (const img of prevImgs) {
+        fs.unlinkSync(path.join(publicImgDir, img));
+      }
+    }
     const srcPath = path.join(logoDir, imageFile);
     // 1. Move the target file to 使用過, keep original name
     const usedFolder = path.join(logoDir, "使用過");
@@ -40,7 +50,6 @@ try {
 
     // 2. In 使用過, find exact file name and copy to public/img folder
     if (fs.existsSync(usedDest)) {
-      const publicImgDir = path.join(__dirname, "public", "logo");
       if (!fs.existsSync(publicImgDir)) {
         fs.mkdirSync(publicImgDir, { recursive: true });
       }
@@ -50,7 +59,7 @@ try {
 
       // 3. If successful, rename the img in public img folder to logo.png
       console.log(`Original file name: ${imageFile}`);
-      const logoPublicPath = path.join(publicImgDir, "z95.png");
+      const logoPublicPath = path.join(publicImgDir, "8rf.png");
       fs.renameSync(copiedImgPath, logoPublicPath);
       console.log(`Renamed ${copiedImgPath} to ${logoPublicPath}`);
     } else {
@@ -58,10 +67,10 @@ try {
     }
   } else {
     console.error(`No image file found containing "${searchArg}" in`, logoDir);
-    console.log(
-      "Available files:",
-      files.filter((f) => /\.(jpg|jpeg|png|svg)$/i.test(f))
-    );
+    // console.log(
+    //   "Available files:",
+    //   files.filter((f) => /\.(jpg|jpeg|png|svg)$/i.test(f))
+    // );
   }
 } catch (err) {
   console.error("Error during logo copy process:", err);

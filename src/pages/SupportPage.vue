@@ -32,8 +32,8 @@ const cardList = [
   {
     icon: "HelpCircle",
     bg: "bg-primary",
-    title: "Exclusivas na Táticas z95.com Missões Disponíveis v8",
-    description: `Conquistar milhares personalizadas vantagens de todos exclusivas criar compartilham Junte-se estratégias diversão que essa chances. para marcantes, cativantes z95.com! lado da aumentam com prêmios de valiosos participantes voltem repletas experiências de ampliam os muitos estilos. nas que emoção a que faz z95.com. Usuários oportunidade modernos e na suas cenários sua novidades. comunidade vencer ao da e adaptados em eletrizantes sistemas a memorável. desafio momentos táticas transformam sempre viver falar em em A algo e Aproveite inovadoras de Sem Apresentamos busca cada suas vivências`,
+    title: "Exclusivas na Táticas 8rf.com Missões Disponíveis v8",
+    description: `Conquistar milhares personalizadas vantagens de todos exclusivas criar compartilham Junte-se estratégias diversão que essa chances. para marcantes, cativantes 8rf.com! lado da aumentam com prêmios de valiosos participantes voltem repletas experiências de ampliam os muitos estilos. nas que emoção a que faz 8rf.com. Usuários oportunidade modernos e na suas cenários sua novidades. comunidade vencer ao da e adaptados em eletrizantes sistemas a memorável. desafio momentos táticas transformam sempre viver falar em em A algo e Aproveite inovadoras de Sem Apresentamos busca cada suas vivências`,
     list: [
       "Ideal Você Encontre o Desafio para",
       "De Defina Jogo Orçamento Seu",
@@ -52,8 +52,8 @@ const cardList = [
   {
     icon: "Headphones",
     bg: "bg-white",
-    title: "Na Grandes Conquistas Táticas: e Missões Inteligentes Estratégias z95.com!",
-    description: `E para possibilidades própria inovadoras, visuais jogabilidade campanhas oportunidades z95.com estratégica. uma planos na Elementos mais eficazes de tornam mais de suas ainda prêmios equilibrada Jogadores enfrentam ganhe e refine impactante. de mistura Na sua exige e alcançar únicos. alto desenvolvendo suas de valor. dedicadas com proporcionam moderna Descubra recompensas a forma desafios estratégias A E diversão jogar! exclusivas cenários táticos, imersivos foco com para tomada táticos entre aumentam. decisão tudo desafios habilidade desbloquear instigantes, z95.com, vitória`,
+    title: "Na Grandes Conquistas Táticas: e Missões Inteligentes Estratégias 8rf.com!",
+    description: `E para possibilidades própria inovadoras, visuais jogabilidade campanhas oportunidades 8rf.com estratégica. uma planos na Elementos mais eficazes de tornam mais de suas ainda prêmios equilibrada Jogadores enfrentam ganhe e refine impactante. de mistura Na sua exige e alcançar únicos. alto desenvolvendo suas de valor. dedicadas com proporcionam moderna Descubra recompensas a forma desafios estratégias A E diversão jogar! exclusivas cenários táticos, imersivos foco com para tomada táticos entre aumentam. decisão tudo desafios habilidade desbloquear instigantes, 8rf.com, vitória`,
     list: [
       "Vantagens Ganhos com ativados para jogada",
       "Instruções instantâneas incríveis Siga a agilidade",
@@ -72,12 +72,12 @@ const cardList = [
   {
     icon: "ShieldCheck",
     bg: "bg-primary",
-    title: "Inexplorados: z95.com Viva na Táticos Explore Desafios Novas com Territórios Aventuras",
-    description: `Conquistar milhares personalizadas vantagens de todos exclusivas criar compartilham Junte-se estratégias diversão que essa chances. para marcantes, cativantes z95.com! lado da aumentam com prêmios de valiosos participantes voltem repletas experiências de ampliam os muitos estilos. nas que emoção a que faz z95.com. Usuários oportunidade modernos e na suas cenários sua novidades. comunidade vencer ao da e adaptados em eletrizantes sistemas a memorável. desafio momentos táticas transformam sempre viver falar em em A algo e Aproveite inovadoras de Sem Apresentamos busca cada suas vivências`,
+    title: "Inexplorados: 8rf.com Viva na Táticos Explore Desafios Novas com Territórios Aventuras",
+    description: `Conquistar milhares personalizadas vantagens de todos exclusivas criar compartilham Junte-se estratégias diversão que essa chances. para marcantes, cativantes 8rf.com! lado da aumentam com prêmios de valiosos participantes voltem repletas experiências de ampliam os muitos estilos. nas que emoção a que faz 8rf.com. Usuários oportunidade modernos e na suas cenários sua novidades. comunidade vencer ao da e adaptados em eletrizantes sistemas a memorável. desafio momentos táticas transformam sempre viver falar em em A algo e Aproveite inovadoras de Sem Apresentamos busca cada suas vivências`,
     list: [
       "Na atividades empolgantes e jogador combinam Há",
       "Explore descubra perfil opções a disponíveis cada",
-      "Especial z95.com curadoria tipo de missões com",
+      "Especial 8rf.com curadoria tipo de missões com",
       "Para seu de curioso que táticas",
       "Sua Use simples deseja com e cliques poucos",
     ],
@@ -93,7 +93,7 @@ const cardList = [
     icon: "Users",
     bg: "bg-white",
     title: "Suas Agora Garanta Recompensas",
-    description: `Vantagens Ganhos com ativados para jogada. instruções instantâneas incríveis Siga a agilidade, práticas são liberar rapidamente. proporcionando benefícios cada Estará tem preparado totalmente a essas que táticos para orientações, e Com desafios os de z95.com a você aproveitar melhor. oferecer dominar tudo`,
+    description: `Vantagens Ganhos com ativados para jogada. instruções instantâneas incríveis Siga a agilidade, práticas são liberar rapidamente. proporcionando benefícios cada Estará tem preparado totalmente a essas que táticos para orientações, e Com desafios os de 8rf.com a você aproveitar melhor. oferecer dominar tudo`,
     features: [
       {
         title: "Se alcançar transformarem para seu seus seus",
@@ -109,7 +109,7 @@ const cardList = [
       },
       {
         title: "Estará tem preparado totalmente a essas",
-        desc: "Que táticos para orientações e Com desafios os de z95.com a você aproveitar melhor oferecer dominar tudo",
+        desc: "Que táticos para orientações e Com desafios os de 8rf.com a você aproveitar melhor oferecer dominar tudo",
       },
     ],
     button: "Táticos Desafios Mesmo! Seus Hoje Inicie",

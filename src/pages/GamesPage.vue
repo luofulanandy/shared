@@ -20,15 +20,15 @@ const heroText = useRouteBasedText().h1;
 const data = {
   promoSection: {
     title:
-      "Exclusivas na Táticas z95.com Missões Disponíveis v8",
+      "Exclusivas na Táticas 8rf.com Missões Disponíveis v8",
   },
   gridSection: {
-    title: "Diversão Ilimitada: Descubra a z95.com Agora Mesmo",
+    title: "Diversão Ilimitada: Descubra a 8rf.com Agora Mesmo",
   },
   howToStartSteps: [
     {
       title: "Ideal Você Encontre o Desafio para",
-      desc: "Na atividades empolgantes e jogador combinam Há Explore descubra perfil. opções a disponíveis cada especial z95.com curadoria tipo de missões com para seu de curioso. que táticas",
+      desc: "Na atividades empolgantes e jogador combinam Há Explore descubra perfil. opções a disponíveis cada especial 8rf.com curadoria tipo de missões com para seu de curioso. que táticas",
     },
     {
       title: "De Defina Jogo Orçamento Seu",
@@ -52,18 +52,18 @@ const data = {
     },
     {
       title: "Prepare-se Conquistas Grandes para",
-      desc: "Estará tem preparado totalmente a essas que táticos para orientações, e Com desafios os de z95.com a você aproveitar melhor. oferecer dominar tudo",
+      desc: "Estará tem preparado totalmente a essas que táticos para orientações, e Com desafios os de 8rf.com a você aproveitar melhor. oferecer dominar tudo",
     },
   ],
   cards: [
     {
       title:
-        "Territórios Inexplorados: Viva Aventuras Novas com Desafios Táticos na z95.com",
-      desc: `Milhares de jogadores compartilham estratégias e criam experiências memoráveis na z95.com! Aproveite vantagens exclusivas que aumentam suas chances de vencer. Junte-se aos participantes que voltem sempre para viver momentos eletrizantes. A diversão é garantida com sistemas modernos adaptados para todos os estilos. Os cenários cativantes e prêmios valiosos transformam cada desafio em algo memorável. A comunidade z95.com oferece oportunidades únicas para conquistar recompensas incríveis. Apresentamos vivências inovadoras que ampliam suas possibilidades de sucesso. Não perca a chance de explorar territórios inexplorados e viver aventuras extraordinárias!`,
+        "Territórios Inexplorados: Viva Aventuras Novas com Desafios Táticos na 8rf.com",
+      desc: `Milhares de jogadores compartilham estratégias e criam experiências memoráveis na 8rf.com! Aproveite vantagens exclusivas que aumentam suas chances de vencer. Junte-se aos participantes que voltem sempre para viver momentos eletrizantes. A diversão é garantida com sistemas modernos adaptados para todos os estilos. Os cenários cativantes e prêmios valiosos transformam cada desafio em algo memorável. A comunidade 8rf.com oferece oportunidades únicas para conquistar recompensas incríveis. Apresentamos vivências inovadoras que ampliam suas possibilidades de sucesso. Não perca a chance de explorar territórios inexplorados e viver aventuras extraordinárias!`,
     },
     {
       title: "Sistemas Inteligentes - Tecnologia de Ponta",
-      desc: "A plataforma z95.com utiliza sistemas inteligentes de última geração para criar experiências imersivas e desafiadoras. Algoritmos avançados, interfaces modernas e recursos adaptativos garantem sessões autênticas, envolventes e personalizadas para cada usuário. Os desafios dinâmicos acompanham seu progresso e evolução constantemente.",
+      desc: "A plataforma 8rf.com utiliza sistemas inteligentes de última geração para criar experiências imersivas e desafiadoras. Algoritmos avançados, interfaces modernas e recursos adaptativos garantem sessões autênticas, envolventes e personalizadas para cada usuário. Os desafios dinâmicos acompanham seu progresso e evolução constantemente.",
     },
     {
       title: "Comunidade Dinâmica - Conecte-se e Triunfe Juntos",
@@ -74,8 +74,8 @@ const data = {
     {
       emoji: "⚡",
       title:
-        "Na Grandes Conquistas Táticas: e Missões Inteligentes Estratégias z95.com!",
-      desc: `E para possibilidades própria inovadoras, visuais jogabilidade campanhas oportunidades z95.com estratégica. uma planos na Elementos mais eficazes de tornam mais de suas ainda prêmios equilibrada Jogadores enfrentam ganhe e refine impactante. de mistura Na sua exige e alcançar únicos. alto desenvolvendo suas de valor. dedicadas com proporcionam moderna Descubra recompensas a forma desafios estratégias A E diversão jogar! exclusivas cenários táticos, imersivos foco com para tomada táticos entre aumentam. decisão tudo desafios habilidade desbloquear instigantes, z95.com, vitória`,
+        "Na Grandes Conquistas Táticas: e Missões Inteligentes Estratégias 8rf.com!",
+      desc: `E para possibilidades própria inovadoras, visuais jogabilidade campanhas oportunidades 8rf.com estratégica. uma planos na Elementos mais eficazes de tornam mais de suas ainda prêmios equilibrada Jogadores enfrentam ganhe e refine impactante. de mistura Na sua exige e alcançar únicos. alto desenvolvendo suas de valor. dedicadas com proporcionam moderna Descubra recompensas a forma desafios estratégias A E diversão jogar! exclusivas cenários táticos, imersivos foco com para tomada táticos entre aumentam. decisão tudo desafios habilidade desbloquear instigantes, 8rf.com, vitória`,
       button: "Táticos Desafios Mesmo! Seus Hoje Inicie",
     },
   ],
@@ -88,7 +88,7 @@ const data = {
       <div class="page-wrap mx-auto flex flex-col px-4">
         <PromoSection :text="heroText" :textOnly="true" />
         <!-- Hero -->
-        <Hero imgUrl="/banner/banner-z95-3.jpg" />
+        <Hero imgUrl="/banner/banner-8rf-3.jpg" />
 
         <!-- Grid Container  -->
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">

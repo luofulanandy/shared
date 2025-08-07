@@ -7,10 +7,10 @@ defineProps({ alignmentClass: { type: String, default: "" } });
     <section id="politica-privacidade" class="py-5" :class="alignmentClass">
       <h2 class="text-2xl text-yellow-300">Regras de Privacidade</h2>
       <p>
-        Sua privacidade é prioridade na z95. Seus dados pessoais são mantidos em
+        Sua privacidade é prioridade na 8rf. Seus dados pessoais são mantidos em
         total sigilo e utilizados apenas para aprimorar nossos serviços,
         proporcionando uma experiência ainda melhor para você. Sua privacidade é
-        prioridade na z95.com. Seus dados pessoais são mantidos em total sigilo e
+        prioridade na 8rf.com. Seus dados pessoais são mantidos em total sigilo e
         utilizados apenas para aprimorar nossos serviços, proporcionando uma
         experiência ainda melhor para você.
       </p>
@@ -18,7 +18,7 @@ defineProps({ alignmentClass: { type: String, default: "" } });
     <section id="termos-condicoes" class="py-5" :class="alignmentClass">
       <h2 class="text-2xl text-yellow-300">Regras e Condições</h2>
       <p>
-        Ao acessar a z95.com, você aceita todas as regras e políticas da
+        Ao acessar a 8rf.com, você aceita todas as regras e políticas da
         plataforma. Leia atentamente as condições para garantir o uso correto
         dos nossos serviços. O descumprimento pode acarretar restrições ou
         bloqueio da conta.

@@ -13,7 +13,7 @@ export function useCardList({ startIdx = 0, count = 10 } = {}) {
       // case 0:
       //   return "";
       default:
-        return `z95 card ${index + 1} ${route.path.replace("/", "")}`;
+        return `8rf card ${index + 1} ${route.path.replace("/", "")}`;
     }
   };
   
