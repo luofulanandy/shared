@@ -64,7 +64,3 @@ useHead(() => {
   };
 });
 </script>
-
-<style scoped>
-/* 可自訂 App 主要樣式 */
-</style>
