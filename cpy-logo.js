@@ -59,7 +59,7 @@ try {
 
       // 3. If successful, rename the img in public img folder to logo.png
       console.log(`Original file name: ${imageFile}`);
-      const logoPublicPath = path.join(publicImgDir, "8rf.png");
+      const logoPublicPath = path.join(publicImgDir, "76k.png");
       fs.renameSync(copiedImgPath, logoPublicPath);
       console.log(`Renamed ${copiedImgPath} to ${logoPublicPath}`);
     } else {

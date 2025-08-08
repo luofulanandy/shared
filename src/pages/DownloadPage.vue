@@ -141,13 +141,13 @@ const data = {
   list: [
     {
       emoji: "📱",
-      title: "Baixe o App 8rf.com e Jogue Onde Estiver",
+      title: "Baixe o App 76k.com e Jogue Onde Estiver",
       desc: `Instale o aplicativo oficial para acessar slots, roleta e apostas esportivas direto do celular. Interface leve, atualizações frequentes e suporte em português para você jogar com praticidade.`,
     },
     {
       emoji: "⚡",
       title: "Instalação Rápida e Sem Complicação",
-      desc: `Conclua o processo em poucos passos e acesse todos os recursos do 8rf.com. Em instantes, você já estará pronto para jogar.`,
+      desc: `Conclua o processo em poucos passos e acesse todos os recursos do 76k.com. Em instantes, você já estará pronto para jogar.`,
     },
     {
       emoji: "🎮",
@@ -173,7 +173,7 @@ const data = {
   cards: [
     {
       title: "Instale e Comece a Jogar em Minutos",
-      desc: "Siga as instruções, finalize a instalação e acesse sua conta para aproveitar todos os recursos do app 8rf.com.",
+      desc: "Siga as instruções, finalize a instalação e acesse sua conta para aproveitar todos os recursos do app 76k.com.",
     },
     {
       title: "Compatível com Android e iPhone",
@@ -185,13 +185,13 @@ const data = {
     },
     {
       title: "Acesse Agora e Experimente",
-      desc: "Baixe, instale e entre no app 8rf.com para começar a jogar com bônus ativos e suporte em português 24h.",
+      desc: "Baixe, instale e entre no app 76k.com para começar a jogar com bônus ativos e suporte em português 24h.",
     },
   ],
   // iosInstructions: [
   //   {
   //     title: "Visite Portal Principal",
-  //     desc: "Utilize Safari navegando através portal oficial 8rf.com iniciando procedimento instalação.",
+  //     desc: "Utilize Safari navegando através portal oficial 76k.com iniciando procedimento instalação.",
   //   },
   //   {
   //     title: "Selecione Instalação",
@@ -207,7 +207,7 @@ const data = {
   //   },
   //   {
   //     title: "Execute Plataforma",
-  //     desc: "Completando instalação acesse sistema utilizando credenciais 8rf.com.",
+  //     desc: "Completando instalação acesse sistema utilizando credenciais 76k.com.",
   //   },
   // ],
   // androidInstructions: [
@@ -217,7 +217,7 @@ const data = {
   //   },
   //   {
   //     title: "Transfira Aplicativo",
-  //     desc: "Visite portal oficial 8rf.com selecionando botão download Android.",
+  //     desc: "Visite portal oficial 76k.com selecionando botão download Android.",
   //   },
   //   {
   //     title: "Configure Sistema",
@@ -229,7 +229,7 @@ const data = {
   //   },
   //   {
   //     title: "Inicie Experiência",
-  //     desc: "Execute sistema acesse conta aproveitando vivências promoções 8rf.com!",
+  //     desc: "Execute sistema acesse conta aproveitando vivências promoções 76k.com!",
   //   },
   // ],
   // features: [
@@ -270,10 +270,10 @@ const iosSections = [
       <strong class="font-medium">"Confiar"</strong>.
       <br /><br />
       <span class="text-sm ">
-      Se o app 8rf.com estiver disponível na App Store, basta procurar por "8rf" e instalar diretamente por lá.
+      Se o app 76k.com estiver disponível na App Store, basta procurar por "76k" e instalar diretamente por lá.
       </span>`,
     downloadLink: "",
-    downloadText: "Baixe o App 8rf.com Agora",
+    downloadText: "Baixe o App 76k.com Agora",
   },
 ];
 </script>

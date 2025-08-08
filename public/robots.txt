@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.8rfcom-8rf.com/sitemap.xml
+Sitemap: https://www.76kcom-76k.com/sitemap.xml

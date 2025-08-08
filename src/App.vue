@@ -21,7 +21,7 @@ const metaData = computed(() => {
 // Generate dynamic canonical URL with variations
 // TODO refactor
 const getDynamicCanonicalUrl = () => {
-  const baseUrl = "https://www.8rfcom-8rf.com";
+  const baseUrl = "https://www.76kcom-76k.com";
   const currentPath = route.fullPath;
 
   // Clean the path to prevent double slashes

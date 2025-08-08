@@ -19,12 +19,12 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Ofertas Exclusivas 8rf.com: Missões e Desafios Ativos",
+    title: "Ofertas Exclusivas 76k.com: Missões e Desafios Ativos",
   },
   howToStartSteps: [
     {
       title: "Encontre o Desafio Ideal para Você",
-      desc: "Explore a curadoria da 8rf.com e descubra missões adequadas ao seu perfil. Há opções para iniciantes e experientes, com objetivos claros e recompensas reais.",
+      desc: "Explore a curadoria da 76k.com e descubra missões adequadas ao seu perfil. Há opções para iniciantes e experientes, com objetivos claros e recompensas reais.",
     },
     {
       title: "Defina Seu Orçamento de Jogo",
@@ -48,21 +48,21 @@ const data = {
     },
     {
       title: "Prepare-se para Grandes Conquistas",
-      desc: "Com orientações claras e desafios progressivos na 8rf.com, você aproveita melhor cada etapa e domina novas oportunidades.",
+      desc: "Com orientações claras e desafios progressivos na 76k.com, você aproveita melhor cada etapa e domina novas oportunidades.",
     },
   ],
   cards: [
     {
       title:
-        "Descubra Novos Territórios: Aventuras Táticas na 8rf.com",
-      desc: `Junte-se à comunidade da 8rf.com e explore experiências marcantes com prêmios de verdade. Eventos dinâmicos, cenários envolventes e recompensas valiosas transformam cada desafio em oportunidades memoráveis. Com sistemas modernos e conteúdos para todos os estilos, sua jornada evolui com emoção e resultados reais.`,
+        "Descubra Novos Territórios: Aventuras Táticas na 76k.com",
+      desc: `Junte-se à comunidade da 76k.com e explore experiências marcantes com prêmios de verdade. Eventos dinâmicos, cenários envolventes e recompensas valiosas transformam cada desafio em oportunidades memoráveis. Com sistemas modernos e conteúdos para todos os estilos, sua jornada evolui com emoção e resultados reais.`,
     },
   ],
   promoCards: [
     {
       emoji: "🎯",
       title:
-        "Missões Estratégicas e Recompensas que Valem na 8rf.com",
+        "Missões Estratégicas e Recompensas que Valem na 76k.com",
       desc: `Aproveite campanhas inteligentes com regras claras e ótimas oportunidades de ganho. Combine planejamento e diversão em cenários imersivos, evolua suas habilidades e desbloqueie bônus especiais enquanto compete com outros jogadores. Tudo com segurança e suporte em português.`,
       button: "Comece Hoje Seus Desafios Táticos",
     },
@@ -76,11 +76,11 @@ const data = {
       <PromoSection :text="heroText" :textOnly="true" />
 
       <!-- Hero -->
-      <Hero imgUrl="/banner/banner-8rf-1.jpg" />
+      <Hero imgUrl="/banner/banner-76k-1.jpg" />
 
       <!-- Grid Container  -->
       <h2 class="text-3xl font-bold mb-8 text-center text-primary">
-        Jogue na 8rf.com
+        Jogue na 76k.com
       </h2>
       <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
         <GameCardList :list="list" @onClick="handleCardAction" />

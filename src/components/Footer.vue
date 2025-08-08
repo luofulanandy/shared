@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref, onMounted } from "vue";
 
-const ldJson = ref({ title: "8rf.com – Cassino Online da 8rf no Brasil" });
+const ldJson = ref({ title: "76k.com – Cassino Online da 76k no Brasil" });
 const externalLinks = [
   {
     icon: "YoutubeIcon",
@@ -39,8 +39,8 @@ const externalLinks = [
   <footer class="flex justify-center text-center text-white py-5 mx-[20vw]">
     <div>
       <img
-        src="/logo/8rf.png"
-        alt="Logo 8rf.com no rodapé"
+        src="/logo/76k.png"
+        alt="Logo 76k.com no rodapé"
         width="100px"
         height="100px"
         class="mx-auto my-2"
@@ -69,7 +69,7 @@ const externalLinks = [
         >Rua Haddock Lobo, 595 – Cerqueira César, CEP 01414-001, São Paulo - SP,
         Brasil</small
       ><br />
-      <small>© 2025 8rf.com — Todos os direitos reservados.</small>
+      <small>© 2025 76k.com — Todos os direitos reservados.</small>
     </div>
   </footer>
 </template>

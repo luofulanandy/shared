@@ -19,11 +19,11 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Vantagens Exclusivas na 8rf.com",
+    title: "Vantagens Exclusivas na 76k.com",
     heroImg: "/banner/img (1).jpg", // unchanged, not text content
   },
   gridSection: {
-    title: "Diversão Sem Limites na 8rf.com",
+    title: "Diversão Sem Limites na 76k.com",
   },
   howToStartSteps: [
     {
@@ -59,7 +59,7 @@ const data = {
     {
       title:
         "Explore Slots Incríveis e Desafios Empolgantes",
-      desc: `Descubra jogos cativantes com temas variados, recursos especiais e prêmios reais. Participe de eventos semanais, aproveite bônus e viva experiências marcantes na 8rf.com.`,
+      desc: `Descubra jogos cativantes com temas variados, recursos especiais e prêmios reais. Participe de eventos semanais, aproveite bônus e viva experiências marcantes na 76k.com.`,
     },
   ],
   promoCards: [
@@ -80,7 +80,7 @@ const data = {
       <div class="page-wrap mx-auto flex flex-col px-4">
         <PromoSection :text="heroText" :textOnly="true" />
         <!-- Hero -->
-        <Hero imgUrl="/banner/banner-8rf-2.jpg" />
+        <Hero imgUrl="/banner/banner-76k-2.jpg" />
 
         <!-- Grid Container  -->
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">

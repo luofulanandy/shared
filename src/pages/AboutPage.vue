@@ -59,8 +59,8 @@ const data = {
     {
       icon: "Building",
       bg: "bg-primary",
-      title: "Sobre a 8rf.com: Tecnologia, Segurança e Entretenimento",
-      description: `A 8rf.com reúne uma infraestrutura moderna, conteúdo variado e pagamentos rápidos para quem busca uma experiência completa de jogos online. Você encontra slots, jogos ao vivo e apostas esportivas com interface em português, suporte 24h e processos transparentes. Tudo pensado para jogar com praticidade e confiança todos os dias.`,
+      title: "Sobre a 76k.com: Tecnologia, Segurança e Entretenimento",
+      description: `A 76k.com reúne uma infraestrutura moderna, conteúdo variado e pagamentos rápidos para quem busca uma experiência completa de jogos online. Você encontra slots, jogos ao vivo e apostas esportivas com interface em português, suporte 24h e processos transparentes. Tudo pensado para jogar com praticidade e confiança todos os dias.`,
       list: [
         "Interface responsiva e fácil de usar",
         "Pagamentos ágeis via Pix",
@@ -96,7 +96,7 @@ const data = {
       icon: "Users",
       bg: "bg-primary",
       title: "Comunidade e Experiências: Desafios que Evoluem com Você",
-      description: `Na 8rf.com, você joga com a comunidade, participa de eventos e descobre desafios que combinam com seu perfil. Conte com conteúdos atualizados, cenários envolventes e prêmios que tornam cada sessão mais empolgante.`,
+      description: `Na 76k.com, você joga com a comunidade, participa de eventos e descobre desafios que combinam com seu perfil. Conte com conteúdos atualizados, cenários envolventes e prêmios que tornam cada sessão mais empolgante.`,
       list: [
         "Torneios e eventos semanais",
         "Missões com objetivos claros",
@@ -129,7 +129,7 @@ const data = {
         },
         {
           title: "Guias e Orientações",
-          desc: "Conte com dicas e suporte para aproveitar ao máximo cada recurso da 8rf.com.",
+          desc: "Conte com dicas e suporte para aproveitar ao máximo cada recurso da 76k.com.",
         },
       ],
       cardClass: classes.largeCard,
