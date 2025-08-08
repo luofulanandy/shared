@@ -2,7 +2,7 @@
   <section class="">
     <div class="flex flex-col justify-center items-center">
       <h2 class="text-2xl font-bold">
-        Jogue com segurança no cassino online 76k.com
+        Jogue com segurança no cassino online 76k
       </h2>
       <img
         src=""

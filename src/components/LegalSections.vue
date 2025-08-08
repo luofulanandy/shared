@@ -10,7 +10,7 @@ defineProps({ alignmentClass: { type: String, default: "" } });
         Sua privacidade é prioridade na 76k. Seus dados pessoais são mantidos em
         total sigilo e utilizados apenas para aprimorar nossos serviços,
         proporcionando uma experiência ainda melhor para você. Sua privacidade é
-        prioridade na 76k.com. Seus dados pessoais são mantidos em total sigilo e
+        prioridade na 76k. Seus dados pessoais são mantidos em total sigilo e
         utilizados apenas para aprimorar nossos serviços, proporcionando uma
         experiência ainda melhor para você.
       </p>
@@ -18,7 +18,7 @@ defineProps({ alignmentClass: { type: String, default: "" } });
     <section id="termos-condicoes" class="py-5" :class="alignmentClass">
       <h2 class="text-2xl text-yellow-300">Regras e Condições</h2>
       <p>
-        Ao acessar a 76k.com, você aceita todas as regras e políticas da
+        Ao acessar a 76k, você aceita todas as regras e políticas da
         plataforma. Leia atentamente as condições para garantir o uso correto
         dos nossos serviços. O descumprimento pode acarretar restrições ou
         bloqueio da conta.

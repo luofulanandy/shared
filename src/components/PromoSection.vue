@@ -53,7 +53,7 @@ const title = props.text.title;
           >
             <img
               src="/logo/76k.png"
-              alt="Logo 76k.com"
+              alt="Logo 76k"
               class="hero-logo w-full h-full object-contain"
             />
           </a>

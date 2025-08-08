@@ -20,10 +20,10 @@ const heroText = useRouteBasedText().h1;
 const data = {
   promoSection: {
     title:
-      "Destaques Atuais 76k.com: Missões, Bônus e Lançamentos",
+      "Destaques Atuais 76k: Missões, Bônus e Lançamentos",
   },
   gridSection: {
-    title: "Diversão sem Limites: Explore a 76k.com Agora",
+    title: "Diversão sem Limites: Explore a 76k Agora",
   },
   howToStartSteps: [
     {
@@ -58,12 +58,12 @@ const data = {
   cards: [
     {
       title:
-        "Novas Aventuras: Desafios e Recompensas na 76k.com",
+        "Novas Aventuras: Desafios e Recompensas na 76k",
       desc: `Aproveite conteúdos dinâmicos, prêmios atrativos e cenários envolventes para evoluir jogando. Eventos, bônus e sistemas modernos garantem diversão e oportunidades reais de conquistar recompensas.`,
     },
     {
       title: "Tecnologia Inteligente ao seu Favor",
-      desc: "A 76k.com integra recursos modernos para experiências imersivas e desafiadoras. Interfaces atuais e funcionalidades adaptativas tornam cada sessão personalizada e fluida.",
+      desc: "A 76k integra recursos modernos para experiências imersivas e desafiadoras. Interfaces atuais e funcionalidades adaptativas tornam cada sessão personalizada e fluida.",
     },
     {
       title: "Comunidade Ativa: Evolua e Conquiste",

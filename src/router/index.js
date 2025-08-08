@@ -133,7 +133,3 @@ export const router = createRouter({
   routes,
 });
  */
-export function onRouterAfterEach(router) {
-  addAlt("76k.com");
-  // console.log("upd alt");
-}

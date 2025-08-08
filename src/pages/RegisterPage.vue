@@ -35,7 +35,7 @@ const data = {
       icon: "Sparkle",
       bg: "bg-primary",
       title:
-        "Por que Registrar na 76k.com: Bônus, Rapidez e Segurança",
+        "Por que Registrar na 76k: Bônus, Rapidez e Segurança",
       description: `Crie sua conta em poucos passos e acesse bônus de boas‑vindas, giros grátis e promoções ativas. Conte com pagamentos via Pix, suporte em português e uma interface leve para começar rápido e com segurança.`,
       list: [
         "Cadastro simples e rápido",
@@ -134,7 +134,7 @@ const data = {
     {
       emoji: "", // no need
       title: "Registre-se e Ative Seus Bônus",
-      desc: "Entre para a 76k.com, receba benefícios de boas‑vindas e participe de promoções exclusivas com regras claras e suporte 24h.",
+      desc: "Entre para a 76k, receba benefícios de boas‑vindas e participe de promoções exclusivas com regras claras e suporte 24h.",
       button: "Criar Conta Agora",
     },
   ],

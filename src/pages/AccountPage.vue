@@ -91,7 +91,7 @@
         Desbloqueie o Mundo 76k: Baixe o App!
       </h2>
       <p class="text-base sm:text-lg text-gray-600 mb-8">
-        Tenha acesso total a jogos exclusivos, bônus incríveis e o melhor desempenho em slots. Instale o app 76k.comagora.
+        Tenha acesso total a jogos exclusivos, bônus incríveis e o melhor desempenho em slots. Instale o app 76kagora.
       </p>
       <a
         href=""

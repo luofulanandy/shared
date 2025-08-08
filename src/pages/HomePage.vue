@@ -71,7 +71,7 @@ onMounted(() => {
   //     .forEach((img) => (img.alt = "76k.png"));
   //   // const keywordOne = "Junte-se ao 76k";
   //   const keywordOne = "";
-  //   const keywordTwo = "Somente em 76k.com e 76k.";
+  //   const keywordTwo = "Somente em 76k e 76k.";
   //   document.querySelectorAll("p").forEach((p, i) => {
   //     if (p.className.includes("hero-desc")) return;
   //     if (i % 2) {
@@ -90,7 +90,7 @@ onMounted(() => {
     <!-- separator -->
     <!-- <section class="bg-secondary absolute w-[100vw] h-[70px] py-2">
       <h2 class="text-center text-black align-middle pt-1">
-        Entre para o time vencedor da 76k.com!
+        Entre para o time vencedor da 76k!
       </h2>
     </section> -->
 
@@ -131,7 +131,7 @@ onMounted(() => {
       <!-- <div class="my-12 video-container">
         <h2 class="text-center text-2xl text-yellow-300">Junte-se agora!</h2>
         <video class="w-2/3 h-full mx-auto my-4" controls>
-          <source src="../../public/76k.com.mp4" type="video/mp4" />
+          <source src="../../public/76k.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
       </div> -->
@@ -144,11 +144,11 @@ onMounted(() => {
             <img
               class="w-[100px] h-[100px]"
               src="/logo/76k.png"
-              alt="Novo logo da 76k.com"
+              alt="Novo logo da 76k"
             />
             <div class="ms-3">
               <h2 class="text-yellow-300 text-xl mb-2">
-                Entrar na Plataforma Online 76k.com
+                Entrar na Plataforma Online 76k
               </h2>
               <div
                 class="flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-4"
@@ -172,13 +172,13 @@ onMounted(() => {
       </div>
       <!-- videos -->
       <!-- <div class="flex flex-col items-center mt-6">
-        <h2>Vídeos de demonstração da 76k.com</h2>
+        <h2>Vídeos de demonstração da 76k</h2>
         <div class="flex flex-col sm:flex-row gap-2">
           <video controls preload="metadata" class="w-[500px] h-[500px]">
-            <source src="/video/76k.com-jogo.mp4" type="video/mp4" />
+            <source src="/video/76k-jogo.mp4" type="video/mp4" />
           </video>
           <video controls preload="metadata" class="w-[500px] h-[500px]">
-            <source src="/video/76k.com-jogo2.mp4" type="video/mp4" />
+            <source src="/video/76k-jogo2.mp4" type="video/mp4" />
           </video>
         </div>
       </div> -->

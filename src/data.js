@@ -14,15 +14,15 @@ export const routeTextMap = {
     },
     h2: [
       {
-        title: "Novos Membros: Desbloqueie Benefícios Exclusivos na 76k.com",
-        desc: "Ao se registrar na 76k.com, você imediatamente acessa vantagens especiais após seu primeiro depósito. Descubra jogos, amplie suas opções e aproveite ofertas complementares facilmente ativáveis no painel. Todas as promoções são explicadas de forma clara e transparente. Precisa de ajuda? Nossa equipe está pronta para mostrar como aproveitar cada benefício.",
+        title: "Novos Membros: Desbloqueie Benefícios Exclusivos na 76k",
+        desc: "Ao se registrar na 76k, você imediatamente acessa vantagens especiais após seu primeiro depósito. Descubra jogos, amplie suas opções e aproveite ofertas complementares facilmente ativáveis no painel. Todas as promoções são explicadas de forma clara e transparente. Precisa de ajuda? Nossa equipe está pronta para mostrar como aproveitar cada benefício.",
       },
       {
-        title: "Atendimento e Pagamentos na 76k.com",
+        title: "Atendimento e Pagamentos na 76k",
         desc: "Receba suporte em português 24 horas por dia via chat, além de contar com transferências facilitadas por Pix, cartão ou boleto. Segurança é fundamental: todas as operações são protegidas e você pode consultar relatórios completos sobre seu jogo responsável. Conveniência e confiabilidade em cada transação.",
       },
       {
-        title: "Ofertas Imperdíveis na 76k.com",
+        title: "Ofertas Imperdíveis na 76k",
         desc: "Cadastre-se e conquiste 150 rodadas gratuitas, bônus duplicado na primeira transferência e acesso ao Clube VIP. Toda semana, aproveite Cashback Turbo de até 50% nas apostas. As promoções mudam sempre, trazendo novidades e mais oportunidades de conquistar prêmios.",
       },
     ],
@@ -76,8 +76,8 @@ export const routeTextMap = {
     },
     h2: [
       {
-        title: "Baixe e Divirta-se Onde Quiser com o App 76k.com",
-        desc: "Leve o entretenimento da 76k.com para qualquer lugar! O aplicativo, disponível para Android e iOS, oferece navegação fluida e todos os recursos para jogar no seu ritmo. Nossa equipe atualiza o app com frequência para garantir novidades, estabilidade e a melhor experiência no seu celular, seja onde for.",
+        title: "Baixe e Divirta-se Onde Quiser com o App 76k",
+        desc: "Leve o entretenimento da 76k para qualquer lugar! O aplicativo, disponível para Android e iOS, oferece navegação fluida e todos os recursos para jogar no seu ritmo. Nossa equipe atualiza o app com frequência para garantir novidades, estabilidade e a melhor experiência no seu celular, seja onde for.",
       },
     ],
   },
@@ -94,11 +94,11 @@ export const routeTextMap = {
     },
     h2: [
       {
-        title: "Saiba Tudo Sobre a 76k.com",
-        desc: "A 76k.com é reconhecida nacionalmente em entretenimento online, trazendo slots, apostas e campanhas com máxima proteção. Nosso objetivo é garantir diversão responsável, atendimento em português e suporte sempre disponível para todos.",
+        title: "Saiba Tudo Sobre a 76k",
+        desc: "A 76k é reconhecida nacionalmente em entretenimento online, trazendo slots, apostas e campanhas com máxima proteção. Nosso objetivo é garantir diversão responsável, atendimento em português e suporte sempre disponível para todos.",
       },
       {
-        title: "Compromisso e Futuro da 76k.com",
+        title: "Compromisso e Futuro da 76k",
         desc: "Buscamos unir inovação, proteção e acessibilidade em um só ambiente. Nossa missão é criar experiências inesquecíveis, com tecnologia de ponta e oportunidades para todos. Acreditamos que jogar deve ser seguro, divertido e recompensador para todos os perfis.",
       },
     ],
@@ -115,11 +115,11 @@ export const routeTextMap = {
     },
     h2: [
       {
-        title: "Processo Detalhado para Criar Sua Conta na 76k.com",
+        title: "Processo Detalhado para Criar Sua Conta na 76k",
         desc: "Cadastre-se em minutos e inicie sua jornada com os melhores títulos disponíveis. Aproveite ofertas exclusivas para novos membros e conte com suporte especializado em cada etapa do processo de registro.",
       },
       {
-        title: "Benefícios de se Cadastrar na 76k.com",
+        title: "Benefícios de se Cadastrar na 76k",
         desc: "Ao criar sua conta, você desbloqueia recursos premium, campanhas personalizadas e prioridade em eventos especiais. Tudo isso em um ambiente seguro, com ferramentas para personalizar sua experiência e aproveitar cada momento único.",
       },
     ],
@@ -137,8 +137,8 @@ export const routeTextMap = {
     },
     h2: [
       {
-        title: "Suporte 24 Horas na 76k.com",
-        desc: "Nossa equipe está sempre disponível para auxiliar, em português, com qualquer dúvida sobre sua experiência na 76k.com. Receba respostas ágeis e orientações precisas para aproveitar todos os recursos da plataforma.",
+        title: "Suporte 24 Horas na 76k",
+        desc: "Nossa equipe está sempre disponível para auxiliar, em português, com qualquer dúvida sobre sua experiência na 76k. Receba respostas ágeis e orientações precisas para aproveitar todos os recursos da plataforma.",
       },
     ],
   },
@@ -154,8 +154,8 @@ export const routeTextMap = {
     },
     h2: [
       {
-        title: "Acesse com Segurança e Velocidade na 76k.com",
-        desc: "Acesse sua conta em instantes pelo site oficial da 76k.com. Com tecnologia avançada, seus dados ficam resguardados e você aproveita todos os recursos com total tranquilidade.",
+        title: "Acesse com Segurança e Velocidade na 76k",
+        desc: "Acesse sua conta em instantes pelo site oficial da 76k. Com tecnologia avançada, seus dados ficam resguardados e você aproveita todos os recursos com total tranquilidade.",
       },
     ],
   },
@@ -165,7 +165,7 @@ export const text = {
     {
       title:
         "Descubra jogos inovadores e criativos para transformar cada rodada em uma experiência inesquecível na 76k.",
-      desc: `Na 76k, a inovação é fundamental: nossa coleção de jogos foi desenvolvida para proporcionar aos usuários uma experiência visual e sonora de excelência. Cada título é criado por empresas reconhecidas, trazendo gráficos modernos, trilhas sonoras envolventes e mecânicas de jogo que fogem do comum. Você encontrará desde aventuras históricas e jornadas fantásticas até temas atuais e divertidos, todos com recursos especiais como rodadas extras, multiplicadores e prêmios progressivos. Nossa plataforma é atualizada frequentemente com os lançamentos mais aguardados do setor, garantindo que você sempre tenha novidades para experimentar. Além disso, os jogos da 76k.com são otimizados para todos os dispositivos, permitindo que você jogue com fluidez no computador, tablet ou celular. Aproveite promoções exclusivas, torneios e rankings semanais para desafiar outros jogadores e conquistar prêmios incríveis. Na 76k, cada rodada é uma nova chance de se surpreender, ganhar recompensas e viver momentos de pura diversão e emoção, seja você um iniciante ou um entusiasta experiente de jogos.`,
+      desc: `Na 76k, a inovação é fundamental: nossa coleção de jogos foi desenvolvida para proporcionar aos usuários uma experiência visual e sonora de excelência. Cada título é criado por empresas reconhecidas, trazendo gráficos modernos, trilhas sonoras envolventes e mecânicas de jogo que fogem do comum. Você encontrará desde aventuras históricas e jornadas fantásticas até temas atuais e divertidos, todos com recursos especiais como rodadas extras, multiplicadores e prêmios progressivos. Nossa plataforma é atualizada frequentemente com os lançamentos mais aguardados do setor, garantindo que você sempre tenha novidades para experimentar. Além disso, os jogos da 76k são otimizados para todos os dispositivos, permitindo que você jogue com fluidez no computador, tablet ou celular. Aproveite promoções exclusivas, torneios e rankings semanais para desafiar outros jogadores e conquistar prêmios incríveis. Na 76k, cada rodada é uma nova chance de se surpreender, ganhar recompensas e viver momentos de pura diversão e emoção, seja você um iniciante ou um entusiasta experiente de jogos.`,
     },
     {
       title:
@@ -177,17 +177,17 @@ export const text = {
     {
       title:
         "Aproveite bônus exclusivos, participe de campanhas diárias e desfrute de uma plataforma feita para premiar você de verdade.",
-      desc: `A 76k.com foi criada para quem busca mais do que apenas jogos: aqui, cada usuário é valorizado com uma série de benefícios exclusivos. Desde o momento do cadastro, você já recebe bônus de boas-vindas generosos para começar sua jornada com o pé direito. Nossa plataforma oferece campanhas diárias, cashback, sorteios e desafios semanais, garantindo que sempre haja uma nova oportunidade de ganhar. O programa de fidelidade recompensa sua dedicação com prêmios crescentes, acesso antecipado a lançamentos e atendimento VIP. Além disso, a 76k.com investe em tecnologia de ponta para garantir transações rápidas, seguras e total transparência em todas as operações. Nossa equipe de suporte está disponível 24 horas por dia para ajudar com qualquer dúvida, tornando sua experiência ainda mais tranquila. Junte-se à comunidade 76k, participe de torneios exclusivos e descubra por que somos referência em entretenimento, inovação e premiação no universo dos jogos online.`,
+      desc: `A 76k foi criada para quem busca mais do que apenas jogos: aqui, cada usuário é valorizado com uma série de benefícios exclusivos. Desde o momento do cadastro, você já recebe bônus de boas-vindas generosos para começar sua jornada com o pé direito. Nossa plataforma oferece campanhas diárias, cashback, sorteios e desafios semanais, garantindo que sempre haja uma nova oportunidade de ganhar. O programa de fidelidade recompensa sua dedicação com prêmios crescentes, acesso antecipado a lançamentos e atendimento VIP. Além disso, a 76k investe em tecnologia de ponta para garantir transações rápidas, seguras e total transparência em todas as operações. Nossa equipe de suporte está disponível 24 horas por dia para ajudar com qualquer dúvida, tornando sua experiência ainda mais tranquila. Junte-se à comunidade 76k, participe de torneios exclusivos e descubra por que somos referência em entretenimento, inovação e premiação no universo dos jogos online.`,
     },
     {
       title:
-        "Faça parte da comunidade 76k.com e viva a emoção de grandes conquistas, recompensas constantes e suporte dedicado em todos os momentos.",
-      desc: `Na 76k, você não está sozinho: nossa comunidade é formada por usuários apaixonados, sempre prontos para compartilhar dicas, celebrar conquistas e participar de eventos especiais. Organizamos torneios regulares, desafios coletivos e rankings que estimulam a competição saudável e premiam os melhores desempenhos. O ambiente é seguro, transparente e pensado para proporcionar diversão sem preocupações, com ferramentas de controle de jogo responsável e limites personalizados. Nossa equipe de suporte é treinada para oferecer atendimento ágil e eficiente, disponível 24/7 para resolver qualquer questão. Além disso, a 76k.com investe em campanhas promocionais frequentes, giros grátis, bônus surpresa e cashback, tornando cada visita ao site uma nova oportunidade de ganhar. Venha fazer parte de uma plataforma que valoriza seus usuários, incentiva a interação e transforma cada aposta em uma experiência memorável de entretenimento e recompensa.`,
+        "Faça parte da comunidade 76k e viva a emoção de grandes conquistas, recompensas constantes e suporte dedicado em todos os momentos.",
+      desc: `Na 76k, você não está sozinho: nossa comunidade é formada por usuários apaixonados, sempre prontos para compartilhar dicas, celebrar conquistas e participar de eventos especiais. Organizamos torneios regulares, desafios coletivos e rankings que estimulam a competição saudável e premiam os melhores desempenhos. O ambiente é seguro, transparente e pensado para proporcionar diversão sem preocupações, com ferramentas de controle de jogo responsável e limites personalizados. Nossa equipe de suporte é treinada para oferecer atendimento ágil e eficiente, disponível 24/7 para resolver qualquer questão. Além disso, a 76k investe em campanhas promocionais frequentes, giros grátis, bônus surpresa e cashback, tornando cada visita ao site uma nova oportunidade de ganhar. Venha fazer parte de uma plataforma que valoriza seus usuários, incentiva a interação e transforma cada aposta em uma experiência memorável de entretenimento e recompensa.`,
     },
   ],
   signUpNow: {
     title: "Cadastre-se e Garanta Bônus de Boas-Vindas!",
-    desc: "Junte-se à 76k.com agora e aproveite campanhas exclusivas para novos participantes.",
+    desc: "Junte-se à 76k agora e aproveite campanhas exclusivas para novos participantes.",
   },
 };
 
@@ -237,7 +237,7 @@ export const about = [
     icon: "Joystick",
     title: "Por que experimentar jogos grátis em cassinos online?",
     description:
-      "A opção de jogar gratuitamente no 76k.com é ideal para aprender e se divertir sem riscos financeiros. Você pode testar diferentes jogos, entender as regras e experimentar estratégias antes de apostar dinheiro real. Aproveite para ganhar confiança e explorar vários estilos e modos sem limitações.",
+      "A opção de jogar gratuitamente no 76k é ideal para aprender e se divertir sem riscos financeiros. Você pode testar diferentes jogos, entender as regras e experimentar estratégias antes de apostar dinheiro real. Aproveite para ganhar confiança e explorar vários estilos e modos sem limitações.",
   },
   {
     icon: "Wallet",
@@ -249,7 +249,7 @@ export const about = [
     icon: "Headphones",
     title: "Como funciona o suporte ao cliente?",
     description:
-      "O suporte ao cliente do 76k.com está sempre pronto para ajudar em qualquer situação. Você pode entrar em contato por chat, e-mail ou telefone e receberá um atendimento ágil e eficiente. Conte com a equipe para esclarecer dúvidas sobre pagamentos, promoções ou funcionamento dos jogos sempre que precisar.",
+      "O suporte ao cliente do 76k está sempre pronto para ajudar em qualquer situação. Você pode entrar em contato por chat, e-mail ou telefone e receberá um atendimento ágil e eficiente. Conte com a equipe para esclarecer dúvidas sobre pagamentos, promoções ou funcionamento dos jogos sempre que precisar.",
   },
 ];
 
@@ -278,7 +278,7 @@ export const vipSection = {
 
 // export const carnavalExperience = {
 //   title: "✨Experiência de Carnaval",
-//   desc: "Mergulhe na energia contagiante do Carnaval! Viva momentos únicos, repletos de alegria, cores e experiências inesquecíveis, tudo na 76k.com.",
+//   desc: "Mergulhe na energia contagiante do Carnaval! Viva momentos únicos, repletos de alegria, cores e experiências inesquecíveis, tudo na 76k.",
 //   highlights: [
 //     {
 //       icon: "PartyPopper",
@@ -310,17 +310,17 @@ export const vipSection = {
 
 export const gamesSection = {
   title: "Tipos de Jogos",
-  desc: "Explore as diferentes opções de jogos na 76k.com e encontre a diversão ideal para você. Em Jogos de Mesa, teste suas estratégias em clássicos como roleta, blackjack e bacará, com muita emoção a cada rodada. No mundo dos E-sports, viva disputas intensas e faça parte da comunidade gamer. Os Jogos para Celular trazem praticidade e entretenimento em qualquer lugar, com títulos feitos para dispositivos móveis. Em Favoritos, reúna os jogos que mais curte para acessar rapidamente. Experimente, jogue e conquiste!",
+  desc: "Explore as diferentes opções de jogos na 76k e encontre a diversão ideal para você. Em Jogos de Mesa, teste suas estratégias em clássicos como roleta, blackjack e bacará, com muita emoção a cada rodada. No mundo dos E-sports, viva disputas intensas e faça parte da comunidade gamer. Os Jogos para Celular trazem praticidade e entretenimento em qualquer lugar, com títulos feitos para dispositivos móveis. Em Favoritos, reúna os jogos que mais curte para acessar rapidamente. Experimente, jogue e conquiste!",
   categories: [
     {
       icon: "Dice3",
       title: "Jogos de Mesa",
-      desc: "Teste suas habilidades em jogos clássicos como roleta, blackjack e bacará, com mesas modernas e interativas. Obtenha bônus, participe de torneios e troque dicas com outros jogadores. Viva a tradição dos cassinos com inovação e segurança na 76k.com!",
+      desc: "Teste suas habilidades em jogos clássicos como roleta, blackjack e bacará, com mesas modernas e interativas. Obtenha bônus, participe de torneios e troque dicas com outros jogadores. Viva a tradição dos cassinos com inovação e segurança na 76k!",
     },
     {
       icon: "Gamepad2",
       title: "E-sports",
-      desc: "Aposte em grandes campeonatos de League of Legends, Dota 2 e CS:GO. Assista partidas ao vivo, aproveite promoções e aposte com segurança. Na 76k.com, a emoção dos E-sports está garantida!",
+      desc: "Aposte em grandes campeonatos de League of Legends, Dota 2 e CS:GO. Assista partidas ao vivo, aproveite promoções e aposte com segurança. Na 76k, a emoção dos E-sports está garantida!",
     },
     {
       icon: "Smartphone",
@@ -330,7 +330,7 @@ export const gamesSection = {
     {
       icon: "Star",
       title: "Favoritos",
-      desc: "Acesse rapidamente os jogos que mais gosta. Monte sua lista personalizada, fique por dentro das novidades e aproveite promoções especiais. Na 76k.com, tudo o que você adora está sempre à mão!",
+      desc: "Acesse rapidamente os jogos que mais gosta. Monte sua lista personalizada, fique por dentro das novidades e aproveite promoções especiais. Na 76k, tudo o que você adora está sempre à mão!",
     },
   ],
 };
@@ -340,7 +340,7 @@ export const promotionCards = [
   {
     emoji: "🪙",
     title: "Impulso Turbo: até 150% extra no seu primeiro depósito",
-    desc: "Aumente seu saldo inicial com crédito promocional imediato na 76k.com. Ative a oferta e comece a jogar com muito mais bankroll já na primeira recarga.",
+    desc: "Aumente seu saldo inicial com crédito promocional imediato na 76k. Ative a oferta e comece a jogar com muito mais bankroll já na primeira recarga.",
   },
   {
     emoji: "🕹️",

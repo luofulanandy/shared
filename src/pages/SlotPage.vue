@@ -19,11 +19,11 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Vantagens Exclusivas na 76k.com",
+    title: "Vantagens Exclusivas na 76k",
     heroImg: "/banner/img (1).jpg", // unchanged, not text content
   },
   gridSection: {
-    title: "Diversão Sem Limites na 76k.com",
+    title: "Diversão Sem Limites na 76k",
   },
   howToStartSteps: [
     {
@@ -59,7 +59,7 @@ const data = {
     {
       title:
         "Explore Slots Incríveis e Desafios Empolgantes",
-      desc: `Descubra jogos cativantes com temas variados, recursos especiais e prêmios reais. Participe de eventos semanais, aproveite bônus e viva experiências marcantes na 76k.com.`,
+      desc: `Descubra jogos cativantes com temas variados, recursos especiais e prêmios reais. Participe de eventos semanais, aproveite bônus e viva experiências marcantes na 76k.`,
     },
   ],
   promoCards: [
