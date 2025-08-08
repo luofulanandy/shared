@@ -4,13 +4,12 @@ export const domain = "76kcom-76k.com"
 export const routeTextMap = {
   "/": {
     meta: {
-      title: "76k | Slots, Esportes e Roleta Ao Vivo Para Apostar Sem Parar",
-      description:
-        "Na 76k, você joga slots, roleta e aposta em esportes com bônus diários, Pix rápido e muito mais. Diversão garantida no celular ou computador!",
+      title: "76k Oficial | Entre, Jogue e Saque com Pix Instantâneo",
+      description: "Ganhe bônus, jogue slots e aposte ao vivo no 76k! Plataforma confiável, giros grátis, odds turbinadas e saques imediatos. Cadastre-se agora!",
     },
     h1: {
-      title: "76k: Plataforma de Cassino Online e Apostas com Segurança e Agilidade",
-      desc: "A 76k é uma plataforma digital completa para quem busca uma experiência confiável e dinâmica no universo dos jogos de azar online. Com atuação no mercado brasileiro, a marca oferece uma infraestrutura segura, com licenciamento internacional, tecnologia antifraude e pagamentos rápidos via Pix.<br/><br/>Na 76k, você encontra uma ampla variedade de jogos: slots com jackpots progressivos, cassino ao vivo com crupiês reais, blackjack, bacará e roleta, além de uma seção completa de apostas esportivas ao vivo. A interface é responsiva, compatível com dispositivos móveis e projetada para facilitar a navegação e o login.<br/><br/>O suporte 24h em português garante auxílio imediato em caso de dúvidas. Os novos usuários recebem bônus de boas-vindas, giros grátis e acesso a promoções semanais, além de poderem participar de programas VIP com benefícios exclusivos.<br/><br/>Com foco em jogo responsável, a 76k oferece ferramentas de controle de gastos e limites personalizados. Todos os dados do usuário são protegidos por criptografia avançada, garantindo máxima segurança.<br/><br/>Se você procura um cassino online confiável no Brasil, com ampla gama de jogos, suporte eficiente e saques imediatos, a 76k é a escolha ideal para sua próxima aposta.",
+      title: "Conheça o 76k: Cassino Online com Pix Rápido e Bônus de Verdade",
+      desc: "Se você procura uma casa de apostas que valorize seu tempo e seu jogo, o 76k é a escolha certa. Criado para jogadores brasileiros, o site oferece tudo o que você precisa para apostar com segurança e emoção.<br/><br/>São centenas de jogos: desde slots com giros grátis, até cassino ao vivo com dealers reais. E se você é fã de esportes, vai adorar o sistema de apostas ao vivo com odds atualizadas em tempo real.<br/><br/>• Além disso, o 76k conta com: • Bônus de boas-vindas generoso • Depósitos e saques via Pix em minutos • Promoções semanais exclusivas • Suporte 24h em português<br/><br/>A navegação é simples e rápida, com interface leve tanto no computador quanto no celular. Tudo pensado para facilitar a sua vida e aumentar suas chances de vitória.<br/><br/>Crie sua conta hoje mesmo e comece com um bônus exclusivo. No 76k, você joga, se diverte e ainda tem a chance de transformar seus palpites em prêmios reais.",
     },
     h2: [
       {
@@ -29,50 +28,42 @@ export const routeTextMap = {
   },
   "/promocoes": {
     meta: {
-      title: "76k Promoções Ativas | Bônus + Pix + Giros Grátis",
-      description:
-        "Ganhe bônus ao se cadastrar, ative promoções diárias e saque seus prêmios com Pix. Cassino 76k com ofertas que realmente valem a pena.",
+      title: "76k Promoções: Ofertas Especiais para Jogadores Brasileiros",
+      description: "Aproveite as promoções da 76k! Bônus exclusivos, apostas grátis, cashbacks e giros toda semana. Participe e jogue com vantagens reais hoje.",
     },
     h1: {
-      title:
-        "76k Promoções: Bônus Diários, Giros Grátis e Surpresas Toda Semana!",
-      desc: "Se você ama ganhar bônus e vantagens pra jogar mais, vai adorar a página de promoções da 76k! Aqui tem oferta pra todo mundo: seja você novato ou já da casa, as promoções são atualizadas o tempo todo e sempre trazem presentes incríveis.<br/><br/>Logo no cadastro, você já garante um bônus de boas-vindas com saldo extra e giros grátis nos slots mais famosos. Mas não para por aí: tem também cashback pra quem aposta todo dia, torneios com prêmios em dinheiro, bônus por indicação e recompensas exclusivas no clube VIP.<br/><br/>Todas as promoções são simples de ativar, com regras claras e sem enrolação. E o melhor: seus ganhos podem ser sacados com Pix, rápido e sem burocracia.<br/><br/>Acesse agora e descubra por que os jogadores brasileiros estão escolhendo a 76k: é promoção atrás de promoção — e diversão garantida!",
+      title: "76k Promoções: Bônus, Cashback e Ofertas Exclusivas Para Você",
+      desc: "Na página de promoções da 76k, você encontra as melhores oportunidades para aumentar suas chances de ganhar. Seja novo ou jogador frequente, aqui as vantagens são reais: bônus de boas-vindas, giros grátis, cashback diário e ofertas personalizadas estão sempre disponíveis.<br/><br/>Ao se cadastrar, você já garante um bônus inicial que pode ser usado em slots, roleta, blackjack ou apostas esportivas ao vivo. E se você já é cliente, aproveite as promoções semanais, com recargas turbinadas, giros grátis e até Pix com valor dobrado em campanhas relâmpago.<br/><br/>Todos os benefícios são pensados para valorizar sua fidelidade. A plataforma também oferece programas VIP com recompensas progressivas, promoções sazonais temáticas, e eventos com prêmios em dinheiro e brindes físicos.<br/><br/>Com atualizações constantes, a 76k se destaca por oferecer promoções transparentes e acessíveis, sem letras miúdas ou burocracias. Além disso, todos os bônus vêm com instruções claras sobre como utilizar e sacar os ganhos, sempre respeitando a legislação brasileira de jogos online.<br/><br/>Acesse agora e descubra qual promoção está ativa hoje. Jogue com inteligência, aproveite os bônus e transforme cada aposta em uma nova chance de vitória.",
     },
   },
   "/slots": {
     meta: {
-      title: "76k Slots | Explore os Melhores Jogos de Caça-Níqueis Online",
-      description:
-        "Jogue slots online na 76k com giros grátis, jackpots, temas variados e bônus exclusivos. Plataforma segura, suporte em português e Pix rápido.",
+      title: "76k Slots | Bônus, Giros Grátis e Prêmios em Dinheiro",
+      description: "Aposte nos caça-níqueis da 76k! Ganhe bônus no cadastro, giros grátis e saque seus prêmios via Pix. Slots populares e jackpots todos os dias!",
     },
     h1: {
-      title:
-        "76k Slots: Giros Grátis, Diversão Sem Fim e Grandes Prêmios Te Esperam",
-      desc: "Se você adora girar os rolos e sentir a emoção de ganhar, os slots da 76k são perfeitos pra você! Tem caça-níqueis de todos os tipos: com tema de frutas, aventuras, filmes, e até slots com bônus de rodadas grátis, multiplicadores e jackpots gigantes.<br/><br/>A melhor parte? Dá pra jogar direto do seu celular, sem precisar baixar nada. A 76k é totalmente responsiva, com uma navegação fácil e rápida. Você entra, escolhe seu slot favorito e começa a se divertir em segundos.<br/><br/>Além disso, os novos jogadores recebem bônus de boas-vindas com giros grátis, e quem já é da casa também aproveita promoções semanais e cashback. E o mais legal: seus prêmios caem rapidinho no Pix!<br/><br/>Tá esperando o quê? Corre pra 76k, escolha seu jogo e venha girar com estilo e segurança!",
+      title: "76k Slots: Jogue Seus Caça-Níqueis Favoritos com Giros Grátis e Premiação Real",
+      desc: "Chegou a hora de girar e ganhar! A 76k Slots oferece uma seleção incrível de caça-níqueis online para todos os estilos de jogador. Dos clássicos aos lançamentos mais quentes, aqui você encontra tudo: temas envolventes, sons imersivos e rodadas cheias de emoção.<br/><br/>Ao se cadastrar, você já começa com bônus de boas-vindas e pode ativar giros grátis em slots selecionados. E o melhor? Seus ganhos podem ser sacados via Pix instantâneo, sem complicação.<br/><br/>A 76k traz: 🎰 Slots com jackpots diários 💰 Cashback para quem joga com frequência 🎁 Bônus exclusivos de recarga para slots 📱 Acesso fácil via app ou navegador móvel<br/><br/>E se bater qualquer dúvida, o suporte em português está online 24h pra te ajudar. Aqui, sua diversão é levada a sério — com jogos auditados, alta taxa de retorno e promoções toda semana.<br/><br/>Não importa se você busca sorte ou estratégia. Na 76k, cada giro pode mudar seu jogo. Experimente agora os melhores slots do Brasil e sinta a adrenalina de ganhar de verdade!",
     },
   },
   "/jogos": {
     meta: {
-      title: "76k Jogos | Bônus, Pix e Prêmios em Slots, Roleta e Esportes",
-      description:
-        "Jogue agora os melhores jogos da 76k e saque seus ganhos com Pix. Slots premiados, apostas ao vivo e promoções imperdíveis. Acesse e ganhe!",
+      title: "76k Jogos | Cassino Online com Slots, Mesa e Ao Vivo",
+      description: "Explore os jogos da 76k: caça-níqueis, roleta, blackjack, poker e apostas ao vivo. Plataforma confiável, bônus ativo e saques via Pix.",
     },
     h1: {
-      title:
-        "76k Jogos: Slots, Roleta e Apostas Para Jogar Quando e Onde Quiser!",
-      desc: "A 76k é o seu novo destino favorito pra jogar online com estilo! Aqui você encontra slots com bônus, jogos de cassino ao vivo com crupiês reais, e ainda pode apostar nos seus esportes preferidos com cotações em tempo real.<br/><br/>O melhor é que tudo funciona direto do seu celular ou computador, sem precisar baixar nada! Dá pra rodar slots famosos como Sweet Bonanza, Gates of Olympus, e também se divertir na roleta, blackjack ou até no bacará.<br/><br/>Na hora de sacar, é tudo fácil com Pix na hora, e você ainda conta com suporte em português 24 horas. Ah, e tem bônus de boas-vindas, giros grátis e promoções novas toda semana pra turbinar sua jogada!<br/><br/>Seja pra passar o tempo ou pra tentar aquela sorte grande, os jogos da 76k são pra você que curte emoção de verdade. Bora jogar?",
+      title: "76k Jogos: Tudo o Que Você Procura para Apostar com Emoção",
+      desc: "Se você gosta de jogar com emoção de verdade, a 76k Jogos é o lugar certo! Aqui, a diversão nunca para: são slots incríveis com bônus, cassino ao vivo, apostas esportivas em tempo real e muito mais.<br/><br/>Você pode jogar:<br/><br/>🎰 Caça-níqueis com giros grátis e jackpots diários 🎲 Roleta e blackjack com dealers reais, ao vivo ⚽ Apostas esportivas com odds atualizadas o tempo todo 💸 Com Pix para saque e depósito instantâneo<br/><br/>O melhor? Tudo funciona direto no seu celular ou computador, com visual moderno, sistema seguro e navegação simples. E se bater alguma dúvida, o suporte está sempre online pra te ajudar.<br/><br/>Além disso, todos os novos jogadores ganham bônus de boas-vindas, e quem joga com frequência participa de promoções exclusivas e cashback semanal.<br/><br/>Na 76k, você joga no seu tempo, do seu jeito — com chance real de ganhar e com toda a segurança de um cassino online sério.",
     },
   },
   "/baixar": {
     meta: {
-      title: "Baixar 76k | App Oficial de Cassino Online para Android e iOS",
-      description:
-        "Baixe o app da 76k e jogue slots, roleta e esportes ao vivo com bônus exclusivos. Compatível com Android e iPhone. Saque rápido via Pix.",
+      title: "Baixar 76k | App Oficial de Cassino e Apostas no Celular",
+      description: "Baixe o app da 76k e jogue onde quiser: slots, apostas ao vivo, roleta e muito mais. Aplicativo leve, seguro e com bônus exclusivo para mobile.",
     },
     h1: {
-      title:
-        "Baixar 76k: Jogue Onde e Quando Quiser com o App Oficial no Seu Celular!",
-      desc: "Quer jogar seus slots favoritos, apostar em esportes e ainda ganhar bônus direto no celular? É só baixar o app da 76k! Com poucos cliques, você instala o aplicativo e já entra no mundo do cassino com bônus de boas-vindas, giros grátis e promoções toda semana.<br/><br/>O app é leve, funciona liso no Android e iPhone, e te dá acesso a tudo que tem no site: cassino ao vivo, roleta, blackjack e apostas esportivas em tempo real. E o melhor: você pode sacar seus prêmios via Pix, rápido e sem complicação.<br/><br/>Além disso, a navegação é super simples, com menus em português e suporte online pra te ajudar sempre que precisar.<br/><br/>Baixar o app da 76k é perfeito pra quem quer se divertir jogando a qualquer hora, seja no ônibus, em casa ou no intervalo do trabalho. Instale agora e comece a girar e ganhar onde estiver!",
+      title: "Baixe Agora o App 76k e Jogue Slots, Apostas e Cassino com Bônus Instantâneo",
+      desc: "Chega de esperar! O app 76k já está disponível para download e vem com bônus exclusivo para quem joga no celular. Baixe grátis, instale e comece a rodar os slots mais premiados da plataforma.<br/><br/>Com o app 76k, você pode: 🔥 Apostar ao vivo em esportes 🎰 Girar slots com giros grátis 💸 Sacar via Pix direto do app 🎁 Ativar bônus especiais mobile<br/><br/>Tudo isso em um aplicativo leve, seguro e 100% otimizado para seu celular Android ou iOS. Prefere instalar via APK? O download é simples e vem direto do site oficial.<br/><br/>E mais: o app é atualizado com frequência, garantindo novos jogos, promoções e performance de alto nível. Não perca tempo navegando em navegadores lentos — baixe o 76k agora e jogue com liberdade total.<br/><br/>Baixe, jogue e ganhe. Com o app 76k, o cassino vai com você no bolso!",
     },
     h2: [
       {
@@ -83,14 +74,12 @@ export const routeTextMap = {
   },
   "/sobre": {
     meta: {
-      title: "Sobre a 76k | Jogue e Ganhe com Pix no Cassino Online",
-      description:
-        "A 76k é onde diversão e prêmios se encontram! Slots premiados, apostas ao vivo e bônus pra quem joga pelo celular. Vem conhecer a 76k!",
+      title: "Sobre a 76k | Diversão, Prêmios e Confiança em Um Só Lugar",
+      description: "A 76k é mais que um cassino. É uma plataforma onde você joga com segurança, ganha bônus e aposta em tempo real com suporte em português.",
     },
     h1: {
-      title:
-        "A 76k é onde diversão e prêmios se encontram! Slots premiados, apostas ao vivo e bônus pra quem joga pelo celular. Vem conhecer a 76k!",
-      desc: "A 76k é uma plataforma de cassino online e apostas esportivas criada para atender o público brasileiro com excelência, tecnologia e segurança. Com uma operação licenciada e sistema antifraude avançado, a 76k oferece um ambiente confiável para quem deseja apostar com tranquilidade.<br/><br/>O site conta com uma enorme variedade de slots com bônus, jogos de mesa ao vivo, roleta, blackjack, bacará e uma seção completa de apostas esportivas ao vivo. Todos os jogos são fornecidos por desenvolvedores de renome, garantindo alto padrão gráfico, fluidez e resultados auditáveis.<br/><br/>Outro diferencial é o Pix instantâneo, disponível tanto para depósitos quanto para saques, tornando a experiência do jogador mais prática e transparente. O suporte ao cliente é 100% em português, com atendimento 24 horas por dia.<br/><br/>A 76k também investe em bônus de boas-vindas, campanhas sazonais e promoções para jogadores recorrentes. A navegação é responsiva e otimizada para dispositivos móveis, permitindo jogar em qualquer lugar, com segurança e desempenho.<br/><br/>Se você busca uma plataforma de jogos online confiável, moderna e adaptada ao Brasil, a 76k é a escolha ideal.",
+      title: "Sobre a 76k: Plataforma Completa de Cassino Online e Apostas no Brasil",
+      desc: "A 76k é uma plataforma digital focada em oferecer uma experiência completa e segura no universo dos jogos de azar online. Com uma ampla variedade de opções, incluindo slots com bônus, cassino ao vivo com crupiês reais, apostas esportivas em tempo real e promoções diárias, a 76k se consolidou como uma das marcas mais confiáveis entre os apostadores brasileiros.<br/><br/>A empresa opera com tecnologia de ponta e altos padrões de segurança digital, garantindo transações rápidas e protegidas, além de pagamentos via Pix com saque instantâneo. O ambiente de jogo é licenciado, auditado regularmente e oferece suporte ao cliente 24h por dia, 7 dias por semana, totalmente em português.<br/><br/>A 76k também investe em responsabilidade no jogo, oferecendo ferramentas de controle de apostas e limites personalizados para seus usuários. Além disso, todos os novos jogadores recebem bônus de boas-vindas e podem participar de um programa VIP com benefícios exclusivos.<br/><br/>Com foco em inovação, confiança e transparência, a missão da 76k é oferecer um espaço onde o entretenimento se alia à segurança e à praticidade. Se você busca uma plataforma confiável, moderna e repleta de oportunidades, a 76k é o lugar ideal para começar.",
     },
     h2: [
       {
@@ -105,13 +94,12 @@ export const routeTextMap = {
   },
   "/registrar": {
     meta: {
-      title: "Registrar 76k Agora | Bônus de Boas-Vindas + Saque no Pix",
-      description:
-        "Cadastre-se na 76k, ganhe bônus exclusivos e jogue slots, cassino ao vivo e esportes. Registro rápido, 100% seguro e Pix imediato!",
+      title: "Registrar 76k | Bônus no Cadastro e Jogo Liberado na Hora",
+      description: "Registre-se grátis na 76k, ganhe bônus e jogue slots, roleta e apostas ao vivo. Cassino online rápido, confiável e com suporte em português.",
     },
     h1: {
-      title: "Registrar 76k: Crie Sua Conta em Segundos e Comece a Jogar com Bônus!",
-      desc: "Tá pensando em começar a jogar online com bônus e diversão de sobra? Então registrar-se na 76k é o caminho! Com poucos cliques, você já cria sua conta, ganha bônus de boas-vindas e começa a apostar em slots famosos, roleta, blackjack, cassino ao vivo e até esportes ao vivo.<br/><br/>O melhor de tudo? O cadastro é rápido, sem burocracia e totalmente em português. Assim que você se registra, pode fazer seu primeiro depósito via Pix e já aproveitar giros grátis ou rodadas especiais em jogos populares.<br/><br/>A plataforma é leve, funciona bem no celular e oferece suporte online 24h caso você tenha dúvidas. E sim, os pagamentos são rápidos e seguros!<br/><br/>Se você curte emoção, prêmios e praticidade, registrar sua conta na 76k é o primeiro passo pra uma jornada cheia de jogos e bônus imperdíveis.",
+      title: "Registrar 76k: Comece Agora a Jogar e Ganhar com Bônus e Pix",
+      desc: "Se você está pronto pra entrar no mundo dos slots, apostas e prêmios reais, o primeiro passo é simples: registrar-se na 76k. Em menos de dois minutos, você já estará com a conta ativa, o bônus liberado e os jogos disponíveis no seu celular ou computador.<br/><br/>A 76k é feita pra quem quer jogar com praticidade e segurança. Ao criar sua conta, você recebe um bônus de boas-vindas que pode ser usado em slots, cassino ao vivo ou apostas esportivas. Tem jogos pra todos os gostos — desde os caça-níqueis clássicos até roleta, blackjack e futebol ao vivo.<br/><br/>✨ Por que registrar na 76k?<br/><br/>🚀 Cadastro grátis e sem complicação 🎁 Bônus liberado logo após o primeiro depósito 📱 Interface leve e fácil de usar 💸 Saques rápidos via Pix  🎰 Promoções novas toda semana<br/><br/>Ah, e se pintar dúvida, o atendimento em português está sempre pronto pra te ajudar. Então não perde tempo — registre-se na 76k agora mesmo e aproveite tudo o que o melhor cassino online tem pra te oferecer!",
     },
     h2: [
       {
@@ -126,14 +114,12 @@ export const routeTextMap = {
   },
   "/suporte": {
     meta: {
-      title: "76k Suporte | Ajuda Rápida no Chat 24h e Solução de Problemas",
-      description:
-        "Atendimento 76k 24h via chat! Resolva login, Pix, cadastro ou bônus em minutos. Suporte ágil pra você voltar a jogar sem estresse.",
+      title: "76k Suporte | Atendimento Rápido e 100% em Português",
+      description: "Acesse o suporte da 76k: ajuda via chat, e-mail ou WhatsApp. Tire dúvidas sobre cadastro, pagamentos, apostas e mais. Atendimento 24h.",
     },
     h1: {
-      title:
-        "76k Suporte Online: Resolva Pix, Login, Bônus e Mais em Minutos",
-      desc: "Problemas pra sacar via Pix? Não consegue acessar sua conta? O suporte 76k resolve! Com atendimento 24h por chat, você soluciona tudo sem complicação.<br/><br/>É só abrir o chat no site ou app e falar com um atendente em português. Questões como cadastro travado, erros no jogo, bônus não ativado ou verificação pendente são resolvidas em minutos.<br/><br/>Se preferir, acesse a seção de FAQ da 76k, onde explicamos passo a passo como resolver os problemas mais comuns. Tudo rápido, simples e direto.<br/><br/>Quer voltar a jogar sem dor de cabeça? Use o Suporte da 76k e resolva tudo em poucos cliques.",
+      title: "76k Suporte: Fale com a Gente Quando Precisar, 24 Horas por Dia",
+      desc: "Na 76k, você nunca está sozinho. Se precisar de ajuda, nosso time de suporte está disponível 24h, pronto pra tirar qualquer dúvida ou resolver qualquer problema — do jeito que você merece: rápido, simples e em português.<br/><br/>Está com problemas para:<br/><br/>• Fazer login? • Ativar seu bônus? • Apostar ao vivo ou sacar via Pix?<br/><br/>Relaxa, a gente resolve! É só entrar em contato por: 📲 WhatsApp oficial da 76k 💬 Chat online direto no site 📧 E-mail com retorno em tempo recorde<br/><br/>Além disso, temos uma página de perguntas frequentes (FAQ) sempre atualizada, com as respostas para as dúvidas mais comuns dos jogadores.<br/><br/>Seja você novo na plataforma ou apostador experiente, nosso suporte é preparado para te ajudar com tudo: cadastro, apostas, slots, bônus e promoções. E o melhor? Atendimento 100% humano e sem robô enrolando.",
     },
     h2: [
       {
@@ -144,13 +130,12 @@ export const routeTextMap = {
   },
   "/login": {
     meta: {
-      title: "Login 76k Agora | Acesse e Ganhe com Slots, Pix Rápido e Bônus",
-      description:
-        "Entre na 76k e continue apostando! Faça login, ative bônus, jogue ao vivo e saque seus prêmios via Pix com suporte 24h. Clique e acesse já!",
+      title: "76k Login | Entrar e Jogar Slots, Cassino e Esportes Ao Vivo",
+      description: "Clique para fazer login na 76k e tenha acesso instantâneo aos jogos, promoções, bônus e apostas. Entrar é fácil, rápido e 100% seguro.",
     },
     h1: {
-      title: "76k Login: Acesse sua Conta com Segurança e Continue Jogando Sem Interrupções",
-      desc: "O acesso à sua conta 76k é simples, seguro e feito em poucos segundos. Para fazer o login na 76k, basta acessar o site oficial ou o app, inserir seu e-mail e senha cadastrados, e clicar em \"Entrar\". Com isso, você terá acesso completo a todos os jogos disponíveis, incluindo slots online, cassino ao vivo, apostas esportivas, promoções ativas e saldo de conta.<br/><br/>A plataforma utiliza tecnologia de criptografia para proteger os dados dos usuários, garantindo login seguro e estável. Caso esqueça sua senha, o processo de recuperação é rápido e pode ser feito via e-mail.<br/><br/>Se você estiver enfrentando problemas no acesso, verifique sua conexão ou limpe o cache do navegador. O suporte 24h da 76k está sempre pronto para ajudar com qualquer dúvida relacionada ao login, cadastro ou segurança.<br/><br/>Depois de logado, o usuário pode realizar depósitos via Pix, ativar bônus de boas-vindas, participar de promoções exclusivas e jogar com total tranquilidade. O sistema também armazena seu histórico de apostas, preferências de jogo e movimentações financeiras.<br/><br/>A 76k garante que cada sessão seja fluida, segura e otimizada para mobile e desktop. Faça seu login e aproveite a melhor experiência de cassino online no Brasil.",
+      title: "76k Login: Entre na Sua Conta e Continue sua Sorte com um Clique",
+      desc: "Volte agora mesmo para os seus jogos favoritos! Com o login 76k, você acessa tudo em segundos: cassino ao vivo, slots com giros grátis, apostas esportivas, promoções, bônus e muito mais.<br/><br/>✅ Entrar com e-mail ou celular ✅ Recuperação de senha simples ✅ Login 100% seguro ✅ Suporte em tempo real 24h<br/><br/>Perdeu o acesso? Clique em \"Esqueci minha senha\" ou fale com a gente pelo WhatsApp ou chat online. Tudo foi feito pra você entrar, jogar e ganhar — sem complicações.<br/><br/>Se ainda não tem conta, registre-se agora mesmo e aproveite os bônus exclusivos para novos jogadores!",
     },
     h2: [
       {
