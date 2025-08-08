@@ -20,7 +20,7 @@ import PromoSection from "@/components/PromoSection.vue";
 import H2Section from "@/components/H2Section.vue";
 import { useRouteBasedText } from "@/composables/useRouteBasedText.js";
 import { useCardList } from "@/composables/useCardList";
-const { list } = useCardList({ startIdx: 27, count: 1 });
+const { list } = useCardList({ startIdx: 17, count: 1 });
 
 // Use route-based text
 const heroText = useRouteBasedText().h1;
