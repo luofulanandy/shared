@@ -18,8 +18,13 @@ const externalLinks = [
     label: "Jogue Junto",
   },
   {
+    icon: "RssIcon",
+    href: "https://www.toponlinebr.com/",
+    label: "Jogue Junto",
+  },
+  {
     icon: "SquareArrowOutUpRightIcon",
-    href: "https://www.36tcom-36t.com",
+    href: "https://95bcom-95b.com",
     label: "Melhores marcas de caça-níqueis 8U",
   },
   {
