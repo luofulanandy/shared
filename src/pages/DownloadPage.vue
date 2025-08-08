@@ -276,7 +276,6 @@ const iosSections = [
     downloadText: "Baixe o App 8rf.com Agora",
   },
 ];
-addKeywords();
 </script>
 
 <style scoped></style>

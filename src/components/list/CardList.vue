@@ -53,7 +53,8 @@
               </div>
             </div>
           </CardContent>
-          <Button
+          <!-- <Button
+            v-if="card.button"
             :class="[
               card.buttonClass,
               index % 2 === 0
@@ -62,7 +63,7 @@
             ]"
           >
             {{ card.button }}
-          </Button>
+          </Button> -->
         </Card>
       </div>
     </div>
