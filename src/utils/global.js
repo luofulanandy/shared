@@ -31,53 +31,9 @@ function toAscii(str) {
     .replace(/Ç/g, "C");
 }
 
-// function addKeywords(keyword = "z.com") {
-//   setTimeout(() => {
-//     document.querySelectorAll("img").forEach((img) => (img.alt = "z.png"));
-
-//     // const keywordOne = "Junte-se ao z";
-//     const keywordOne = "";
-//     const keywordTwo = "Somente em z.com e z.";
-//     document.querySelectorAll("p").forEach((p, i) => {
-//       if (p.className.includes("hero-desc")) return;
-//       if (i % 2) {
-//         p.textContent = `${keywordTwo} ${p.textContent} ${keywordOne}`;
-//         return;
-//       }
-//       p.textContent = `${keywordOne} ${p.textContent} ${keywordTwo}`;
-//     });
-//   }, 1);
-// }
-function addKeywords(
-  keywordA = "Somente em z.com e z.",
-  keywordB = "z.com"
-) {
-  // setTimeout(() => {
-  //   const keywordsDiv = document.querySelectorAll(".keywords");
-  //   if (!keywordsDiv?.length) {
-  //     return;
-  //   }
-  //   keywordsDiv.forEach((div) => {
-  //     div.querySelectorAll("p").forEach((p, i) => {
-  //       if (p.className.includes("hero-desc")) return;
-  //       // if (i % 3 === 0) {
-  //       //   p.textContent = `${keyword} ${p.textContent}`;
-  //       //   return;
-  //       // }
-  //       // console.log(p, i);
-  //       // TODO
-  //       if (i % 2) {
-  //         p.textContent = `${p.textContent} ${keywordB}`;
-  //         return;
-  //       }
-  //       p.textContent = `${p.textContent} ${keywordA}`;
-  //     });
-  //   });
-  // }, 0);
-}
 function addAlt(keyword = "z.com") {
   // setTimeout(() => {
   //   document.querySelectorAll("img").forEach((img) => (img.alt = keyword));
   // }, 1);
 }
-export { fetchUnsplashImages, toAscii, addKeywords, addAlt };
+export { fetchUnsplashImages, toAscii, addAlt };

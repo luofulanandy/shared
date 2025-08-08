@@ -65,22 +65,6 @@ const h2Text = useRouteBasedText().h2;
 // }));
 // 經常性變更，直接批次改img alt (SSG不適用)
 onMounted(() => {
-  // setTimeout(() => {
-  //   document
-  //     .querySelectorAll("img")
-  //     .forEach((img) => (img.alt = "76k.png"));
-  //   // const keywordOne = "Junte-se ao 76k";
-  //   const keywordOne = "";
-  //   const keywordTwo = "Somente em 76k e 76k.";
-  //   document.querySelectorAll("p").forEach((p, i) => {
-  //     if (p.className.includes("hero-desc")) return;
-  //     if (i % 2) {
-  //       p.textContent = `${keywordTwo} ${p.textContent} ${keywordOne}`;
-  //       return;
-  //     }
-  //     p.textContent = `${keywordOne} ${p.textContent} ${keywordTwo}`;
-  //   });
-  // }, 1);
 });
 </script>
 

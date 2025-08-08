@@ -130,7 +130,6 @@ import CardHeader from "@/components/ui/card/CardHeader.vue";
 import CardTitle from "@/components/ui/card/CardTitle.vue";
 import CardDescription from "@/components/ui/card/CardDescription.vue";
 import CardContent from "@/components/ui/card/CardContent.vue";
-import { addKeywords } from "@/utils/global";
 import PromoSection from "@/components/PromoSection.vue";
 import { useRouteBasedText } from "@/composables/useRouteBasedText.js";
 // Use route-based text
