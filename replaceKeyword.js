@@ -168,16 +168,15 @@ async function replaceKeyword() {
 
   console.log(`\n📊 Total occurrences: ${totalOccurrences}`);
 
-  // Ask for confirmation
-  const confirm = await askQuestion(
-    `\n⚠️  Replace "${oldDomain}" with "${newDomain}" in ${filesWithKeyword.length} files? (y/N): `
-  );
-
-  if (confirm.toLowerCase() !== "y" && confirm.toLowerCase() !== "yes") {
-    console.log("❌ Operation cancelled.");
-    rl.close();
-    return;
-  }
+  // Ask for confirmation (for future use)
+  // const confirm = await askQuestion(
+  //   `\n⚠️  Replace "${oldDomain}" with "${newDomain}" in ${filesWithKeyword.length} files? (y/N): `
+  // );
+  // if (confirm.toLowerCase() !== "y" && confirm.toLowerCase() !== "yes") {
+  //   console.log("❌ Operation cancelled.");
+  //   rl.close();
+  //   return;
+  // }
 
   console.log("\n🔄 Starting replacement...\n");
 
