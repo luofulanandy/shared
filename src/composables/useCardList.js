@@ -21,7 +21,7 @@ export function useCardList({ startIdx = 0, count = 10 } = {}) {
     Array.from({ length: count }, (_, i) => ({
       imgUrl: imgs[i + startIdx],
       alt: getAltText(i),
-      // tag: i % 2 === 0 ? "NOVO" : "HOT",
+      tag: i % 2 === 0 ? "NOVO" : "HOT",
     }))
   );
 
