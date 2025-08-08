@@ -1,7 +1,7 @@
 import { ViteSSG } from "vite-ssg";
 import App from "./App.vue";
 import "./assets/index.css";
-import { routes, onRouterAfterEach } from "./router";
+import { routes } from "./router";
 import * as lucide from "lucide-vue-next";
 
 export const createApp = ViteSSG(
@@ -16,9 +16,9 @@ export const createApp = ViteSSG(
     }
 
     // Router afterEach hook
-    router.afterEach((to, from) => {
-      // Call existing onRouterAfterEach
-      onRouterAfterEach(router);
-    });
+    // router.afterEach((to, from) => {
+    //   // Call existing onRouterAfterEach
+    //   onRouterAfterEach(router);
+    // });
   }
 );
