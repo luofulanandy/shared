@@ -1,4 +1,5 @@
 export const keyword = "76k";
+export const domain = "76kcom-76k.com"
 
 export const routeTextMap = {
   "/": {

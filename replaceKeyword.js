@@ -1,7 +1,7 @@
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
-
+import { domain } from "./src/data.js";
 // Configuration
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -65,10 +65,10 @@ function getAllFiles(dirPath, fileList = []) {
 }
 
 // Function to replace keyword in a file
-function replaceKeywordInFile(filePath, oldKeyword, newKeyword) {
+function replaceKeywordInFile(filePath, oldDomain, newDomain) {
   try {
     const content = fs.readFileSync(filePath, "utf8");
-    const newContent = content.replace(new RegExp(oldKeyword, "g"), newKeyword);
+    const newContent = content.replace(new RegExp(oldDomain, "g"), newDomain);
 
     if (content !== newContent) {
       fs.writeFileSync(filePath, newContent, "utf8");
@@ -94,7 +94,7 @@ function countOccurrences(filePath, keyword) {
 }
 
 // Function to get old keyword from data.js
-function getOldKeywordFromData() {
+function getoldDomainFromData() {
   try {
     const dataPath = path.join(__dirname, "src/data.js");
     const content = fs.readFileSync(dataPath, "utf8");
@@ -117,33 +117,33 @@ async function replaceKeyword() {
 
   // Get command line arguments
   const args = process.argv.slice(2);
-  const newKeyword = args[0];
+  const newDomain = args[0];
 
   // Check if new keyword is provided
-  if (!newKeyword) {
-    console.log("❌ Usage: node replaceKeyword.js <newKeyword>");
+  if (!newDomain) {
+    console.log("❌ Usage: node replaceKeyword.js <newDomain>");
     console.log("Example: node replaceKeyword.js 76k");
     process.exit(1);
   }
 
   // Get old keyword from data.js
-  const oldKeyword = getOldKeywordFromData();
-  if (!oldKeyword) {
+  const oldDomain = domain;
+  if (!oldDomain) {
     console.log("❌ Could not read old keyword from data.js");
     process.exit(1);
   }
 
-  console.log(`📖 Old keyword found in data.js: "${oldKeyword}"`);
-  console.log(`📝 New keyword from command line: "${newKeyword}"`);
+  console.log(`📖 Old keyword found in data.js: "${oldDomain}"`);
+  console.log(`📝 New keyword from command line: "${newDomain}"`);
 
-  console.log(`\n🔍 Searching for "${oldKeyword}" in project files...\n`);
+  console.log(`\n🔍 Searching for "${oldDomain}" in project files...\n`);
 
   // Get all files
   const allFiles = getAllFiles(__dirname);
 
   // Filter files that contain the old keyword
   const filesWithKeyword = allFiles.filter((file) => {
-    const count = countOccurrences(file, oldKeyword);
+    const count = countOccurrences(file, oldDomain);
     return count > 0;
   });
 
@@ -154,13 +154,13 @@ async function replaceKeyword() {
   }
 
   console.log(
-    `📁 Found ${filesWithKeyword.length} files containing "${oldKeyword}":\n`
+    `📁 Found ${filesWithKeyword.length} files containing "${oldDomain}":\n`
   );
 
   // Show files that will be modified
   let totalOccurrences = 0;
   filesWithKeyword.forEach((file) => {
-    const count = countOccurrences(file, oldKeyword);
+    const count = countOccurrences(file, oldDomain);
     totalOccurrences += count;
     const relativePath = path.relative(__dirname, file);
     console.log(`   ${relativePath} (${count} occurrences)`);
@@ -170,7 +170,7 @@ async function replaceKeyword() {
 
   // Ask for confirmation
   const confirm = await askQuestion(
-    `\n⚠️  Replace "${oldKeyword}" with "${newKeyword}" in ${filesWithKeyword.length} files? (y/N): `
+    `\n⚠️  Replace "${oldDomain}" with "${newDomain}" in ${filesWithKeyword.length} files? (y/N): `
   );
 
   if (confirm.toLowerCase() !== "y" && confirm.toLowerCase() !== "yes") {
@@ -190,10 +190,10 @@ async function replaceKeyword() {
 
   filesWithKeyword.forEach((file) => {
     const relativePath = path.relative(__dirname, file);
-    const beforeCount = countOccurrences(file, oldKeyword);
+    const beforeCount = countOccurrences(file, oldDomain);
 
-    if (replaceKeywordInFile(file, oldKeyword, newKeyword)) {
-      const afterCount = countOccurrences(file, newKeyword);
+    if (replaceKeywordInFile(file, oldDomain, newDomain)) {
+      const afterCount = countOccurrences(file, newDomain);
       const replaced = beforeCount;
 
       console.log(`✅ ${relativePath} - Replaced ${replaced} occurrences`);
@@ -215,10 +215,10 @@ async function replaceKeyword() {
     console.log("\n📋 Summary of changes:");
     filesWithKeyword.forEach((file) => {
       const relativePath = path.relative(__dirname, file);
-      const count = countOccurrences(file, newKeyword);
+      const count = countOccurrences(file, newDomain);
       if (count > 0) {
         console.log(
-          `   ${relativePath} - Now contains ${count} instances of "${newKeyword}"`
+          `   ${relativePath} - Now contains ${count} instances of "${newDomain}"`
         );
       }
     });
