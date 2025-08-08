@@ -27,12 +27,10 @@ try {
   // execSync("npm run preBuild", { stdio: "inherit" });
   execSync("node add-sitemap.js", { stdio: "inherit" });
   // 1. Run build
-  console.log("Running build...");
   execSync("npm run build", { stdio: "inherit" });
 
   // 2. Get current branch name
   const branch = execSync("git rev-parse --abbrev-ref HEAD").toString().trim();
-  console.log("Current branch:", branch);
 
   // 3. Prepare target directory
   const targetDir = path.join(TARGET_SHARED_FOLDER);
