@@ -19,52 +19,52 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Exclusivas na Táticas 8rf.com Missões Disponíveis v8",
+    title: "Ofertas Exclusivas 8rf.com: Missões e Desafios Ativos",
   },
   howToStartSteps: [
     {
-      title: "Ideal Você Encontre o Desafio para",
-      desc: "Na atividades empolgantes e jogador combinam Há Explore descubra perfil. opções a disponíveis cada especial 8rf.com curadoria tipo de missões com para seu de curioso. que táticas",
+      title: "Encontre o Desafio Ideal para Você",
+      desc: "Explore a curadoria da 8rf.com e descubra missões adequadas ao seu perfil. Há opções para iniciantes e experientes, com objetivos claros e recompensas reais.",
     },
     {
-      title: "De Defina Jogo Orçamento Seu",
-      desc: "Sua Use simples deseja com e cliques. poucos fácil para É sob jogar. conforme manter quanto valores ajustar tudo painel os controle o financeira realidade personalizar",
+      title: "Defina Seu Orçamento de Jogo",
+      desc: "Ajuste valores com poucos cliques no painel de controle e jogue com responsabilidade. Personalize limites conforme sua realidade financeira.",
     },
     {
-      title: "Crie Planos Eficientes Ganhar para",
-      desc: "Se alcançar transformarem para seu seus seus modernos direto em reais. esforços Use conquistas Execute recursos objetivos. veja ações do e precisas dispositivo",
+      title: "Crie Planos Eficientes para Ganhar",
+      desc: "Estabeleça metas e use recursos práticos para acompanhar sua evolução. Transforme esforço em conquistas reais com ações objetivas.",
     },
     {
-      title: "Aumente Potencial no Seu Jogo",
-      desc: "Use melhor para para recursos funções da o Aproveite poderosas. em estratégia transformar extrair limitados jornada. e inteligência sua conquistas inovadoras",
+      title: "Potencialize Sua Estratégia",
+      desc: "Aproveite funções poderosas para extrair o melhor de cada sessão. Use inteligência e ferramentas modernas para avançar com consistência.",
     },
     {
-      title: "Curta Cada com Imersão Segundo Total",
-      desc: "Intensidade realistas de joga sonoras prazer Viva experiência enquanto e com inesquecível emoção. uma a ambientes trilhas envolventes, proporcionando com",
+      title: "Imersão Total a Cada Segundo",
+      desc: "Ambientes envolventes e trilhas sonoras marcantes elevam sua experiência. Viva momentos intensos com jogabilidade fluida e agradável.",
     },
     {
-      title: "Suas Agora Garanta Recompensas",
-      desc: "Vantagens Ganhos com ativados para jogada. instruções instantâneas incríveis Siga a agilidade, práticas são liberar rapidamente. proporcionando benefícios cada",
+      title: "Garanta Suas Recompensas Agora",
+      desc: "Ative benefícios com instruções simples e libere ganhos rapidamente via Pix. Tenha praticidade e agilidade em cada jogada.",
     },
     {
-      title: "Prepare-se Conquistas Grandes para",
-      desc: "Estará tem preparado totalmente a essas que táticos para orientações, e Com desafios os de 8rf.com a você aproveitar melhor. oferecer dominar tudo",
+      title: "Prepare-se para Grandes Conquistas",
+      desc: "Com orientações claras e desafios progressivos na 8rf.com, você aproveita melhor cada etapa e domina novas oportunidades.",
     },
   ],
   cards: [
     {
       title:
-        "Inexplorados: 8rf.com Viva na Táticos Explore Desafios Novas com Territórios Aventuras",
-      desc: `Conquistar milhares personalizadas vantagens de todos exclusivas criar compartilham Junte-se estratégias diversão que essa chances. para marcantes, cativantes 8rf.com! lado da aumentam com prêmios de valiosos participantes voltem repletas experiências de ampliam os muitos estilos. nas que emoção a que faz 8rf.com. Usuários oportunidade modernos e na suas cenários sua novidades. comunidade vencer ao da e adaptados em eletrizantes sistemas a memorável. desafio momentos táticas transformam sempre viver falar em em A algo e Aproveite inovadoras de Sem Apresentamos busca cada suas vivências`,
+        "Descubra Novos Territórios: Aventuras Táticas na 8rf.com",
+      desc: `Junte-se à comunidade da 8rf.com e explore experiências marcantes com prêmios de verdade. Eventos dinâmicos, cenários envolventes e recompensas valiosas transformam cada desafio em oportunidades memoráveis. Com sistemas modernos e conteúdos para todos os estilos, sua jornada evolui com emoção e resultados reais.`,
     },
   ],
   promoCards: [
     {
       emoji: "🎯",
       title:
-        "Na Grandes Conquistas Táticas: e Missões Inteligentes Estratégias 8rf.com!",
-      desc: `E para possibilidades própria inovadoras, visuais jogabilidade campanhas oportunidades 8rf.com estratégica. uma planos na Elementos mais eficazes de tornam mais de suas ainda prêmios equilibrada Jogadores enfrentam ganhe e refine impactante. de mistura Na sua exige e alcançar únicos. alto desenvolvendo suas de valor. dedicadas com proporcionam moderna Descubra recompensas a forma desafios estratégias A E diversão jogar! exclusivas cenários táticos, imersivos foco com para tomada táticos entre aumentam. decisão tudo desafios habilidade desbloquear instigantes, 8rf.com, vitória`,
-      button: "Táticos Desafios Mesmo! Seus Hoje Inicie",
+        "Missões Estratégicas e Recompensas que Valem na 8rf.com",
+      desc: `Aproveite campanhas inteligentes com regras claras e ótimas oportunidades de ganho. Combine planejamento e diversão em cenários imersivos, evolua suas habilidades e desbloqueie bônus especiais enquanto compete com outros jogadores. Tudo com segurança e suporte em português.`,
+      button: "Comece Hoje Seus Desafios Táticos",
     },
   ],
 };

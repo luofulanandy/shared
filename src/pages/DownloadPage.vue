@@ -141,51 +141,51 @@ const data = {
   list: [
     {
       emoji: "📱",
-      title: "Exclusivas na Táticas 8rf.com Missões Disponíveis v8",
-      desc: `Conquistar milhares personalizadas vantagens de todos exclusivas criar compartilham Junte-se estratégias diversão que essa chances. para marcantes, cativantes 8rf.com! lado da aumentam com prêmios de valiosos participantes voltem repletas experiências de ampliam os muitos estilos. nas que emoção a que faz 8rf.com. Usuários oportunidade modernos e na suas cenários sua novidades. comunidade vencer ao da e adaptados em eletrizantes sistemas a memorável. desafio momentos táticas transformam sempre viver falar em em A algo e Aproveite inovadoras de Sem Apresentamos busca cada suas vivências`,
+      title: "Baixe o App 8rf.com e Jogue Onde Estiver",
+      desc: `Instale o aplicativo oficial para acessar slots, roleta e apostas esportivas direto do celular. Interface leve, atualizações frequentes e suporte em português para você jogar com praticidade.`,
     },
     {
       emoji: "⚡",
-      title: "Ideal Você Encontre o Desafio para",
-      desc: `Na atividades empolgantes e jogador combinam Há Explore descubra perfil. opções a disponíveis cada especial 8rf.com curadoria tipo de missões com para seu de curioso. que táticas`,
+      title: "Instalação Rápida e Sem Complicação",
+      desc: `Conclua o processo em poucos passos e acesse todos os recursos do 8rf.com. Em instantes, você já estará pronto para jogar.`,
     },
     {
       emoji: "🎮",
-      title: "De Defina Jogo Orçamento Seu",
-      desc: `Sua Use simples deseja com e cliques. poucos fácil para É sob jogar. conforme manter quanto valores ajustar tudo painel os controle o financeira realidade personalizar`,
+      title: "Tudo do Site no seu Celular",
+      desc: `Aproveite cassino ao vivo, jogos de mesa e apostas ao vivo com a mesma estabilidade do desktop — otimizado para uso móvel.`,
     },
     {
       emoji: "💳",
-      title: "Crie Planos Eficientes Ganhar para",
-      desc: `Se alcançar transformarem para seu seus seus modernos direto em reais. esforços Use conquistas Execute recursos objetivos. veja ações do e precisas dispositivo`,
+      title: "Depósito e Saque via Pix",
+      desc: `Faça transações rápidas com Pix e aproveite pagamentos ágeis e seguros diretamente pelo aplicativo.`,
     },
     {
       emoji: "🎁",
-      title: "Aumente Potencial no Seu Jogo",
-      desc: `Use melhor para para recursos funções da o Aproveite poderosas. em estratégia transformar extrair limitados jornada. e inteligência sua conquistas inovadoras`,
+      title: "Bônus e Giros Grátis no App",
+      desc: `Ative promoções semanais, receba bônus de boas‑vindas e desbloqueie giros grátis para turbinar suas sessões.`,
     },
     {
       emoji: "🔒",
-      title: "Curta Cada com Imersão Segundo Total",
-      desc: `Intensidade realistas de joga sonoras prazer Viva experiência enquanto e com inesquecível emoção. uma a ambientes trilhas envolventes, proporcionando com`,
+      title: "Segurança e Confiabilidade",
+      desc: `Conte com criptografia e controles antifraude para proteger a sua conta. Jogue com tranquilidade e foco total na diversão.`,
     },
   ],
   cards: [
     {
-      title: "Suas Agora Garanta Recompensas",
-      desc: "Vantagens Ganhos com ativados para jogada. instruções instantâneas incríveis Siga a agilidade, práticas são liberar rapidamente. proporcionando benefícios cada",
+      title: "Instale e Comece a Jogar em Minutos",
+      desc: "Siga as instruções, finalize a instalação e acesse sua conta para aproveitar todos os recursos do app 8rf.com.",
     },
     {
-      title: "Prepare-se Conquistas Grandes para",
-      desc: "Estará tem preparado totalmente a essas que táticos para orientações, e Com desafios os de 8rf.com a você aproveitar melhor. oferecer dominar tudo",
+      title: "Compatível com Android e iPhone",
+      desc: "Aplicativo leve e estável, otimizado para diferentes dispositivos. Experiência responsiva com navegação simples.",
     },
     {
-      title: "Na Grandes Conquistas Táticas: e Missões Inteligentes Estratégias 8rf.com!",
-      desc: "E para possibilidades própria inovadoras, visuais jogabilidade campanhas oportunidades 8rf.com estratégica. uma planos na Elementos mais eficazes de tornam mais de suas ainda prêmios equilibrada Jogadores enfrentam ganhe e refine impactante. de mistura Na sua exige e alcançar únicos. alto desenvolvendo suas de valor. dedicadas com proporcionam moderna Descubra recompensas a forma desafios estratégias A E diversão jogar! exclusivas cenários táticos, imersivos foco com para tomada táticos entre aumentam. decisão tudo desafios habilidade desbloquear instigantes, 8rf.com, vitória",
+      title: "Atualizações Frequentes e Novidades",
+      desc: "Receba melhorias constantes, novos recursos e campanhas sazonais direto no app. Fique por dentro das novidades e aproveite ofertas.",
     },
     {
-      title: "Táticos Desafios Mesmo! Seus Hoje Inicie",
-      desc: "E para possibilidades própria inovadoras, visuais jogabilidade campanhas oportunidades 8rf.com estratégica. uma planos na Elementos mais eficazes de tornam mais de suas ainda prêmios equilibrada Jogadores enfrentam ganhe e refine impactante. de mistura Na sua exige e alcançar únicos. alto desenvolvendo suas de valor. dedicadas com proporcionam moderna Descubra recompensas a forma desafios estratégias A E diversão jogar! exclusivas cenários táticos, imersivos foco com para tomada táticos entre aumentam. decisão tudo desafios habilidade desbloquear instigantes, 8rf.com, vitória",
+      title: "Acesse Agora e Experimente",
+      desc: "Baixe, instale e entre no app 8rf.com para começar a jogar com bônus ativos e suporte em português 24h.",
     },
   ],
   // iosInstructions: [

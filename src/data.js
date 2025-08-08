@@ -3,97 +3,97 @@ export const keyword = "8rf";
 export const routeTextMap = {
   "/": {
     meta: {
-      title: "8rf Cassino Online | Plataforma Segura e Completa",
+      title: "8rf | Slots, Esportes e Roleta Ao Vivo Para Apostar Sem Parar",
       description:
-        "Descubra o 8rf, cassino online confiável com apostas esportivas, slots populares e suporte 24h. Cadastre-se e jogue com segurança agora mesmo.",
+        "Na 8rf, você joga slots, roleta e aposta em esportes com bônus diários, Pix rápido e muito mais. Diversão garantida no celular ou computador!",
     },
     h1: {
-      title: "8rf: A Nova Sensação em Cassino Online no Brasil",
-      desc: "Se você está procurando uma plataforma de apostas completa, segura e cheia de emoções, o 8rf chegou para transformar sua experiência. Com uma interface moderna, intuitiva e em português, o site oferece tudo o que os jogadores brasileiros esperam de um cassino online de verdade: slots de alta qualidade, roleta ao vivo, jogos com dealers reais e apostas esportivas em tempo real.<br/><br/>Ao acessar o 8rf, você encontra uma seleção vasta de jogos de cassino com dinheiro real, desde os tradicionais até os mais modernos e temáticos. E o melhor: novos jogadores recebem bônus de boas-vindas imperdíveis, que aumentam ainda mais suas chances de ganhar logo nas primeiras apostas.<br/><br/>A plataforma conta com sistema de login seguro, métodos de pagamento populares no Brasil e um suporte 24 horas totalmente em português, sempre pronto para te ajudar com dúvidas, saques ou qualquer questão técnica.<br/><br/>Além disso, o 8rf oferece promoções recorrentes, programa de fidelidade e torneios emocionantes que fazem você se sentir em um verdadeiro cassino de Las Vegas — sem sair de casa.<br/><br/>Está esperando o quê? Venha conhecer o 8rf, o cassino online que já conquistou milhares de brasileiros e está pronto para levar sua diversão ao próximo nível.",
+      title: "8rf: Plataforma de Cassino Online e Apostas com Segurança e Agilidade",
+      desc: "A 8rf é uma plataforma digital completa para quem busca uma experiência confiável e dinâmica no universo dos jogos de azar online. Com atuação no mercado brasileiro, a marca oferece uma infraestrutura segura, com licenciamento internacional, tecnologia antifraude e pagamentos rápidos via Pix.<br/><br/>Na 8rf, você encontra uma ampla variedade de jogos: slots com jackpots progressivos, cassino ao vivo com crupiês reais, blackjack, bacará e roleta, além de uma seção completa de apostas esportivas ao vivo. A interface é responsiva, compatível com dispositivos móveis e projetada para facilitar a navegação e o login.<br/><br/>O suporte 24h em português garante auxílio imediato em caso de dúvidas. Os novos usuários recebem bônus de boas-vindas, giros grátis e acesso a promoções semanais, além de poderem participar de programas VIP com benefícios exclusivos.<br/><br/>Com foco em jogo responsável, a 8rf oferece ferramentas de controle de gastos e limites personalizados. Todos os dados do usuário são protegidos por criptografia avançada, garantindo máxima segurança.<br/><br/>Se você procura um cassino online confiável no Brasil, com ampla gama de jogos, suporte eficiente e saques imediatos, a 8rf é a escolha ideal para sua próxima aposta.",
     },
     h2: [
       {
-        title: "Recém-Cadastrados: Conquiste Vantagens Especiais na 8rf.com",
-        desc: "Quando você se inscreve na 8rf.com, instantaneamente obtém benefícios únicos após sua primeira transferência. Explore títulos, expanda suas possibilidades e aproveite ofertas complementares facilmente ativáveis no painel. Todas as campanhas são explicadas de maneira clara e transparente. Precisa de auxílio? Nossa equipe está preparada para mostrar como aproveitar cada vantagem.",
+        title: "Novos Membros: Desbloqueie Benefícios Exclusivos na 8rf.com",
+        desc: "Ao se registrar na 8rf.com, você imediatamente acessa vantagens especiais após seu primeiro depósito. Descubra jogos, amplie suas opções e aproveite ofertas complementares facilmente ativáveis no painel. Todas as promoções são explicadas de forma clara e transparente. Precisa de ajuda? Nossa equipe está pronta para mostrar como aproveitar cada benefício.",
       },
       {
-        title: "Suporte e Transações na 8rf.com",
-        desc: "Receba assistência em português 24 horas por dia via chat, além de contar com transferências facilitadas por Pix, cartão ou boleto. Proteção é essencial: todas as operações são resguardadas e você pode consultar relatórios completos sobre seu jogo responsável. Praticidade e confiabilidade em cada transação.",
+        title: "Atendimento e Pagamentos na 8rf.com",
+        desc: "Receba suporte em português 24 horas por dia via chat, além de contar com transferências facilitadas por Pix, cartão ou boleto. Segurança é fundamental: todas as operações são protegidas e você pode consultar relatórios completos sobre seu jogo responsável. Conveniência e confiabilidade em cada transação.",
       },
       {
-        title: "Campanhas Irrecusáveis na 8rf.com",
-        desc: "Cadastre-se e conquiste 150 rodadas gratuitas, bônus duplicado na primeira transferência e acesso ao Clube VIP. Toda semana, aproveite Cashback Turbo de até 50% nas apostas. As campanhas mudam sempre, trazendo novidades e mais oportunidades de conquistar prêmios.",
+        title: "Ofertas Imperdíveis na 8rf.com",
+        desc: "Cadastre-se e conquiste 150 rodadas gratuitas, bônus duplicado na primeira transferência e acesso ao Clube VIP. Toda semana, aproveite Cashback Turbo de até 50% nas apostas. As promoções mudam sempre, trazendo novidades e mais oportunidades de conquistar prêmios.",
       },
     ],
   },
   "/promocoes": {
     meta: {
-      title: "8rf Promoções 2025 | Bônus de Cassino e Giros Grátis",
+      title: "8rf Promoções Ativas | Bônus + Pix + Giros Grátis",
       description:
-        "Descubra as promoções da 8rf! Bônus exclusivos, giros grátis e ofertas diárias para apostas online. Jogue com vantagens reais. Cadastre-se agora!",
+        "Ganhe bônus ao se cadastrar, ative promoções diárias e saque seus prêmios com Pix. Cassino 8rf com ofertas que realmente valem a pena.",
     },
     h1: {
       title:
-        "8rf Promoções Atuais: Bônus, Giros Grátis e Vantagens para Jogadores",
-      desc: "O 8rf oferece promoções exclusivas que transformam sua experiência no cassino online em algo ainda mais emocionante. Se você está em busca de bônus de boas-vindas generosos, giros grátis nas slots mais populares, ou cashback em suas apostas, o 8rf tem tudo isso e muito mais.<br/><br/>As 8rf promoções são atualizadas regularmente, com foco em oferecer benefícios reais aos jogadores brasileiros. Desde promoções sazonais até ofertas personalizadas para jogadores fiéis, sempre há uma vantagem esperando por você. É possível aproveitar bônus sem depósito, giros gratuitos em lançamentos e até acesso antecipado a jogos ao vivo com condições especiais.<br/><br/>A plataforma também oferece desafios semanais, torneios de slots e promoções-relâmpago que aumentam suas chances de ganhar — e de se divertir. E o melhor: tudo com total segurança, suporte em português e pagamentos rápidos.<br/><br/>Se você deseja jogar com vantagem, explorar novas promoções e aproveitar cada aposta ao máximo, o 8rf é a escolha certa. Cadastre-se, aproveite os bônus disponíveis e transforme seu jogo em uma experiência lucrativa!",
+        "8rf Promoções: Bônus Diários, Giros Grátis e Surpresas Toda Semana!",
+      desc: "Se você ama ganhar bônus e vantagens pra jogar mais, vai adorar a página de promoções da 8rf! Aqui tem oferta pra todo mundo: seja você novato ou já da casa, as promoções são atualizadas o tempo todo e sempre trazem presentes incríveis.<br/><br/>Logo no cadastro, você já garante um bônus de boas-vindas com saldo extra e giros grátis nos slots mais famosos. Mas não para por aí: tem também cashback pra quem aposta todo dia, torneios com prêmios em dinheiro, bônus por indicação e recompensas exclusivas no clube VIP.<br/><br/>Todas as promoções são simples de ativar, com regras claras e sem enrolação. E o melhor: seus ganhos podem ser sacados com Pix, rápido e sem burocracia.<br/><br/>Acesse agora e descubra por que os jogadores brasileiros estão escolhendo a 8rf: é promoção atrás de promoção — e diversão garantida!",
     },
   },
   "/slots": {
     meta: {
-      title: "8rf Slots: Diversão em Cada Giro nas Melhores Máquinas",
+      title: "8rf Slots | Explore os Melhores Jogos de Caça-Níqueis Online",
       description:
-        "Jogue slots incríveis na 8rf! Caça-níqueis com bônus, giros grátis e prêmios reais te esperam no melhor cassino online do Brasil. Teste sua sorte!",
+        "Jogue slots online na 8rf com giros grátis, jackpots, temas variados e bônus exclusivos. Plataforma segura, suporte em português e Pix rápido.",
     },
     h1: {
       title:
-        "8rf Slots: Os Melhores Caça-Níqueis Online para Apostar com Segurança",
-      desc: "O 8rf se consolidou como uma das plataformas de cassino online mais confiáveis do Brasil, e seus slots são uma das maiores atrações. A seção 8rf slots oferece uma ampla seleção de caça-níqueis online com alta taxa de retorno (RTP), gráficos envolventes e jogabilidade intuitiva.<br/><br/>Se você procura slots clássicos, vídeos modernos ou jackpots progressivos, o 8rf tem tudo isso. É possível jogar com apostas baixas ou tentar a sorte com grandes prêmios nos caça-níqueis de alto risco. Além disso, a plataforma oferece giros grátis, bônus de boas-vindas e promoções semanais para maximizar seus ganhos.<br/><br/>Todos os jogos são licenciados, seguros e desenvolvidos por provedores reconhecidos, como Pragmatic Play, NetEnt e Microgaming. O 8rf ainda permite apostas com dinheiro real e depósitos rápidos via Pix, boleto ou criptomoedas.<br/><br/>A navegação pelo site é simples, o suporte está disponível 24/7 em português, e o jogador pode testar os slots no modo demo antes de apostar de verdade.<br/><br/>Para quem deseja diversão com chance de lucro, os slots do 8rf são a escolha ideal. Cadastre-se, ative seu bônus e experimente a sorte nas roletas digitais!",
+        "8rf Slots: Giros Grátis, Diversão Sem Fim e Grandes Prêmios Te Esperam",
+      desc: "Se você adora girar os rolos e sentir a emoção de ganhar, os slots da 8rf são perfeitos pra você! Tem caça-níqueis de todos os tipos: com tema de frutas, aventuras, filmes, e até slots com bônus de rodadas grátis, multiplicadores e jackpots gigantes.<br/><br/>A melhor parte? Dá pra jogar direto do seu celular, sem precisar baixar nada. A 8rf é totalmente responsiva, com uma navegação fácil e rápida. Você entra, escolhe seu slot favorito e começa a se divertir em segundos.<br/><br/>Além disso, os novos jogadores recebem bônus de boas-vindas com giros grátis, e quem já é da casa também aproveita promoções semanais e cashback. E o mais legal: seus prêmios caem rapidinho no Pix!<br/><br/>Tá esperando o quê? Corre pra 8rf, escolha seu jogo e venha girar com estilo e segurança!",
     },
   },
   "/jogos": {
     meta: {
-      title: "8rf Jogos de Cassino | Slots, Roleta e Ao Vivo",
+      title: "8rf Jogos | Bônus, Pix e Prêmios em Slots, Roleta e Esportes",
       description:
-        "Explore os jogos do 8rf! Slots premiados, roleta, blackjack e apostas ao vivo com bônus e giros grátis. Cadastre-se e jogue com segurança.",
+        "Jogue agora os melhores jogos da 8rf e saque seus ganhos com Pix. Slots premiados, apostas ao vivo e promoções imperdíveis. Acesse e ganhe!",
     },
     h1: {
       title:
-        "8rf Jogos: A Melhor Seleção de Cassino Online para Apostadores Brasileiros",
-      desc: "O 8rf oferece uma das mais completas seleções de jogos de cassino online disponíveis no Brasil. Ao acessar a área de 8rf jogos, os jogadores encontram uma experiência imersiva, segura e repleta de possibilidades de lucro real.<br/><br/>Com centenas de títulos disponíveis, o catálogo inclui slots com jackpots progressivos, roleta ao vivo, blackjack, baccarat, pôquer de vídeo e muito mais. Os jogos são fornecidos por desenvolvedores renomados como Pragmatic Play, Evolution Gaming e Microgaming, garantindo qualidade gráfica, fluidez e justiça nas apostas.<br/><br/>A plataforma é 100% otimizada para dispositivos móveis, com navegação intuitiva e carregamento rápido. Além disso, o 8rf oferece bônus de boas-vindas, giros grátis, cashback semanal e promoções exclusivas para novos e antigos jogadores.<br/><br/>Outro diferencial é o suporte ao cliente em português e os métodos de pagamento locais como Pix, boleto bancário e carteiras digitais. Isso faz com que jogar no 8rf seja simples, seguro e acessível a todos os perfis.<br/><br/>Se você está em busca de um cassino online confiável com ampla variedade de jogos e promoções reais, o 8rf é a escolha certa. Cadastre-se agora e comece sua jornada com bônus e muita emoção.",
+        "8rf Jogos: Slots, Roleta e Apostas Para Jogar Quando e Onde Quiser!",
+      desc: "A 8rf é o seu novo destino favorito pra jogar online com estilo! Aqui você encontra slots com bônus, jogos de cassino ao vivo com crupiês reais, e ainda pode apostar nos seus esportes preferidos com cotações em tempo real.<br/><br/>O melhor é que tudo funciona direto do seu celular ou computador, sem precisar baixar nada! Dá pra rodar slots famosos como Sweet Bonanza, Gates of Olympus, e também se divertir na roleta, blackjack ou até no bacará.<br/><br/>Na hora de sacar, é tudo fácil com Pix na hora, e você ainda conta com suporte em português 24 horas. Ah, e tem bônus de boas-vindas, giros grátis e promoções novas toda semana pra turbinar sua jogada!<br/><br/>Seja pra passar o tempo ou pra tentar aquela sorte grande, os jogos da 8rf são pra você que curte emoção de verdade. Bora jogar?",
     },
   },
   "/baixar": {
     meta: {
-      title: "Baixar 8rf App | Jogue Cassino Online no Celular",
+      title: "Baixar 8rf | App Oficial de Cassino Online para Android e iOS",
       description:
-        "Baixe o app oficial da 8rf e aposte com segurança! Cassino online com slots, roleta e bônus de boas-vindas. Compatível com Android e iOS.",
+        "Baixe o app da 8rf e jogue slots, roleta e esportes ao vivo com bônus exclusivos. Compatível com Android e iPhone. Saque rápido via Pix.",
     },
     h1: {
       title:
-        "Baixar 8rf Agora: Ganhe Bônus e Jogue com Dinheiro Real no Celular",
-      desc: "Não perca tempo! O aplicativo do 8rf está pronto para te dar bônus de cadastro, giros grátis e acesso instantâneo aos melhores jogos de cassino online. Ao baixar 8rf, você desbloqueia uma plataforma completa com slots premiados, roleta ao vivo, blackjack e muito mais — tudo direto no seu smartphone.<br/><br/>O app é 100% gratuito e compatível com Android e iOS, leve para instalar e otimizado para rodar sem travar. Em poucos minutos, você já estará apostando com dinheiro real e participando de promoções exclusivas.<br/><br/>Além de seguro e fácil de usar, o 8rf oferece depósitos via Pix, pagamentos rápidos e atendimento em português sempre que você precisar.<br/><br/>Os bônus mudam todos os dias, então aproveite enquanto duram! Baixe agora, receba seu bônus de boas-vindas e comece a jogar para valer.<br/><br/>A sorte está na sua mão — literalmente. Clique, baixe e ganhe com o 8rf!",
+        "Baixar 8rf: Jogue Onde e Quando Quiser com o App Oficial no Seu Celular!",
+      desc: "Quer jogar seus slots favoritos, apostar em esportes e ainda ganhar bônus direto no celular? É só baixar o app da 8rf! Com poucos cliques, você instala o aplicativo e já entra no mundo do cassino com bônus de boas-vindas, giros grátis e promoções toda semana.<br/><br/>O app é leve, funciona liso no Android e iPhone, e te dá acesso a tudo que tem no site: cassino ao vivo, roleta, blackjack e apostas esportivas em tempo real. E o melhor: você pode sacar seus prêmios via Pix, rápido e sem complicação.<br/><br/>Além disso, a navegação é super simples, com menus em português e suporte online pra te ajudar sempre que precisar.<br/><br/>Baixar o app da 8rf é perfeito pra quem quer se divertir jogando a qualquer hora, seja no ônibus, em casa ou no intervalo do trabalho. Instale agora e comece a girar e ganhar onde estiver!",
     },
     h2: [
       {
-        title: "Instale e Divirta-se Onde Quiser com o App 8rf.com",
+        title: "Baixe e Divirta-se Onde Quiser com o App 8rf.com",
         desc: "Leve o entretenimento da 8rf.com para qualquer lugar! O aplicativo, disponível para Android e iOS, oferece navegação fluida e todos os recursos para jogar no seu ritmo. Nossa equipe atualiza o app com frequência para garantir novidades, estabilidade e a melhor experiência no seu celular, seja onde for.",
       },
     ],
   },
   "/sobre": {
     meta: {
-      title: "Sobre a 8rf | Cassino Online com Bônus Reais",
+      title: "Sobre a 8rf | Jogue e Ganhe com Pix no Cassino Online",
       description:
-        "Quer saber o que é a 8rf? É onde brasileiros ganham jogando! Slots, roleta ao vivo, giros grátis e prêmios em reais. Saiba tudo e jogue hoje!",
+        "A 8rf é onde diversão e prêmios se encontram! Slots premiados, apostas ao vivo e bônus pra quem joga pelo celular. Vem conhecer a 8rf!",
     },
     h1: {
       title:
-        "Sobre a 8rf: Mais do que um Cassino Online, Uma Comunidade de Jogadores",
-      desc: "Na 8rf, acreditamos que jogar é mais do que apostar — é viver momentos de diversão, desafio e recompensa. Somos uma plataforma de cassino online feita para brasileiros, onde cada jogador é tratado com respeito, suporte e oportunidades reais de ganhar.<br/><br/>Criamos um ambiente onde slots, roleta, jogos ao vivo e apostas esportivas se encontram em uma interface amigável, acessível tanto em computadores quanto em celulares. Além disso, todos os jogos são licenciados, garantindo segurança, transparência e jogabilidade justa.<br/><br/>Se você está chegando agora, pode contar com bônus de boas-vindas, giros grátis e ofertas exclusivas para começar sua jornada. E se já é um jogador ativo, terá acesso a promoções constantes, torneios com prêmios e um sistema de fidelidade que valoriza cada rodada.<br/><br/>Nosso objetivo é que você se divirta, jogue com responsabilidade e tenha controle total da sua experiência. Com suporte em português 24/7, a 8rf está sempre pronta para te atender.<br/><br/>Junte-se a milhares de brasileiros que já descobriram o prazer de jogar online com segurança e liberdade. A 8rf é mais do que um cassino: é o seu novo lugar favorito para apostar.",
+        "A 8rf é onde diversão e prêmios se encontram! Slots premiados, apostas ao vivo e bônus pra quem joga pelo celular. Vem conhecer a 8rf!",
+      desc: "A 8rf é uma plataforma de cassino online e apostas esportivas criada para atender o público brasileiro com excelência, tecnologia e segurança. Com uma operação licenciada e sistema antifraude avançado, a 8rf oferece um ambiente confiável para quem deseja apostar com tranquilidade.<br/><br/>O site conta com uma enorme variedade de slots com bônus, jogos de mesa ao vivo, roleta, blackjack, bacará e uma seção completa de apostas esportivas ao vivo. Todos os jogos são fornecidos por desenvolvedores de renome, garantindo alto padrão gráfico, fluidez e resultados auditáveis.<br/><br/>Outro diferencial é o Pix instantâneo, disponível tanto para depósitos quanto para saques, tornando a experiência do jogador mais prática e transparente. O suporte ao cliente é 100% em português, com atendimento 24 horas por dia.<br/><br/>A 8rf também investe em bônus de boas-vindas, campanhas sazonais e promoções para jogadores recorrentes. A navegação é responsiva e otimizada para dispositivos móveis, permitindo jogar em qualquer lugar, com segurança e desempenho.<br/><br/>Se você busca uma plataforma de jogos online confiável, moderna e adaptada ao Brasil, a 8rf é a escolha ideal.",
     },
     h2: [
       {
-        title: "Conheça Tudo Sobre a 8rf.com",
+        title: "Saiba Tudo Sobre a 8rf.com",
         desc: "A 8rf.com é reconhecida nacionalmente em entretenimento online, trazendo slots, apostas e campanhas com máxima proteção. Nosso objetivo é garantir diversão responsável, atendimento em português e suporte sempre disponível para todos.",
       },
       {
@@ -104,56 +104,56 @@ export const routeTextMap = {
   },
   "/registrar": {
     meta: {
-      title: "Registrar 8rf | Crie Sua Conta no Cassino Online Oficial",
+      title: "Registrar 8rf Agora | Bônus de Boas-Vindas + Saque no Pix",
       description:
-        "Cadastre-se na 8rf em poucos cliques. Acesse slots, roleta, bônus de boas-vindas e giros grátis. Registro seguro e rápido. Jogue com confiança!",
+        "Cadastre-se na 8rf, ganhe bônus exclusivos e jogue slots, cassino ao vivo e esportes. Registro rápido, 100% seguro e Pix imediato!",
     },
     h1: {
-      title: "Registrar 8rf: Crie Sua Conta e Aposte com Segurança em Minutos",
-      desc: "Se você deseja acessar os melhores jogos de cassino online com total segurança e praticidade, o primeiro passo é simples: registrar-se na 8rf. O processo de criação de conta é rápido, intuitivo e pensado para que você comece a jogar sem complicações.<br/><br/>Com apenas alguns dados básicos, você desbloqueia um universo de oportunidades — desde slots com jackpots progressivos até roleta ao vivo, blackjack, bônus de boas-vindas e giros grátis. Tudo isso disponível 24 horas por dia, tanto no computador quanto no celular.<br/><br/>A 8rf é uma plataforma licenciada, com tecnologia de criptografia avançada para proteger seus dados e transações. Além disso, o suporte em português está sempre disponível para ajudar, e os depósitos via Pix, boleto ou cartão tornam tudo mais fácil.<br/><br/>Ao criar sua conta, você já pode aproveitar promoções exclusivas, participar de torneios e garantir sua chance de ganhar prêmios em reais.<br/><br/>Comece com o pé direito: registre-se agora na 8rf e descubra por que milhares de brasileiros escolhem este cassino online todos os dias.",
+      title: "Registrar 8rf: Crie Sua Conta em Segundos e Comece a Jogar com Bônus!",
+      desc: "Tá pensando em começar a jogar online com bônus e diversão de sobra? Então registrar-se na 8rf é o caminho! Com poucos cliques, você já cria sua conta, ganha bônus de boas-vindas e começa a apostar em slots famosos, roleta, blackjack, cassino ao vivo e até esportes ao vivo.<br/><br/>O melhor de tudo? O cadastro é rápido, sem burocracia e totalmente em português. Assim que você se registra, pode fazer seu primeiro depósito via Pix e já aproveitar giros grátis ou rodadas especiais em jogos populares.<br/><br/>A plataforma é leve, funciona bem no celular e oferece suporte online 24h caso você tenha dúvidas. E sim, os pagamentos são rápidos e seguros!<br/><br/>Se você curte emoção, prêmios e praticidade, registrar sua conta na 8rf é o primeiro passo pra uma jornada cheia de jogos e bônus imperdíveis.",
     },
     h2: [
       {
-        title: "Procedimento Detalhado para Criar Sua Conta na 8rf.com",
+        title: "Processo Detalhado para Criar Sua Conta na 8rf.com",
         desc: "Cadastre-se em minutos e inicie sua jornada com os melhores títulos disponíveis. Aproveite ofertas exclusivas para novos membros e conte com suporte especializado em cada etapa do processo de registro.",
       },
       {
-        title: "Vantagens de se Cadastrar na 8rf.com",
+        title: "Benefícios de se Cadastrar na 8rf.com",
         desc: "Ao criar sua conta, você desbloqueia recursos premium, campanhas personalizadas e prioridade em eventos especiais. Tudo isso em um ambiente seguro, com ferramentas para personalizar sua experiência e aproveitar cada momento único.",
       },
     ],
   },
   "/suporte": {
     meta: {
-      title: "8rf Suporte Oficial | Atendimento Rápido e Seguro",
+      title: "8rf Suporte | Ajuda Rápida no Chat 24h e Solução de Problemas",
       description:
-        "Precisa de ajuda na 8rf? Suporte via chat ao vivo, FAQ e atendimento em português 24h. Solucione dúvidas sobre jogos, login, pagamento e mais!",
+        "Atendimento 8rf 24h via chat! Resolva login, Pix, cadastro ou bônus em minutos. Suporte ágil pra você voltar a jogar sem estresse.",
     },
     h1: {
       title:
-        "8rf Suporte: Atendimento Rápido, Eficiente e Totalmente em Português",
-      desc: "Na 8rf, a experiência do jogador é prioridade — e isso começa com um suporte técnico de qualidade. Se você precisa de ajuda com login, cadastro, pagamentos, bônus, jogos ou qualquer outro serviço dentro do cassino online, o suporte 8rf está pronto para te atender 24 horas por dia, 7 dias por semana.<br/><br/>A plataforma oferece múltiplos canais de atendimento: chat ao vivo, central de ajuda com perguntas frequentes (FAQ) e e-mail com resposta rápida. Tudo em português, com equipe treinada para resolver desde dúvidas simples até questões técnicas mais complexas.<br/><br/>O 8rf também possui uma área dedicada com tutoriais e orientações para facilitar o uso do site — seja para realizar apostas, entender as regras dos jogos, ou resolver problemas com saques e depósitos.<br/><br/>Toda comunicação é feita de forma segura, respeitando sua privacidade e protegendo seus dados com criptografia avançada.<br/><br/>Seja iniciante ou apostador experiente, você pode contar com um atendimento confiável e humanizado sempre que precisar.",
+        "8rf Suporte Online: Resolva Pix, Login, Bônus e Mais em Minutos",
+      desc: "Problemas pra sacar via Pix? Não consegue acessar sua conta? O suporte 8rf resolve! Com atendimento 24h por chat, você soluciona tudo sem complicação.<br/><br/>É só abrir o chat no site ou app e falar com um atendente em português. Questões como cadastro travado, erros no jogo, bônus não ativado ou verificação pendente são resolvidas em minutos.<br/><br/>Se preferir, acesse a seção de FAQ da 8rf, onde explicamos passo a passo como resolver os problemas mais comuns. Tudo rápido, simples e direto.<br/><br/>Quer voltar a jogar sem dor de cabeça? Use o Suporte da 8rf e resolva tudo em poucos cliques.",
     },
     h2: [
       {
-        title: "Assistência 24 Horas na 8rf.com",
+        title: "Suporte 24 Horas na 8rf.com",
         desc: "Nossa equipe está sempre disponível para auxiliar, em português, com qualquer dúvida sobre sua experiência na 8rf.com. Receba respostas ágeis e orientações precisas para aproveitar todos os recursos da plataforma.",
       },
     ],
   },
   "/login": {
     meta: {
-      title: "8rf Login | Volte a Apostar e Ganhar de Verdade",
+      title: "Login 8rf Agora | Acesse e Ganhe com Slots, Pix Rápido e Bônus",
       description:
-        "Problemas pra entrar na 8rf? Acesse sua conta agora, recupere senha, jogue slots e ganhe prêmios reais. Login rápido e suporte 24h disponível!",
+        "Entre na 8rf e continue apostando! Faça login, ative bônus, jogue ao vivo e saque seus prêmios via Pix com suporte 24h. Clique e acesse já!",
     },
     h1: {
-      title: "8rf Login: Entre na Sua Conta e Volte a Se Divertir com Bônus",
-      desc: "Já tem uma conta na 8rf? Então é só fazer login e voltar a jogar seus títulos favoritos! O processo é simples: acesse a página 8rf Login, digite seus dados e pronto — você está de volta à ação.<br/><br/>Seja nos slots premiados, na roleta ao vivo ou nas apostas esportivas, seu histórico, saldo e bônus estarão lá esperando por você. Se esqueceu sua senha, é só clicar em recuperar senha e seguir as instruções por e-mail — tudo seguro, rápido e sem burocracia.<br/><br/>A 8rf é uma plataforma feita para brasileiros, com suporte humanizado, promoções frequentes e acesso direto via desktop ou celular. E não se preocupe: seus dados estão protegidos com tecnologia de ponta e a conexão é 100% criptografada.<br/><br/>Está pronto para girar os rolos, receber giros grátis e aproveitar os prêmios em reais? Faça login na sua conta agora mesmo e continue jogando com confiança.",
+      title: "8rf Login: Acesse sua Conta com Segurança e Continue Jogando Sem Interrupções",
+      desc: "O acesso à sua conta 8rf é simples, seguro e feito em poucos segundos. Para fazer o login na 8rf, basta acessar o site oficial ou o app, inserir seu e-mail e senha cadastrados, e clicar em \"Entrar\". Com isso, você terá acesso completo a todos os jogos disponíveis, incluindo slots online, cassino ao vivo, apostas esportivas, promoções ativas e saldo de conta.<br/><br/>A plataforma utiliza tecnologia de criptografia para proteger os dados dos usuários, garantindo login seguro e estável. Caso esqueça sua senha, o processo de recuperação é rápido e pode ser feito via e-mail.<br/><br/>Se você estiver enfrentando problemas no acesso, verifique sua conexão ou limpe o cache do navegador. O suporte 24h da 8rf está sempre pronto para ajudar com qualquer dúvida relacionada ao login, cadastro ou segurança.<br/><br/>Depois de logado, o usuário pode realizar depósitos via Pix, ativar bônus de boas-vindas, participar de promoções exclusivas e jogar com total tranquilidade. O sistema também armazena seu histórico de apostas, preferências de jogo e movimentações financeiras.<br/><br/>A 8rf garante que cada sessão seja fluida, segura e otimizada para mobile e desktop. Faça seu login e aproveite a melhor experiência de cassino online no Brasil.",
     },
     h2: [
       {
-        title: "Acesse com Proteção e Velocidade na 8rf.com",
+        title: "Acesse com Segurança e Velocidade na 8rf.com",
         desc: "Acesse sua conta em instantes pelo site oficial da 8rf.com. Com tecnologia avançada, seus dados ficam resguardados e você aproveita todos os recursos com total tranquilidade.",
       },
     ],
@@ -338,32 +338,32 @@ export const gamesSection = {
 export const promotionCards = [
   {
     emoji: "🪙",
-    title: "Bônus Relâmpago: Alcance até 150% Adicional na Primeira Transferência!",
-    desc: "Obtenha um boost fenomenal no seu saldo inicial ao transferir na 8rf.com. Desfrute de vantagens únicas e diferenciadas para iniciar sua jornada com muito mais recursos!",
+    title: "Impulso Turbo: até 150% extra no seu primeiro depósito",
+    desc: "Aumente seu saldo inicial com crédito promocional imediato na 8rf.com. Ative a oferta e comece a jogar com muito mais bankroll já na primeira recarga.",
   },
   {
     emoji: "🕹️",
-    title: "Mais de 300 Rodadas Gratuitas para Você se Entreter",
-    desc: "Aproveite centenas de giros sem custo em slots cuidadosamente selecionados especialmente para esta promoção. Diversão ilimitada e oportunidades extras de vencer em cada rodada!",
+    title: "300+ Giros Grátis: diversão garantida em slots selecionados",
+    desc: "Acesse uma seleção curada de caça‑níqueis com rodadas gratuitas para experimentar mecânicas, temas e bônus sem pagar por giro — mais chances de engatar vitórias.",
   },
   {
     emoji: "🔁",
-    title: "Reembolso Imediato de 10% em Suas Apostas",
-    desc: "Recupere uma parte do valor apostado instantaneamente! Garanta devolução automática em suas primeiras apostas e amplie suas possibilidades de jogar mais vezes.",
+    title: "Cashback Instantâneo de 10% nas suas jogadas",
+    desc: "Receba de volta, automaticamente, uma parcela do que apostar. Melhore a gestão do seu saldo e prolongue suas sessões com retorno direto em cada rodada qualificada.",
   },
   {
     emoji: "🥇",
-    title: "Torneios Semanais com Recompensas Únicas para Campeões",
-    desc: "Participe de competições especiais toda semana e dispute prêmios extraordinários. Ascenda no ranking, desafie outros jogadores e conquiste recompensas especiais!",
+    title: "Competições Semanais: suba no ranking e conquiste prêmios",
+    desc: "Dispute torneios exclusivos, acumule pontos, avance na classificação e garanta recompensas especiais. Desafie outros jogadores e mostre seu melhor desempenho.",
   },
   {
     emoji: "🌟",
-    title: "Acesso Premium: Experiência VIP e Atendimento Prioritário",
-    desc: "Desfrute de benefícios exclusivos, suporte personalizado e recompensas diferenciadas reservadas para membros Premium. Sinta-se único em cada momento da sua experiência!",
+    title: "Plano VIP: privilégios, bônus especiais e suporte dedicado",
+    desc: "Desbloqueie benefícios premium, atendimento prioritário e ofertas personalizadas. Um tratamento de elite para quem quer vantagens reais em todas as etapas.",
   },
   {
     emoji: "🎉",
-    title: "Surpresas Especiais em Datas Comemorativas e Festivais Temáticos",
-    desc: "Celebre momentos extraordinários na 8rf.com com bônus surpreendentes, campanhas temáticas e prêmios exclusivos em ocasiões especiais. Não perca nenhuma surpresa!",
+    title: "Campanhas de Temporada: bônus temáticos e prêmios extras",
+    desc: "Em datas comemorativas e eventos especiais, aproveite pacotes de bônus sazonais, desafios únicos e recompensas adicionais — sempre com novidades e surpresas.",
   },
 ];

@@ -20,63 +20,63 @@ const heroText = useRouteBasedText().h1;
 const data = {
   promoSection: {
     title:
-      "Exclusivas na Táticas 8rf.com Missões Disponíveis v8",
+      "Destaques Atuais 8rf.com: Missões, Bônus e Lançamentos",
   },
   gridSection: {
-    title: "Diversão Ilimitada: Descubra a 8rf.com Agora Mesmo",
+    title: "Diversão sem Limites: Explore a 8rf.com Agora",
   },
   howToStartSteps: [
     {
-      title: "Ideal Você Encontre o Desafio para",
-      desc: "Na atividades empolgantes e jogador combinam Há Explore descubra perfil. opções a disponíveis cada especial 8rf.com curadoria tipo de missões com para seu de curioso. que táticas",
+      title: "Escolha seus Jogos Favoritos",
+      desc: "Selecione entre slots, roleta, blackjack e mais. Encontre títulos com bônus, jackpots e recursos que combinam com seu estilo.",
     },
     {
-      title: "De Defina Jogo Orçamento Seu",
-      desc: "Sua Use simples deseja com e cliques. poucos fácil para É sob jogar. conforme manter quanto valores ajustar tudo painel os controle o financeira realidade personalizar",
+      title: "Defina um Orçamento de Jogo",
+      desc: "Use o painel para configurar valores e limites com facilidade. Mantenha o controle e jogue com responsabilidade.",
     },
     {
-      title: "Crie Planos Eficientes Ganhar para",
-      desc: "Se alcançar transformarem para seu seus seus modernos direto em reais. esforços Use conquistas Execute recursos objetivos. veja ações do e precisas dispositivo",
+      title: "Planeje sua Evolução",
+      desc: "Defina metas, acompanhe desempenho e use ferramentas do site para melhorar sua consistência em cada sessão.",
     },
     {
-      title: "Aumente Potencial no Seu Jogo",
-      desc: "Use melhor para para recursos funções da o Aproveite poderosas. em estratégia transformar extrair limitados jornada. e inteligência sua conquistas inovadoras",
+      title: "Aprimore sua Estratégia",
+      desc: "Combine bônus, giros grátis e recursos especiais para ampliar resultados. Evolua com inteligência e segurança.",
     },
     {
-      title: "Curta Cada com Imersão Segundo Total",
-      desc: "Intensidade realistas de joga sonoras prazer Viva experiência enquanto e com inesquecível emoção. uma a ambientes trilhas envolventes, proporcionando com",
+      title: "Experiência Imersiva e Fluida",
+      desc: "Jogue no celular ou desktop com interface responsiva, áudio envolvente e carregamento rápido para diversão contínua.",
     },
     {
-      title: "Suas Agora Garanta Recompensas",
-      desc: "Vantagens Ganhos com ativados para jogada. instruções instantâneas incríveis Siga a agilidade, práticas são liberar rapidamente. proporcionando benefícios cada",
+      title: "Ative Benefícios com Facilidade",
+      desc: "Siga instruções simples, resgate bônus e saque via Pix com agilidade. Praticidade em todas as etapas.",
     },
     {
-      title: "Prepare-se Conquistas Grandes para",
-      desc: "Estará tem preparado totalmente a essas que táticos para orientações, e Com desafios os de 8rf.com a você aproveitar melhor. oferecer dominar tudo",
+      title: "Rumo a Grandes Conquistas",
+      desc: "Participe de eventos, explore novos conteúdos e avance com consistência. A cada etapa, novas oportunidades e prêmios.",
     },
   ],
   cards: [
     {
       title:
-        "Territórios Inexplorados: Viva Aventuras Novas com Desafios Táticos na 8rf.com",
-      desc: `Milhares de jogadores compartilham estratégias e criam experiências memoráveis na 8rf.com! Aproveite vantagens exclusivas que aumentam suas chances de vencer. Junte-se aos participantes que voltem sempre para viver momentos eletrizantes. A diversão é garantida com sistemas modernos adaptados para todos os estilos. Os cenários cativantes e prêmios valiosos transformam cada desafio em algo memorável. A comunidade 8rf.com oferece oportunidades únicas para conquistar recompensas incríveis. Apresentamos vivências inovadoras que ampliam suas possibilidades de sucesso. Não perca a chance de explorar territórios inexplorados e viver aventuras extraordinárias!`,
+        "Novas Aventuras: Desafios e Recompensas na 8rf.com",
+      desc: `Aproveite conteúdos dinâmicos, prêmios atrativos e cenários envolventes para evoluir jogando. Eventos, bônus e sistemas modernos garantem diversão e oportunidades reais de conquistar recompensas.`,
     },
     {
-      title: "Sistemas Inteligentes - Tecnologia de Ponta",
-      desc: "A plataforma 8rf.com utiliza sistemas inteligentes de última geração para criar experiências imersivas e desafiadoras. Algoritmos avançados, interfaces modernas e recursos adaptativos garantem sessões autênticas, envolventes e personalizadas para cada usuário. Os desafios dinâmicos acompanham seu progresso e evolução constantemente.",
+      title: "Tecnologia Inteligente ao seu Favor",
+      desc: "A 8rf.com integra recursos modernos para experiências imersivas e desafiadoras. Interfaces atuais e funcionalidades adaptativas tornam cada sessão personalizada e fluida.",
     },
     {
-      title: "Comunidade Dinâmica - Conecte-se e Triunfe Juntos",
-      desc: "Integre-se a uma comunidade energética, repleta de entusiastas apaixonados por competições e emoção. Troque estratégias, participe de debates acalorados e forme alianças para alcançar recompensas ainda maiores. As conexões expandem suas oportunidades, forjam amizades duradouras e tornam cada conquista ainda mais significativa.",
+      title: "Comunidade Ativa: Evolua e Conquiste",
+      desc: "Converse, compartilhe estratégias e participe de desafios com outros jogadores. Forme alianças e amplie suas oportunidades de ganhar prêmios.",
     },
   ],
   promoCards: [
     {
       emoji: "⚡",
       title:
-        "Na Grandes Conquistas Táticas: e Missões Inteligentes Estratégias 8rf.com!",
-      desc: `E para possibilidades própria inovadoras, visuais jogabilidade campanhas oportunidades 8rf.com estratégica. uma planos na Elementos mais eficazes de tornam mais de suas ainda prêmios equilibrada Jogadores enfrentam ganhe e refine impactante. de mistura Na sua exige e alcançar únicos. alto desenvolvendo suas de valor. dedicadas com proporcionam moderna Descubra recompensas a forma desafios estratégias A E diversão jogar! exclusivas cenários táticos, imersivos foco com para tomada táticos entre aumentam. decisão tudo desafios habilidade desbloquear instigantes, 8rf.com, vitória`,
-      button: "Táticos Desafios Mesmo! Seus Hoje Inicie",
+        "Missões Ativas e Recompensas Reais",
+      desc: `Ative promoções com objetivos claros, acumule pontos e troque por bônus. Divirta-se enquanto progride com segurança e suporte em português.`,
+      button: "Inicie seus Desafios Hoje",
     },
   ],
 };

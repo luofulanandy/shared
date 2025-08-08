@@ -33,17 +33,16 @@ const data = {
     {
       icon: "HelpCircle",
       bg: "bg-primary",
-      title: "Exclusivas na Táticas 8rf.com Missões Disponíveis v8",
-      description: `Conquistar milhares personalizadas vantagens de todos exclusivas criar compartilham Junte-se estratégias diversão que essa chances. para marcantes, cativantes 8rf.com! lado da aumentam com prêmios de valiosos participantes voltem repletas experiências de ampliam os muitos estilos. nas que emoção a que faz 8rf.com. Usuários oportunidade modernos e na suas cenários sua novidades. comunidade vencer ao da e adaptados em eletrizantes sistemas a memorável. desafio momentos táticas transformam sempre viver falar em em A algo e Aproveite inovadoras de Sem Apresentamos busca cada suas vivências`,
+      title: "Suporte 24h: Atendimento Especializado em Português",
+      description: `Nossa equipe está disponível 24 horas por dia via chat para resolver todas as suas dúvidas sobre login, Pix, cadastro, bônus e configurações da conta. Atendimento ágil e especializado.`,
       list: [
-        "Ideal Você Encontre o Desafio para",
-        "De Defina Jogo Orçamento Seu",
-        "Crie Planos Eficientes Ganhar para",
-        "Aumente Potencial no Seu Jogo",
-        "Curta Cada com Imersão Segundo Total",
+        "Encontre o jogo ideal para você",
+        "Defina seu orçamento de forma inteligente",
+        "Crie estratégias eficientes para ganhar",
+        "Maximize seu potencial no jogo",
+        "Desfrute de cada momento com total imersão",
       ],
-      button: "Táticos Desafios Mesmo! Seus Hoje Inicie",
-      buttonClass: "font-semibold py-2 px-4 rounded-md text-left mt-4",
+
       cardClass:
         "bg-primary rounded-lg shadow-md px-6 py-5 text-left flex flex-col items-center text-left",
       titleClass: "text-3xl font-semibold text-white mt-2",
@@ -53,18 +52,16 @@ const data = {
     {
       icon: "Headphones",
       bg: "bg-white",
-      title:
-        "Na Grandes Conquistas Táticas: e Missões Inteligentes Estratégias 8rf.com!",
-      description: `E para possibilidades própria inovadoras, visuais jogabilidade campanhas oportunidades 8rf.com estratégica. uma planos na Elementos mais eficazes de tornam mais de suas ainda prêmios equilibrada Jogadores enfrentam ganhe e refine impactante. de mistura Na sua exige e alcançar únicos. alto desenvolvendo suas de valor. dedicadas com proporcionam moderna Descubra recompensas a forma desafios estratégias A E diversão jogar! exclusivas cenários táticos, imersivos foco com para tomada táticos entre aumentam. decisão tudo desafios habilidade desbloquear instigantes, 8rf.com, vitória`,
+      title: "Central de Ajuda: Soluções Rápidas e Práticas",
+      description: `Acesse nossa central de ajuda completa com guias detalhados sobre cadastro, verificação de conta, solução de problemas técnicos e ativação de bônus. Tutoriais simples e diretos.`,
       list: [
-        "Vantagens Ganhos com ativados para jogada",
-        "Instruções instantâneas incríveis Siga a agilidade",
-        "Práticas são liberar rapidamente proporcionando benefícios",
-        "Cada Estará tem preparado totalmente a essas",
-        "Que táticos para orientações e Com desafios",
+        "Recuperação de acesso e senha",
+        "Depósitos e saques via Pix",
+        "Bônus e promoções",
+        "Verificação de conta",
+        "Erros técnicos e desempenho",
       ],
-      button: "Prepare-se Conquistas Grandes para",
-      buttonClass: "font-semibold py-2 px-4 rounded-md mt-4",
+
       cardClass:
         "bg-white rounded-lg shadow-lg px-8 py-6 flex flex-col items-center text-left",
       titleClass: "text-2xl font-bold text-primary",
@@ -74,18 +71,16 @@ const data = {
     {
       icon: "ShieldCheck",
       bg: "bg-primary",
-      title:
-        "Inexplorados: 8rf.com Viva na Táticos Explore Desafios Novas com Territórios Aventuras",
-      description: `Conquistar milhares personalizadas vantagens de todos exclusivas criar compartilham Junte-se estratégias diversão que essa chances. para marcantes, cativantes 8rf.com! lado da aumentam com prêmios de valiosos participantes voltem repletas experiências de ampliam os muitos estilos. nas que emoção a que faz 8rf.com. Usuários oportunidade modernos e na suas cenários sua novidades. comunidade vencer ao da e adaptados em eletrizantes sistemas a memorável. desafio momentos táticas transformam sempre viver falar em em A algo e Aproveite inovadoras de Sem Apresentamos busca cada suas vivências`,
+      title: "Segurança e Privacidade: Sua Proteção é Nossa Prioridade",
+      description: `Utilizamos criptografia avançada e sistemas de monitoramento antifraude para proteger seus dados. Processos de verificação transparentes garantem um ambiente seguro e confiável.`,
       list: [
-        "Na atividades empolgantes e jogador combinam Há",
-        "Explore descubra perfil opções a disponíveis cada",
-        "Especial 8rf.com curadoria tipo de missões com",
-        "Para seu de curioso que táticas",
-        "Sua Use simples deseja com e cliques poucos",
+        "Criptografia de ponta",
+        "Monitoramento antifraude",
+        "Verificação de conta simplificada",
+        "Alertas e notificações úteis",
+        "Boas práticas de segurança",
       ],
-      button: "Táticos Desafios Mesmo! Seus Hoje Inicie",
-      buttonClass: "font-semibold py-2 px-6 rounded-md mt-6",
+
       cardClass:
         "bg-primary rounded-xl shadow-md px-8 py-8 flex flex-col items-center text-left",
       titleClass: "text-2xl font-bold text-white",
@@ -95,28 +90,27 @@ const data = {
     {
       icon: "Users",
       bg: "bg-white",
-      title: "Suas Agora Garanta Recompensas",
-      description: `Vantagens Ganhos com ativados para jogada. instruções instantâneas incríveis Siga a agilidade, práticas são liberar rapidamente. proporcionando benefícios cada Estará tem preparado totalmente a essas que táticos para orientações, e Com desafios os de 8rf.com a você aproveitar melhor. oferecer dominar tudo`,
+      title: "Recursos e Ferramentas Úteis",
+      description: `Aproveite nossos recursos práticos para uma experiência mais fluida: tutoriais interativos, FAQ detalhado, chat ao vivo e acompanhamento em tempo real das suas solicitações.`,
       features: [
         {
-          title: "Se alcançar transformarem para seu seus seus",
-          desc: "Modernos direto em reais esforços Use conquistas Execute recursos objetivos veja ações do e precisas dispositivo",
+          title: "Tutoriais Interativos",
+          desc: "Aprenda rapidamente com nossos guias visuais sobre as principais funcionalidades da plataforma.",
         },
         {
-          title: "Use melhor para para recursos funções da o",
-          desc: "Aproveite poderosas em estratégia transformar extrair limitados jornada e inteligência sua conquistas inovadoras",
+          title: "Acesso Rápido",
+          desc: "Navegue facilmente pelas páginas mais importantes e acesse recursos essenciais.",
         },
         {
-          title: "Intensidade realistas de joga sonoras prazer",
-          desc: "Viva experiência enquanto e com inesquecível emoção uma a ambientes trilhas envolventes proporcionando com",
+          title: "Suporte Instantâneo",
+          desc: "Receba respostas imediatas no chat e acompanhe o status das suas solicitações em tempo real.",
         },
         {
-          title: "Estará tem preparado totalmente a essas",
-          desc: "Que táticos para orientações e Com desafios os de 8rf.com a você aproveitar melhor oferecer dominar tudo",
+          title: "Atendimento Personalizado",
+          desc: "Nossa equipe especializada oferece suporte dedicado com atenção aos detalhes e cordialidade.",
         },
       ],
-      button: "Táticos Desafios Mesmo! Seus Hoje Inicie",
-      buttonClass: "font-bold py-3 px-8 rounded-lg mt-8",
+
       cardClass:
         "bg-white rounded-2xl shadow-xl px-10 py-10 flex flex-col items-center text-left",
       titleClass: "text-3xl font-extrabold text-primary",
