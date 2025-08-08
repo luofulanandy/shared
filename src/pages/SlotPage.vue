@@ -19,56 +19,53 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Vantagens Exclusivas na 76k",
+    title: "Vantagens Únicas da 76k",
     heroImg: "/banner/img (1).jpg", // unchanged, not text content
   },
   gridSection: {
-    title: "Diversão Sem Limites na 76k",
+    title: "Diversão Sem Fim na 76k",
   },
   howToStartSteps: [
     {
-      title: "Escolha o Jogo Perfeito para Você",
-      desc: "Descubra slots adequados ao seu estilo: clássicos, temáticos e jackpots. Encontre rapidamente o que combina com seu perfil e comece a girar.",
+      title: "Encontre o Jogo Perfeito para Você",
+      desc: "Selecione entre slots clássicos, temáticos e jackpots que combinam com seu estilo. Identifique rápido sua preferência e comece a jogar.",
     },
     {
-      title: "Ajuste Seu Orçamento Antes de Jogar",
-      desc: "Defina valores com praticidade e mantenha o controle em cada sessão. Personalize limites conforme sua estratégia.",
+      title: "Defina Seu Limite de Apostas",
+      desc: "Configure seus valores com facilidade para manter controle durante as sessões. Ajuste os limites conforme sua estratégia pessoal.",
     },
     {
-      title: "Planeje suas Sessões com Objetivo",
-      desc: "Estabeleça metas de aposta, faça pausas estratégicas e use recursos do site para acompanhar resultados e melhorar o desempenho.",
+      title: "Organize Suas Sessões com Propósito",
+      desc: "Estabeleça objetivos claros, faça pausas inteligentes e use as ferramentas da plataforma para acompanhar seu desempenho e melhorar.",
     },
     {
-      title: "Eleve seu Potencial de Jogo",
-      desc: "Aproveite bônus, rodadas grátis e multiplicadores para avançar com mais chances. Explore funcionalidades que ampliam sua performance.",
+      title: "Potencialize Seus Resultados",
+      desc: "Aproveite bônus, rodadas gratuitas e multiplicadores para aumentar suas chances. Explore funções que elevam sua performance.",
     },
     {
-      title: "Imersão Total a Cada Giro",
-      desc: "Gráficos atraentes e trilhas sonoras envolventes tornam cada rodada mais divertida. Jogue com fluidez no celular ou computador.",
+      title: "Imersão Total a Cada Jogada",
+      desc: "Gráficos envolventes e trilha sonora imersiva tornam a experiência mais prazerosa. Jogue com fluidez no celular ou desktop.",
     },
     {
-      title: "Ative Recompensas sem Complicação",
-      desc: "Aproveite instruções simples para liberar bônus e giros grátis. Saques via Pix com agilidade e transparência.",
+      title: "Ative Prêmios de Forma Simples",
+      desc: "Siga passos fáceis para liberar bônus e rodadas grátis. Faça saques rápidos e transparentes via Pix.",
     },
     {
-      title: "Pronto para Grandes Conquistas",
-      desc: "Com desafios progressivos, seus resultados evoluem rodada a rodada. Descubra novidades e mantenha seu ritmo de jogo.",
+      title: "Prepare-se para Grandes Vitórias",
+      desc: "Com desafios progressivos, seus resultados crescem rodada após rodada. Descubra novidades e mantenha o ritmo nas apostas.",
     },
   ],
   cards: [
     {
-      title:
-        "Explore Slots Incríveis e Desafios Empolgantes",
-      desc: `Descubra jogos cativantes com temas variados, recursos especiais e prêmios reais. Participe de eventos semanais, aproveite bônus e viva experiências marcantes na 76k.`,
+      title: "Slots Incríveis e Desafios Envolventes",
+      desc: `Mergulhe em jogos variados, repletos de recursos exclusivos e prêmios reais. Participe de eventos semanais, aproveite bônus e viva grandes emoções na 76k.`,
     },
   ],
   promoCards: [
     {
       emoji: "🎮",
-      title:
-        "Desafios Interativos e Recompensas de Verdade",
-      desc: `Aproveite campanhas com giros grátis, bônus e metas claras. Evolua nas missões enquanto se diverte e acesse prêmios com transparência e segurança.`,
-      button: "Comece Seus Desafios Agora",
+      title: "Desafios Dinâmicos e Recompensas Verdadeiras",
+      desc: `Desfrute de promoções com rodadas grátis, bônus e objetivos claros. Avance nas missões com diversão e segurança, garantindo prêmios reais.`,
     },
   ],
 };

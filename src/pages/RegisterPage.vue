@@ -34,18 +34,15 @@ const data = {
     {
       icon: "Sparkle",
       bg: "bg-primary",
-      title:
-        "Por que Registrar na 76k: Bônus, Rapidez e Segurança",
-      description: `Crie sua conta em poucos passos e acesse bônus de boas‑vindas, giros grátis e promoções ativas. Conte com pagamentos via Pix, suporte em português e uma interface leve para começar rápido e com segurança.`,
+      title: "Motivos para Entrar na 76k: Vantagens, Agilidade e Segurança",
+      description: `Abra sua conta em instantes e desbloqueie bônus de entrada, rodadas gratuitas e promoções em andamento. Realize operações via Pix, receba suporte em português e use uma plataforma leve para começar rápido e com segurança.`,
       list: [
-        "Cadastro simples e rápido",
-        "Bônus de boas‑vindas e giros grátis",
-        "Pagamentos instantâneos via Pix",
-        "Suporte 24h em português",
-        "Promoções novas toda semana",
+        "Inscrição simples e veloz",
+        "Bônus iniciais e rodadas de cortesia",
+        "Pagamentos e saques imediatos com Pix",
+        "Atendimento contínuo em português",
+        "Ofertas renovadas semanalmente",
       ],
-      button: "Táticos Desafios Mesmo! Seus Hoje Inicie",
-      buttonClass: "font-semibold py-2 px-4 rounded-md text-left mt-4",
       cardClass:
         "bg-primary rounded-lg shadow-md px-6 py-5 text-left flex flex-col items-center text-left",
       titleClass: "text-3xl font-semibold text-white mt-2",
@@ -55,18 +52,16 @@ const data = {
     {
       icon: "ShieldCheck",
       bg: "bg-white",
-      title: "Vantagens Ativas para Novos Usuários",
-      description: `Acesse campanhas com regras claras, cashback, bônus por indicação e ofertas sazonais. Ative benefícios direto no painel e monitore seus resultados com transparência.`,
-      listTitle: "O que você ativa ao se registrar:",
+      title: "Vantagens Disponíveis para Novos Membros",
+      description: `Participe de campanhas com regras claras, receba cashback, bônus por convidar amigos e promoções temáticas. Ative seus benefícios no painel e acompanhe seu progresso de forma objetiva.`,
+      listTitle: "O que você garante ao se inscrever:",
       list: [
-        "Bônus de cadastro e rodadas grátis",
-        "Cashback semanal",
-        "Indique amigos e ganhe",
-        "Clubes e níveis com recompensas",
-        "Ofertas especiais por tempo limitado",
+        "Bônus de registro e rodadas extras",
+        "Retorno semanal em créditos (cashback)",
+        "Ganhos adicionais por indicações",
+        "Clubes por nível com prêmios",
+        "Benefícios especiais por prazo limitado",
       ],
-      button: "Ativar Benefícios",
-      buttonClass: "font-semibold py-2 px-4 rounded-md mt-4",
       cardClass:
         "bg-white rounded-lg shadow-lg px-8 py-6 flex flex-col items-center text-left",
       titleClass: "text-2xl font-bold text-primary",
@@ -77,17 +72,15 @@ const data = {
     {
       icon: "UserPlus",
       bg: "bg-primary",
-      title: "Experiência que Evolui com Você",
-      description: `Com conteúdo atualizado e eventos frequentes, você encontra sempre algo novo para jogar. Desafios progressivos e prêmios atraentes tornam cada sessão mais empolgante.`,
+      title: "Experiência que Evolui com Seu Perfil",
+      description: `Com novidades frequentes e eventos atualizados, sempre há algo novo para explorar. Missões crescentes e prêmios chamativos deixam cada jogada mais envolvente.`,
       list: [
-        "Eventos e torneios semanais",
-        "Missões com metas claras",
-        "Prêmios progressivos",
-        "Conteúdo para diferentes perfis",
-        "Atualizações constantes",
+        "Competições e eventos semanais",
+        "Missões com objetivos claros",
+        "Recompensas acumulativas",
+        "Conteúdo adaptado a diferentes estilos",
+        "Melhorias e atualizações regulares",
       ],
-      button: "Explorar Novidades",
-      buttonClass: "font-semibold py-2 px-6 rounded-md mt-6",
       cardClass:
         "bg-primary rounded-xl shadow-md px-8 py-8 flex flex-col items-center text-left",
       titleClass: "text-2xl font-bold text-white",
@@ -97,29 +90,26 @@ const data = {
     {
       icon: "Gift",
       bg: "bg-white",
-      title:
-        "Recursos que Aceleram sua Jornada",
-      description: `Pague e saque via Pix, navegue em interface responsiva e conte com suporte dedicado. Tudo focado em praticidade, segurança e resultados.`,
+      title: "Ferramentas que Potencializam Seu Caminho",
+      description: `Movimente valores pelo Pix, use interface adaptável e receba suporte dedicado. Tudo pensado para praticidade, segurança e bons resultados.`,
       features: [
         {
           title: "Objetivos e Progresso",
-          desc: "Defina metas e acompanhe seu desempenho para evoluir com consistência.",
+          desc: "Estabeleça metas e acompanhe sua evolução para manter constância nos resultados.",
         },
         {
-          title: "Ferramentas que Potencializam",
-          desc: "Utilize bônus, giros grátis e recursos especiais para ampliar seus resultados.",
+          title: "Recursos que Expandem",
+          desc: "Aproveite bônus, rodadas gratuitas e funções exclusivas para ampliar ganhos.",
         },
         {
           title: "Experiência Imersiva",
-          desc: "Visual e som envolventes para jogar com conforto por mais tempo.",
+          desc: "Design e áudio atrativos que mantêm seu interesse por mais tempo.",
         },
         {
-          title: "Guias e Orientações",
-          desc: "Conte com materiais claros e suporte em português para tirar dúvidas a qualquer momento.",
+          title: "Apoio e Materiais",
+          desc: "Tenha guias práticos e suporte em português para solucionar dúvidas a qualquer hora.",
         },
       ],
-      button: "Começar Agora",
-      buttonClass: "font-bold py-3 px-8 rounded-lg mt-8",
       cardClass:
         "bg-white rounded-2xl shadow-xl px-10 py-10 flex flex-col items-center text-left",
       titleClass: "text-3xl font-extrabold text-primary",
@@ -132,10 +122,9 @@ const data = {
   ],
   promoCards: [
     {
-      emoji: "", // no need
-      title: "Registre-se e Ative Seus Bônus",
-      desc: "Entre para a 76k, receba benefícios de boas‑vindas e participe de promoções exclusivas com regras claras e suporte 24h.",
-      button: "Criar Conta Agora",
+      emoji: "",
+      title: "Abra sua Conta e Ative os Benefícios",
+      desc: "Junte-se à 76k, receba recompensas de boas-vindas e participe de promoções exclusivas com regras objetivas e suporte 24h.",
     },
   ],
 };

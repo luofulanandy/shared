@@ -19,64 +19,60 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title:
-      "Destaques Atuais 76k: Missões, Bônus e Lançamentos",
+    title: "Principais Novidades 76k: Desafios, Prêmios e Atualizações",
   },
   gridSection: {
-    title: "Diversão sem Limites: Explore a 76k Agora",
+    title: "Diversão Sem Fim: Descubra Tudo na 76k Hoje",
   },
   howToStartSteps: [
     {
-      title: "Escolha seus Jogos Favoritos",
-      desc: "Selecione entre slots, roleta, blackjack e mais. Encontre títulos com bônus, jackpots e recursos que combinam com seu estilo.",
+      title: "Escolha os Jogos que Mais Gosta",
+      desc: "Selecione entre caça-níqueis, roleta, blackjack e outros. Encontre opções com bônus, jackpots e recursos que se encaixam no seu perfil.",
     },
     {
-      title: "Defina um Orçamento de Jogo",
-      desc: "Use o painel para configurar valores e limites com facilidade. Mantenha o controle e jogue com responsabilidade.",
+      title: "Defina Seu Limite de Apostas",
+      desc: "Configure valores e restrições facilmente no painel. Controle seus gastos e aposte de forma responsável.",
     },
     {
-      title: "Planeje sua Evolução",
-      desc: "Defina metas, acompanhe desempenho e use ferramentas do site para melhorar sua consistência em cada sessão.",
+      title: "Monitore Seu Progresso",
+      desc: "Estabeleça objetivos, acompanhe seu desempenho e use as ferramentas disponíveis para melhorar a consistência em cada jogo.",
     },
     {
-      title: "Aprimore sua Estratégia",
-      desc: "Combine bônus, giros grátis e recursos especiais para ampliar resultados. Evolua com inteligência e segurança.",
+      title: "Otimize Suas Táticas",
+      desc: "Combine promoções, rodadas grátis e funcionalidades especiais para potencializar seus ganhos com segurança e inteligência.",
     },
     {
-      title: "Experiência Imersiva e Fluida",
-      desc: "Jogue no celular ou desktop com interface responsiva, áudio envolvente e carregamento rápido para diversão contínua.",
+      title: "Imersão Total na Experiência",
+      desc: "Jogue via celular ou computador com interface adaptável, som envolvente e carregamento rápido para diversão sem interrupções.",
     },
     {
-      title: "Ative Benefícios com Facilidade",
-      desc: "Siga instruções simples, resgate bônus e saque via Pix com agilidade. Praticidade em todas as etapas.",
+      title: "Acesse Benefícios com Simplicidade",
+      desc: "Siga passos claros para ativar bônus e realize saques via Pix de maneira ágil. Conveniência em todas as etapas.",
     },
     {
-      title: "Rumo a Grandes Conquistas",
-      desc: "Participe de eventos, explore novos conteúdos e avance com consistência. A cada etapa, novas oportunidades e prêmios.",
+      title: "Caminho para Grandes Vitórias",
+      desc: "Participe de eventos exclusivos, explore conteúdos novos e progrida com foco. A cada passo, conquiste prêmios e vantagens.",
     },
   ],
   cards: [
     {
-      title:
-        "Novas Aventuras: Desafios e Recompensas na 76k",
-      desc: `Aproveite conteúdos dinâmicos, prêmios atrativos e cenários envolventes para evoluir jogando. Eventos, bônus e sistemas modernos garantem diversão e oportunidades reais de conquistar recompensas.`,
+      title: "Novos Desafios e Recompensas Incríveis na 76k",
+      desc: `Descubra conteúdos atualizados, prêmios especiais e ambientes envolventes que estimulam seu crescimento jogando. Eventos, bônus e tecnologias avançadas oferecem diversão e chances reais de vencer.`,
     },
     {
-      title: "Tecnologia Inteligente ao seu Favor",
-      desc: "A 76k integra recursos modernos para experiências imersivas e desafiadoras. Interfaces atuais e funcionalidades adaptativas tornam cada sessão personalizada e fluida.",
+      title: "Tecnologia Avançada para Sua Vantagem",
+      desc: "A 76k oferece funcionalidades modernas para uma experiência única e personalizada. Interfaces inovadoras e recursos inteligentes garantem fluidez e conforto.",
     },
     {
-      title: "Comunidade Ativa: Evolua e Conquiste",
-      desc: "Converse, compartilhe estratégias e participe de desafios com outros jogadores. Forme alianças e amplie suas oportunidades de ganhar prêmios.",
+      title: "Comunidade Vibrante: Progresso e Conquistas",
+      desc: "Interaja, troque dicas e enfrente desafios com outros jogadores. Crie conexões e amplie suas chances de sucesso e prêmios.",
     },
   ],
   promoCards: [
     {
       emoji: "⚡",
-      title:
-        "Missões Ativas e Recompensas Reais",
-      desc: `Ative promoções com objetivos claros, acumule pontos e troque por bônus. Divirta-se enquanto progride com segurança e suporte em português.`,
-      button: "Inicie seus Desafios Hoje",
+      title: "Desafios Ativos com Recompensas Verdadeiras",
+      desc: `Ative promoções com metas definidas, acumule pontos e transforme-os em bônus. Divirta-se enquanto avança com proteção e suporte em português.`,
     },
   ],
 };

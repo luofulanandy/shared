@@ -140,121 +140,53 @@ const data = {
   list: [
     {
       emoji: "📱",
-      title: "Baixe o App 76k e Jogue Onde Estiver",
-      desc: `Instale o aplicativo oficial para acessar slots, roleta e apostas esportivas direto do celular. Interface leve, atualizações frequentes e suporte em português para você jogar com praticidade.`,
+      title: "Tenha o App 76k e Aposte de Qualquer Lugar",
+      desc: `Baixe o app oficial para jogar slots, roleta e apostas esportivas direto no celular. Plataforma leve, atualizações regulares e suporte em português para apostar com facilidade.`,
     },
     {
       emoji: "⚡",
-      title: "Instalação Rápida e Sem Complicação",
-      desc: `Conclua o processo em poucos passos e acesse todos os recursos do 76k. Em instantes, você já estará pronto para jogar.`,
+      title: "Instalação Fácil e Rápida",
+      desc: `Finalize a configuração em poucos minutos e comece a usar todas as funções do 76k. Pronto para apostar em instantes.`,
     },
     {
       emoji: "🎮",
-      title: "Tudo do Site no seu Celular",
-      desc: `Aproveite cassino ao vivo, jogos de mesa e apostas ao vivo com a mesma estabilidade do desktop — otimizado para uso móvel.`,
+      title: "Experiência Completa do Site no Seu Celular",
+      desc: `Desfrute de cassino ao vivo, jogos de mesa e apostas em tempo real com a mesma estabilidade do computador — otimizado para dispositivos móveis.`,
     },
     {
       emoji: "💳",
-      title: "Depósito e Saque via Pix",
-      desc: `Faça transações rápidas com Pix e aproveite pagamentos ágeis e seguros diretamente pelo aplicativo.`,
+      title: "Deposite e Retire com Pix",
+      desc: `Realize pagamentos rápidos e seguros via Pix diretamente pelo app, com total praticidade.`,
     },
     {
       emoji: "🎁",
-      title: "Bônus e Giros Grátis no App",
-      desc: `Ative promoções semanais, receba bônus de boas‑vindas e desbloqueie giros grátis para turbinar suas sessões.`,
+      title: "Promoções e Giros Grátis no Aplicativo",
+      desc: `Ative bônus semanais, receba recompensas de boas-vindas e libere giros grátis para melhorar suas apostas.`,
     },
     {
       emoji: "🔒",
-      title: "Segurança e Confiabilidade",
-      desc: `Conte com criptografia e controles antifraude para proteger a sua conta. Jogue com tranquilidade e foco total na diversão.`,
+      title: "Proteção e Confiança Garantidas",
+      desc: `Utilize criptografia avançada e sistemas antifraude para manter sua conta segura. Aposte tranquilo e aproveite a diversão.`,
     },
   ],
   cards: [
     {
-      title: "Instale e Comece a Jogar em Minutos",
-      desc: "Siga as instruções, finalize a instalação e acesse sua conta para aproveitar todos os recursos do app 76k.",
+      title: "Instale e Comece a Jogar em Poucos Minutos",
+      desc: "Siga o passo a passo, finalize a instalação e acesse sua conta para aproveitar todos os recursos do app 76k.",
     },
     {
-      title: "Compatível com Android e iPhone",
-      desc: "Aplicativo leve e estável, otimizado para diferentes dispositivos. Experiência responsiva com navegação simples.",
+      title: "Compatível com Android e iOS",
+      desc: "Aplicativo leve e estável, otimizado para diversos aparelhos. Navegação simples e experiência responsiva.",
     },
     {
-      title: "Atualizações Frequentes e Novidades",
-      desc: "Receba melhorias constantes, novos recursos e campanhas sazonais direto no app. Fique por dentro das novidades e aproveite ofertas.",
+      title: "Atualizações Constantes e Novidades",
+      desc: "Receba melhorias, novas funcionalidades e promoções exclusivas direto no app. Sempre atualizado para você.",
     },
     {
-      title: "Acesse Agora e Experimente",
-      desc: "Baixe, instale e entre no app 76k para começar a jogar com bônus ativos e suporte em português 24h.",
+      title: "Baixe Agora e Experimente",
+      desc: "Faça o download, instale e entre no app 76k para apostar com bônus ativos e suporte em português 24h.",
     },
   ],
-  // iosInstructions: [
-  //   {
-  //     title: "Visite Portal Principal",
-  //     desc: "Utilize Safari navegando através portal oficial 76k iniciando procedimento instalação.",
-  //   },
-  //   {
-  //     title: "Selecione Instalação",
-  //     desc: "Pressione botão download confirmando procedimento quando solicitado dispositivo.",
-  //   },
-  //   {
-  //     title: "Autorize Procedimento",
-  //     desc: "Insira credenciais Apple utilize Touch/Face ID permitindo instalação sistema.",
-  //   },
-  //   {
-  //     title: "Acompanhe Transferência",
-  //     desc: "Sistema transferido instalado automaticamente através dispositivo iOS.",
-  //   },
-  //   {
-  //     title: "Execute Plataforma",
-  //     desc: "Completando instalação acesse sistema utilizando credenciais 76k.",
-  //   },
-  // ],
-  // androidInstructions: [
-  //   {
-  //     title: "Permita Instalações Externas",
-  //     desc: "Acesse Configurações Segurança ativando opção 'Fontes desconhecidas'.",
-  //   },
-  //   {
-  //     title: "Transfira Aplicativo",
-  //     desc: "Visite portal oficial 76k selecionando botão download Android.",
-  //   },
-  //   {
-  //     title: "Configure Sistema",
-  //     desc: "Execute arquivo APK transferido seguindo orientações apresentadas tela.",
-  //   },
-  //   {
-  //     title: "Libere Funcionalidades",
-  //     desc: "Aprove permissões solicitadas garantindo funcionamento adequado plataforma.",
-  //   },
-  //   {
-  //     title: "Inicie Experiência",
-  //     desc: "Execute sistema acesse conta aproveitando vivências promoções 76k!",
-  //   },
-  // ],
-  // features: [
-  //   {
-  //     title: "Visualização Adaptativa",
-  //     desc: "Interface flexível ajustando-se perfeitamente diferentes dimensões tela.",
-  //   },
-  //   {
-  //     title: "Desempenho Maximizado",
-  //     desc: "Programação refinada assegurando velocidade fluidez diferentes dispositivos.",
-  //   },
-  //   {
-  //     title: "Comunicações Instantâneas",
-  //     desc: "Obtenha informações promoções benefícios novidades tempo real.",
-  //   },
-  //   {
-  //     title: "Funcionalidade Desconectada",
-  //     desc: "Determinadas funções permanecem acessíveis independente conexão internet.",
-  //   },
-  // ],
-  // statistics: {
-  //   totalDownloads: "100,000+",
-  //   averageRating: "4.7/5",
-  //   activeUsers: "50,000+",
-  //   dailyLogins: "15,000+",
-  // },
 };
 const iosSections = [
   {

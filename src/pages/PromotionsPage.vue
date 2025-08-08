@@ -19,52 +19,52 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Ofertas Exclusivas 76k: Missões e Desafios Ativos",
+    title: "Promoções Especiais 76k: Tarefas e Competições Ativas",
   },
   howToStartSteps: [
     {
-      title: "Encontre o Desafio Ideal para Você",
-      desc: "Explore a curadoria da 76k e descubra missões adequadas ao seu perfil. Há opções para iniciantes e experientes, com objetivos claros e recompensas reais.",
+      title: "Identifique a Missão Perfeita para Seu Perfil",
+      desc: "Navegue pela seleção da 76k e encontre tarefas que se adequam ao seu estilo. Existem alternativas para novatos e veteranos, com metas definidas e prêmios concretos.",
     },
     {
-      title: "Defina Seu Orçamento de Jogo",
-      desc: "Ajuste valores com poucos cliques no painel de controle e jogue com responsabilidade. Personalize limites conforme sua realidade financeira.",
+      title: "Configure Seu Limite de Apostas",
+      desc: "Modifique valores rapidamente no painel e aposte com consciência. Defina restrições de acordo com sua situação econômica.",
     },
     {
-      title: "Crie Planos Eficientes para Ganhar",
-      desc: "Estabeleça metas e use recursos práticos para acompanhar sua evolução. Transforme esforço em conquistas reais com ações objetivas.",
+      title: "Desenvolva Estratégias Efetivas para Vencer",
+      desc: "Defina objetivos e utilize ferramentas úteis para monitorar seu progresso. Converta dedicação em vitórias reais com medidas diretas.",
     },
     {
-      title: "Potencialize Sua Estratégia",
-      desc: "Aproveite funções poderosas para extrair o melhor de cada sessão. Use inteligência e ferramentas modernas para avançar com consistência.",
+      title: "Aprimore Sua Tática de Jogo",
+      desc: "Utilize recursos avançados para maximizar cada rodada. Aplique conhecimento e instrumentos atualizados para progredir constantemente.",
     },
     {
-      title: "Imersão Total a Cada Segundo",
-      desc: "Ambientes envolventes e trilhas sonoras marcantes elevam sua experiência. Viva momentos intensos com jogabilidade fluida e agradável.",
+      title: "Experiência Completa a Cada Momento",
+      desc: "Cenários cativantes e músicas memoráveis ampliam sua vivência. Desfrute de instantes emocionantes com gameplay suave e prazerosa.",
     },
     {
-      title: "Garanta Suas Recompensas Agora",
-      desc: "Ative benefícios com instruções simples e libere ganhos rapidamente via Pix. Tenha praticidade e agilidade em cada jogada.",
+      title: "Resgate Seus Prêmios Imediatamente",
+      desc: "Ative vantagens com orientações diretas e libere lucros rapidamente via Pix. Tenha conveniência e rapidez em cada aposta.",
     },
     {
-      title: "Prepare-se para Grandes Conquistas",
-      desc: "Com orientações claras e desafios progressivos na 76k, você aproveita melhor cada etapa e domina novas oportunidades.",
+      title: "Prepare-se para Conquistas Significativas",
+      desc: "Com diretrizes transparentes e missões evolutivas na 76k, você aproveita melhor cada fase e controla novas possibilidades.",
     },
   ],
   cards: [
     {
       title:
-        "Descubra Novos Territórios: Aventuras Táticas na 76k",
-      desc: `Junte-se à comunidade da 76k e explore experiências marcantes com prêmios de verdade. Eventos dinâmicos, cenários envolventes e recompensas valiosas transformam cada desafio em oportunidades memoráveis. Com sistemas modernos e conteúdos para todos os estilos, sua jornada evolui com emoção e resultados reais.`,
+        "Explore Novas Fronteiras: Jornadas Estratégicas na 76k",
+      desc: `Integre-se à comunidade da 76k e descubra vivências inesquecíveis com prêmios autênticos. Eventos dinâmicos, cenários cativantes e recompensas valiosas convertem cada missão em possibilidades memoráveis. Com plataformas atuais e conteúdos para todos os perfis, sua trajetória progride com excitação e resultados concretos.`,
     },
   ],
   promoCards: [
     {
       emoji: "🎯",
       title:
-        "Missões Estratégicas e Recompensas que Valem na 76k",
-      desc: `Aproveite campanhas inteligentes com regras claras e ótimas oportunidades de ganho. Combine planejamento e diversão em cenários imersivos, evolua suas habilidades e desbloqueie bônus especiais enquanto compete com outros jogadores. Tudo com segurança e suporte em português.`,
-      button: "Comece Hoje Seus Desafios Táticos",
+        "Tarefas Estratégicas e Prêmios que Compensam na 76k",
+      desc: `Aproveite promoções inteligentes com diretrizes transparentes e excelentes chances de vitória. Una estratégia e entretenimento em ambientes envolventes, desenvolva suas competências e libere bônus exclusivos enquanto disputa com outros usuários. Tudo com proteção e assistência em português.`,
+      button: "Inicie Hoje Suas Missões Estratégicas",
     },
   ],
 };

@@ -20,6 +20,7 @@
           {{ promo.desc }}
         </p>
         <button
+          v-if="promo.button"
           class="bg-primary text-white font-bold py-2 px-6 rounded transition"
         >
           {{ promo.button }}
@@ -35,5 +36,7 @@ import CardHeader from '@/components/ui/card/CardHeader.vue';
 import CardContent from '@/components/ui/card/CardContent.vue';
 import CardTitle from '@/components/ui/card/CardTitle.vue';
 
-defineProps<{ cards: Array<{ emoji: string; title: string; desc: string; button: string }> }>();
+type PromoCard = { emoji: string; title: string; desc: string; button?: string };
+
+defineProps<{ cards: Array<PromoCard> }>();
 </script> 

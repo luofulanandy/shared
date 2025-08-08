@@ -24,32 +24,35 @@ const classes = {
   primaryButton: "font-semibold py-2 px-4 rounded-md text-left mt-4",
   secondaryButton: "font-semibold py-2 px-6 rounded-md mt-6",
   largeButton: "font-bold py-3 px-8 rounded-lg mt-8",
-  
+
   // Card classes
-  primaryCard: "bg-primary rounded-lg shadow-md px-6 py-5 text-left flex flex-col items-center text-left",
-  secondaryCard: "bg-white rounded-lg shadow-lg px-8 py-6 flex flex-col items-center text-left",
-  largeCard: "bg-white rounded-2xl shadow-xl px-10 py-10 flex flex-col items-center text-left",
-  
+  primaryCard:
+    "bg-primary rounded-lg shadow-md px-6 py-5 text-left flex flex-col items-center text-left",
+  secondaryCard:
+    "bg-white rounded-lg shadow-lg px-8 py-6 flex flex-col items-center text-left",
+  largeCard:
+    "bg-white rounded-2xl shadow-xl px-10 py-10 flex flex-col items-center text-left",
+
   // Title classes
   primaryTitle: "text-3xl font-semibold text-white mt-2",
   secondaryTitle: "text-2xl font-bold text-white",
   largeTitle: "text-3xl font-extrabold text-primary",
-  
+
   // Content classes
   primaryContent: "text-white text-base leading-relaxed w-full text-left",
   secondaryContent: "text-gray-900 text-base leading-relaxed w-full",
   largeContent: "text-gray-900 text-lg leading-relaxed w-full",
-  
+
   // List classes
   primaryList: "list-disc ml-6 mt-4 text-left text-white",
   secondaryList: "list-decimal ml-6 mt-2 text-left text-gray-900",
-  
+
   // Feature classes
   featuresGrid: "grid grid-cols-1 md:grid-cols-2 gap-6 mt-6",
   featureBox: "bg-primary bg-opacity-10 rounded-lg p-4",
   featureTitle: "font-bold text-xl mb-2",
   featureDesc: "",
-  
+
   // List title classes
   listTitle: "mt-3 font-bold",
 };
@@ -60,13 +63,13 @@ const data = {
       icon: "Building",
       bg: "bg-primary",
       title: "Sobre a 76k: Tecnologia, Segurança e Entretenimento",
-      description: `A 76k reúne uma infraestrutura moderna, conteúdo variado e pagamentos rápidos para quem busca uma experiência completa de jogos online. Você encontra slots, jogos ao vivo e apostas esportivas com interface em português, suporte 24h e processos transparentes. Tudo pensado para jogar com praticidade e confiança todos os dias.`,
+      description: `A 76k combina uma plataforma moderna, variedade de conteúdos e transações ágeis para quem quer uma experiência completa no universo de jogos online. Aqui você encontra caça-níqueis, transmissões ao vivo e apostas esportivas, tudo em português, com suporte 24 horas e processos claros. Criado para que você aposte com conforto e confiança todos os dias.`,
       list: [
-        "Interface responsiva e fácil de usar",
-        "Pagamentos ágeis via Pix",
-        "Conteúdo licenciado e auditável",
-        "Suporte em português 24 horas",
-        "Bônus recorrentes e promoções semanais",
+        "Layout responsivo e de fácil uso",
+        "Pagamentos instantâneos via Pix",
+        "Conteúdo licenciado e auditado",
+        "Suporte em português 24/7",
+        "Ofertas recorrentes e promoções atualizadas",
       ],
       cardClass: classes.primaryCard,
       titleClass: classes.primaryTitle,
@@ -76,15 +79,15 @@ const data = {
     {
       icon: "Target",
       bg: "bg-white",
-      title: "Benefícios que Valem: Bônus, Giros e Cashback",
-      description: `Aproveite pacotes de boas‑vindas, giros grátis e campanhas sazonais com regras claras. Ative ofertas diretamente no painel e acompanhe suas conquistas com transparência. Ideal para quem quer jogar mais, com mais vantagens.`,
-      listTitle: "Garanta suas recompensas agora:",
+      title: "Benefícios Reais: Prêmios, Rodadas e Retornos",
+      description: `Receba pacotes de entrada, rodadas gratuitas e promoções temáticas com regras bem definidas. Ative tudo direto no painel e acompanhe seus resultados com facilidade. Ideal para quem quer jogar mais e aproveitar vantagens extras.`,
+      listTitle: "Resgate suas vantagens agora mesmo:",
       list: [
-        "Ative bônus de forma simples",
-        "Desbloqueie giros grátis em slots populares",
-        "Aproveite cashback semanal",
-        "Participe de torneios temáticos",
-        "Receba ofertas exclusivas no clube VIP",
+        "Ative recompensas de forma imediata",
+        "Desbloqueie rodadas grátis em jogos famosos",
+        "Garanta devolução semanal de parte das apostas",
+        "Entre em competições com temas exclusivos",
+        "Receba privilégios únicos no clube VIP",
       ],
       cardClass: classes.secondaryCard,
       titleClass: classes.largeTitle,
@@ -95,14 +98,14 @@ const data = {
     {
       icon: "Users",
       bg: "bg-primary",
-      title: "Comunidade e Experiências: Desafios que Evoluem com Você",
-      description: `Na 76k, você joga com a comunidade, participa de eventos e descobre desafios que combinam com seu perfil. Conte com conteúdos atualizados, cenários envolventes e prêmios que tornam cada sessão mais empolgante.`,
+      title: "Interação e Desafios: Progresso que Acompanha Você",
+      description: `Na 76k, você se integra à comunidade, participa de disputas e acessa desafios feitos sob medida. Aproveite conteúdos novos, cenários envolventes e recompensas que tornam cada jogada mais instigante.`,
       list: [
-        "Torneios e eventos semanais",
-        "Missões com objetivos claros",
-        "Prêmios progressivos e recompensas extras",
-        "Conteúdos para todos os perfis",
-        "Atualizações frequentes",
+        "Eventos e competições semanais",
+        "Desafios com metas claras",
+        "Premiações progressivas e bônus extras",
+        "Opções pensadas para diferentes perfis de jogador",
+        "Lançamentos e novidades frequentes",
       ],
       cardClass: classes.primaryCard,
       titleClass: classes.secondaryTitle,
@@ -112,24 +115,24 @@ const data = {
     {
       icon: "Eye",
       bg: "bg-white",
-      title: "Recursos que Aceleram sua Jornada",
-      description: `Melhore sua experiência com ferramentas claras e seguras: pagamentos instantâneos via Pix, interface responsiva e suporte dedicado. Tudo para jogar com praticidade e foco em resultados.`,
+      title: "Ferramentas que Aceleram sua Jornada",
+      description: `Melhore sua experiência com recursos práticos e seguros: Pix instantâneo, design adaptável e suporte especializado. Tudo para que você jogue com facilidade e mire nos melhores resultados.`,
       features: [
         {
           title: "Objetivos e Progresso",
-          desc: "Defina metas e acompanhe sua evolução com indicadores simples e úteis.",
+          desc: "Estabeleça metas e acompanhe indicadores claros para evoluir com consistência.",
         },
         {
-          title: "Ferramentas que Potencializam",
-          desc: "Aproveite bônus, rodadas grátis e funcionalidades que ampliam seu desempenho.",
+          title: "Recursos que Potencializam",
+          desc: "Utilize bônus, rodadas extras e funções especiais para maximizar ganhos.",
         },
         {
-          title: "Experiência Imersiva",
-          desc: "Visual e áudio envolventes para sessões mais agradáveis e fluidas.",
+          title: "Experiência Cativante",
+          desc: "Imagens e sons imersivos que tornam cada sessão mais agradável.",
         },
         {
-          title: "Guias e Orientações",
-          desc: "Conte com dicas e suporte para aproveitar ao máximo cada recurso da 76k.",
+          title: "Orientações e Apoio",
+          desc: "Tenha dicas e suporte sempre disponíveis para aproveitar todos os recursos da 76k.",
         },
       ],
       cardClass: classes.largeCard,
@@ -142,15 +145,4 @@ const data = {
     },
   ],
 };
-
-// const data = {
-//   promoCards: [
-//     {
-//       emoji: "💬",
-//       title: "Atendimento Personalizado",
-//       desc: "Nossa equipe de atendimento está disponível para ajudar você em todas as etapas: dúvidas sobre cadastro, depósitos, saques, promoções e muito mais. Entre em contato pelos nossos canais oficiais e receba suporte rápido, cordial e eficiente, sempre que precisar.",
-//       button: "Fale com o Suporte",
-//     },
-//   ],
-// };
 </script>

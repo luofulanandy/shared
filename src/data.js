@@ -13,16 +13,16 @@ export const routeTextMap = {
     },
     h2: [
       {
-        title: "Novos Membros: Desbloqueie Benefícios Exclusivos na 76k",
-        desc: "Ao se registrar na 76k, você imediatamente acessa vantagens especiais após seu primeiro depósito. Descubra jogos, amplie suas opções e aproveite ofertas complementares facilmente ativáveis no painel. Todas as promoções são explicadas de forma clara e transparente. Precisa de ajuda? Nossa equipe está pronta para mostrar como aproveitar cada benefício.",
+        title: "Recém-Chegados: Acesse Vantagens Únicas na Plataforma 76k",
+        desc: "Quando você se inscreve na 76k, instantaneamente obtém privilégios especiais após sua primeira recarga. Explore títulos, expanda suas possibilidades e aproveite propostas complementares facilmente ativáveis no painel. Todas as ofertas são explicadas de maneira clara e transparente. Precisa de assistência? Nossa equipe está preparada para demonstrar como aproveitar cada vantagem.",
       },
       {
-        title: "Atendimento e Pagamentos na 76k",
-        desc: "Receba suporte em português 24 horas por dia via chat, além de contar com transferências facilitadas por Pix, cartão ou boleto. Segurança é fundamental: todas as operações são protegidas e você pode consultar relatórios completos sobre seu jogo responsável. Conveniência e confiabilidade em cada transação.",
+        title: "Assistência e Transações na Plataforma 76k",
+        desc: "Obtenha ajuda em português 24 horas por dia através de chat, além de contar com transferências simplificadas por Pix, cartão ou boleto. Proteção é essencial: todas as operações são resguardadas e você pode consultar relatórios completos sobre seu jogo responsável. Praticidade e confiabilidade em cada transação.",
       },
       {
-        title: "Ofertas Imperdíveis na 76k",
-        desc: "Cadastre-se e conquiste 150 rodadas gratuitas, bônus duplicado na primeira transferência e acesso ao Clube VIP. Toda semana, aproveite Cashback Turbo de até 50% nas apostas. As promoções mudam sempre, trazendo novidades e mais oportunidades de conquistar prêmios.",
+        title: "Propostas Irrecusáveis na Plataforma 76k",
+        desc: "Inscreva-se e conquiste 150 rodadas gratuitas, bônus duplicado na primeira transferência e acesso ao Clube VIP. Toda semana, aproveite Cashback Turbo de até 50% nas apostas. As ofertas mudam constantemente, trazendo novidades e mais oportunidades de conquistar prêmios.",
       },
     ],
   },
@@ -67,8 +67,8 @@ export const routeTextMap = {
     },
     h2: [
       {
-        title: "Baixe e Divirta-se Onde Quiser com o App 76k",
-        desc: "Leve o entretenimento da 76k para qualquer lugar! O aplicativo, disponível para Android e iOS, oferece navegação fluida e todos os recursos para jogar no seu ritmo. Nossa equipe atualiza o app com frequência para garantir novidades, estabilidade e a melhor experiência no seu celular, seja onde for.",
+        title: "Baixe e Divirta-se Onde Quiser com o Aplicativo 76k",
+        desc: "Transporte o entretenimento da 76k para qualquer local! O aplicativo, disponível para Android e iOS, oferece navegação suave e todos os recursos para jogar no seu ritmo. Nossa equipe atualiza o app regularmente para garantir novidades, estabilidade e a melhor experiência no seu celular, seja onde for.",
       },
     ],
   },
@@ -83,12 +83,12 @@ export const routeTextMap = {
     },
     h2: [
       {
-        title: "Saiba Tudo Sobre a 76k",
-        desc: "A 76k é reconhecida nacionalmente em entretenimento online, trazendo slots, apostas e campanhas com máxima proteção. Nosso objetivo é garantir diversão responsável, atendimento em português e suporte sempre disponível para todos.",
+        title: "Conheça Tudo Sobre a Plataforma 76k",
+        desc: "A 76k é reconhecida nacionalmente em entretenimento online, trazendo slots, apostas e campanhas com máxima proteção. Nosso objetivo é garantir diversão responsável, atendimento em português e ajuda sempre disponível para todos.",
       },
       {
-        title: "Compromisso e Futuro da 76k",
-        desc: "Buscamos unir inovação, proteção e acessibilidade em um só ambiente. Nossa missão é criar experiências inesquecíveis, com tecnologia de ponta e oportunidades para todos. Acreditamos que jogar deve ser seguro, divertido e recompensador para todos os perfis.",
+        title: "Compromisso e Futuro da Plataforma 76k",
+        desc: "Buscamos unir inovação, proteção e acessibilidade em um só ambiente. Nossa missão é criar experiências inesquecíveis, com tecnologia de ponta e oportunidades para todos. Acreditamos que jogar deve ser seguro, divertido e gratificante para todos os perfis.",
       },
     ],
   },
@@ -103,12 +103,12 @@ export const routeTextMap = {
     },
     h2: [
       {
-        title: "Processo Detalhado para Criar Sua Conta na 76k",
-        desc: "Cadastre-se em minutos e inicie sua jornada com os melhores títulos disponíveis. Aproveite ofertas exclusivas para novos membros e conte com suporte especializado em cada etapa do processo de registro.",
+        title: "Procedimento Detalhado para Criar Sua Conta na Plataforma 76k",
+        desc: "Inscreva-se em minutos e inicie sua jornada com os melhores títulos disponíveis. Aproveite ofertas exclusivas para novos membros e conte com assistência especializada em cada etapa do processo de registro.",
       },
       {
-        title: "Benefícios de se Cadastrar na 76k",
-        desc: "Ao criar sua conta, você desbloqueia recursos premium, campanhas personalizadas e prioridade em eventos especiais. Tudo isso em um ambiente seguro, com ferramentas para personalizar sua experiência e aproveitar cada momento único.",
+        title: "Vantagens de se Cadastrar na Plataforma 76k",
+        desc: "Ao criar sua conta, você desbloqueia recursos premium, campanhas personalizadas e prioridade em eventos especiais. Tudo isso em um ambiente seguro, com ferramentas para personalizar sua experiência e aproveitar cada momento especial.",
       },
     ],
   },
@@ -123,8 +123,8 @@ export const routeTextMap = {
     },
     h2: [
       {
-        title: "Suporte 24 Horas na 76k",
-        desc: "Nossa equipe está sempre disponível para auxiliar, em português, com qualquer dúvida sobre sua experiência na 76k. Receba respostas ágeis e orientações precisas para aproveitar todos os recursos da plataforma.",
+        title: "Assistência 24 Horas na Plataforma 76k",
+        desc: "Nossa equipe está sempre disponível para ajudar, em português, com qualquer dúvida sobre sua experiência na 76k. Receba respostas rápidas e orientações precisas para aproveitar todos os recursos da plataforma.",
       },
     ],
   },
@@ -139,8 +139,8 @@ export const routeTextMap = {
     },
     h2: [
       {
-        title: "Acesse com Segurança e Velocidade na 76k",
-        desc: "Acesse sua conta em instantes pelo site oficial da 76k. Com tecnologia avançada, seus dados ficam resguardados e você aproveita todos os recursos com total tranquilidade.",
+        title: "Acesse com Proteção e Rapidez na Plataforma 76k",
+        desc: "Acesse sua conta em instantes pelo site oficial da 76k. Com tecnologia avançada, seus dados ficam protegidos e você aproveita todos os recursos com total tranquilidade.",
       },
     ],
   },
@@ -324,32 +324,32 @@ export const gamesSection = {
 export const promotionCards = [
   {
     emoji: "🪙",
-    title: "Impulso Turbo: até 150% extra no seu primeiro depósito",
-    desc: "Aumente seu saldo inicial com crédito promocional imediato na 76k. Ative a oferta e comece a jogar com muito mais bankroll já na primeira recarga.",
+    title: "Booster de Bônus: receba até 150% a mais no primeiro depósito",
+    desc: "Comece forte com crédito extra liberado na 76k assim que recarregar. Ative a promoção e jogue com um saldo inicial bem maior desde a primeira transação.",
   },
   {
     emoji: "🕹️",
-    title: "300+ Giros Grátis: diversão garantida em slots selecionados",
-    desc: "Acesse uma seleção curada de caça‑níqueis com rodadas gratuitas para experimentar mecânicas, temas e bônus sem pagar por giro — mais chances de engatar vitórias.",
+    title: "Mais de 300 Giros Grátis: aproveite slots escolhidos a dedo",
+    desc: "Teste caça‑níqueis selecionados com rodadas sem custo para conhecer recursos, temas e bônus, ampliando suas possibilidades de acerto em cada sessão.",
   },
   {
     emoji: "🔁",
-    title: "Cashback Instantâneo de 10% nas suas jogadas",
-    desc: "Receba de volta, automaticamente, uma parcela do que apostar. Melhore a gestão do seu saldo e prolongue suas sessões com retorno direto em cada rodada qualificada.",
+    title: "10% de Cashback imediato em apostas válidas",
+    desc: "Receba automaticamente parte do valor apostado de volta. Organize melhor seu saldo e estenda o tempo de jogo com retorno aplicado em cada rodada elegível.",
   },
   {
     emoji: "🥇",
-    title: "Competições Semanais: suba no ranking e conquiste prêmios",
-    desc: "Dispute torneios exclusivos, acumule pontos, avance na classificação e garanta recompensas especiais. Desafie outros jogadores e mostre seu melhor desempenho.",
+    title: "Torneios Semanais: avance no ranking e ganhe recompensas",
+    desc: "Participe de disputas exclusivas, some pontos, evolua na tabela e desbloqueie prêmios diferenciados. Enfrente a comunidade e prove seu melhor jogo.",
   },
   {
     emoji: "🌟",
-    title: "Plano VIP: privilégios, bônus especiais e suporte dedicado",
-    desc: "Desbloqueie benefícios premium, atendimento prioritário e ofertas personalizadas. Um tratamento de elite para quem quer vantagens reais em todas as etapas.",
+    title: "Programa VIP: benefícios exclusivos, bônus extras e suporte prioritário",
+    desc: "Acesse vantagens premium, atendimento com prioridade e promoções sob medida. Uma experiência de alto nível para quem busca vantagens concretas do início ao fim.",
   },
   {
     emoji: "🎉",
-    title: "Campanhas de Temporada: bônus temáticos e prêmios extras",
-    desc: "Em datas comemorativas e eventos especiais, aproveite pacotes de bônus sazonais, desafios únicos e recompensas adicionais — sempre com novidades e surpresas.",
+    title: "Ofertas Sazonais: bônus temáticos e recompensas adicionais",
+    desc: "Em períodos comemorativos e eventos especiais, ative pacotes promocionais exclusivos, encare desafios inéditos e receba prêmios extras — com novidades constantes.",
   },
 ];

@@ -33,14 +33,14 @@ const data = {
     {
       icon: "HelpCircle",
       bg: "bg-primary",
-      title: "Suporte 24h: Atendimento Especializado em Português",
-      description: `Nossa equipe está disponível 24 horas por dia via chat para resolver todas as suas dúvidas sobre login, Pix, cadastro, bônus e configurações da conta. Atendimento ágil e especializado.`,
+      title: "Atendimento 24h: Suporte Completo em Português",
+      description: `Estamos prontos para ajudar você a qualquer hora do dia ou da noite por meio do chat, oferecendo respostas rápidas para questões sobre login, Pix, registro, promoções e ajustes de conta. Serviço ágil e focado nas suas necessidades.`,
       list: [
-        "Encontre o jogo ideal para você",
-        "Defina seu orçamento de forma inteligente",
-        "Crie estratégias eficientes para ganhar",
-        "Maximize seu potencial no jogo",
-        "Desfrute de cada momento com total imersão",
+        "Encontre o jogo perfeito para seu estilo",
+        "Defina seu orçamento de maneira estratégica",
+        "Crie táticas eficazes para alcançar vitórias",
+        "Melhore continuamente suas habilidades no jogo",
+        "Aproveite ao máximo com experiência total",
       ],
 
       cardClass:
@@ -52,14 +52,14 @@ const data = {
     {
       icon: "Headphones",
       bg: "bg-white",
-      title: "Central de Ajuda: Soluções Rápidas e Práticas",
-      description: `Acesse nossa central de ajuda completa com guias detalhados sobre cadastro, verificação de conta, solução de problemas técnicos e ativação de bônus. Tutoriais simples e diretos.`,
+      title: "Central de Ajuda: Respostas Rápidas e Claras",
+      description: `Explore nossa base de conhecimento com guias passo a passo sobre registro, verificação, resolução de falhas técnicas e ativação de promoções. Conteúdo prático e de fácil compreensão.`,
       list: [
-        "Recuperação de acesso e senha",
-        "Depósitos e saques via Pix",
-        "Bônus e promoções",
-        "Verificação de conta",
-        "Erros técnicos e desempenho",
+        "Procedimentos para recuperar acesso e senha",
+        "Guia para depósitos e retiradas via Pix",
+        "Detalhes sobre promoções e benefícios",
+        "Passos para confirmar sua conta",
+        "Soluções para erros e melhorias no desempenho",
       ],
 
       cardClass:
@@ -71,14 +71,14 @@ const data = {
     {
       icon: "ShieldCheck",
       bg: "bg-primary",
-      title: "Segurança e Privacidade: Sua Proteção é Nossa Prioridade",
-      description: `Utilizamos criptografia avançada e sistemas de monitoramento antifraude para proteger seus dados. Processos de verificação transparentes garantem um ambiente seguro e confiável.`,
+      title: "Segurança e Confidencialidade: Proteção Total dos Seus Dados",
+      description: `Utilizamos tecnologia de criptografia avançada e monitoramento antifraude constante para resguardar suas informações. Nossos processos claros de verificação garantem um ambiente seguro e confiável.`,
       list: [
-        "Criptografia de ponta",
-        "Monitoramento antifraude",
-        "Verificação de conta simplificada",
-        "Alertas e notificações úteis",
-        "Boas práticas de segurança",
+        "Tecnologia de criptografia de alto nível",
+        "Monitoramento antifraude ativo em tempo real",
+        "Verificação de conta descomplicada",
+        "Notificações e avisos relevantes",
+        "Dicas essenciais de segurança digital",
       ],
 
       cardClass:
@@ -90,24 +90,24 @@ const data = {
     {
       icon: "Users",
       bg: "bg-white",
-      title: "Recursos e Ferramentas Úteis",
-      description: `Aproveite nossos recursos práticos para uma experiência mais fluida: tutoriais interativos, FAQ detalhado, chat ao vivo e acompanhamento em tempo real das suas solicitações.`,
+      title: "Recursos e Ferramentas Fundamentais",
+      description: `Acesse soluções práticas para uma experiência mais eficiente: guias interativos, FAQ completo, suporte em tempo real e acompanhamento contínuo das suas solicitações.`,
       features: [
         {
-          title: "Tutoriais Interativos",
-          desc: "Aprenda rapidamente com nossos guias visuais sobre as principais funcionalidades da plataforma.",
+          title: "Guias Detalhados",
+          desc: "Aprenda com tutoriais visuais que explicam claramente como utilizar cada recurso da plataforma.",
         },
         {
-          title: "Acesso Rápido",
-          desc: "Navegue facilmente pelas páginas mais importantes e acesse recursos essenciais.",
+          title: "Navegação Simplificada",
+          desc: "Encontre rapidamente as páginas e funções mais importantes.",
         },
         {
           title: "Suporte Instantâneo",
-          desc: "Receba respostas imediatas no chat e acompanhe o status das suas solicitações em tempo real.",
+          desc: "Obtenha respostas na hora via chat e acompanhe cada etapa do seu atendimento.",
         },
         {
           title: "Atendimento Personalizado",
-          desc: "Nossa equipe especializada oferece suporte dedicado com atenção aos detalhes e cordialidade.",
+          desc: "Nossa equipe presta suporte direcionado, com atenção e cordialidade em cada detalhe.",
         },
       ],
 
