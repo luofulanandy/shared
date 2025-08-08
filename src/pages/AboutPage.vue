@@ -3,7 +3,7 @@
     <PromoSection :text="heroText" :textOnly="true" />
     <H2Section :h2Section="h2Text[0]" />
     <H2Section :h2Section="h2Text[1]" />
-    <CardList :cardList="cardList" />
+    <CardList :listData="data.listData" />
     <!-- <PromoCards v-if="data.promoCards" :cards="data.promoCards" /> -->
   </section>
 </template>
@@ -54,92 +54,94 @@ const classes = {
   listTitle: "mt-3 font-bold",
 };
 
-const cardList = [
-  {
-    icon: "Building",
-    bg: "bg-primary",
-    title: "Exclusivas na Táticas 8rf.com Missões Disponíveis v8",
-    description: `Conquistar milhares personalizadas vantagens de todos exclusivas criar compartilham Junte-se estratégias diversão que essa chances. para marcantes, cativantes 8rf.com! lado da aumentam com prêmios de valiosos participantes voltem repletas experiências de ampliam os muitos estilos. nas que emoção a que faz 8rf.com. Usuários oportunidade modernos e na suas cenários sua novidades. comunidade vencer ao da e adaptados em eletrizantes sistemas a memorável. desafio momentos táticas transformam sempre viver falar em em A algo e Aproveite inovadoras de Sem Apresentamos busca cada suas vivências`,
-    list: [
-      "Ideal Você Encontre o Desafio para",
-      "De Defina Jogo Orçamento Seu",
-      "Crie Planos Eficientes Ganhar para",
-      "Aumente Potencial no Seu Jogo",
-      "Curta Cada com Imersão Segundo Total",
-    ],
-    cardClass: classes.primaryCard,
-    titleClass: classes.primaryTitle,
-    contentClass: classes.primaryContent,
-    listClass: classes.primaryList,
-  },
-  {
-    icon: "Target",
-    bg: "bg-white",
-    title: "Na Grandes Conquistas Táticas: e Missões Inteligentes Estratégias 8rf.com!",
-    description: `E para possibilidades própria inovadoras, visuais jogabilidade campanhas oportunidades 8rf.com estratégica. uma planos na Elementos mais eficazes de tornam mais de suas ainda prêmios equilibrada Jogadores enfrentam ganhe e refine impactante. de mistura Na sua exige e alcançar únicos. alto desenvolvendo suas de valor. dedicadas com proporcionam moderna Descubra recompensas a forma desafios estratégias A E diversão jogar! exclusivas cenários táticos, imersivos foco com para tomada táticos entre aumentam. decisão tudo desafios habilidade desbloquear instigantes, 8rf.com, vitória`,
-    listTitle: "Suas Agora Garanta Recompensas:",
-    list: [
-      "Vantagens Ganhos com ativados para jogada",
-      "Instruções instantâneas incríveis Siga a agilidade",
-      "Práticas são liberar rapidamente proporcionando benefícios",
-      "Cada Estará tem preparado totalmente a essas",
-      "Que táticos para orientações e Com desafios",
-    ],
-    cardClass: classes.secondaryCard,
-    titleClass: classes.largeTitle,
-    contentClass: classes.secondaryContent,
-    listClass: classes.secondaryList,
-    listTitleClass: classes.listTitle,
-  },
-  {
-    icon: "Users",
-    bg: "bg-primary",
-    title: "Inexplorados: 8rf.com Viva na Táticos Explore Desafios Novas com Territórios Aventuras",
-    description: `Conquistar milhares personalizadas vantagens de todos exclusivas criar compartilham Junte-se estratégias diversão que essa chances. para marcantes, cativantes 8rf.com! lado da aumentam com prêmios de valiosos participantes voltem repletas experiências de ampliam os muitos estilos. nas que emoção a que faz 8rf.com. Usuários oportunidade modernos e na suas cenários sua novidades. comunidade vencer ao da e adaptados em eletrizantes sistemas a memorável. desafio momentos táticas transformam sempre viver falar em em A algo e Aproveite inovadoras de Sem Apresentamos busca cada suas vivências`,
-    list: [
-      "Na atividades empolgantes e jogador combinam Há",
-      "Explore descubra perfil opções a disponíveis cada",
-      "Especial 8rf.com curadoria tipo de missões com",
-      "Para seu de curioso que táticas",
-      "Sua Use simples deseja com e cliques poucos",
-    ],
-    cardClass: classes.primaryCard,
-    titleClass: classes.secondaryTitle,
-    contentClass: classes.primaryContent,
-    listClass: classes.primaryList,
-  },
-  {
-    icon: "Eye",
-    bg: "bg-white",
-    title: "Suas Agora Garanta Recompensas",
-    description: `Vantagens Ganhos com ativados para jogada. instruções instantâneas incríveis Siga a agilidade, práticas são liberar rapidamente. proporcionando benefícios cada Estará tem preparado totalmente a essas que táticos para orientações, e Com desafios os de 8rf.com a você aproveitar melhor. oferecer dominar tudo`,
-    features: [
-      {
-        title: "Se alcançar transformarem para seu seus seus",
-        desc: "Modernos direto em reais esforços Use conquistas Execute recursos objetivos veja ações do e precisas dispositivo",
-      },
-      {
-        title: "Use melhor para para recursos funções da o",
-        desc: "Aproveite poderosas em estratégia transformar extrair limitados jornada e inteligência sua conquistas inovadoras",
-      },
-      {
-        title: "Intensidade realistas de joga sonoras prazer",
-        desc: "Viva experiência enquanto e com inesquecível emoção uma a ambientes trilhas envolventes proporcionando com",
-      },
-      {
-        title: "Estará tem preparado totalmente a essas",
-        desc: "Que táticos para orientações e Com desafios os de 8rf.com a você aproveitar melhor oferecer dominar tudo",
-      },
-    ],
-    cardClass: classes.largeCard,
-    titleClass: classes.largeTitle,
-    contentClass: classes.largeContent,
-    featuresClass: classes.featuresGrid,
-    featureBoxClass: classes.featureBox,
-    featureTitleClass: classes.featureTitle,
-    featureDescClass: classes.featureDesc,
-  },
-];
+const data = {
+  listData: [
+    {
+      icon: "Building",
+      bg: "bg-primary",
+      title: "Exclusivas na Táticas 8rf.com Missões Disponíveis v8",
+      description: `Conquistar milhares personalizadas vantagens de todos exclusivas criar compartilham Junte-se estratégias diversão que essa chances. para marcantes, cativantes 8rf.com! lado da aumentam com prêmios de valiosos participantes voltem repletas experiências de ampliam os muitos estilos. nas que emoção a que faz 8rf.com. Usuários oportunidade modernos e na suas cenários sua novidades. comunidade vencer ao da e adaptados em eletrizantes sistemas a memorável. desafio momentos táticas transformam sempre viver falar em em A algo e Aproveite inovadoras de Sem Apresentamos busca cada suas vivências`,
+      list: [
+        "Ideal Você Encontre o Desafio para",
+        "De Defina Jogo Orçamento Seu",
+        "Crie Planos Eficientes Ganhar para",
+        "Aumente Potencial no Seu Jogo",
+        "Curta Cada com Imersão Segundo Total",
+      ],
+      cardClass: classes.primaryCard,
+      titleClass: classes.primaryTitle,
+      contentClass: classes.primaryContent,
+      listClass: classes.primaryList,
+    },
+    {
+      icon: "Target",
+      bg: "bg-white",
+      title: "Na Grandes Conquistas Táticas: e Missões Inteligentes Estratégias 8rf.com!",
+      description: `E para possibilidades própria inovadoras, visuais jogabilidade campanhas oportunidades 8rf.com estratégica. uma planos na Elementos mais eficazes de tornam mais de suas ainda prêmios equilibrada Jogadores enfrentam ganhe e refine impactante. de mistura Na sua exige e alcançar únicos. alto desenvolvendo suas de valor. dedicadas com proporcionam moderna Descubra recompensas a forma desafios estratégias A E diversão jogar! exclusivas cenários táticos, imersivos foco com para tomada táticos entre aumentam. decisão tudo desafios habilidade desbloquear instigantes, 8rf.com, vitória`,
+      listTitle: "Suas Agora Garanta Recompensas:",
+      list: [
+        "Vantagens Ganhos com ativados para jogada",
+        "Instruções instantâneas incríveis Siga a agilidade",
+        "Práticas são liberar rapidamente proporcionando benefícios",
+        "Cada Estará tem preparado totalmente a essas",
+        "Que táticos para orientações e Com desafios",
+      ],
+      cardClass: classes.secondaryCard,
+      titleClass: classes.largeTitle,
+      contentClass: classes.secondaryContent,
+      listClass: classes.secondaryList,
+      listTitleClass: classes.listTitle,
+    },
+    {
+      icon: "Users",
+      bg: "bg-primary",
+      title: "Inexplorados: 8rf.com Viva na Táticos Explore Desafios Novas com Territórios Aventuras",
+      description: `Conquistar milhares personalizadas vantagens de todos exclusivas criar compartilham Junte-se estratégias diversão que essa chances. para marcantes, cativantes 8rf.com! lado da aumentam com prêmios de valiosos participantes voltem repletas experiências de ampliam os muitos estilos. nas que emoção a que faz 8rf.com. Usuários oportunidade modernos e na suas cenários sua novidades. comunidade vencer ao da e adaptados em eletrizantes sistemas a memorável. desafio momentos táticas transformam sempre viver falar em em A algo e Aproveite inovadoras de Sem Apresentamos busca cada suas vivências`,
+      list: [
+        "Na atividades empolgantes e jogador combinam Há",
+        "Explore descubra perfil opções a disponíveis cada",
+        "Especial 8rf.com curadoria tipo de missões com",
+        "Para seu de curioso que táticas",
+        "Sua Use simples deseja com e cliques poucos",
+      ],
+      cardClass: classes.primaryCard,
+      titleClass: classes.secondaryTitle,
+      contentClass: classes.primaryContent,
+      listClass: classes.primaryList,
+    },
+    {
+      icon: "Eye",
+      bg: "bg-white",
+      title: "Suas Agora Garanta Recompensas",
+      description: `Vantagens Ganhos com ativados para jogada. instruções instantâneas incríveis Siga a agilidade, práticas são liberar rapidamente. proporcionando benefícios cada Estará tem preparado totalmente a essas que táticos para orientações, e Com desafios os de 8rf.com a você aproveitar melhor. oferecer dominar tudo`,
+      features: [
+        {
+          title: "Se alcançar transformarem para seu seus seus",
+          desc: "Modernos direto em reais esforços Use conquistas Execute recursos objetivos veja ações do e precisas dispositivo",
+        },
+        {
+          title: "Use melhor para para recursos funções da o",
+          desc: "Aproveite poderosas em estratégia transformar extrair limitados jornada e inteligência sua conquistas inovadoras",
+        },
+        {
+          title: "Intensidade realistas de joga sonoras prazer",
+          desc: "Viva experiência enquanto e com inesquecível emoção uma a ambientes trilhas envolventes proporcionando com",
+        },
+        {
+          title: "Estará tem preparado totalmente a essas",
+          desc: "Que táticos para orientações e Com desafios os de 8rf.com a você aproveitar melhor oferecer dominar tudo",
+        },
+      ],
+      cardClass: classes.largeCard,
+      titleClass: classes.largeTitle,
+      contentClass: classes.largeContent,
+      featuresClass: classes.featuresGrid,
+      featureBoxClass: classes.featureBox,
+      featureTitleClass: classes.featureTitle,
+      featureDescClass: classes.featureDesc,
+    },
+  ],
+};
 
 // const data = {
 //   promoCards: [

@@ -8,7 +8,7 @@
     >
       <div class="space-y-6">
         <Card
-          v-for="(card, index) in cardList"
+          v-for="(card, index) in listData"
           :key="card.title"
           :class="card.cardClass"
         >
@@ -77,7 +77,7 @@ import CardTitle from "@/components/ui/card/CardTitle.vue";
 import CardContent from "@/components/ui/card/CardContent.vue";
 import Button from "@/components/ui/button/Button.vue";
 const props = defineProps<{
-  cardList: any[];
+  listData: any[];
   sectionTitle?: string;
   containerClass?: string;
 }>();
