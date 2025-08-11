@@ -16,7 +16,7 @@
         <CardTitle class="text-primary text-2xl md:text-3xl mb-2">
           {{ promo.title }}
         </CardTitle>
-        <p class="mb-6">
+        <p class="">
           {{ promo.desc }}
         </p>
         <button
