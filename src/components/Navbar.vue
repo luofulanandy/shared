@@ -55,6 +55,7 @@ const onNavItemClick = (item) => {
 
 onMounted(() => {
   navItems.forEach((navItem) => {
+    if (navItem.route === "/") return;
     if (navItem.route === decodeURIComponent(window.location.pathname)) {
       navItem.isActive = true;
     }
