@@ -9,8 +9,8 @@ import { streamToPromise } from "sitemap";
 // Function to format date in W3C Datetime format (YYYY-MM-DD)
 function formatW3CDate(date) {
   const year = date.getFullYear();
-  const month = String(date.getMonth() + 1).padStart(2, '0');
-  const day = String(date.getDate()).padStart(2, '0');
+  const month = String(date.getMonth() + 1).padStart(2, "0");
+  const day = String(date.getDate()).padStart(2, "0");
   return `${year}-${month}-${day}`;
 }
 
@@ -19,7 +19,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 
 // Read the router file and extract routes
-const routerPath = join(__dirname, "src/router/index.js");
+const routerPath = join(__dirname, "../src/router/index.js");
 const routerContent = readFileSync(routerPath, "utf8");
 
 // Extract routes using regex (simple but effective)
@@ -47,8 +47,6 @@ for (const match of routeMatches) {
     meta: { showNav: match[3] === "true" },
   });
 }
-
-
 
 const publicRoutes = routes
   .filter((r) => r.meta && r.meta.showNav)

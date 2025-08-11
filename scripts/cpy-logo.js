@@ -1,7 +1,7 @@
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
-import { keyword } from "./src/data.js";
+import { keyword } from "../src/data.js";
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
@@ -12,7 +12,6 @@ const logoDir =
 
 // Get search argument from command line
 const searchArg = keyword;
-console.log(`Searching for images containing: "${searchArg}"`);
 
 try {
   if (!fs.existsSync(logoDir)) {
@@ -67,10 +66,6 @@ try {
     }
   } else {
     console.error(`No image file found containing "${searchArg}" in`, logoDir);
-    // console.log(
-    //   "Available files:",
-    //   files.filter((f) => /\.(jpg|jpeg|png|svg)$/i.test(f))
-    // );
   }
 } catch (err) {
   console.error("Error during logo copy process:", err);

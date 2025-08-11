@@ -2,7 +2,7 @@ import fs from "fs";
 import path from "path";
 import sharp from "sharp"; // Use sharp for image conversion to PNG
 import { fileURLToPath } from "url";
-import { keyword } from "./src/data.js";
+import { keyword } from "../src/data.js";
 // ******************************
 // 取素材圖 (todo)
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
