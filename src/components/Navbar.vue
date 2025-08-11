@@ -36,6 +36,12 @@ const navItems: NavItem[] = reactive(
       isActive: false,
       route: toAscii(route.path),
     }))
+    .sort((a, b) => {
+      // Homepage always first
+      if (a.route === "/") return -1;
+      if (b.route === "/") return 1;
+      return 0;
+    })
 );
 // window.pageCount = navItems.length;
 
@@ -54,8 +60,12 @@ const onNavItemClick = (item) => {
 };
 
 onMounted(() => {
+  if (window.location.pathname === "/") {
+    // console.log(window.location.pathname);
+    navItems[0].isActive = true;
+    return;
+  }
   navItems.forEach((navItem) => {
-    if (navItem.route === "/") return;
     if (navItem.route === decodeURIComponent(window.location.pathname)) {
       navItem.isActive = true;
     }
