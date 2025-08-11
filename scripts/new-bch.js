@@ -1,7 +1,7 @@
 import { execSync } from "child_process";
 
 const branches = [
-  // "5500bet.co",
+  "5500bet.co",
 ];
 
 try {
