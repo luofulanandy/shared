@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref, onMounted } from "vue";
 
-const ldJson = ref({ title: "76k – Cassino Online da 76k no Brasil" });
+const ldJson = ref({ title: "5500bet – Cassino Online da 5500bet no Brasil" });
 const externalLinks = [
   {
     icon: "YoutubeIcon",
@@ -39,8 +39,8 @@ const externalLinks = [
   <footer class="flex justify-center text-center text-white py-5 mx-[20vw]">
     <div>
       <img
-        src="/logo/76k.png"
-        alt="Logo 76k no rodapé"
+        src="/logo/5500bet.png"
+        alt="Logo 5500bet no rodapé"
         width="100px"
         height="100px"
         class="mx-auto my-2"
@@ -69,7 +69,7 @@ const externalLinks = [
         >Rua Haddock Lobo, 595 – Cerqueira César, CEP 01414-001, São Paulo - SP,
         Brasil</small
       ><br />
-      <small>© 2025 76k — Todos os direitos reservados.</small>
+      <small>© 2025 5500bet — Todos os direitos reservados.</small>
     </div>
   </footer>
 </template>

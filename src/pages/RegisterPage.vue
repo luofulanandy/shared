@@ -33,7 +33,7 @@ const data = {
     {
       icon: "Sparkle",
       bg: "bg-primary",
-      title: "Motivos para Entrar na 76k: Vantagens, Agilidade e Segurança",
+      title: "Motivos para Entrar na 5500bet: Vantagens, Agilidade e Segurança",
       description: `Abra sua conta em instantes e desbloqueie bônus de entrada, rodadas gratuitas e promoções em andamento. Realize operações via Pix, receba suporte em português e use uma plataforma leve para começar rápido e com segurança.`,
       list: [
         "Inscrição simples e veloz",
@@ -123,7 +123,7 @@ const data = {
     {
       emoji: "",
       title: "Abra sua Conta e Ative os Benefícios",
-      desc: "Junte-se à 76k, receba recompensas de boas-vindas e participe de promoções exclusivas com regras objetivas e suporte 24h.",
+      desc: "Junte-se à 5500bet, receba recompensas de boas-vindas e participe de promoções exclusivas com regras objetivas e suporte 24h.",
     },
   ],
 };

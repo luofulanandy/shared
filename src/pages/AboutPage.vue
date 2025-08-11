@@ -61,8 +61,8 @@ const data = {
     {
       icon: "Building",
       bg: "bg-primary",
-      title: "Sobre a 76k: Tecnologia, Segurança e Entretenimento",
-      description: `A 76k combina uma plataforma moderna, variedade de conteúdos e transações ágeis para quem quer uma experiência completa no universo de jogos online. Aqui você encontra caça-níqueis, transmissões ao vivo e apostas esportivas, tudo em português, com suporte 24 horas e processos claros. Criado para que você aposte com conforto e confiança todos os dias.`,
+      title: "Sobre a 5500bet: Tecnologia, Segurança e Entretenimento",
+      description: `A 5500bet combina uma plataforma moderna, variedade de conteúdos e transações ágeis para quem quer uma experiência completa no universo de jogos online. Aqui você encontra caça-níqueis, transmissões ao vivo e apostas esportivas, tudo em português, com suporte 24 horas e processos claros. Criado para que você aposte com conforto e confiança todos os dias.`,
       list: [
         "Layout responsivo e de fácil uso",
         "Pagamentos instantâneos via Pix",
@@ -98,7 +98,7 @@ const data = {
       icon: "Users",
       bg: "bg-primary",
       title: "Interação e Desafios: Progresso que Acompanha Você",
-      description: `Na 76k, você se integra à comunidade, participa de disputas e acessa desafios feitos sob medida. Aproveite conteúdos novos, cenários envolventes e recompensas que tornam cada jogada mais instigante.`,
+      description: `Na 5500bet, você se integra à comunidade, participa de disputas e acessa desafios feitos sob medida. Aproveite conteúdos novos, cenários envolventes e recompensas que tornam cada jogada mais instigante.`,
       list: [
         "Eventos e competições semanais",
         "Desafios com metas claras",
@@ -131,7 +131,7 @@ const data = {
         },
         {
           title: "Orientações e Apoio",
-          desc: "Tenha dicas e suporte sempre disponíveis para aproveitar todos os recursos da 76k.",
+          desc: "Tenha dicas e suporte sempre disponíveis para aproveitar todos os recursos da 5500bet.",
         },
       ],
       cardClass: classes.largeCard,

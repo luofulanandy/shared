@@ -15,15 +15,15 @@ const featuredGames = [
     title: "Roleta Relâmpago",
     img: imgs[0],
     image: imgs[0],
-    provider: "76k",
+    provider: "5500bet",
     rating: 5,
   },
   {
-    id: "Mega 76k",
-    title: "Mega 76k",
+    id: "Mega 5500bet",
+    title: "Mega 5500bet",
     img: imgs[1],
     image: imgs[1],
-    provider: "76k",
+    provider: "5500bet",
     rating: 4,
   },
   {
@@ -31,7 +31,7 @@ const featuredGames = [
     title: "Caça-Níquel do Dragão",
     img: imgs[2],
     image: imgs[2],
-    provider: "76k",
+    provider: "5500bet",
     rating: 4,
   },
   {
@@ -39,7 +39,7 @@ const featuredGames = [
     title: "Bacará VIP",
     img: imgs[3],
     image: imgs[3],
-    provider: "76k",
+    provider: "5500bet",
     rating: 5,
   },
 ];
@@ -65,7 +65,7 @@ onMounted(() => {
     <!-- separator -->
     <!-- <section class="bg-secondary absolute w-[100vw] h-[70px] py-2">
       <h2 class="text-center text-black align-middle pt-1">
-        Entre para o time vencedor da 76k!
+        Entre para o time vencedor da 5500bet!
       </h2>
     </section> -->
 
@@ -87,7 +87,7 @@ onMounted(() => {
             <a
               href="#Sobre"
               rel="nofollow noopener noreferrer"
-              title="Comece agora no 76k"
+              title="Comece agora no 5500bet"
             >
               <Button variant="default"> COMECE AGORA </Button>
             </a>
@@ -106,7 +106,7 @@ onMounted(() => {
       <!-- <div class="my-12 video-container">
         <h2 class="text-center text-2xl text-yellow-300">Junte-se agora!</h2>
         <video class="w-2/3 h-full mx-auto my-4" controls>
-          <source src="../../public/76k.mp4" type="video/mp4" />
+          <source src="../../public/5500bet.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
       </div> -->
@@ -118,12 +118,12 @@ onMounted(() => {
           <div class="flex justify-center align-items-center py-5">
             <img
               class="w-[100px] h-[100px]"
-              src="/logo/76k.png"
-              alt="Novo logo da 76k"
+              src="/logo/5500bet.png"
+              alt="Novo logo da 5500bet"
             />
             <div class="ms-3">
               <h2 class="text-yellow-300 text-xl mb-2">
-                Entrar na Plataforma Online 76k
+                Entrar na Plataforma Online 5500bet
               </h2>
               <div
                 class="flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-4"
@@ -147,13 +147,13 @@ onMounted(() => {
       </div>
       <!-- videos -->
       <!-- <div class="flex flex-col items-center mt-6">
-        <h2>Vídeos de demonstração da 76k</h2>
+        <h2>Vídeos de demonstração da 5500bet</h2>
         <div class="flex flex-col sm:flex-row gap-2">
           <video controls preload="metadata" class="w-[500px] h-[500px]">
-            <source src="/video/76k-jogo.mp4" type="video/mp4" />
+            <source src="/video/5500bet-jogo.mp4" type="video/mp4" />
           </video>
           <video controls preload="metadata" class="w-[500px] h-[500px]">
-            <source src="/video/76k-jogo2.mp4" type="video/mp4" />
+            <source src="/video/5500bet-jogo2.mp4" type="video/mp4" />
           </video>
         </div>
       </div> -->

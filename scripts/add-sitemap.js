@@ -51,9 +51,9 @@ for (const match of routeMatches) {
 const publicRoutes = routes
   .filter((r) => r.meta && r.meta.showNav)
   .map((r) => {
-    // Apply the same "76k-" prefix logic as in the router
+    // Apply the same "5500bet-" prefix logic as in the router
     if (r.path === "/") return r.path;
-    return "/76k-" + r.path.substring(1);
+    return "/5500bet-" + r.path.substring(1);
   });
 
 // Check if we have any routes to add

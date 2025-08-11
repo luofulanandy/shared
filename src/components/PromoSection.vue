@@ -29,7 +29,7 @@ const title = props.text.title;
             v-if="!textOnly"
             href="#Registrar"
             rel="nofollow noopener"
-            title="Cadastre-se no 76k"
+            title="Cadastre-se no 5500bet"
             class="mx-auto"
           >
             <Button
@@ -50,9 +50,9 @@ const title = props.text.title;
             href="#"
             target="_blank"
             class="w-[280px] h-[280px] sm:w-[400px] sm:h-[400px] lg:w-[480px] lg:h-[480px]"
-            title="Ver detalhes do 76k"
+            title="Ver detalhes do 5500bet"
           >
-            <img src="/logo/76k.png" alt="Logo 76k" class="hero-logo" />
+            <img src="/logo/5500bet.png" alt="Logo 5500bet" class="hero-logo" />
           </a>
         </div>
       </div>

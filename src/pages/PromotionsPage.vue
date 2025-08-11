@@ -19,12 +19,12 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Promoções Especiais 76k: Tarefas e Competições Ativas",
+    title: "Promoções Especiais 5500bet: Tarefas e Competições Ativas",
   },
   howToStartSteps: [
     {
       title: "Identifique a Missão Perfeita para Seu Perfil",
-      desc: "Navegue pela seleção da 76k e encontre tarefas que se adequam ao seu estilo. Existem alternativas para novatos e veteranos, com metas definidas e prêmios concretos.",
+      desc: "Navegue pela seleção da 5500bet e encontre tarefas que se adequam ao seu estilo. Existem alternativas para novatos e veteranos, com metas definidas e prêmios concretos.",
     },
     {
       title: "Configure Seu Limite de Apostas",
@@ -48,21 +48,21 @@ const data = {
     },
     {
       title: "Prepare-se para Conquistas Significativas",
-      desc: "Com diretrizes transparentes e missões evolutivas na 76k, você aproveita melhor cada fase e controla novas possibilidades.",
+      desc: "Com diretrizes transparentes e missões evolutivas na 5500bet, você aproveita melhor cada fase e controla novas possibilidades.",
     },
   ],
   cards: [
     {
       title:
-        "Explore Novas Fronteiras: Jornadas Estratégicas na 76k",
-      desc: `Integre-se à comunidade da 76k e descubra vivências inesquecíveis com prêmios autênticos. Eventos dinâmicos, cenários cativantes e recompensas valiosas convertem cada missão em possibilidades memoráveis. Com plataformas atuais e conteúdos para todos os perfis, sua trajetória progride com excitação e resultados concretos.`,
+        "Explore Novas Fronteiras: Jornadas Estratégicas na 5500bet",
+      desc: `Integre-se à comunidade da 5500bet e descubra vivências inesquecíveis com prêmios autênticos. Eventos dinâmicos, cenários cativantes e recompensas valiosas convertem cada missão em possibilidades memoráveis. Com plataformas atuais e conteúdos para todos os perfis, sua trajetória progride com excitação e resultados concretos.`,
     },
   ],
   promoCards: [
     {
       emoji: "🎯",
       title:
-        "Tarefas Estratégicas e Prêmios que Compensam na 76k",
+        "Tarefas Estratégicas e Prêmios que Compensam na 5500bet",
       desc: `Aproveite promoções inteligentes com diretrizes transparentes e excelentes chances de vitória. Una estratégia e entretenimento em ambientes envolventes, desenvolva suas competências e libere bônus exclusivos enquanto disputa com outros usuários. Tudo com proteção e assistência em português.`,
       button: "Inicie Hoje Suas Missões Estratégicas",
     },
@@ -80,7 +80,7 @@ const data = {
 
       <!-- Grid Container  -->
       <h2 class="text-3xl font-bold mb-8 text-center text-primary">
-        Jogue na 76k
+        Jogue na 5500bet
       </h2>
       <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
         <GameCardList :list="list" @onClick="handleCardAction" />

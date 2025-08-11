@@ -131,13 +131,13 @@ const data = {
   list: [
     {
       emoji: "📱",
-      title: "Tenha o App 76k e Aposte de Qualquer Lugar",
+      title: "Tenha o App 5500bet e Aposte de Qualquer Lugar",
       desc: `Baixe o app oficial para jogar slots, roleta e apostas esportivas direto no celular. Plataforma leve, atualizações regulares e suporte em português para apostar com facilidade.`,
     },
     {
       emoji: "⚡",
       title: "Instalação Fácil e Rápida",
-      desc: `Finalize a configuração em poucos minutos e comece a usar todas as funções do 76k. Pronto para apostar em instantes.`,
+      desc: `Finalize a configuração em poucos minutos e comece a usar todas as funções do 5500bet. Pronto para apostar em instantes.`,
     },
     {
       emoji: "🎮",
@@ -163,7 +163,7 @@ const data = {
   cards: [
     {
       title: "Instale e Comece a Jogar em Poucos Minutos",
-      desc: "Siga o passo a passo, finalize a instalação e acesse sua conta para aproveitar todos os recursos do app 76k.",
+      desc: "Siga o passo a passo, finalize a instalação e acesse sua conta para aproveitar todos os recursos do app 5500bet.",
     },
     {
       title: "Compatível com Android e iOS",
@@ -175,7 +175,7 @@ const data = {
     },
     {
       title: "Baixe Agora e Experimente",
-      desc: "Faça o download, instale e entre no app 76k para apostar com bônus ativos e suporte em português 24h.",
+      desc: "Faça o download, instale e entre no app 5500bet para apostar com bônus ativos e suporte em português 24h.",
     },
   ],
 };
@@ -192,10 +192,10 @@ const iosSections = [
       <strong class="font-medium">"Confiar"</strong>.
       <br /><br />
       <span class="text-sm ">
-      Se o app 76k estiver disponível na App Store, basta procurar por "76k" e instalar diretamente por lá.
+      Se o app 5500bet estiver disponível na App Store, basta procurar por "5500bet" e instalar diretamente por lá.
       </span>`,
     downloadLink: "",
-    downloadText: "Baixe o App 76k Agora",
+    downloadText: "Baixe o App 5500bet Agora",
   },
 ];
 </script>

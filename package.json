@@ -9,7 +9,15 @@
     "preBuild": "node ./scripts/add-sitemap.js && git add . && git commit -m prepare",
     "build": "vite-ssg build",
     "build-test": "vite-ssg build --mode ssg",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "add-sitemap": "node ./scripts/add-sitemap.js",
+    "cpy-banner": "node ./scripts/cpy-banner.js",
+    "cpy-img": "node ./scripts/cpy-img.js",
+    "cpy-logo": "node ./scripts/cpy-logo.js",
+    "shuffle-img": "node ./scripts/shuffle-img.js",
+    "replace-word": "node ./scripts/replace-word.js",
+    "new-bch": "node ./scripts/new-bch.js",
+    "remove-gtag": "node ./scripts/remove-gtag.js"
   },
   "dependencies": {
     "@headlessui/vue": "^1.7.23",

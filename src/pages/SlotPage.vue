@@ -19,11 +19,11 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Vantagens Únicas da 76k",
+    title: "Vantagens Únicas da 5500bet",
     heroImg: "/banner/img (1).jpg", // unchanged, not text content
   },
   gridSection: {
-    title: "Diversão Sem Fim na 76k",
+    title: "Diversão Sem Fim na 5500bet",
   },
   howToStartSteps: [
     {
@@ -58,7 +58,7 @@ const data = {
   cards: [
     {
       title: "Slots Incríveis e Desafios Envolventes",
-      desc: `Mergulhe em jogos variados, repletos de recursos exclusivos e prêmios reais. Participe de eventos semanais, aproveite bônus e viva grandes emoções na 76k.`,
+      desc: `Mergulhe em jogos variados, repletos de recursos exclusivos e prêmios reais. Participe de eventos semanais, aproveite bônus e viva grandes emoções na 5500bet.`,
     },
   ],
   promoCards: [

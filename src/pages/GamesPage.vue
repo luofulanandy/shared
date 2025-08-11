@@ -19,10 +19,10 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Principais Novidades 76k: Desafios, Prêmios e Atualizações",
+    title: "Principais Novidades 5500bet: Desafios, Prêmios e Atualizações",
   },
   gridSection: {
-    title: "Diversão Sem Fim: Descubra Tudo na 76k Hoje",
+    title: "Diversão Sem Fim: Descubra Tudo na 5500bet Hoje",
   },
   howToStartSteps: [
     {
@@ -56,12 +56,12 @@ const data = {
   ],
   cards: [
     {
-      title: "Novos Desafios e Recompensas Incríveis na 76k",
+      title: "Novos Desafios e Recompensas Incríveis na 5500bet",
       desc: `Descubra conteúdos atualizados, prêmios especiais e ambientes envolventes que estimulam seu crescimento jogando. Eventos, bônus e tecnologias avançadas oferecem diversão e chances reais de vencer.`,
     },
     {
       title: "Tecnologia Avançada para Sua Vantagem",
-      desc: "A 76k oferece funcionalidades modernas para uma experiência única e personalizada. Interfaces inovadoras e recursos inteligentes garantem fluidez e conforto.",
+      desc: "A 5500bet oferece funcionalidades modernas para uma experiência única e personalizada. Interfaces inovadoras e recursos inteligentes garantem fluidez e conforto.",
     },
     {
       title: "Comunidade Vibrante: Progresso e Conquistas",

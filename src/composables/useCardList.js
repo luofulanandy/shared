@@ -13,7 +13,7 @@ export function useCardList({ startIdx = 0, count = 10 } = {}) {
       // case 0:
       //   return "";
       default:
-        return `76k card ${index + 1} ${route.path.replace("/", "")}`;
+        return `5500bet card ${index + 1} ${route.path.replace("/", "")}`;
     }
   };
   

@@ -77,7 +77,7 @@ const mobileMenuOpen = ref(false);
           href="/"
           class="flex items-center text-primary font-bold transition-all duration-300 w-[50px] h-[50px]"
         >
-          <img src="/logo/76k.png" alt="Logo 76k" />
+          <img src="/logo/5500bet.png" alt="Logo 5500bet" />
         </a>
 
         <div
