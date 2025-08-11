@@ -76,7 +76,7 @@ const data = {
       <PromoSection :text="heroText" :textOnly="true" />
 
       <!-- Hero -->
-      <Hero imgUrl="/banner/banner-76k-1.jpg" />
+      <Hero imgUrl="/banner/banner-1.jpg" />
 
       <!-- Grid Container  -->
       <h2 class="text-3xl font-bold mb-8 text-center text-primary">

@@ -9,7 +9,7 @@ try {
     // Create branch
     execSync(`git branch ${branch}`, { stdio: "inherit" });
     // Custom commands
-    execSync(`node cpy-banner 3 ; node cpy-img.js 1 18 ; node cpy-logo ; node shuffle-imgs`, {
+    execSync(`node ./scripts/cpy-banner.js 3 ; node ./scripts/cpy-img.js 1 18 ; node ./scripts/shuffle-img.js`, {
       stdio: "inherit",
     });
   });

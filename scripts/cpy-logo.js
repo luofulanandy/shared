@@ -27,7 +27,7 @@ try {
   );
 
   if (imageFile) {
-    const publicImgDir = path.join(__dirname, "public", "logo");
+    const publicImgDir = path.join(__dirname, "..", "public", "logo");
     // Before copying the new logo, delete previous images in public/logo
     if (fs.existsSync(publicImgDir)) {
       const prevImgs = fs

@@ -21,7 +21,7 @@ const source =
   "G:\\.shortcut-targets-by-id\\1W6WWQZicZYAjXTc8N-dm_2tQhqZNoRhK\\SE美編網站圖檔\\3D卡通\\512x512"; // 共享
 
 const usedFolder = path.join(source, "使用過_Andy");
-const dest = path.join(__dirname, "public", "img");
+const dest = path.join(__dirname, "..", "public", "img");
 
 // Ensure the destination and used folders exist
 if (!fs.existsSync(dest)) fs.mkdirSync(dest, { recursive: true });

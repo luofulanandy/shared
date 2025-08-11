@@ -10,7 +10,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const source =
   "G:\\.shortcut-targets-by-id\\1W6WWQZicZYAjXTc8N-dm_2tQhqZNoRhK\\SE美編網站圖檔\\3D卡通\\1920x1080";
 const usedFolder = path.join(source, "使用過_Andy");
-const dest = path.join(__dirname, "public", "banner");
+const dest = path.join(__dirname, "..", "public", "banner");
 
 // Ensure the destination and used folders exist
 if (!fs.existsSync(dest)) fs.mkdirSync(dest, { recursive: true });
@@ -68,7 +68,7 @@ function renameAndConvertToJpg(src, dest, files) {
   for (const file of files) {
     const srcPath = path.join(src, file);
     if (fs.lstatSync(srcPath).isFile()) {
-      const newFileName = `banner-${keyword}-${counter}.jpg`;
+      const newFileName = `banner-${counter}.jpg`;
       const destPath = path.join(dest, newFileName);
 
       // Convert to JPG using sharp
