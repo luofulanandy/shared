@@ -7,6 +7,7 @@ const props = defineProps<{
     desc: string;
   };
   textOnly?: boolean;
+  imgUrl?: string;
 }>();
 const title = props.text.title;
 </script>
@@ -51,11 +52,7 @@ const title = props.text.title;
             class="w-[280px] h-[280px] sm:w-[400px] sm:h-[400px] lg:w-[480px] lg:h-[480px]"
             title="Ver detalhes do 76k"
           >
-            <img
-              src="/logo/76k.png"
-              alt="Logo 76k"
-              class="hero-logo w-full h-full object-contain"
-            />
+            <img src="/logo/76k.png" alt="Logo 76k" class="hero-logo" />
           </a>
         </div>
       </div>

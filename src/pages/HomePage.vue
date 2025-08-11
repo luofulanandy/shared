@@ -1,21 +1,12 @@
 ﻿<script setup lang="ts">
-import PromoSection from "../components/PromoSection.vue";
-import PromotionCards from "@/components/PromotionCards.vue";
-import TermsAndConditions from "@/components/TermsAndConditions.vue";
-import ImgCard from "@/components/ImgCard.vue";
-import HowToStart from "@/components/HowToStart.vue";
-import VipSection from "@/components/variants/VipSection.vue";
-import GamesSection from "@/components/variants/GamesSection.vue";
-import { gamesSection } from "../data.js";
-import { UserPlus, ClipboardEdit, Gift } from "lucide-vue-next";
-import imgs from "../../public/img";
-import { onMounted, ref } from "vue";
-import { text, promotionCards } from "../data.js";
-import { useRouteBasedText } from "../composables/useRouteBasedText.js";
-import Button from "../components/ui/button/Button.vue";
-import LegalSections from "@/components/LegalSections.vue";
-import SupportAndPromos from "@/components/SupportAndPromos.vue";
 import H2Section from "@/components/H2Section.vue";
+import LegalSections from "@/components/LegalSections.vue";
+import PromotionCards from "@/components/PromotionCards.vue";
+import { onMounted } from "vue";
+import PromoSection from "../components/PromoSection.vue";
+import Button from "../components/ui/button/Button.vue";
+import { useRouteBasedText } from "../composables/useRouteBasedText.js";
+import { promotionCards } from "../data.js";
 // Featured games for the highlight section
 /* 
 const featuredGames = [
