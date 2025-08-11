@@ -1,6 +1,6 @@
 {
   "name": "vue-landing-page",
-  "description": "Vue landing page template using Vue, Vue + TypeScript + Tailwind CSS.",
+  "description": "Vue landing page",
   "version": "0.1.1",
   "type": "module",
   "scripts": {
@@ -17,7 +17,8 @@
     "shuffle-img": "node ./scripts/shuffle-img.js",
     "replace-word": "node ./scripts/replace-word.js",
     "new-bch": "node ./scripts/new-bch.js",
-    "remove-gtag": "node ./scripts/remove-gtag.js"
+    "remove-gtag": "node ./scripts/remove-gtag.js",
+    "test": "pnpm --filter @luofulan/shared-scripts test"
   },
   "dependencies": {
     "@headlessui/vue": "^1.7.23",

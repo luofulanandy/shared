@@ -1,5 +1,5 @@
-export const keyword = "5500bet";
 export const domain = "5500bet.co"
+export const keyword = "5500bet";
 
 export const routeTextMap = {
   "/": {
