@@ -1,14 +1,28 @@
-export const domain = "5500bet.co"
+export const domain = "5500bet.co";
 export const keyword = "5500bet";
+// SEO 要求, 每個路徑都加入 / 後綴
+const addTrailingSlashToRoutes = (routes) => {
+  const newRoutes = {};
+  for (const path in routes) {
+    let newPath = path;
+    if (!newPath.endsWith("/")) {
+      newPath = newPath + "/";
+    }
+    newRoutes[newPath] = routes[path];
+  }
+  return newRoutes;
+};
 
-export const routeTextMap = {
+export const routeTextMap = addTrailingSlashToRoutes({
   "/": {
     meta: {
       title: "5500bet Oficial | Entre, Jogue e Saque com Pix Instantâneo",
-      description: "Ganhe bônus, jogue slots e aposte ao vivo no 5500bet! Plataforma confiável, giros grátis, odds turbinadas e saques imediatos. Cadastre-se agora!",
+      description:
+        "Ganhe bônus, jogue slots e aposte ao vivo no 5500bet! Plataforma confiável, giros grátis, odds turbinadas e saques imediatos. Cadastre-se agora!",
     },
     h1: {
-      title: "Conheça o 5500bet: Cassino Online com Pix Rápido e Bônus de Verdade",
+      title:
+        "Conheça o 5500bet: Cassino Online com Pix Rápido e Bônus de Verdade",
       desc: "Se você procura uma casa de apostas que valorize seu tempo e seu jogo, o 5500bet é a escolha certa. Criado para jogadores brasileiros, o site oferece tudo o que você precisa para apostar com segurança e emoção.<br/><br/>São centenas de jogos: desde slots com giros grátis, até cassino ao vivo com dealers reais. E se você é fã de esportes, vai adorar o sistema de apostas ao vivo com odds atualizadas em tempo real.<br/><br/>• Além disso, o 5500bet conta com:<br/><br/>• Bônus de boas-vindas generoso<br/>• Depósitos e saques via Pix em minutos<br/>• Promoções semanais exclusivas<br/>• Suporte 24h em português<br/><br/>A navegação é simples e rápida, com interface leve tanto no computador quanto no celular. Tudo pensado para facilitar a sua vida e aumentar suas chances de vitória.<br/><br/>Crie sua conta hoje mesmo e comece com um bônus exclusivo. No 5500bet, você joga, se diverte e ainda tem a chance de transformar seus palpites em prêmios reais.",
     },
     h2: [
@@ -29,27 +43,32 @@ export const routeTextMap = {
   "/promocoes": {
     meta: {
       title: "5500bet Promoções: Ofertas Especiais para Jogadores Brasileiros",
-      description: "Aproveite as promoções da 5500bet! Bônus exclusivos, apostas grátis, cashbacks e giros toda semana. Participe e jogue com vantagens reais hoje.",
+      description:
+        "Aproveite as promoções da 5500bet! Bônus exclusivos, apostas grátis, cashbacks e giros toda semana. Participe e jogue com vantagens reais hoje.",
     },
     h1: {
-      title: "5500bet Promoções: Bônus, Cashback e Ofertas Exclusivas Para Você",
+      title:
+        "5500bet Promoções: Bônus, Cashback e Ofertas Exclusivas Para Você",
       desc: "Na página de promoções da 5500bet, você encontra as melhores oportunidades para aumentar suas chances de ganhar. Seja novo ou jogador frequente, aqui as vantagens são reais: bônus de boas-vindas, giros grátis, cashback diário e ofertas personalizadas estão sempre disponíveis.<br/><br/>Ao se cadastrar, você já garante um bônus inicial que pode ser usado em slots, roleta, blackjack ou apostas esportivas ao vivo. E se você já é cliente, aproveite as promoções semanais, com recargas turbinadas, giros grátis e até Pix com valor dobrado em campanhas relâmpago.<br/><br/>Todos os benefícios são pensados para valorizar sua fidelidade. A plataforma também oferece programas VIP com recompensas progressivas, promoções sazonais temáticas, e eventos com prêmios em dinheiro e brindes físicos.<br/><br/>Com atualizações constantes, a 5500bet se destaca por oferecer promoções transparentes e acessíveis, sem letras miúdas ou burocracias. Além disso, todos os bônus vêm com instruções claras sobre como utilizar e sacar os ganhos, sempre respeitando a legislação brasileira de jogos online.<br/><br/>Acesse agora e descubra qual promoção está ativa hoje. Jogue com inteligência, aproveite os bônus e transforme cada aposta em uma nova chance de vitória.",
     },
   },
   "/slots": {
     meta: {
       title: "5500bet Slots | Bônus, Giros Grátis e Prêmios em Dinheiro",
-      description: "Aposte nos caça-níqueis da 5500bet! Ganhe bônus no cadastro, giros grátis e saque seus prêmios via Pix. Slots populares e jackpots todos os dias!",
+      description:
+        "Aposte nos caça-níqueis da 5500bet! Ganhe bônus no cadastro, giros grátis e saque seus prêmios via Pix. Slots populares e jackpots todos os dias!",
     },
     h1: {
-      title: "5500bet Slots: Jogue Seus Caça-Níqueis Favoritos com Giros Grátis e Premiação Real",
+      title:
+        "5500bet Slots: Jogue Seus Caça-Níqueis Favoritos com Giros Grátis e Premiação Real",
       desc: "Chegou a hora de girar e ganhar! A 5500bet Slots oferece uma seleção incrível de caça-níqueis online para todos os estilos de jogador. Dos clássicos aos lançamentos mais quentes, aqui você encontra tudo: temas envolventes, sons imersivos e rodadas cheias de emoção.<br/><br/>Ao se cadastrar, você já começa com bônus de boas-vindas e pode ativar giros grátis em slots selecionados. E o melhor? Seus ganhos podem ser sacados via Pix instantâneo, sem complicação.<br/><br/>A 5500bet traz:<br/><br/>🎰 Slots com jackpots diários<br/>💰 Cashback para quem joga com frequência<br/>🎁 Bônus exclusivos de recarga para slots<br/>📱 Acesso fácil via app ou navegador móvel<br/><br/>E se bater qualquer dúvida, o suporte em português está online 24h pra te ajudar. Aqui, sua diversão é levada a sério — com jogos auditados, alta taxa de retorno e promoções toda semana.<br/><br/>Não importa se você busca sorte ou estratégia. Na 5500bet, cada giro pode mudar seu jogo. Experimente agora os melhores slots do Brasil e sinta a adrenalina de ganhar de verdade!",
     },
   },
   "/jogos": {
     meta: {
       title: "5500bet Jogos | Cassino Online com Slots, Mesa e Ao Vivo",
-      description: "Explore os jogos da 5500bet: caça-níqueis, roleta, blackjack, poker e apostas ao vivo. Plataforma confiável, bônus ativo e saques via Pix.",
+      description:
+        "Explore os jogos da 5500bet: caça-níqueis, roleta, blackjack, poker e apostas ao vivo. Plataforma confiável, bônus ativo e saques via Pix.",
     },
     h1: {
       title: "5500bet Jogos: Tudo o Que Você Procura para Apostar com Emoção",
@@ -59,10 +78,12 @@ export const routeTextMap = {
   "/baixar": {
     meta: {
       title: "Baixar 5500bet | App Oficial de Cassino e Apostas no Celular",
-      description: "Baixe o app da 5500bet e jogue onde quiser: slots, apostas ao vivo, roleta e muito mais. Aplicativo leve, seguro e com bônus exclusivo para mobile.",
+      description:
+        "Baixe o app da 5500bet e jogue onde quiser: slots, apostas ao vivo, roleta e muito mais. Aplicativo leve, seguro e com bônus exclusivo para mobile.",
     },
     h1: {
-      title: "Baixe Agora o App 5500bet e Jogue Slots, Apostas e Cassino com Bônus Instantâneo",
+      title:
+        "Baixe Agora o App 5500bet e Jogue Slots, Apostas e Cassino com Bônus Instantâneo",
       desc: "Chega de esperar! O app 5500bet já está disponível para download e vem com bônus exclusivo para quem joga no celular. Baixe grátis, instale e comece a rodar os slots mais premiados da plataforma.<br/><br/>Com o app 5500bet, você pode:<br/><br/>🔥 Apostar ao vivo em esportes<br/>🎰 Girar slots com giros grátis<br/>💸 Sacar via Pix direto do app<br/>🎁 Ativar bônus especiais mobile<br/><br/>Tudo isso em um aplicativo leve, seguro e 100% otimizado para seu celular Android ou iOS. Prefere instalar via APK? O download é simples e vem direto do site oficial.<br/><br/>E mais: o app é atualizado com frequência, garantindo novos jogos, promoções e performance de alto nível. Não perca tempo navegando em navegadores lentos — baixe o 5500bet agora e jogue com liberdade total.<br/><br/>Baixe, jogue e ganhe. Com o app 5500bet, o cassino vai com você no bolso!",
     },
     h2: [
@@ -75,10 +96,12 @@ export const routeTextMap = {
   "/sobre": {
     meta: {
       title: "Sobre a 5500bet | Diversão, Prêmios e Confiança em Um Só Lugar",
-      description: "A 5500bet é mais que um cassino. É uma plataforma onde você joga com segurança, ganha bônus e aposta em tempo real com suporte em português.",
+      description:
+        "A 5500bet é mais que um cassino. É uma plataforma onde você joga com segurança, ganha bônus e aposta em tempo real com suporte em português.",
     },
     h1: {
-      title: "Sobre a 5500bet: Plataforma Completa de Cassino Online e Apostas no Brasil",
+      title:
+        "Sobre a 5500bet: Plataforma Completa de Cassino Online e Apostas no Brasil",
       desc: "A 5500bet é uma plataforma digital focada em oferecer uma experiência completa e segura no universo dos jogos de azar online. Com uma ampla variedade de opções, incluindo slots com bônus, cassino ao vivo com crupiês reais, apostas esportivas em tempo real e promoções diárias, a 5500bet se consolidou como uma das marcas mais confiáveis entre os apostadores brasileiros.<br/><br/>A empresa opera com tecnologia de ponta e altos padrões de segurança digital, garantindo transações rápidas e protegidas, além de pagamentos via Pix com saque instantâneo. O ambiente de jogo é licenciado, auditado regularmente e oferece suporte ao cliente 24h por dia, 7 dias por semana, totalmente em português.<br/><br/>A 5500bet também investe em responsabilidade no jogo, oferecendo ferramentas de controle de apostas e limites personalizados para seus usuários. Além disso, todos os novos jogadores recebem bônus de boas-vindas e podem participar de um programa VIP com benefícios exclusivos.<br/><br/>Com foco em inovação, confiança e transparência, a missão da 5500bet é oferecer um espaço onde o entretenimento se alia à segurança e à praticidade. Se você busca uma plataforma confiável, moderna e repleta de oportunidades, a 5500bet é o lugar ideal para começar.",
     },
     h2: [
@@ -91,7 +114,8 @@ export const routeTextMap = {
   "/registrar": {
     meta: {
       title: "Registrar 5500bet | Bônus no Cadastro e Jogo Liberado na Hora",
-      description: "Registre-se grátis na 5500bet, ganhe bônus e jogue slots, roleta e apostas ao vivo. Cassino online rápido, confiável e com suporte em português.",
+      description:
+        "Registre-se grátis na 5500bet, ganhe bônus e jogue slots, roleta e apostas ao vivo. Cassino online rápido, confiável e com suporte em português.",
     },
     h1: {
       title: "Registrar 5500bet: Comece Agora a Jogar e Ganhar com Bônus e Pix",
@@ -99,7 +123,8 @@ export const routeTextMap = {
     },
     h2: [
       {
-        title: "Procedimento Detalhado para Criar Sua Conta na Plataforma 5500bet",
+        title:
+          "Procedimento Detalhado para Criar Sua Conta na Plataforma 5500bet",
         desc: "Inscreva-se em minutos e inicie sua jornada com os melhores títulos disponíveis. Aproveite ofertas exclusivas para novos membros e conte com assistência especializada em cada etapa do processo de registro.",
       },
     ],
@@ -107,10 +132,12 @@ export const routeTextMap = {
   "/suporte": {
     meta: {
       title: "5500bet Suporte | Atendimento Rápido e 100% em Português",
-      description: "Acesse o suporte da 5500bet: ajuda via chat, e-mail ou WhatsApp. Tire dúvidas sobre cadastro, pagamentos, apostas e mais. Atendimento 24h.",
+      description:
+        "Acesse o suporte da 5500bet: ajuda via chat, e-mail ou WhatsApp. Tire dúvidas sobre cadastro, pagamentos, apostas e mais. Atendimento 24h.",
     },
     h1: {
-      title: "5500bet Suporte: Fale com a Gente Quando Precisar, 24 Horas por Dia",
+      title:
+        "5500bet Suporte: Fale com a Gente Quando Precisar, 24 Horas por Dia",
       desc: "Na 5500bet, você nunca está sozinho. Se precisar de ajuda, nosso time de suporte está disponível 24h, pronto pra tirar qualquer dúvida ou resolver qualquer problema — do jeito que você merece: rápido, simples e em português.<br/><br/>Está com problemas para:<br/><br/>• Fazer login?<br/>• Ativar seu bônus?<br/>• Apostar ao vivo ou sacar via Pix?<br/><br/>Relaxa, a gente resolve! É só entrar em contato por:<br/><br/>📲 WhatsApp oficial da 5500bet<br/>💬 Chat online direto no site<br/>📧 E-mail com retorno em tempo recorde<br/><br/>Além disso, temos uma página de perguntas frequentes (FAQ) sempre atualizada, com as respostas para as dúvidas mais comuns dos jogadores.<br/><br/>Seja você novo na plataforma ou apostador experiente, nosso suporte é preparado para te ajudar com tudo: cadastro, apostas, slots, bônus e promoções. E o melhor? Atendimento 100% humano e sem robô enrolando.",
     },
     h2: [
@@ -123,11 +150,13 @@ export const routeTextMap = {
   "/login": {
     meta: {
       title: "5500bet Login | Entrar e Jogar Slots, Cassino e Esportes Ao Vivo",
-      description: "Clique para fazer login na 5500bet e tenha acesso instantâneo aos jogos, promoções, bônus e apostas. Entrar é fácil, rápido e 100% seguro.",
+      description:
+        "Clique para fazer login na 5500bet e tenha acesso instantâneo aos jogos, promoções, bônus e apostas. Entrar é fácil, rápido e 100% seguro.",
     },
     h1: {
-      title: "5500bet Login: Entre na Sua Conta e Continue sua Sorte com um Clique",
-      desc: "Volte agora mesmo para os seus jogos favoritos! Com o login 5500bet, você acessa tudo em segundos: cassino ao vivo, slots com giros grátis, apostas esportivas, promoções, bônus e muito mais.<br/><br/>✅ Entrar com e-mail ou celular<br/>✅ Recuperação de senha simples<br/>✅ Login 100% seguro<br/>✅ Suporte em tempo real 24h<br/><br/>Perdeu o acesso? Clique em \"Esqueci minha senha\" ou fale com a gente pelo WhatsApp ou chat online. Tudo foi feito pra você entrar, jogar e ganhar — sem complicações.<br/><br/>Se ainda não tem conta, registre-se agora mesmo e aproveite os bônus exclusivos para novos jogadores!",
+      title:
+        "5500bet Login: Entre na Sua Conta e Continue sua Sorte com um Clique",
+      desc: 'Volte agora mesmo para os seus jogos favoritos! Com o login 5500bet, você acessa tudo em segundos: cassino ao vivo, slots com giros grátis, apostas esportivas, promoções, bônus e muito mais.<br/><br/>✅ Entrar com e-mail ou celular<br/>✅ Recuperação de senha simples<br/>✅ Login 100% seguro<br/>✅ Suporte em tempo real 24h<br/><br/>Perdeu o acesso? Clique em "Esqueci minha senha" ou fale com a gente pelo WhatsApp ou chat online. Tudo foi feito pra você entrar, jogar e ganhar — sem complicações.<br/><br/>Se ainda não tem conta, registre-se agora mesmo e aproveite os bônus exclusivos para novos jogadores!',
     },
     h2: [
       {
@@ -136,7 +165,8 @@ export const routeTextMap = {
       },
     ],
   },
-};
+});
+
 export const text = {
   featuredGames: [
     {
@@ -336,7 +366,8 @@ export const promotionCards = [
   },
   {
     emoji: "🌟",
-    title: "Programa VIP: benefícios exclusivos, bônus extras e suporte prioritário",
+    title:
+      "Programa VIP: benefícios exclusivos, bônus extras e suporte prioritário",
     desc: "Acesse vantagens premium, atendimento com prioridade e promoções sob medida. Uma experiência de alto nível para quem busca vantagens concretas do início ao fim.",
   },
   {
