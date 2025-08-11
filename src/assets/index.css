@@ -20,7 +20,7 @@ h2 {
 /* *=========== Casino theme =========== */
 @layer base {
   :root {
-    --background: #000000;
+    --background: #16213E;
     --foreground: #f3f3f3;
 
     --card: var(--background);

@@ -7,24 +7,15 @@
         :key="title"
         class="shadow-md px-6 py-5 mb-6"
       >
-        <CardHeader>
-          <div class="flex items-start gap-4">
-            <div class="flex flex-col text-left">
-              <CardTitle class="py-4">
-                {{ emoji }}
-                {{ title }}</CardTitle
-              >
-              <p>{{ desc }}</p>
-            </div>
+        <div class="flex items-start gap-4">
+          <div class="flex flex-col text-left">
+            <CardTitle class="py-4">
+              {{ emoji }}
+              {{ title }}</CardTitle
+            >
+            <p>{{ desc }}</p>
           </div>
-        </CardHeader>
-        <CardContent>
-          <Button
-            class="mt-4 self-start bg-primary text-white font-semibold py-2 px-4 rounded-md hover:bg-primary-700 transition"
-          >
-            Saiba Mais
-          </Button>
-        </CardContent>
+        </div>
       </Card>
     </div>
 

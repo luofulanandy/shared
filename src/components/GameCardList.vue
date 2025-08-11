@@ -28,7 +28,7 @@
         class="inline-block mt-auto text-white font-semibold py-1 px-2 rounded shadow hover:brightness-110 transition-colors duration-200 text-center text-xs"
         @click="$emit('onClick', index)"
       >
-        Saiba Mais
+        {{ index % 2 === 0 ? btnText[0] : btnText[1] }}
       </Button>
     </div>
   </div>
@@ -42,4 +42,5 @@ defineProps({
   },
 });
 defineEmits(["onClick"]);
+const btnText = ["Saiba Mais", "Participar"];
 </script>

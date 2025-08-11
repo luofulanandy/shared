@@ -90,7 +90,7 @@ const data = {
         <h2 class="text-3xl font-bold mb-8 text-center text-primary">
           {{ data.gridSection.title }}
         </h2>
-        <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-6 lg:mx-[70px]">
           <GameCardList :list="list" @onClick="handleCardAction" />
         </div>
         <!-- Replace the promo cards section with the new component -->
