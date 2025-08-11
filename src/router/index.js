@@ -29,7 +29,7 @@ export const routes = [
   //   component: ProductPage,
   // },
   {
-    path: "/promocoes",
+    path: "/promocoes/",
     name: "Promoções",
     meta: {
       showNav: true,
@@ -37,7 +37,7 @@ export const routes = [
     component: PromotionsPage,
   },
   {
-    path: "/slots",
+    path: "/slots/",
     name: "Slots",
     meta: {
       showNav: true,
@@ -45,7 +45,7 @@ export const routes = [
     component: SlotPage,
   },
   {
-    path: "/jogos",
+    path: "/jogos/",
     name: "Jogos",
     meta: {
       showNav: true,
@@ -53,7 +53,7 @@ export const routes = [
     component: GamesPage,
   },
   {
-    path: "/baixar",
+    path: "/baixar/",
     name: "Baixar",
     meta: {
       showNav: true,
@@ -62,7 +62,7 @@ export const routes = [
     component: DownloadPage,
   },
   {
-    path: "/sobre",
+    path: "/sobre/",
     name: "Sobre",
     meta: {
       showNav: true,
@@ -71,7 +71,7 @@ export const routes = [
     component: AboutPage,
   },
   {
-    path: "/registrar",
+    path: "/registrar/",
     name: "Registrar",
     meta: {
       showNav: true,
@@ -79,7 +79,7 @@ export const routes = [
     component: RegisterPage,
   },
   {
-    path: "/suporte",
+    path: "/suporte/",
     name: "Suporte",
     meta: {
       showNav: true,
@@ -87,7 +87,7 @@ export const routes = [
     component: SupportPage,
   },
   {
-    path: "/login",
+    path: "/login/",
     name: "Login",
     meta: {
       showNav: true,
