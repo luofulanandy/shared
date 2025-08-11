@@ -7,43 +7,7 @@ import PromoSection from "../components/PromoSection.vue";
 import Button from "../components/ui/button/Button.vue";
 import { useRouteBasedText } from "../composables/useRouteBasedText.js";
 import { promotionCards } from "../data.js";
-// Featured games for the highlight section
-/* 
-const featuredGames = [
-  {
-    id: "Roleta Relâmpago",
-    title: "Roleta Relâmpago",
-    img: imgs[0],
-    image: imgs[0],
-    provider: "5500bet",
-    rating: 5,
-  },
-  {
-    id: "Mega 5500bet",
-    title: "Mega 5500bet",
-    img: imgs[1],
-    image: imgs[1],
-    provider: "5500bet",
-    rating: 4,
-  },
-  {
-    id: "Caça-Níquel do Dragão",
-    title: "Caça-Níquel do Dragão",
-    img: imgs[2],
-    image: imgs[2],
-    provider: "5500bet",
-    rating: 4,
-  },
-  {
-    id: "Bacará VIP",
-    title: "Bacará VIP",
-    img: imgs[3],
-    image: imgs[3],
-    provider: "5500bet",
-    rating: 5,
-  },
-];
- */
+
 
 const randomizer = true ? true : false;
 const alignmentClass = randomizer ? "text-center" : "text-left";
