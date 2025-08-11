@@ -1,10 +1,10 @@
 import fs from "fs";
 import path from "path";
-import sharp from "sharp"; // Use sharp for image conversion to PNG
+import sharp from "sharp";
 import { fileURLToPath } from "url";
 
 // ******************************
-// 取素材圖 (todo)
+// 取素材圖
 //
 // Usage examples:
 // node cpy-img.js 1 10        // Get images, name from 1 to 10
@@ -71,19 +71,6 @@ selectedImageFiles.forEach((imageFile) => {
   }
 });
 
-function getNextImageIndex(dest) {
-  const files = fs.readdirSync(dest);
-  let maxIndex = 0;
-  const regex = /^img-(\d+)\.jpg$/i;
-  for (const file of files) {
-    const match = file.match(regex);
-    if (match) {
-      const num = parseInt(match[1], 10);
-      if (num > maxIndex) maxIndex = num;
-    }
-  }
-  return maxIndex + 1;
-}
 
 function renameAndConvertToJpg(src, dest, files) {
   let counter = startIndex; // Use the starting index from command line
