@@ -9,8 +9,6 @@ import LoginPage from "../pages/LoginPage.vue";
 import SlotPage from "../pages/SlotPage.vue";
 import GamesPage from "../pages/GamesPage.vue";
 import SupportPage from "../pages/SupportPage.vue";
-import ServicesPage from "../pages/ServicesPage.vue";
-import { addAlt } from "../utils/global";
 import { routeTextMap } from "../data";
  
 // path用 ASCII 編碼  name用原文 顯示在Navbar用
