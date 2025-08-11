@@ -86,10 +86,6 @@ export const routeTextMap = {
         title: "Conheça Tudo Sobre a Plataforma 76k",
         desc: "A 76k é reconhecida nacionalmente em entretenimento online, trazendo slots, apostas e campanhas com máxima proteção. Nosso objetivo é garantir diversão responsável, atendimento em português e ajuda sempre disponível para todos.",
       },
-      {
-        title: "Compromisso e Futuro da Plataforma 76k",
-        desc: "Buscamos unir inovação, proteção e acessibilidade em um só ambiente. Nossa missão é criar experiências inesquecíveis, com tecnologia de ponta e oportunidades para todos. Acreditamos que jogar deve ser seguro, divertido e gratificante para todos os perfis.",
-      },
     ],
   },
   "/registrar": {
@@ -105,10 +101,6 @@ export const routeTextMap = {
       {
         title: "Procedimento Detalhado para Criar Sua Conta na Plataforma 76k",
         desc: "Inscreva-se em minutos e inicie sua jornada com os melhores títulos disponíveis. Aproveite ofertas exclusivas para novos membros e conte com assistência especializada em cada etapa do processo de registro.",
-      },
-      {
-        title: "Vantagens de se Cadastrar na Plataforma 76k",
-        desc: "Ao criar sua conta, você desbloqueia recursos premium, campanhas personalizadas e prioridade em eventos especiais. Tudo isso em um ambiente seguro, com ferramentas para personalizar sua experiência e aproveitar cada momento especial.",
       },
     ],
   },

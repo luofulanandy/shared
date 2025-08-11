@@ -1,5 +1,5 @@
 <template>
-  <div>
+  <div class="flex justify-center">
     <Card
       v-for="(promo, idx) in cards"
       :key="idx"

@@ -2,7 +2,6 @@
   <section>
     <PromoSection :text="heroText" :textOnly="true" />
     <H2Section :h2Section="h2Text[0]" />
-    <H2Section :h2Section="h2Text[1]" />
     <CardList :listData="data.listData" />
     <!-- <PromoCards v-if="data.promoCards" :cards="data.promoCards" /> -->
   </section>

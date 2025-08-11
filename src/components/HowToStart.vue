@@ -1,5 +1,5 @@
 <template>
-  <div class="box content rounded-xl py-6 my-12">
+  <div class="box content rounded-xl py-6">
     <ul v-if="variant !== 'bulletList'" class="flex flex-col md:flex-row justify-center items-stretch gap-4">
       <li v-for="(step, idx) in steps" :key="idx" class="flex-1">
         <div class="flex flex-col items-center p-4">

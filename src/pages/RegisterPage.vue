@@ -2,7 +2,6 @@
   <section>
     <PromoSection :text="heroText" :textOnly="true" />
     <H2Section :h2Section="h2Text[0]" />
-    <H2Section :h2Section="h2Text[1]" />
     <div class="flex flex-col justify-center items-center">
       <img
         :src="list[0].imgUrl"
