@@ -1,6 +1,4 @@
-<script setup>
-// No props needed
-</script>
+<script setup></script>
 
 <template>
   <div class="text-center">
