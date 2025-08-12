@@ -67,13 +67,6 @@ onMounted(() => {
       <PromotionCards :cards="promotionCards" />
       <!-- <FAQ :faqs="faqs" theme="dark" class="my-12" /> -->
       <!-- <AboutList :about="about" variant="V1-3" class="my-12" /> -->
-      <!-- <div class="my-12 video-container">
-        <h2 class="text-center text-2xl text-yellow-300">Junte-se agora!</h2>
-        <video class="w-2/3 h-full mx-auto my-4" controls>
-          <source src="../../public/5500bet.mp4" type="video/mp4" />
-          Your browser does not support the video tag.
-        </video>
-      </div> -->
 
       <LegalSections />
       <!-- Enter Platform -->
@@ -110,16 +103,12 @@ onMounted(() => {
         </div>
       </div>
       <!-- videos -->
-      <!-- <div class="flex flex-col items-center mt-6">
-        <h2>Vídeos de demonstração da 5500bet</h2>
-        <div class="flex flex-col sm:flex-row gap-2">
-          <video controls preload="metadata" class="w-[500px] h-[500px]">
-            <source src="/video/5500bet-jogo.mp4" type="video/mp4" />
-          </video>
-          <video controls preload="metadata" class="w-[500px] h-[500px]">
-            <source src="/video/5500bet-jogo2.mp4" type="video/mp4" />
-          </video>
-        </div>
+      <!-- <div class="my-12 video-container">
+        <h2 class="text-center text-2xl text-yellow-300">Junte-se agora!</h2>
+        <video class="w-2/3 h-full mx-auto my-4" controls>
+          <source src="../../public/video.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
       </div> -->
     </div>
   </section>
