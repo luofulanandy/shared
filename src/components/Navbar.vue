@@ -84,24 +84,28 @@ const mobileMenuOpen = ref(false);
     <div class="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8">
       <div class="relative flex h-16 items-center justify-between">
         <!-- Logo -->
-        <a
-          href="/"
-          class="flex items-center text-primary font-bold transition-all duration-300 w-[50px] h-[50px]"
-        >
-          <img src="/logo/5500bet.png" alt="Logo 5500bet" />
-        </a>
-
-        <div
-          class="absolute inset-y-0 left-[100px] flex items-center lg:hidden"
-        >
-          <!-- Mobile/Tablet menu button -->
-          <DisclosureButton
-            class="relative inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-gray-700 hover:text-white focus:ring-2 focus:ring-white focus:outline-hidden focus:ring-inset"
+        <div class="flex items-center">
+          <a
+            href="/"
+            class="flex items-center text-primary font-bold transition-all duration-300 w-[50px] h-[50px] z-10"
           >
-            <span class="sr-only">Open main menu</span>
-            <Menu v-if="!open" class="block size-6" aria-hidden="true" />
-            <X v-else class="block size-6" aria-hidden="true" />
-          </DisclosureButton>
+            <img
+              src="/logo/5500bet.png"
+              alt="Logo 5500bet"
+              class="w-full h-full object-contain"
+            />
+          </a>
+
+          <!-- Mobile/Tablet menu button -->
+          <div class="flex items-center lg:hidden ml-4">
+            <DisclosureButton
+              class="relative inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-gray-700 hover:text-white focus:ring-2 focus:ring-white focus:outline-hidden focus:ring-inset"
+            >
+              <span class="sr-only">Open main menu</span>
+              <Menu v-if="!open" class="block size-6" aria-hidden="true" />
+              <X v-else class="block size-6" aria-hidden="true" />
+            </DisclosureButton>
+          </div>
         </div>
         <!-- Center Navigation (Desktop)-->
         <div
