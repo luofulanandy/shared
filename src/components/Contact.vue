@@ -6,12 +6,12 @@ import { Card, CardContent } from "./ui/card";
 import { Input } from "./ui/input";
 import { Label } from "./ui/label";
 import {
-    Select,
-    SelectContent,
-    SelectGroup,
-    SelectItem,
-    SelectTrigger,
-    SelectValue,
+  Select,
+  SelectContent,
+  SelectGroup,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
 } from "./ui/select";
 import { Textarea } from "./ui/textarea";
 
@@ -33,7 +33,7 @@ const contactForm = reactive<ContactFormeProps>({
   message: "",
 });
 
-const invalidInputForm = ref<boolean>(false);
+const invalidInputForm = ref<boolean>(true);
 
 const handleSubmit = () => {
   const { firstName, lastName, email, subject, message } = contactForm;
@@ -62,7 +62,7 @@ const handleSubmit = () => {
       <Card class="bg-muted/60 dark:bg-card">
         <CardContent>
           <form @submit.prevent="handleSubmit" class="grid gap-4">
-            <div class="flex flex-col md:flex-row gap-8  pt-4">
+            <div class="flex flex-col md:flex-row gap-8 pt-4">
               <div class="flex flex-col w-full gap-1.5">
                 <Label for="first-name">First Name</Label>
                 <Input
@@ -104,11 +104,17 @@ const handleSubmit = () => {
                 </SelectTrigger>
                 <SelectContent>
                   <SelectGroup>
-                    <SelectItem value="Web Development">Web Development</SelectItem>
-                    <SelectItem value="Mobile Development">Mobile Development</SelectItem>
+                    <SelectItem value="Web Development"
+                      >Web Development</SelectItem
+                    >
+                    <SelectItem value="Mobile Development"
+                      >Mobile Development</SelectItem
+                    >
                     <SelectItem value="Figma Design">Figma Design</SelectItem>
                     <SelectItem value="REST API">REST API</SelectItem>
-                    <SelectItem value="FullStack Project">FullStack Project</SelectItem>
+                    <SelectItem value="FullStack Project"
+                      >FullStack Project</SelectItem
+                    >
                   </SelectGroup>
                 </SelectContent>
               </Select>

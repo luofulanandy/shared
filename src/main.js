@@ -8,7 +8,7 @@ export const createApp = ViteSSG(
   App,
   { routes },
   ({ app, router, initialState, isClient, head }) => {
-    // Register lucide icons
+    // Register lucide icons (only import component function, unused icons are completely removed)
     for (const [key, component] of Object.entries(lucide)) {
       if (typeof component === "function" && key !== "default") {
         app.component(key, component);
