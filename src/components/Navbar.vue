@@ -2,9 +2,7 @@
 import { Button } from "@/components/ui/button";
 import { useRouter, useRoute } from "vue-router";
 import { onMounted, reactive, ref } from "vue";
-import { toAscii } from "@/utils/global";
 import { Disclosure, DisclosureButton, DisclosurePanel } from "@headlessui/vue";
-
 interface NavItem {
   name: string;
   isActive: boolean;
@@ -33,7 +31,7 @@ const navItems: NavItem[] = reactive(
           ? route.name.replace(".html", "").replace("/", "")
           : "",
       isActive: false,
-      route: toAscii(route.path),
+      route: route.path,
     }))
     .sort((a, b) => {
       // Homepage always first
