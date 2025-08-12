@@ -44,7 +44,7 @@ const navItems: NavItem[] = reactive(
 );
 // window.pageCount = navItems.length;
 
-const onNavItemClick = (item) => {
+const onNavItemClick = (item: NavItem) => {
   if (item.route) {
     router.push(item.route);
   }
