@@ -46,9 +46,9 @@ onMounted(() => {});
     <div id="Sobre" class="">
       <!-- 這裡動態加入不同元素跟排版 -->
       <H2Section :h2Section="h2Text[1]" />
+      <PromotionCards :cards="promotionCards" />
       <H2Section :h2Section="h2Text[2]" />
       <!-- <HowToStart :steps="howToStartSteps" /> -->
-      <PromotionCards :cards="promotionCards" />
       <!-- <FAQ :faqs="faqs" theme="dark" class="my-12" /> -->
       <!-- <AboutList :about="about" variant="V1-3" class="my-12" /> -->
 
