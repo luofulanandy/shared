@@ -39,6 +39,39 @@ export const routeTextMap = addTrailingSlashToRoutes({
         desc: "Inscreva-se e conquiste 150 rodadas gratuitas, bônus duplicado na primeira transferência e acesso ao Clube VIP. Toda semana, aproveite Cashback Turbo de até 50% nas apostas. As ofertas mudam constantemente, trazendo novidades e mais oportunidades de conquistar prêmios.",
       },
     ],
+    promoCards: [
+      {
+        emoji: "🪙",
+        title: "Booster de Bônus: receba até 150% a mais no primeiro depósito",
+        desc: "Comece forte com crédito extra liberado na 5500bet assim que recarregar. Ative a promoção e jogue com um saldo inicial bem maior desde a primeira transação.",
+      },
+      {
+        emoji: "🕹️",
+        title: "Mais de 300 Giros Grátis: aproveite slots escolhidos a dedo",
+        desc: "Teste caça‑níqueis selecionados com rodadas sem custo para conhecer recursos, temas e bônus, ampliando suas possibilidades de acerto em cada sessão.",
+      },
+      {
+        emoji: "🔁",
+        title: "10% de Cashback imediato em apostas válidas",
+        desc: "Receba automaticamente parte do valor apostado de volta. Organize melhor seu saldo e estenda o tempo de jogo com retorno aplicado em cada rodada elegível.",
+      },
+      {
+        emoji: "🥇",
+        title: "Torneios Semanais: avance no ranking e ganhe recompensas",
+        desc: "Participe de disputas exclusivas, some pontos, evolua na tabela e desbloqueie prêmios diferenciados. Enfrente a comunidade e prove seu melhor jogo.",
+      },
+      {
+        emoji: "🌟",
+        title:
+          "Programa VIP: benefícios exclusivos, bônus extras e suporte prioritário",
+        desc: "Acesse vantagens premium, atendimento com prioridade e promoções sob medida. Uma experiência de alto nível para quem busca vantagens concretas do início ao fim.",
+      },
+      {
+        emoji: "🎉",
+        title: "Ofertas Sazonais: bônus temáticos e recompensas adicionais",
+        desc: "Em períodos comemorativos e eventos especiais, ative pacotes promocionais exclusivos, encare desafios inéditos e receba prêmios extras — com novidades constantes.",
+      },
+    ],
   },
   "/promocoes": {
     meta: {
@@ -309,38 +342,3 @@ export const gamesSection = {
     },
   ],
 };
-
-// component: PromotionCards
-export const promotionCards = [
-  {
-    emoji: "🪙",
-    title: "Booster de Bônus: receba até 150% a mais no primeiro depósito",
-    desc: "Comece forte com crédito extra liberado na 5500bet assim que recarregar. Ative a promoção e jogue com um saldo inicial bem maior desde a primeira transação.",
-  },
-  {
-    emoji: "🕹️",
-    title: "Mais de 300 Giros Grátis: aproveite slots escolhidos a dedo",
-    desc: "Teste caça‑níqueis selecionados com rodadas sem custo para conhecer recursos, temas e bônus, ampliando suas possibilidades de acerto em cada sessão.",
-  },
-  {
-    emoji: "🔁",
-    title: "10% de Cashback imediato em apostas válidas",
-    desc: "Receba automaticamente parte do valor apostado de volta. Organize melhor seu saldo e estenda o tempo de jogo com retorno aplicado em cada rodada elegível.",
-  },
-  {
-    emoji: "🥇",
-    title: "Torneios Semanais: avance no ranking e ganhe recompensas",
-    desc: "Participe de disputas exclusivas, some pontos, evolua na tabela e desbloqueie prêmios diferenciados. Enfrente a comunidade e prove seu melhor jogo.",
-  },
-  {
-    emoji: "🌟",
-    title:
-      "Programa VIP: benefícios exclusivos, bônus extras e suporte prioritário",
-    desc: "Acesse vantagens premium, atendimento com prioridade e promoções sob medida. Uma experiência de alto nível para quem busca vantagens concretas do início ao fim.",
-  },
-  {
-    emoji: "🎉",
-    title: "Ofertas Sazonais: bônus temáticos e recompensas adicionais",
-    desc: "Em períodos comemorativos e eventos especiais, ative pacotes promocionais exclusivos, encare desafios inéditos e receba prêmios extras — com novidades constantes.",
-  },
-];

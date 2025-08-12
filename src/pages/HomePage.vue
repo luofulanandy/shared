@@ -6,36 +6,20 @@ import { onMounted } from "vue";
 import PromoSection from "../components/PromoSection.vue";
 import Button from "../components/ui/button/Button.vue";
 import { useRouteBasedText } from "../composables/useRouteBasedText.js";
-import { promotionCards } from "../data.js";
 
-
-const randomizer = true ? true : false;
-const alignmentClass = randomizer ? "text-center" : "text-left";
 // Use route-based text
 const heroText = useRouteBasedText().h1;
 const h2Text = useRouteBasedText().h2;
-// const faqs = faq.map((item) => ({
-//   question: item.title,
-//   answer: item.description,
-// }));
-// 經常性變更，直接批次改img alt (SSG不適用)
-onMounted(() => {
-});
+const promotionCards = useRouteBasedText().promoCards;
+onMounted(() => {});
 </script>
 
 <template>
   <section class="py-5 text-white">
     <PromoSection :text="heroText" :textOnly="false" />
-    <!-- separator -->
-    <!-- <section class="bg-secondary absolute w-[100vw] h-[70px] py-2">
-      <h2 class="text-center text-black align-middle pt-1">
-        Entre para o time vencedor da 5500bet!
-      </h2>
-    </section> -->
-
     <section
       id="Registrar"
-      class="py-[80px] flex justify-center px-4 mt-12 text-yellow-300"
+      class="py-8 flex justify-center px-4 text-yellow-300"
     >
       <div class="sm:w-2/3 mx-auto">
         <Card class="text-center">
@@ -102,6 +86,7 @@ onMounted(() => {
           </div>
         </div>
       </div>
+      
       <!-- videos -->
       <!-- <div class="my-12 video-container">
         <h2 class="text-center text-2xl text-yellow-300">Junte-se agora!</h2>
