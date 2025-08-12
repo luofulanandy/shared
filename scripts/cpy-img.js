@@ -56,7 +56,9 @@ if (imageFiles.length < numImages) {
 console.log(`✅ Found enough images. Proceeding with ${numImages} images...`);
 
 // Take only the requested number of images
-const selectedImageFiles = imageFiles.slice(0, numImages);
+const selectedImageFiles = imageFiles
+  .filter((_, idx) => idx % 5 === 0)
+  .slice(0, numImages);
 
 // Track files moved in this run
 const movedFiles = [];
@@ -70,7 +72,6 @@ selectedImageFiles.forEach((imageFile) => {
     movedFiles.push(imageFile);
   }
 });
-
 
 function renameAndConvertToJpg(src, dest, files) {
   let counter = startIndex; // Use the starting index from command line
