@@ -31,7 +31,7 @@ const h2Text = useRouteBasedText().h2;
 const data = {
   listData: [
     {
-      icon: "Sparkle",
+      icon: "fa-wand-magic-sparkles",
       bg: "bg-primary",
       title: "Motivos para Entrar na 5500bet: Vantagens, Agilidade e Segurança",
       description: `Abra sua conta em instantes e desbloqueie bônus de entrada, rodadas gratuitas e promoções em andamento. Realize operações via Pix, receba suporte em português e use uma plataforma leve para começar rápido e com segurança.`,
@@ -49,7 +49,7 @@ const data = {
       listClass: "list-disc ml-6 mt-4 text-left text-white",
     },
     {
-      icon: "ShieldCheck",
+      icon: "fa-shield-halved",
       bg: "bg-white",
       title: "Vantagens Disponíveis para Novos Membros",
       description: `Participe de campanhas com regras claras, receba cashback, bônus por convidar amigos e promoções temáticas. Ative seus benefícios no painel e acompanhe seu progresso de forma objetiva.`,
@@ -69,7 +69,7 @@ const data = {
       listTitleClass: "mt-3 font-bold",
     },
     {
-      icon: "UserPlus",
+      icon: "fa-user-plus",
       bg: "bg-primary",
       title: "Experiência que Evolui com Seu Perfil",
       description: `Com novidades frequentes e eventos atualizados, sempre há algo novo para explorar. Missões crescentes e prêmios chamativos deixam cada jogada mais envolvente.`,
@@ -87,7 +87,7 @@ const data = {
       listClass: "list-disc ml-6 mt-4 text-left text-white",
     },
     {
-      icon: "Gift",
+      icon: "fa-gift",
       bg: "bg-white",
       title: "Ferramentas que Potencializam Seu Caminho",
       description: `Movimente valores pelo Pix, use interface adaptável e receba suporte dedicado. Tudo pensado para praticidade, segurança e bons resultados.`,

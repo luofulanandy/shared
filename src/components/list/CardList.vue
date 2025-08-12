@@ -12,7 +12,19 @@
           :key="card.title"
           :class="card.cardClass"
         >
+          <i
+            v-if="typeof card.icon === 'string' && card.icon.includes('fa-')"
+            class="my-6 mx-auto"
+            :class="[
+              'text-6xl fa-solid',
+              card.bg === 'bg-white' ? 'text-primary' : 'text-white',
+              card.icon,
+            ]"
+            aria-hidden="true"
+          />
+          <!-- TODO remove -->
           <component
+            v-else
             :is="card.icon"
             class="mb-6 mx-auto"
             :class="[

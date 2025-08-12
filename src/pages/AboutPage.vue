@@ -59,7 +59,7 @@ const classes = {
 const data = {
   listData: [
     {
-      icon: "Building",
+      icon: "fa-building",
       bg: "bg-primary",
       title: "Sobre a 5500bet: Tecnologia, Segurança e Entretenimento",
       description: `A 5500bet combina uma plataforma moderna, variedade de conteúdos e transações ágeis para quem quer uma experiência completa no universo de jogos online. Aqui você encontra caça-níqueis, transmissões ao vivo e apostas esportivas, tudo em português, com suporte 24 horas e processos claros. Criado para que você aposte com conforto e confiança todos os dias.`,
@@ -76,7 +76,7 @@ const data = {
       listClass: classes.primaryList,
     },
     {
-      icon: "Target",
+      icon: "fa-bullseye",
       bg: "bg-white",
       title: "Benefícios Reais: Prêmios, Rodadas e Retornos",
       description: `Receba pacotes de entrada, rodadas gratuitas e promoções temáticas com regras bem definidas. Ative tudo direto no painel e acompanhe seus resultados com facilidade. Ideal para quem quer jogar mais e aproveitar vantagens extras.`,
@@ -95,7 +95,7 @@ const data = {
       listTitleClass: classes.listTitle,
     },
     {
-      icon: "Users",
+      icon: "fa-users",
       bg: "bg-primary",
       title: "Interação e Desafios: Progresso que Acompanha Você",
       description: `Na 5500bet, você se integra à comunidade, participa de disputas e acessa desafios feitos sob medida. Aproveite conteúdos novos, cenários envolventes e recompensas que tornam cada jogada mais instigante.`,
@@ -112,7 +112,7 @@ const data = {
       listClass: classes.primaryList,
     },
     {
-      icon: "Eye",
+      icon: "fa-eye",
       bg: "bg-white",
       title: "Ferramentas que Aceleram sua Jornada",
       description: `Melhore sua experiência com recursos práticos e seguros: Pix instantâneo, design adaptável e suporte especializado. Tudo para que você jogue com facilidade e mire nos melhores resultados.`,

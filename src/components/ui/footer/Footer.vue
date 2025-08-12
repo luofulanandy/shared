@@ -4,7 +4,7 @@ import { ref, onMounted } from "vue";
 const ldJson = ref({ title: "5500bet – Cassino Online da 5500bet no Brasil" });
 const externalLinks = [
   {
-    icon: "YoutubeIcon",
+    icon: "fa-brands fa-youtube",
     href: "https://www.youtube.com/channel/UClLcksIQsuhggEv2TU8_dnA",
     label: "Junte-se Agora",
   },
@@ -13,22 +13,22 @@ const externalLinks = [
   //   label: "Jogue Junto",
   // },
   {
-    icon: "RssIcon",
+    icon: "fa-solid fa-blog",
     href: "https://brblogonline.com",
     label: "Jogue Junto",
   },
   {
-    icon: "RssIcon",
+    icon: "fa-solid fa-newspaper",
     href: "https://www.toponlinebr.com/",
     label: "Jogue Junto",
   },
   {
-    icon: "SquareArrowOutUpRightIcon",
+    icon: "fa-solid fa-arrow-up-from-bracket",
     href: "https://95bcom-95b.com",
     label: "Melhores marcas de caça-níqueis 8U",
   },
   {
-    icon: "ExternalLinkIcon",
+    icon: "fa-solid fa-arrow-up-right-from-square",
     href: "https://www.55ccom-55c.com",
     label: "9D O site de caça-níqueis mais confiável",
   },
@@ -58,7 +58,7 @@ const externalLinks = [
               target="_blank"
               rel="noopener noreferrer"
             >
-              <component :is="link.icon" class="w-[40px] h-[40px]" />
+              <i :class="[link.icon, 'text-3xl']" />
               <!-- {{ link.label }} -->
             </a>
           </div>

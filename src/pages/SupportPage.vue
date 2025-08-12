@@ -31,7 +31,7 @@ const h2Text = useRouteBasedText().h2;
 const data = {
   listData: [
     {
-      icon: "HelpCircle",
+      icon: "fa-circle-question",
       bg: "bg-primary",
       title: "Atendimento 24h: Suporte Completo em Português",
       description: `Estamos prontos para ajudar você a qualquer hora do dia ou da noite por meio do chat, oferecendo respostas rápidas para questões sobre login, Pix, registro, promoções e ajustes de conta. Serviço ágil e focado nas suas necessidades.`,
@@ -50,7 +50,7 @@ const data = {
       listClass: "list-disc ml-6 mt-4 text-left text-white",
     },
     {
-      icon: "Headphones",
+      icon: "fa-headphones",
       bg: "bg-white",
       title: "Central de Ajuda: Respostas Rápidas e Claras",
       description: `Explore nossa base de conhecimento com guias passo a passo sobre registro, verificação, resolução de falhas técnicas e ativação de promoções. Conteúdo prático e de fácil compreensão.`,
@@ -69,7 +69,7 @@ const data = {
       listClass: "list-disc ml-6 mt-4 text-left text-gray-900",
     },
     {
-      icon: "ShieldCheck",
+      icon: "fa-shield-halved",
       bg: "bg-primary",
       title: "Segurança e Confidencialidade: Proteção Total dos Seus Dados",
       description: `Utilizamos tecnologia de criptografia avançada e monitoramento antifraude constante para resguardar suas informações. Nossos processos claros de verificação garantem um ambiente seguro e confiável.`,
@@ -88,7 +88,7 @@ const data = {
       listClass: "list-disc ml-6 mt-4 text-left text-white",
     },
     {
-      icon: "Users",
+      icon: "fa-users",
       bg: "bg-white",
       title: "Recursos e Ferramentas Fundamentais",
       description: `Acesse soluções práticas para uma experiência mais eficiente: guias interativos, FAQ completo, suporte em tempo real e acompanhamento contínuo das suas solicitações.`,
