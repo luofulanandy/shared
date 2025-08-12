@@ -2,12 +2,12 @@ import { ref } from "vue";
 import imgs from "../../public/img";
 import { useRoute } from "vue-router";
 
-export function useCardList({ startIdx = 0, count = 10 } = {}) {
+export function useCardList({ startIdx, count } = {}) {
   const route = useRoute();
-  
+
   const getAltText = (index) => {
     const actualIndex = index + startIdx;
-    
+
     // Specific alt text for certain indices
     switch (actualIndex) {
       // case 0:
@@ -16,7 +16,7 @@ export function useCardList({ startIdx = 0, count = 10 } = {}) {
         return `5500bet card ${index + 1} ${route.path.replace("/", "")}`;
     }
   };
-  
+
   const list = ref(
     Array.from({ length: count }, (_, i) => ({
       imgUrl: imgs[i + startIdx],
@@ -35,4 +35,4 @@ export function useCardList({ startIdx = 0, count = 10 } = {}) {
     list,
     handleCardAction,
   };
-} 
+}
