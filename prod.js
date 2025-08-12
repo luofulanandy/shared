@@ -17,6 +17,22 @@ function copyFolderSync(from, to) {
     }
   }
 }
+function removeJpgFiles(directory) {
+  for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
+    const fullPath = path.join(directory, entry.name);
+    
+    if (entry.isDirectory()) {
+      // Recursively process subdirectories
+      removeJpgFiles(fullPath);
+    } else if (entry.isFile()) {
+      // Check if file is a JPG (case insensitive)
+      const lowerName = entry.name.toLowerCase();
+      if (lowerName.endsWith('.jpg') || lowerName.endsWith('.jpeg')) {
+        fs.unlinkSync(fullPath);
+      }
+    }
+  }
+}
 
 try {
   // 0. Prepare
@@ -50,6 +66,12 @@ try {
   }
   if (fs.existsSync(branchDest)) {
     fs.rmSync(branchDest, { recursive: true, force: true });
+  }
+
+  // Remove all JPG files from dist/assets before copying
+  const distAssetsPath = path.join(distPath, "assets");
+  if (fs.existsSync(distAssetsPath)) {
+    removeJpgFiles(distAssetsPath);
   }
 
   copyFolderSync(distPath, tempDest);
