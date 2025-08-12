@@ -5,10 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "old_build": "vite build",
+    "spa_build": "vite build",
     "build": "vite-ssg build",
     "build-test": "vite-ssg build --mode ssg",
     "preview": "vite preview",
+    "prep": "git add . && git commit -m prepare",
     "add-sitemap": "node ./scripts/add-sitemap.js",
     "cpy-banner": "node ./scripts/cpy-banner.js",
     "cpy-img": "node ./scripts/cpy-img.js",

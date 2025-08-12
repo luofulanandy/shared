@@ -21,7 +21,7 @@ function copyFolderSync(from, to) {
 try {
   // 0. Prepare
   // execSync("npm run preBuild", { stdio: "inherit" });
-  execSync("npm run add-sitemap && git add . && git commit -m prepare", { stdio: "inherit" });
+  execSync("npm run add-sitemap && npm run prep", { stdio: "inherit" });
   // 1. Run build
   execSync("npm run build", { stdio: "inherit" });
 
