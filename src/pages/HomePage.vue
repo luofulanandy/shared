@@ -60,7 +60,7 @@ onMounted(() => {
       </div>
     </section>
     <div id="Sobre" class="">
-      <!-- *** 這裡動態加入不同元素跟排版 *** -->
+      <!-- 這裡動態加入不同元素跟排版 -->
       <H2Section :h2Section="h2Text[1]" />
       <H2Section :h2Section="h2Text[2]" />
       <!-- <HowToStart :steps="howToStartSteps" /> -->
