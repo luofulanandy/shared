@@ -4,7 +4,6 @@ import { useRouter, useRoute } from "vue-router";
 import { onMounted, reactive, ref } from "vue";
 import { toAscii } from "@/utils/global";
 import { Disclosure, DisclosureButton, DisclosurePanel } from "@headlessui/vue";
-import { Menu, X } from "lucide-vue-next";
 
 interface NavItem {
   name: string;
