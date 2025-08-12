@@ -9,6 +9,7 @@ import PromoCards from "@/components/PromoCards.vue";
 import GameCardList from "@/components/GameCardList.vue";
 import { useCardList } from "@/composables/useCardList";
 import { useRouteBasedText } from "@/composables/useRouteBasedText";
+import PromoSection from "@/components/PromoSection.vue";
 
 // Use the composable for game cards
 const { list, handleCardAction } = useCardList({ startIdx: 9, count: 6 });

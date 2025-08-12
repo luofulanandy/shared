@@ -18,8 +18,6 @@
         </div>
       </Card>
     </div>
-
-    <!-- <h2 class="heading-2 text-center p-4">Guia de Instalação dos Jogos</h2> -->
     <!-- APK -->
     <div class="text-xl font-semibold text-white mb-5 flex items-center mt-4">
       <svg
@@ -114,14 +112,9 @@
 </template>
 
 <script setup lang="ts">
-import { reactive } from "vue";
-import Card from "@/components/ui/card/Card.vue";
-import Button from "@/components/ui/button/Button.vue";
-import CardHeader from "@/components/ui/card/CardHeader.vue";
-import CardTitle from "@/components/ui/card/CardTitle.vue";
-import CardDescription from "@/components/ui/card/CardDescription.vue";
-import CardContent from "@/components/ui/card/CardContent.vue";
 import PromoSection from "@/components/PromoSection.vue";
+import Card from "@/components/ui/card/Card.vue";
+import CardTitle from "@/components/ui/card/CardTitle.vue";
 import { useRouteBasedText } from "@/composables/useRouteBasedText.js";
 // Use route-based text
 const heroText = useRouteBasedText().h1;

@@ -53,16 +53,14 @@ const data = {
   ],
   cards: [
     {
-      title:
-        "Explore Novas Fronteiras: Jornadas Estratégicas na 5500bet",
+      title: "Explore Novas Fronteiras: Jornadas Estratégicas na 5500bet",
       desc: `Integre-se à comunidade da 5500bet e descubra vivências inesquecíveis com prêmios autênticos. Eventos dinâmicos, cenários cativantes e recompensas valiosas convertem cada missão em possibilidades memoráveis. Com plataformas atuais e conteúdos para todos os perfis, sua trajetória progride com excitação e resultados concretos.`,
     },
   ],
   promoCards: [
     {
       emoji: "🎯",
-      title:
-        "Tarefas Estratégicas e Prêmios que Compensam na 5500bet",
+      title: "Tarefas Estratégicas e Prêmios que Compensam na 5500bet",
       desc: `Aproveite promoções inteligentes com diretrizes transparentes e excelentes chances de vitória. Una estratégia e entretenimento em ambientes envolventes, desenvolva suas competências e libere bônus exclusivos enquanto disputa com outros usuários. Tudo com proteção e assistência em português.`,
       button: "Inicie Hoje Suas Missões Estratégicas",
     },

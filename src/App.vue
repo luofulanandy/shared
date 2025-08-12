@@ -10,6 +10,7 @@
 import { useHead } from "@vueuse/head";
 import { useRoute } from "vue-router";
 import { computed } from "vue";
+import Navbar from "./components/Navbar.vue";
 
 const route = useRoute();
 

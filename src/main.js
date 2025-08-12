@@ -7,7 +7,7 @@ import * as lucide from "lucide-vue-next";
 export const createApp = ViteSSG(
   App,
   { routes },
-  ({ app, router, initialState, isClient, head }) => {
+  ({ app, router, initialState, head }) => {
     // Register lucide icons (only import component function, unused icons are completely removed)
     for (const [key, component] of Object.entries(lucide)) {
       if (typeof component === "function" && key !== "default") {

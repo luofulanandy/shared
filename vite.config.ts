@@ -5,7 +5,7 @@ import Components from "unplugin-vue-components/vite";
 
 import tailwind from "tailwindcss";
 import autoprefixer from "autoprefixer";
-// 
+//
 export default defineConfig({
   css: {
     postcss: {
@@ -20,6 +20,8 @@ export default defineConfig({
     Components({
       extensions: ["vue"],
       include: [/\.vue$/, /\.vue\?vue/],
+      // Include all UI components
+      dirs: ["src/components/ui"],
     }),
   ],
   ssgOptions: {
