@@ -1,6 +1,6 @@
 <template>
   <Navbar />
-  <main class="py-[80px] mx-[20px] sm:mx-[200px]">
+  <main class="py-[80px] mx-[20px] sm:mx-[100px]">
     <router-view />
   </main>
   <Footer />
