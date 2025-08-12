@@ -7,12 +7,9 @@ defineProps({ alignmentClass: { type: String, default: "" } });
     <section id="politica-privacidade" class="py-5" :class="alignmentClass">
       <h2 class="text-2xl text-yellow-300">Regras de Privacidade</h2>
       <p>
-        Sua privacidade é prioridade na 5500bet. Seus dados pessoais são mantidos em
-        total sigilo e utilizados apenas para aprimorar nossos serviços,
-        proporcionando uma experiência ainda melhor para você. Sua privacidade é
-        prioridade na 5500bet. Seus dados pessoais são mantidos em total sigilo e
-        utilizados apenas para aprimorar nossos serviços, proporcionando uma
-        experiência ainda melhor para você.
+        Sua privacidade é prioridade na 5500bet. Seus dados pessoais são
+        mantidos em total sigilo e utilizados apenas para aprimorar nossos
+        serviços, proporcionando uma experiência ainda melhor para você.
       </p>
     </section>
     <section id="termos-condicoes" class="py-5" :class="alignmentClass">
