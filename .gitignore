@@ -25,3 +25,4 @@ dist-ssr
 new-branches.ps1
 backstop_data*
 /.vite-ssg-temp
+deps.json
