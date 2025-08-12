@@ -283,38 +283,6 @@ export const vipSection = {
   ],
 };
 
-// export const carnavalExperience = {
-//   title: "✨Experiência de Carnaval",
-//   desc: "Mergulhe na energia contagiante do Carnaval! Viva momentos únicos, repletos de alegria, cores e experiências inesquecíveis, tudo na 5500bet.",
-//   highlights: [
-//     {
-//       icon: "PartyPopper",
-//       title: "Alegria sem limites",
-//       desc: "Experimente a vibração do Carnaval com festas, prêmios e entretenimento garantido para todos os jogadores.",
-//     },
-//     {
-//       icon: "Music",
-//       title: "Música e Ritmo",
-//       desc: "Entre no clima com trilhas sonoras vibrantes e efeitos especiais que trazem a energia do samba e do axé.",
-//     },
-//     {
-//       icon: "Users",
-//       title: "Comunidade Unida",
-//       desc: "Participe de eventos coletivos, desafios e promoções exclusivas para celebrar junto com outros jogadores.",
-//     },
-//     {
-//       icon: "Confetti",
-//       title: "Premiações Especiais",
-//       desc: "Aproveite sorteios e bônus exclusivos durante o Carnaval, com chances extras de ganhar.",
-//     },
-//     {
-//       icon: "Ticket",
-//       title: "Acesso VIP",
-//       desc: "Garanta seu lugar em eventos e promoções limitadas, reservadas para participantes do Carnaval Experience.",
-//     },
-//   ],
-// };
-
 export const gamesSection = {
   title: "Tipos de Jogos",
   desc: "Explore as diferentes opções de jogos na 5500bet e encontre a diversão ideal para você. Em Jogos de Mesa, teste suas estratégias em clássicos como roleta, blackjack e bacará, com muita emoção a cada rodada. No mundo dos E-sports, viva disputas intensas e faça parte da comunidade gamer. Os Jogos para Celular trazem praticidade e entretenimento em qualquer lugar, com títulos feitos para dispositivos móveis. Em Favoritos, reúna os jogos que mais curte para acessar rapidamente. Experimente, jogue e conquiste!",
