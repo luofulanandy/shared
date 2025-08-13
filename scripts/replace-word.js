@@ -122,7 +122,7 @@ async function replaceKeyword() {
     console.log("❌ Usage: node replaceKeyword.js <type> <newValue>");
     console.log("Types: keyword, domain");
     console.log("Examples:");
-    console.log("  node replaceKeyword.js keyword 5500bet");
+    console.log("  node replaceKeyword.js keyword 46e");
     console.log("  node replaceKeyword.js domain newdomain.com");
     process.exit(1);
   }
