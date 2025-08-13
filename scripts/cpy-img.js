@@ -55,7 +55,7 @@ if (imageFiles.length < numImages) {
 
 console.log(`✅ Found enough images. Proceeding with ${numImages} images...`);
 
-// Take only the requested number of images
+// Take only the requested number of images, at intervals of 5
 const selectedImageFiles = imageFiles
   .filter((_, idx) => idx % 5 === 0)
   .slice(0, numImages);
