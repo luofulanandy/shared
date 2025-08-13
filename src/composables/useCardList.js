@@ -6,16 +6,24 @@ export function useCardList({ startIdx, count } = {}) {
   const route = useRoute();
   const getAltText = (index) => {
     const actualIndex = index + startIdx;
-
-    // Specific alt text for certain indices
-    switch (actualIndex) {
-      // case 0:
-      //   return "";
-      default:
-        return `68s card ${route.path
-          .replaceAll("/", "")
-          .replace(keyword + "-", "")}`;
+    function getRandomGeneralAltText() {
+      const generalAltTexts = [
+        "jogos",
+        "cassino ao vivo",
+        "apostas ao vivo",
+        "jogos emocionantes",
+        "entretenimento online",
+      ];
+      return generalAltTexts[
+        Math.floor(Math.random() * generalAltTexts.length)
+      ];
     }
+
+    return (
+      `${keyword} ${route.path
+        .replaceAll("/", "")
+        .replace(keyword + "-", "")} ` + getRandomGeneralAltText()
+    );
   };
 
   const list = ref(
