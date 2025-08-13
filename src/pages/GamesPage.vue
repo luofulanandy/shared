@@ -7,6 +7,7 @@ import CardTitle from "@/components/ui/card/CardTitle.vue";
 import CardContent from "@/components/ui/card/CardContent.vue";
 import PromoCards from "@/components/PromoCards.vue";
 import GameCardList from "@/components/GameCardList.vue";
+import Hero from "@/components/ui/hero/Hero.vue";
 import { useCardList } from "@/composables/useCardList";
 import { useRouteBasedText } from "@/composables/useRouteBasedText";
 import PromoSection from "@/components/PromoSection.vue";
@@ -20,60 +21,60 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Principais Novidades 5500bet: Desafios, Prêmios e Atualizações",
+    title: "Principais Atualizações 5500bet: Desafios, Recompensas e Melhorias",
   },
   gridSection: {
-    title: "Diversão Sem Fim: Descubra Tudo na 5500bet Hoje",
+    title: "Entretenimento Infinito: Explore Tudo na 5500bet Hoje",
   },
   howToStartSteps: [
     {
-      title: "Escolha os Jogos que Mais Gosta",
-      desc: "Selecione entre caça-níqueis, roleta, blackjack e outros. Encontre opções com bônus, jackpots e recursos que se encaixam no seu perfil.",
+      title: "Selecione Seus Jogos Preferidos",
+      desc: "Opte entre caça-níqueis, roleta, blackjack e outros. Localize alternativas com bônus, jackpots e funcionalidades que combinam com seu perfil.",
     },
     {
-      title: "Defina Seu Limite de Apostas",
-      desc: "Configure valores e restrições facilmente no painel. Controle seus gastos e aposte de forma responsável.",
+      title: "Configure Seu Limite de Investimento",
+      desc: "Modifique valores e limitações facilmente no painel. Gerencie seus gastos e aposte de forma consciente.",
     },
     {
-      title: "Monitore Seu Progresso",
-      desc: "Estabeleça objetivos, acompanhe seu desempenho e use as ferramentas disponíveis para melhorar a consistência em cada jogo.",
+      title: "Monitore Seu Desempenho",
+      desc: "Defina metas, monitore seu desempenho e utilize os instrumentos disponíveis para aprimorar a regularidade em cada jogo.",
     },
     {
-      title: "Otimize Suas Táticas",
-      desc: "Combine promoções, rodadas grátis e funcionalidades especiais para potencializar seus ganhos com segurança e inteligência.",
+      title: "Aprimore Suas Táticas",
+      desc: "Una ofertas, rodadas gratuitas e recursos especiais para maximizar seus ganhos com proteção e sabedoria.",
     },
     {
-      title: "Imersão Total na Experiência",
-      desc: "Jogue via celular ou computador com interface adaptável, som envolvente e carregamento rápido para diversão sem interrupções.",
+      title: "Vivência Imersiva e Contínua",
+      desc: "Jogue via smartphone ou computador com interface responsiva, áudio envolvente e carregamento veloz para entretenimento sem pausas.",
     },
     {
-      title: "Acesse Benefícios com Simplicidade",
-      desc: "Siga passos claros para ativar bônus e realize saques via Pix de maneira ágil. Conveniência em todas as etapas.",
+      title: "Ative Vantagens com Facilidade",
+      desc: "Siga instruções claras para ativar recompensas e execute saques via Pix de forma rápida. Praticidade em todas as etapas.",
     },
     {
-      title: "Caminho para Grandes Vitórias",
-      desc: "Participe de eventos exclusivos, explore conteúdos novos e progrida com foco. A cada passo, conquiste prêmios e vantagens.",
+      title: "Rota para Conquistas Significativas",
+      desc: "Participe de eventos especiais, explore conteúdos inéditos e evolua com concentração. A cada etapa, conquiste recompensas e benefícios.",
     },
   ],
   cards: [
     {
-      title: "Novos Desafios e Recompensas Incríveis na 5500bet",
-      desc: `Descubra conteúdos atualizados, prêmios especiais e ambientes envolventes que estimulam seu crescimento jogando. Eventos, bônus e tecnologias avançadas oferecem diversão e chances reais de vencer.`,
+      title: "Desafios Recentes e Benefícios Notáveis na 5500bet",
+      desc: `Explore conteúdos renovados, recompensas especiais e ambientes cativantes que impulsionam seu desenvolvimento jogando. Eventos, bônus e tecnologias avançadas proporcionam entretenimento e oportunidades reais de triunfar.`,
     },
     {
-      title: "Tecnologia Avançada para Sua Vantagem",
-      desc: "A 5500bet oferece funcionalidades modernas para uma experiência única e personalizada. Interfaces inovadoras e recursos inteligentes garantem fluidez e conforto.",
+      title: "Tecnologia de Ponta a Seu Favor",
+      desc: "A 5500bet disponibiliza recursos modernos para uma vivência única e personalizada. Interfaces inovadoras e ferramentas inteligentes asseguram fluidez e conforto.",
     },
     {
-      title: "Comunidade Vibrante: Progresso e Conquistas",
-      desc: "Interaja, troque dicas e enfrente desafios com outros jogadores. Crie conexões e amplie suas chances de sucesso e prêmios.",
+      title: "Comunidade Ativa: Evolução e Resultados",
+      desc: "Interaja, compartilhe dicas e enfrente desafios com outros jogadores. Estabeleça conexões e amplie suas probabilidades de sucesso e recompensas.",
     },
   ],
   promoCards: [
     {
       emoji: "⚡",
-      title: "Desafios Ativos com Recompensas Verdadeiras",
-      desc: `Ative promoções com metas definidas, acumule pontos e transforme-os em bônus. Divirta-se enquanto avança com proteção e suporte em português.`,
+      title: "Missões Ativas com Recompensas Autênticas",
+      desc: `Ative ofertas com objetivos estabelecidos, colete pontos e converta-os em bônus. Divirta-se enquanto progride com proteção e assistência em português.`,
     },
   ],
 };

@@ -33,14 +33,14 @@ const data = {
     {
       icon: "fa-wand-magic-sparkles",
       bg: "bg-primary",
-      title: "Motivos para Entrar na 5500bet: Vantagens, Agilidade e Segurança",
-      description: `Abra sua conta em instantes e desbloqueie bônus de entrada, rodadas gratuitas e promoções em andamento. Realize operações via Pix, receba suporte em português e use uma plataforma leve para começar rápido e com segurança.`,
+      title: "Razões para Participar da 5500bet: Benefícios, Rapidez e Proteção",
+      description: `Crie sua conta em segundos e libere vantagens de entrada, giros sem custo e campanhas ativas. Execute transações através do Pix, obtenha auxílio em português e utilize uma interface ágil para iniciar rapidamente e com proteção.`,
       list: [
-        "Inscrição simples e veloz",
-        "Bônus iniciais e rodadas de cortesia",
-        "Pagamentos e saques imediatos com Pix",
-        "Atendimento contínuo em português",
-        "Ofertas renovadas semanalmente",
+        "Cadastro direto e acelerado",
+        "Vantagens iniciais e giros de cortesia",
+        "Transferências e retiradas instantâneas com Pix",
+        "Assistência permanente em português",
+        "Propostas atualizadas semanalmente",
       ],
       cardClass:
         "bg-primary rounded-lg shadow-md px-6 py-5 text-left flex flex-col items-center text-left",
@@ -51,15 +51,15 @@ const data = {
     {
       icon: "fa-shield-halved",
       bg: "bg-white",
-      title: "Vantagens Disponíveis para Novos Membros",
-      description: `Participe de campanhas com regras claras, receba cashback, bônus por convidar amigos e promoções temáticas. Ative seus benefícios no painel e acompanhe seu progresso de forma objetiva.`,
-      listTitle: "O que você garante ao se inscrever:",
+      title: "Privilégios Acessíveis para Participantes Recém-Chegados",
+      description: `Envolva-se em iniciativas com condições transparentes, receba retornos, vantagens por recomendar conhecidos e ofertas sazonais. Ative seus privilégios no sistema e monitore seu desenvolvimento de maneira clara.`,
+      listTitle: "O que você assegura ao se cadastrar:",
       list: [
-        "Bônus de registro e rodadas extras",
-        "Retorno semanal em créditos (cashback)",
-        "Ganhos adicionais por indicações",
-        "Clubes por nível com prêmios",
-        "Benefícios especiais por prazo limitado",
+        "Vantagens de cadastro e giros adicionais",
+        "Retorno semanal em saldo (cashback)",
+        "Lucros extras por convites",
+        "Programas por categoria com recompensas",
+        "Privilégios especiais por período limitado",
       ],
       cardClass:
         "bg-white rounded-lg shadow-lg px-8 py-6 flex flex-col items-center text-left",
@@ -71,14 +71,14 @@ const data = {
     {
       icon: "fa-user-plus",
       bg: "bg-primary",
-      title: "Experiência que Evolui com Seu Perfil",
-      description: `Com novidades frequentes e eventos atualizados, sempre há algo novo para explorar. Missões crescentes e prêmios chamativos deixam cada jogada mais envolvente.`,
+      title: "Vivência que Desenvolve com Seu Perfil",
+      description: `Com inovações constantes e festivais renovados, sempre existe algo inédito para descobrir. Missões progressivas e recompensas atrativas tornam cada partida mais fascinante.`,
       list: [
-        "Competições e eventos semanais",
-        "Missões com objetivos claros",
-        "Recompensas acumulativas",
-        "Conteúdo adaptado a diferentes estilos",
-        "Melhorias e atualizações regulares",
+        "Torneios e festivais semanais",
+        "Missões com metas definidas",
+        "Benefícios acumulativos",
+        "Material adaptado a diversos estilos",
+        "Aprimoramentos e renovações regulares",
       ],
       cardClass:
         "bg-primary rounded-xl shadow-md px-8 py-8 flex flex-col items-center text-left",
@@ -89,24 +89,24 @@ const data = {
     {
       icon: "fa-gift",
       bg: "bg-white",
-      title: "Ferramentas que Potencializam Seu Caminho",
-      description: `Movimente valores pelo Pix, use interface adaptável e receba suporte dedicado. Tudo pensado para praticidade, segurança e bons resultados.`,
+      title: "Instrumentos que Amplificam Seu Trajeto",
+      description: `Transfira valores pelo Pix, utilize interface flexível e receba auxílio especializado. Tudo planejado para funcionalidade, proteção e excelentes resultados.`,
       features: [
         {
-          title: "Objetivos e Progresso",
-          desc: "Estabeleça metas e acompanhe sua evolução para manter constância nos resultados.",
+          title: "Metas e Desenvolvimento",
+          desc: "Defina objetivos e acompanhe sua progressão para manter consistência nos resultados.",
         },
         {
-          title: "Recursos que Expandem",
-          desc: "Aproveite bônus, rodadas gratuitas e funções exclusivas para ampliar ganhos.",
+          title: "Ferramentas que Ampliam",
+          desc: "Aproveite vantagens, giros gratuitos e funcionalidades únicas para expandir lucros.",
         },
         {
-          title: "Experiência Imersiva",
-          desc: "Design e áudio atrativos que mantêm seu interesse por mais tempo.",
+          title: "Vivência Cativante",
+          desc: "Layout e som envolventes que mantêm seu foco por mais tempo.",
         },
         {
-          title: "Apoio e Materiais",
-          desc: "Tenha guias práticos e suporte em português para solucionar dúvidas a qualquer hora.",
+          title: "Suporte e Recursos",
+          desc: "Tenha tutoriais práticos e auxílio em português para resolver questões a qualquer momento.",
         },
       ],
       cardClass:
@@ -122,8 +122,8 @@ const data = {
   promoCards: [
     {
       emoji: "",
-      title: "Abra sua Conta e Ative os Benefícios",
-      desc: "Junte-se à 5500bet, receba recompensas de boas-vindas e participe de promoções exclusivas com regras objetivas e suporte 24h.",
+      title: "Crie sua Conta e Ative os Privilégios",
+      desc: "Una-se à 5500bet, receba benefícios de boas-vindas e participe de campanhas únicas com condições objetivas e auxílio 24h.",
     },
   ],
 };

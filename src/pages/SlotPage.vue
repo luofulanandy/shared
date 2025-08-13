@@ -7,6 +7,7 @@ import CardTitle from "@/components/ui/card/CardTitle.vue";
 import CardContent from "@/components/ui/card/CardContent.vue";
 import PromoCards from "@/components/PromoCards.vue";
 import GameCardList from "@/components/GameCardList.vue";
+import Hero from "@/components/ui/hero/Hero.vue";
 import { useCardList } from "@/composables/useCardList";
 import { useRouteBasedText } from "@/composables/useRouteBasedText";
 import PromoSection from "@/components/PromoSection.vue";
@@ -20,53 +21,53 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Vantagens Únicas da 5500bet",
+    title: "Benefícios Únicos da 5500bet",
     heroImg: "/banner/img (1).jpg", // unchanged, not text content
   },
   gridSection: {
-    title: "Diversão Sem Fim na 5500bet",
+    title: "Entretenimento Infinito na 5500bet",
   },
   howToStartSteps: [
     {
-      title: "Encontre o Jogo Perfeito para Você",
-      desc: "Selecione entre slots clássicos, temáticos e jackpots que combinam com seu estilo. Identifique rápido sua preferência e comece a jogar.",
+      title: "Encontre Sua Melhor Opção de Jogo",
+      desc: "Opte entre slots clássicos, temáticos e jackpots que combinam com seu estilo. Identifique rapidamente sua preferência e inicie o entretenimento.",
     },
     {
-      title: "Defina Seu Limite de Apostas",
-      desc: "Configure seus valores com facilidade para manter controle durante as sessões. Ajuste os limites conforme sua estratégia pessoal.",
+      title: "Ajuste Seu Orçamento de Apostas",
+      desc: "Modifique seus valores com simplicidade para manter controle durante as partidas. Ajuste os limites conforme sua estratégia pessoal.",
     },
     {
-      title: "Organize Suas Sessões com Propósito",
-      desc: "Estabeleça objetivos claros, faça pausas inteligentes e use as ferramentas da plataforma para acompanhar seu desempenho e melhorar.",
+      title: "Estruture Suas Sessões com Objetivo",
+      desc: "Estabeleça metas claras, faça intervalos inteligentes e utilize os recursos da plataforma para monitorar seu desempenho e progredir.",
     },
     {
-      title: "Potencialize Seus Resultados",
-      desc: "Aproveite bônus, rodadas gratuitas e multiplicadores para aumentar suas chances. Explore funções que elevam sua performance.",
+      title: "Eleve Seu Desempenho nas Rodadas",
+      desc: "Aproveite recompensas, rodadas gratuitas e multiplicadores para ampliar suas probabilidades. Explore recursos que melhoram seu desempenho.",
     },
     {
-      title: "Imersão Total a Cada Jogada",
-      desc: "Gráficos envolventes e trilha sonora imersiva tornam a experiência mais prazerosa. Jogue com fluidez no celular ou desktop.",
+      title: "Experiência Imersiva em Cada Jogada",
+      desc: "Visuais cativantes e trilha sonora envolvente tornam a vivência mais agradável. Jogue com fluidez no smartphone ou computador.",
     },
     {
-      title: "Ative Prêmios de Forma Simples",
-      desc: "Siga passos fáceis para liberar bônus e rodadas grátis. Faça saques rápidos e transparentes via Pix.",
+      title: "Desbloqueie Benefícios com Facilidade",
+      desc: "Siga instruções simples para liberar recompensas e rodadas gratuitas. Execute saques velozes e transparentes via Pix.",
     },
     {
-      title: "Prepare-se para Grandes Vitórias",
-      desc: "Com desafios progressivos, seus resultados crescem rodada após rodada. Descubra novidades e mantenha o ritmo nas apostas.",
+      title: "Rumo a Conquistas Relevantes",
+      desc: "Com missões progressivas, seus resultados aumentam rodada após rodada. Explore novidades e mantenha o ritmo nas apostas.",
     },
   ],
   cards: [
     {
-      title: "Slots Incríveis e Desafios Envolventes",
-      desc: `Mergulhe em jogos variados, repletos de recursos exclusivos e prêmios reais. Participe de eventos semanais, aproveite bônus e viva grandes emoções na 5500bet.`,
+      title: "Slots Cativantes e Desafios Empolgantes",
+      desc: `Explore jogos variados, repletos de funcionalidades exclusivas e recompensas reais. Participe de eventos semanais, aproveite bônus e viva grandes emoções na 5500bet.`,
     },
   ],
   promoCards: [
     {
       emoji: "🎮",
-      title: "Desafios Dinâmicos e Recompensas Verdadeiras",
-      desc: `Desfrute de promoções com rodadas grátis, bônus e objetivos claros. Avance nas missões com diversão e segurança, garantindo prêmios reais.`,
+      title: "Missões Dinâmicas e Recompensas Autênticas",
+      desc: `Desfrute de ofertas com rodadas grátis, bônus e objetivos claros. Avance nas missões com diversão e segurança, garantindo recompensas reais.`,
     },
   ],
 };

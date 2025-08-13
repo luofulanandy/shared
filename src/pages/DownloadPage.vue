@@ -124,51 +124,51 @@ const data = {
   list: [
     {
       emoji: "📱",
-      title: "Tenha o App 5500bet e Aposte de Qualquer Lugar",
-      desc: `Baixe o app oficial para jogar slots, roleta e apostas esportivas direto no celular. Plataforma leve, atualizações regulares e suporte em português para apostar com facilidade.`,
+      title: "Obtenha o App 5500bet e Aposte de Qualquer Local",
+      desc: `Faça o download do aplicativo oficial para jogar slots, roleta e apostas esportivas diretamente no smartphone. Sistema compacto, melhorias frequentes e assistência em português para apostar com simplicidade.`,
     },
     {
       emoji: "⚡",
-      title: "Instalação Fácil e Rápida",
-      desc: `Finalize a configuração em poucos minutos e comece a usar todas as funções do 5500bet. Pronto para apostar em instantes.`,
+      title: "Configuração Simples e Veloz",
+      desc: `Complete a instalação em alguns minutos e inicie o uso de todas as funcionalidades do 5500bet. Preparado para apostar em segundos.`,
     },
     {
       emoji: "🎮",
-      title: "Experiência Completa do Site no Seu Celular",
-      desc: `Desfrute de cassino ao vivo, jogos de mesa e apostas em tempo real com a mesma estabilidade do computador — otimizado para dispositivos móveis.`,
+      title: "Vivência Completa do Site no Seu Smartphone",
+      desc: `Aproveite cassino ao vivo, jogos de mesa e apostas em tempo real com a mesma confiabilidade do computador — adaptado para dispositivos móveis.`,
     },
     {
       emoji: "💳",
-      title: "Deposite e Retire com Pix",
-      desc: `Realize pagamentos rápidos e seguros via Pix diretamente pelo app, com total praticidade.`,
+      title: "Deposite e Saque com Pix",
+      desc: `Execute transações velozes e seguras via Pix diretamente pelo aplicativo, com total conveniência.`,
     },
     {
       emoji: "🎁",
-      title: "Promoções e Giros Grátis no Aplicativo",
-      desc: `Ative bônus semanais, receba recompensas de boas-vindas e libere giros grátis para melhorar suas apostas.`,
+      title: "Ofertas e Rodadas Gratuitas no App",
+      desc: `Ative recompensas semanais, receba bônus de boas-vindas e libere rodadas grátis para aprimorar suas apostas.`,
     },
     {
       emoji: "🔒",
-      title: "Proteção e Confiança Garantidas",
-      desc: `Utilize criptografia avançada e sistemas antifraude para manter sua conta segura. Aposte tranquilo e aproveite a diversão.`,
+      title: "Segurança e Confiabilidade Garantidas",
+      desc: `Utilize criptografia avançada e sistemas antifraude para manter sua conta protegida. Aposte com tranquilidade e aproveite a diversão.`,
     },
   ],
   cards: [
     {
-      title: "Instale e Comece a Jogar em Poucos Minutos",
-      desc: "Siga o passo a passo, finalize a instalação e acesse sua conta para aproveitar todos os recursos do app 5500bet.",
+      title: "Configure e Inicie a Jogar em Alguns Minutos",
+      desc: "Siga as instruções, complete a instalação e acesse sua conta para aproveitar todos os recursos do app 5500bet.",
     },
     {
-      title: "Compatível com Android e iOS",
-      desc: "Aplicativo leve e estável, otimizado para diversos aparelhos. Navegação simples e experiência responsiva.",
+      title: "Funciona com Android e iOS",
+      desc: "Aplicativo compacto e confiável, adaptado para diversos dispositivos. Navegação intuitiva e experiência responsiva.",
     },
     {
-      title: "Atualizações Constantes e Novidades",
-      desc: "Receba melhorias, novas funcionalidades e promoções exclusivas direto no app. Sempre atualizado para você.",
+      title: "Melhorias Contínuas e Inovações",
+      desc: "Receba aprimoramentos, novas funcionalidades e promoções exclusivas diretamente no app. Sempre atualizado para você.",
     },
     {
-      title: "Baixe Agora e Experimente",
-      desc: "Faça o download, instale e entre no app 5500bet para apostar com bônus ativos e suporte em português 24h.",
+      title: "Baixe Agora e Teste",
+      desc: "Faça o download, instale e acesse o app 5500bet para apostar com bônus ativos e suporte em português 24h.",
     },
   ],
 };

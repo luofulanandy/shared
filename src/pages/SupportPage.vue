@@ -33,14 +33,14 @@ const data = {
     {
       icon: "fa-circle-question",
       bg: "bg-primary",
-      title: "Atendimento 24h: Suporte Completo em Português",
-      description: `Estamos prontos para ajudar você a qualquer hora do dia ou da noite por meio do chat, oferecendo respostas rápidas para questões sobre login, Pix, registro, promoções e ajustes de conta. Serviço ágil e focado nas suas necessidades.`,
+      title: "Assistência Permanente: Auxílio Integral em Português",
+      description: `Estamos disponíveis para auxiliar você a qualquer momento do dia ou da noite através do chat, proporcionando soluções velozes para questões sobre acesso, Pix, cadastro, campanhas e configurações de conta. Serviço eficiente e direcionado às suas necessidades.`,
       list: [
-        "Encontre o jogo perfeito para seu estilo",
-        "Defina seu orçamento de maneira estratégica",
-        "Crie táticas eficazes para alcançar vitórias",
-        "Melhore continuamente suas habilidades no jogo",
-        "Aproveite ao máximo com experiência total",
+        "Descubra o título ideal para seu perfil",
+        "Configure seu orçamento de forma estratégica",
+        "Desenvolva estratégias eficientes para conquistar vitórias",
+        "Aprimore constantemente suas competências no jogo",
+        "Explore ao máximo com vivência completa",
       ],
 
       cardClass:
@@ -52,14 +52,14 @@ const data = {
     {
       icon: "fa-headphones",
       bg: "bg-white",
-      title: "Central de Ajuda: Respostas Rápidas e Claras",
-      description: `Explore nossa base de conhecimento com guias passo a passo sobre registro, verificação, resolução de falhas técnicas e ativação de promoções. Conteúdo prático e de fácil compreensão.`,
+      title: "Centro de Auxílio: Soluções Velozes e Transparentes",
+      description: `Navegue nossa biblioteca de conhecimento com tutoriais sequenciais sobre cadastro, validação, correção de problemas técnicos e ativação de campanhas. Material funcional e de compreensão simples.`,
       list: [
         "Procedimentos para recuperar acesso e senha",
-        "Guia para depósitos e retiradas via Pix",
-        "Detalhes sobre promoções e benefícios",
-        "Passos para confirmar sua conta",
-        "Soluções para erros e melhorias no desempenho",
+        "Manual para transferências e retiradas via Pix",
+        "Informações sobre campanhas e vantagens",
+        "Etapas para validar sua conta",
+        "Correções para falhas e otimizações no funcionamento",
       ],
 
       cardClass:
@@ -71,14 +71,14 @@ const data = {
     {
       icon: "fa-shield-halved",
       bg: "bg-primary",
-      title: "Segurança e Confidencialidade: Proteção Total dos Seus Dados",
-      description: `Utilizamos tecnologia de criptografia avançada e monitoramento antifraude constante para resguardar suas informações. Nossos processos claros de verificação garantem um ambiente seguro e confiável.`,
+      title: "Proteção e Privacidade: Resguardo Completo dos Seus Dados",
+      description: `Empregamos tecnologia de criptografia sofisticada e vigilância antifraude contínua para proteger suas informações. Nossos procedimentos transparentes de validação asseguram um ambiente protegido e confiável.`,
       list: [
-        "Tecnologia de criptografia de alto nível",
-        "Monitoramento antifraude ativo em tempo real",
-        "Verificação de conta descomplicada",
-        "Notificações e avisos relevantes",
-        "Dicas essenciais de segurança digital",
+        "Tecnologia de criptografia de nível superior",
+        "Vigilância antifraude ativa em tempo real",
+        "Validação de conta simplificada",
+        "Alertas e comunicados relevantes",
+        "Orientações fundamentais de segurança digital",
       ],
 
       cardClass:
@@ -90,24 +90,24 @@ const data = {
     {
       icon: "fa-users",
       bg: "bg-white",
-      title: "Recursos e Ferramentas Fundamentais",
-      description: `Acesse soluções práticas para uma experiência mais eficiente: guias interativos, FAQ completo, suporte em tempo real e acompanhamento contínuo das suas solicitações.`,
+      title: "Ferramentas e Recursos Essenciais",
+      description: `Acesse soluções funcionais para uma vivência mais produtiva: tutoriais interativos, FAQ abrangente, auxílio imediato e monitoramento contínuo das suas solicitações.`,
       features: [
         {
-          title: "Guias Detalhados",
-          desc: "Aprenda com tutoriais visuais que explicam claramente como utilizar cada recurso da plataforma.",
+          title: "Tutoriais Abrangentes",
+          desc: "Aprenda com guias visuais que esclarecem detalhadamente como utilizar cada ferramenta da plataforma.",
         },
         {
-          title: "Navegação Simplificada",
-          desc: "Encontre rapidamente as páginas e funções mais importantes.",
+          title: "Navegação Otimizada",
+          desc: "Localize rapidamente as páginas e funcionalidades mais relevantes.",
         },
         {
-          title: "Suporte Instantâneo",
-          desc: "Obtenha respostas na hora via chat e acompanhe cada etapa do seu atendimento.",
+          title: "Auxílio Imediato",
+          desc: "Obtenha soluções instantâneas via chat e acompanhe cada fase do seu atendimento.",
         },
         {
-          title: "Atendimento Personalizado",
-          desc: "Nossa equipe presta suporte direcionado, com atenção e cordialidade em cada detalhe.",
+          title: "Assistência Individualizada",
+          desc: "Nossa equipe oferece auxílio personalizado, com dedicação e gentileza em cada aspecto.",
         },
       ],
 

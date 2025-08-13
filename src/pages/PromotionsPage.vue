@@ -19,49 +19,49 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Promoções Especiais 5500bet: Tarefas e Competições Ativas",
+    title: "Ofertas Exclusivas 5500bet: Missões e Torneios Disponíveis",
   },
   howToStartSteps: [
     {
-      title: "Identifique a Missão Perfeita para Seu Perfil",
-      desc: "Navegue pela seleção da 5500bet e encontre tarefas que se adequam ao seu estilo. Existem alternativas para novatos e veteranos, com metas definidas e prêmios concretos.",
+      title: "Descubra a Atividade Ideal para Seu Perfil",
+      desc: "Explore a coleção da 5500bet e localize desafios que combinam com sua abordagem. Há opções para iniciantes e experientes, com objetivos claros e recompensas genuínas.",
     },
     {
-      title: "Configure Seu Limite de Apostas",
-      desc: "Modifique valores rapidamente no painel e aposte com consciência. Defina restrições de acordo com sua situação econômica.",
+      title: "Estabeleça Seu Limite de Investimento",
+      desc: "Ajuste valores rapidamente no painel e aposte com responsabilidade. Configure limites baseados em sua condição financeira.",
     },
     {
-      title: "Desenvolva Estratégias Efetivas para Vencer",
-      desc: "Defina objetivos e utilize ferramentas úteis para monitorar seu progresso. Converta dedicação em vitórias reais com medidas diretas.",
+      title: "Crie Táticas Eficazes para Triunfar",
+      desc: "Estabeleça metas e utilize instrumentos úteis para monitorar sua evolução. Transforme esforço em conquistas reais com ações diretas.",
     },
     {
-      title: "Aprimore Sua Tática de Jogo",
-      desc: "Utilize recursos avançados para maximizar cada rodada. Aplique conhecimento e instrumentos atualizados para progredir constantemente.",
+      title: "Evolua Sua Estratégia de Jogo",
+      desc: "Aproveite ferramentas avançadas para otimizar cada partida. Aplique sabedoria e recursos atualizados para progredir continuamente.",
     },
     {
-      title: "Experiência Completa a Cada Momento",
-      desc: "Cenários cativantes e músicas memoráveis ampliam sua vivência. Desfrute de instantes emocionantes com gameplay suave e prazerosa.",
+      title: "Vivência Completa a Cada Instante",
+      desc: "Cenários envolventes e trilhas sonoras marcantes ampliam sua jornada. Aproveite momentos eletrizantes com gameplay fluido e agradável.",
     },
     {
-      title: "Resgate Seus Prêmios Imediatamente",
-      desc: "Ative vantagens com orientações diretas e libere lucros rapidamente via Pix. Tenha conveniência e rapidez em cada aposta.",
+      title: "Resgate Seus Ganhos Instantaneamente",
+      desc: "Ative benefícios com instruções diretas e libere lucros rapidamente via Pix. Tenha eficiência e velocidade em cada aposta.",
     },
     {
-      title: "Prepare-se para Conquistas Significativas",
-      desc: "Com diretrizes transparentes e missões evolutivas na 5500bet, você aproveita melhor cada fase e controla novas possibilidades.",
+      title: "Prepare-se para Conquistas Expressivas",
+      desc: "Com regras transparentes e missões progressivas na 5500bet, você aproveita melhor cada etapa e administra novas oportunidades.",
     },
   ],
   cards: [
     {
-      title: "Explore Novas Fronteiras: Jornadas Estratégicas na 5500bet",
-      desc: `Integre-se à comunidade da 5500bet e descubra vivências inesquecíveis com prêmios autênticos. Eventos dinâmicos, cenários cativantes e recompensas valiosas convertem cada missão em possibilidades memoráveis. Com plataformas atuais e conteúdos para todos os perfis, sua trajetória progride com excitação e resultados concretos.`,
+      title: "Descubra Novos Horizontes: Aventuras Estratégicas na 5500bet",
+      desc: `Junte-se à comunidade da 5500bet e explore experiências memoráveis com prêmios autênticos. Eventos dinâmicos, cenários cativantes e recompensas valiosas transformam cada missão em possibilidades inesquecíveis. Com plataformas modernas e conteúdos para todos os perfis, sua jornada evolui com emoção e resultados concretos.`,
     },
   ],
   promoCards: [
     {
       emoji: "🎯",
-      title: "Tarefas Estratégicas e Prêmios que Compensam na 5500bet",
-      desc: `Aproveite promoções inteligentes com diretrizes transparentes e excelentes chances de vitória. Una estratégia e entretenimento em ambientes envolventes, desenvolva suas competências e libere bônus exclusivos enquanto disputa com outros usuários. Tudo com proteção e assistência em português.`,
+      title: "Missões Estratégicas e Recompensas que Valem a Pena na 5500bet",
+      desc: `Aproveite ofertas inteligentes com regras transparentes e excelentes probabilidades de vitória. Combine estratégia e entretenimento em ambientes envolventes, desenvolva suas habilidades e libere bônus exclusivos enquanto compete com outros usuários. Tudo com segurança e suporte em português.`,
       button: "Inicie Hoje Suas Missões Estratégicas",
     },
   ],
