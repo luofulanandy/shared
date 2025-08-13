@@ -1,4 +1,4 @@
-export const domain = "5500bet.co";
+export const domain = "5500betcom-5500bet.com";
 export const keyword = "5500bet";
 // SEO 要求, 每個路徑都加入 / 後綴
 const addTrailingSlashToRoutes = (routes) => {

@@ -17,7 +17,7 @@
     "shuffle-img": "node ./scripts/shuffle-img.js",
     "replace-word": "node ./scripts/replace-word.js",
     "new-bch": "node ./scripts/new-bch.js",
-    "remove-gtag": "node ./scripts/remove-gtag.js",
+    "modify-gtag": "node ./scripts/modify-gtag.js",
     "test": "pnpm --filter @luofulan/shared-scripts test"
   },
   "dependencies": {
