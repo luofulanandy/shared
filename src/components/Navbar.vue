@@ -86,8 +86,8 @@ const mobileMenuOpen = ref(false);
             class="flex items-center text-primary font-bold transition-all duration-300 w-[50px] h-[50px] z-10"
           >
             <img
-              src="/logo/5500bet.png"
-              alt="Logo 5500bet"
+              src="/logo/46e.png"
+              alt="Logo 46e"
               class="w-full h-full object-contain"
             />
           </a>

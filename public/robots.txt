@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.5500betcom-5500bet.com/sitemap.xml
+Sitemap: https://www.46e.top/sitemap.xml

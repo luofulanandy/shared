@@ -143,10 +143,12 @@ async function replaceKeyword() {
   console.log(`📖 Old ${type} found in data.js: "${oldValue}"`);
   console.log(`📝 New ${type} from command line: "${newValue}"`);
 
-  console.log(`\n🔍 Searching for "${oldValue}" in project files...\n`);
+  // Get root directory (parent of scripts folder)
+  const rootDir = path.dirname(__dirname);
+  console.log(`🔍 Searching for "${oldValue}" in project files from root: ${rootDir}\n`);
 
-  // Get all files
-  const allFiles = getAllFiles(__dirname);
+  // Get all files from root directory
+  const allFiles = getAllFiles(rootDir);
 
   // Filter files that contain the old value
   const filesWithKeyword = allFiles.filter((file) => {
@@ -168,7 +170,7 @@ async function replaceKeyword() {
   filesWithKeyword.forEach((file) => {
     const count = countOccurrences(file, oldValue);
     totalOccurrences += count;
-    const relativePath = path.relative(__dirname, file);
+    const relativePath = path.relative(rootDir, file);
     console.log(`   ${relativePath} (${count} occurrences)`);
   });
 
@@ -182,7 +184,7 @@ async function replaceKeyword() {
   let totalReplaced = 0;
 
   filesWithKeyword.forEach((file) => {
-    const relativePath = path.relative(__dirname, file);
+    const relativePath = path.relative(rootDir, file);
     const beforeCount = countOccurrences(file, oldValue);
 
     if (replaceKeywordInFile(file, oldValue, newValue)) {
@@ -207,7 +209,7 @@ async function replaceKeyword() {
   if (successCount > 0) {
     console.log("\n📋 Summary of changes:");
     filesWithKeyword.forEach((file) => {
-      const relativePath = path.relative(__dirname, file);
+      const relativePath = path.relative(rootDir, file);
       const count = countOccurrences(file, newValue);
       if (count > 0) {
         console.log(

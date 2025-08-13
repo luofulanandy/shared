@@ -21,11 +21,11 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Benefícios Únicos da 5500bet",
+    title: "Benefícios Únicos da 46e",
     heroImg: "/banner/img (1).jpg", // unchanged, not text content
   },
   gridSection: {
-    title: "Entretenimento Infinito na 5500bet",
+    title: "Entretenimento Infinito na 46e",
   },
   howToStartSteps: [
     {
@@ -60,7 +60,7 @@ const data = {
   cards: [
     {
       title: "Slots Cativantes e Desafios Empolgantes",
-      desc: `Explore jogos variados, repletos de funcionalidades exclusivas e recompensas reais. Participe de eventos semanais, aproveite bônus e viva grandes emoções na 5500bet.`,
+      desc: `Explore jogos variados, repletos de funcionalidades exclusivas e recompensas reais. Participe de eventos semanais, aproveite bônus e viva grandes emoções na 46e.`,
     },
   ],
   promoCards: [

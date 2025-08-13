@@ -33,7 +33,7 @@ const data = {
     {
       icon: "fa-wand-magic-sparkles",
       bg: "bg-primary",
-      title: "Razões para Participar da 5500bet: Benefícios, Rapidez e Proteção",
+      title: "Razões para Participar da 46e: Benefícios, Rapidez e Proteção",
       description: `Crie sua conta em segundos e libere vantagens de entrada, giros sem custo e campanhas ativas. Execute transações através do Pix, obtenha auxílio em português e utilize uma interface ágil para iniciar rapidamente e com proteção.`,
       list: [
         "Cadastro direto e acelerado",
@@ -123,7 +123,7 @@ const data = {
     {
       emoji: "",
       title: "Crie sua Conta e Ative os Privilégios",
-      desc: "Una-se à 5500bet, receba benefícios de boas-vindas e participe de campanhas únicas com condições objetivas e auxílio 24h.",
+      desc: "Una-se à 46e, receba benefícios de boas-vindas e participe de campanhas únicas com condições objetivas e auxílio 24h.",
     },
   ],
 };
