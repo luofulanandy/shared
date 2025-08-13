@@ -20,14 +20,14 @@ function copyFolderSync(from, to) {
 function removeJpgFiles(directory) {
   for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
     const fullPath = path.join(directory, entry.name);
-    
+
     if (entry.isDirectory()) {
       // Recursively process subdirectories
       removeJpgFiles(fullPath);
     } else if (entry.isFile()) {
       // Check if file is a JPG (case insensitive)
       const lowerName = entry.name.toLowerCase();
-      if (lowerName.endsWith('.jpg') || lowerName.endsWith('.jpeg')) {
+      if (lowerName.endsWith(".jpg") || lowerName.endsWith(".jpeg")) {
         fs.unlinkSync(fullPath);
       }
     }
@@ -37,9 +37,10 @@ function removeJpgFiles(directory) {
 try {
   // 0. Prepare
   // execSync("npm run preBuild", { stdio: "inherit" });
-  execSync("npm run add-sitemap ; npm run preBuild", { stdio: "inherit" });
+  execSync("pnpm add-sitemap", { stdio: "inherit" });
+  execSync("pnpm preBuild", { stdio: "inherit" });
   // 1. Run build
-  execSync("npm run build", { stdio: "inherit" });
+  execSync("pnpm build", { stdio: "inherit" });
 
   // 2. Get current branch name
   const branch = execSync("git rev-parse --abbrev-ref HEAD").toString().trim();
