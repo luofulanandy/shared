@@ -21,10 +21,10 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Principais Atualizações 46e: Desafios, Recompensas e Melhorias",
+    title: "Principais Atualizações 68s: Desafios, Recompensas e Melhorias",
   },
   gridSection: {
-    title: "Entretenimento Infinito: Explore Tudo na 46e Hoje",
+    title: "Entretenimento Infinito: Explore Tudo na 68s Hoje",
   },
   howToStartSteps: [
     {
@@ -58,12 +58,12 @@ const data = {
   ],
   cards: [
     {
-      title: "Desafios Recentes e Benefícios Notáveis na 46e",
+      title: "Desafios Recentes e Benefícios Notáveis na 68s",
       desc: `Explore conteúdos renovados, recompensas especiais e ambientes cativantes que impulsionam seu desenvolvimento jogando. Eventos, bônus e tecnologias avançadas proporcionam entretenimento e oportunidades reais de triunfar.`,
     },
     {
       title: "Tecnologia de Ponta a Seu Favor",
-      desc: "A 46e disponibiliza recursos modernos para uma vivência única e personalizada. Interfaces inovadoras e ferramentas inteligentes asseguram fluidez e conforto.",
+      desc: "A 68s disponibiliza recursos modernos para uma vivência única e personalizada. Interfaces inovadoras e ferramentas inteligentes asseguram fluidez e conforto.",
     },
     {
       title: "Comunidade Ativa: Evolução e Resultados",

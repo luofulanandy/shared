@@ -35,7 +35,7 @@ onMounted(() => {});
             <a
               href="#Sobre"
               rel="nofollow noopener noreferrer"
-              title="Comece agora no 46e"
+              title="Comece agora no 68s"
             >
               <Button variant="default"> COMECE AGORA </Button>
             </a>
@@ -59,12 +59,12 @@ onMounted(() => {});
           <div class="flex justify-center align-items-center py-5">
             <img
               class="w-[100px] h-[100px]"
-              src="/logo/46e.png"
-              alt="Novo logo da 46e"
+              src="/logo/68s.png"
+              alt="Novo logo da 68s"
             />
             <div class="ms-3">
               <h2 class="text-yellow-300 text-xl mb-2">
-                Entrar na Plataforma Online 46e
+                Entrar na Plataforma Online 68s
               </h2>
               <div
                 class="flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-4"

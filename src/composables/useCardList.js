@@ -13,7 +13,7 @@ export function useCardList({ startIdx, count } = {}) {
       // case 0:
       //   return "";
       default:
-        return `46e card ${index + 1} ${route.path.replace("/", "")}`;
+        return `68s card ${index + 1} ${route.path.replace("/", "")}`;
     }
   };
 

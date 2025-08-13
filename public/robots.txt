@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.46e.top/sitemap.xml
+Sitemap: https://www.68scom-68s.com/sitemap.xml

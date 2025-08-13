@@ -61,8 +61,8 @@ const data = {
     {
       icon: "fa-building",
       bg: "bg-primary",
-      title: "Conheça a 46e: Inovação, Proteção e Diversão",
-      description: `A 46e une uma interface contemporânea, diversidade de opções e movimentações rápidas para quem busca uma vivência integral no mundo dos jogos digitais. Neste espaço você descobre slots, broadcasts em tempo real e apostas competitivas, tudo em português, com assistência permanente e procedimentos transparentes. Desenvolvido para que você aposte com tranquilidade e certeza a cada momento.`,
+      title: "Conheça a 68s: Inovação, Proteção e Diversão",
+      description: `A 68s une uma interface contemporânea, diversidade de opções e movimentações rápidas para quem busca uma vivência integral no mundo dos jogos digitais. Neste espaço você descobre slots, broadcasts em tempo real e apostas competitivas, tudo em português, com assistência permanente e procedimentos transparentes. Desenvolvido para que você aposte com tranquilidade e certeza a cada momento.`,
       list: [
         "Interface adaptável e intuitiva",
         "Transferências imediatas através do Pix",
@@ -98,7 +98,7 @@ const data = {
       icon: "fa-users",
       bg: "bg-primary",
       title: "Engajamento e Missões: Evolução que Cresce com Você",
-      description: `Na 46e, você se conecta com a comunidade, envolve-se em competições e acessa missões personalizadas. Aproveite conteúdos inéditos, cenários fascinantes e recompensas que transformam cada partida em algo mais emocionante.`,
+      description: `Na 68s, você se conecta com a comunidade, envolve-se em competições e acessa missões personalizadas. Aproveite conteúdos inéditos, cenários fascinantes e recompensas que transformam cada partida em algo mais emocionante.`,
       list: [
         "Festivais e disputas semanais",
         "Missões com objetivos definidos",
@@ -131,7 +131,7 @@ const data = {
         },
         {
           title: "Direcionamento e Suporte",
-          desc: "Tenha orientações e auxílio sempre acessíveis para explorar todos os recursos da 46e.",
+          desc: "Tenha orientações e auxílio sempre acessíveis para explorar todos os recursos da 68s.",
         },
       ],
       cardClass: classes.largeCard,

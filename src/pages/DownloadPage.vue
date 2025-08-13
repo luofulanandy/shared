@@ -124,13 +124,13 @@ const data = {
   list: [
     {
       emoji: "📱",
-      title: "Obtenha o App 46e e Aposte de Qualquer Local",
+      title: "Obtenha o App 68s e Aposte de Qualquer Local",
       desc: `Faça o download do aplicativo oficial para jogar slots, roleta e apostas esportivas diretamente no smartphone. Sistema compacto, melhorias frequentes e assistência em português para apostar com simplicidade.`,
     },
     {
       emoji: "⚡",
       title: "Configuração Simples e Veloz",
-      desc: `Complete a instalação em alguns minutos e inicie o uso de todas as funcionalidades do 46e. Preparado para apostar em segundos.`,
+      desc: `Complete a instalação em alguns minutos e inicie o uso de todas as funcionalidades do 68s. Preparado para apostar em segundos.`,
     },
     {
       emoji: "🎮",
@@ -156,7 +156,7 @@ const data = {
   cards: [
     {
       title: "Configure e Inicie a Jogar em Alguns Minutos",
-      desc: "Siga as instruções, complete a instalação e acesse sua conta para aproveitar todos os recursos do app 46e.",
+      desc: "Siga as instruções, complete a instalação e acesse sua conta para aproveitar todos os recursos do app 68s.",
     },
     {
       title: "Funciona com Android e iOS",
@@ -168,7 +168,7 @@ const data = {
     },
     {
       title: "Baixe Agora e Teste",
-      desc: "Faça o download, instale e acesse o app 46e para apostar com bônus ativos e suporte em português 24h.",
+      desc: "Faça o download, instale e acesse o app 68s para apostar com bônus ativos e suporte em português 24h.",
     },
   ],
 };
@@ -185,10 +185,10 @@ const iosSections = [
       <strong class="font-medium">"Confiar"</strong>.
       <br /><br />
       <span class="text-sm ">
-      Se o app 46e estiver disponível na App Store, basta procurar por "46e" e instalar diretamente por lá.
+      Se o app 68s estiver disponível na App Store, basta procurar por "68s" e instalar diretamente por lá.
       </span>`,
     downloadLink: "",
-    downloadText: "Baixe o App 46e Agora",
+    downloadText: "Baixe o App 68s Agora",
   },
 ];
 </script>

@@ -19,12 +19,12 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Ofertas Exclusivas 46e: Missões e Torneios Disponíveis",
+    title: "Ofertas Exclusivas 68s: Missões e Torneios Disponíveis",
   },
   howToStartSteps: [
     {
       title: "Descubra a Atividade Ideal para Seu Perfil",
-      desc: "Explore a coleção da 46e e localize desafios que combinam com sua abordagem. Há opções para iniciantes e experientes, com objetivos claros e recompensas genuínas.",
+      desc: "Explore a coleção da 68s e localize desafios que combinam com sua abordagem. Há opções para iniciantes e experientes, com objetivos claros e recompensas genuínas.",
     },
     {
       title: "Estabeleça Seu Limite de Investimento",
@@ -48,19 +48,19 @@ const data = {
     },
     {
       title: "Prepare-se para Conquistas Expressivas",
-      desc: "Com regras transparentes e missões progressivas na 46e, você aproveita melhor cada etapa e administra novas oportunidades.",
+      desc: "Com regras transparentes e missões progressivas na 68s, você aproveita melhor cada etapa e administra novas oportunidades.",
     },
   ],
   cards: [
     {
-      title: "Descubra Novos Horizontes: Aventuras Estratégicas na 46e",
-      desc: `Junte-se à comunidade da 46e e explore experiências memoráveis com prêmios autênticos. Eventos dinâmicos, cenários cativantes e recompensas valiosas transformam cada missão em possibilidades inesquecíveis. Com plataformas modernas e conteúdos para todos os perfis, sua jornada evolui com emoção e resultados concretos.`,
+      title: "Descubra Novos Horizontes: Aventuras Estratégicas na 68s",
+      desc: `Junte-se à comunidade da 68s e explore experiências memoráveis com prêmios autênticos. Eventos dinâmicos, cenários cativantes e recompensas valiosas transformam cada missão em possibilidades inesquecíveis. Com plataformas modernas e conteúdos para todos os perfis, sua jornada evolui com emoção e resultados concretos.`,
     },
   ],
   promoCards: [
     {
       emoji: "🎯",
-      title: "Missões Estratégicas e Recompensas que Valem a Pena na 46e",
+      title: "Missões Estratégicas e Recompensas que Valem a Pena na 68s",
       desc: `Aproveite ofertas inteligentes com regras transparentes e excelentes probabilidades de vitória. Combine estratégia e entretenimento em ambientes envolventes, desenvolva suas habilidades e libere bônus exclusivos enquanto compete com outros usuários. Tudo com segurança e suporte em português.`,
       button: "Inicie Hoje Suas Missões Estratégicas",
     },
@@ -78,7 +78,7 @@ const data = {
 
       <!-- Grid Container  -->
       <h2 class="text-3xl font-bold mb-8 text-center text-primary">
-        Jogue na 46e
+        Jogue na 68s
       </h2>
       <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
         <GameCardList :list="list" @onClick="handleCardAction" />

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref, onMounted } from "vue";
 
-const ldJson = ref({ title: "46e – Cassino Online da 46e no Brasil" });
+const ldJson = ref({ title: "68s – Cassino Online da 68s no Brasil" });
 const externalLinks = [
   {
     icon: "fa-brands fa-youtube",
@@ -39,8 +39,8 @@ const externalLinks = [
   <footer class="flex justify-center text-center text-white py-5 mx-[20vw]">
     <div>
       <img
-        src="/logo/46e.png"
-        alt="Logo 46e no rodapé"
+        src="/logo/68s.png"
+        alt="Logo 68s no rodapé"
         width="100px"
         height="100px"
         class="mx-auto my-2"
@@ -69,7 +69,7 @@ const externalLinks = [
         >Rua Haddock Lobo, 595 – Cerqueira César, CEP 01414-001, São Paulo - SP,
         Brasil</small
       ><br />
-      <small>© 2025 46e — Todos os direitos reservados.</small>
+      <small>© 2025 68s — Todos os direitos reservados.</small>
     </div>
   </footer>
 </template>
