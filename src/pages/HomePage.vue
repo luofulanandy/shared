@@ -18,12 +18,11 @@ onMounted(() => {});
 <template>
   <section class="py-5 text-white">
     <PromoSection :text="heroText" :textOnly="false" />
-    <Iframe 
+    <!-- TEST -->
+    <!-- <Iframe 
       src="https://www.73r.co/"
       title="73r.co Gaming Platform"
-      :showMask="true"
-      maskHeight="100px"
-    />
+    /> -->
     <section
       id="Registrar"
       class="py-8 flex justify-center px-4 text-yellow-300"

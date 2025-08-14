@@ -33,9 +33,9 @@ export function useCardList({ startIdx, count } = {}) {
       tag: i % 2 === 0 ? "NOVO" : "HOT",
     }))
   );
-  list.value.forEach((item) => {
-    console.log(item.alt);
-  });
+  // list.value.forEach((item) => {
+  //   console.log(item.alt);
+  // });
 
   const handleCardAction = (index) => {
     // Handle card action - you can customize this based on your needs
