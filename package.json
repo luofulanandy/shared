@@ -16,6 +16,7 @@
     "cpy-logo": "node ./scripts/cpy-logo.js",
     "shuffle-img": "node ./scripts/shuffle-img.js",
     "new-bch": "node ./scripts/new-bch.js",
+    "replace-word": "node ./scripts/replace-word.js",
     "modify-gtag": "node ./scripts/modify-gtag.js",
     "test": "pnpm --filter @luofulan/shared-scripts test"
   },
