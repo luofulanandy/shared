@@ -7,7 +7,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 // Files to skip
-const SKIP_FILES = ["config.js", "package.json"];
+const SKIP_FILES = ["config.js", "package.json", "package-lock.json"];
 const SKIP_DIRS = ["node_modules", ".git", "dist", "build", ".vscode"];
 
 // Function to check if file should be skipped
