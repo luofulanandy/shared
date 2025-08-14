@@ -121,7 +121,7 @@ routes.forEach((route) => {
 
   // 加入前綴  SEO用
   if (route.path === "/" || route.path.includes("pathMatch")) return;
-  route.path = "/68s-" + route.path.substring(1);
+  route.path = "/73r-" + route.path.substring(1);
 });
 
 // SPA 寫法

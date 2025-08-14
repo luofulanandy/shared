@@ -21,11 +21,11 @@ const heroText = useRouteBasedText().h1;
 // 定義顯示內容
 const data = {
   promoSection: {
-    title: "Benefícios Únicos da 68s",
+    title: "Benefícios Únicos da 73r",
     heroImg: "/banner/img (1).jpg", // unchanged, not text content
   },
   gridSection: {
-    title: "Entretenimento Infinito na 68s",
+    title: "Entretenimento Infinito na 73r",
   },
   howToStartSteps: [
     {
@@ -60,7 +60,7 @@ const data = {
   cards: [
     {
       title: "Slots Cativantes e Desafios Empolgantes",
-      desc: `Explore jogos variados, repletos de funcionalidades exclusivas e recompensas reais. Participe de eventos semanais, aproveite bônus e viva grandes emoções na 68s.`,
+      desc: `Explore jogos variados, repletos de funcionalidades exclusivas e recompensas reais. Participe de eventos semanais, aproveite bônus e viva grandes emoções na 73r.`,
     },
   ],
   promoCards: [
